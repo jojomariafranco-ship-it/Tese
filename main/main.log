@@ -1,39 +1,32 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (MiKTeX 26.5) (preloaded format=pdflatex 2026.6.28)  28 JUN 2026 17:58
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (MiKTeX 26.5) (preloaded format=pdflatex 2026.6.28)  11 AUG 2026 12:17
 entering extended mode
  restricted \write18 enabled.
+ file:line:error style messages enabled.
  %&-line parsing enabled.
-**./main.tex
-(main.tex
+**c:/Users/Utilizador/Desktop/Tese/main/main.tex
+(c:/Users/Utilizador/Desktop/Tese/main/main.tex
 LaTeX2e <2026-06-01>
 L3 programming layer <2026-05-26>
-
 (C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/latex/amscls\amsbook.cls
 Document Class: amsbook 2020/05/29 v2.20.6
 \linespacing=\dimen150
 \normalparindent=\dimen151
 \normaltopskip=\skip49
-
-(C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsmath.st
-y
+(C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsmath.sty
 Package: amsmath 2026/05/19 v2.18d AMS math features
 \@mathmargin=\skip50
 
 For additional information on amsmath, use the `?' option.
-
-(C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amstext.st
-y
+(C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amstext.sty
 Package: amstext 2024/11/17 v2.01 AMS text
-
-(C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsgen.sty
+ (C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsgen.sty
 File: amsgen.sty 1999/11/30 v2.0 generic functions
 \@emptytoks=\toks17
 \ex@=\dimen152
-))
-(C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsbsy.sty
+)) (C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsbsy.sty
 Package: amsbsy 1999/11/29 v1.2d Bold Symbols
 \pmbraise@=\dimen153
-)
-(C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsopn.sty
+) (C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsopn.sty
 Package: amsopn 2022/04/08 v2.04 operator names
 )
 \inf@bad=\count276
@@ -84,14 +77,10 @@ LaTeX Info: Redefining \Relbar on input line 970.
 LaTeX Info: Redefining \[ on input line 2965.
 LaTeX Info: Redefining \] on input line 2966.
 )
-LaTeX Font Info:    Trying to load font information for U+msa on input line 376
-.
-
-(C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\umsa.fd
+LaTeX Font Info:    Trying to load font information for U+msa on input line 376.
+ (C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\umsa.fd
 File: umsa.fd 2013/01/14 v3.01 AMS symbols A
-)
-(C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\amsfonts.
-sty
+) (C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\amsfonts.sty
 Package: amsfonts 2013/01/14 v3.01 Basic AMSFonts support
 \symAMSa=\mathgroup4
 \symAMSb=\mathgroup5
@@ -123,62 +112,40 @@ LaTeX Font Info:    Overwriting math alphabet `\mathfrak' in version `bold'
 \thm@postskip=\skip57
 \thm@headsep=\skip58
 \dth@everypar=\toks27
-)
-(C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/latex/eurosym\eurosym.st
-y
+) (C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/latex/eurosym\eurosym.sty
 Package: eurosym 1998/08/06 v1.1 European currency symbol ``Euro''
 \@eurobox=\box56
-)
-(C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\amssymb.s
-ty
+) (C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\amssymb.sty
 Package: amssymb 2013/01/14 v3.01 AMS font symbols
-)
-(C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/latex/setspace\setspace.
-sty
+) (C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/latex/setspace\setspace.sty
 Package: setspace 2022/12/04 v6.7b set line spacing
-)
-(C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/latex/chngcntr\chngcntr.
-sty
+) (C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/latex/chngcntr\chngcntr.sty
 Package: chngcntr 2018/04/09 v1.1a change counter resetting
 Package chngcntr Info: \counterwithout already defined.
 (chngcntr)             Quitting chngcntr on input line 21.
-)
-(C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/latex/graphics\graphicx.
-sty
+) (C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/latex/graphics\graphicx.sty
 Package: graphicx 2026-05-17 v1.2e Enhanced LaTeX Graphics (DPC,SPQR)
-
-(C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/latex/graphics\keyval.st
-y
+ (C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/latex/graphics\keyval.sty
 Package: keyval 2026-05-17 v1.15 key=value parser (DPC)
 \KV@toks@=\toks28
-)
-(C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/latex/graphics\graphics.
-sty
+) (C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/latex/graphics\graphics.sty
 Package: graphics 2026-05-17 v1.4h Standard LaTeX Graphics (DPC,SPQR)
-
-(C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/latex/graphics\trig.sty
+ (C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/latex/graphics\trig.sty
 Package: trig 2023/12/02 v1.11 sin cos tan (DPC)
-)
-(C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/latex/graphics-cfg\graph
-ics.cfg
+) (C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/latex/graphics-cfg\graphics.cfg
 File: graphics.cfg 2016/06/04 v1.11 sample graphics configuration
 )
 Package graphics Info: Driver file: pdftex.def on input line 106.
-
-(C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/latex/graphics-def\pdfte
-x.def
+ (C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/latex/graphics-def\pdftex.def
 File: pdftex.def 2025/09/29 v1.2d Graphics/color driver for pdftex
 ))
 \Gin@req@height=\dimen162
 \Gin@req@width=\dimen163
-)
-(C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/latex/geometry\geometry.
-sty
+) (C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/latex/geometry\geometry.sty
 Package: geometry 2026/03/07 v6.0 Page Geometry
-
-(C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/iftex\ifvtex.sty
+ (C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/iftex\ifvtex.sty
 Package: ifvtex 2019/10/25 v1.7 ifvtex legacy package. Use iftex instead.
-(C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/iftex\iftex.sty
+ (C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/iftex\iftex.sty
 Package: iftex 2024/12/12 v1.0g TeX engine tests
 ))
 \Gm@cnth=\count297
@@ -193,36 +160,21 @@ Package: iftex 2024/12/12 v1.0g TeX engine tests
 \Gm@layouthoffset=\dimen170
 \Gm@layoutvoffset=\dimen171
 \Gm@dimlist=\toks29
-
-(C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/latex/geometry\geometry.
-cfg))
-(C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/babel\babel.sty
-Package: babel 2026/05/20 v26.8 The multilingual framework for LuaLaTeX, pdfLaT
-eX and XeLaTeX
+ (C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/latex/geometry\geometry.cfg)) (C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/babel\babel.sty
+Package: babel 2026/05/20 v26.8 The multilingual framework for LuaLaTeX, pdfLaTeX and XeLaTeX
 \babel@savecnt=\count300
-LaTeX Encoding Info:    Redeclaring text command \ij (encoding OT1) on input li
-ne 2084.
-LaTeX Encoding Info:    Redeclaring text command \IJ (encoding OT1) on input li
-ne 2086.
-LaTeX Encoding Info:    Redeclaring text command \ij (encoding T1) on input lin
-e 2088.
-LaTeX Encoding Info:    Redeclaring text command \IJ (encoding T1) on input lin
-e 2089.
-LaTeX Encoding Info:    Ignoring declaration for text command \ij (encoding ?) 
-on input line 2090.
-LaTeX Encoding Info:    Ignoring declaration for text command \IJ (encoding ?) 
-on input line 2092.
-LaTeX Encoding Info:    Redeclaring text command \dj (encoding OT1) on input li
-ne 2110.
-LaTeX Encoding Info:    Redeclaring text command \DJ (encoding OT1) on input li
-ne 2111.
-LaTeX Encoding Info:    Ignoring declaration for text command \SS (encoding ?) 
-on input line 2117.
+LaTeX Encoding Info:    Redeclaring text command \ij (encoding OT1) on input line 2084.
+LaTeX Encoding Info:    Redeclaring text command \IJ (encoding OT1) on input line 2086.
+LaTeX Encoding Info:    Redeclaring text command \ij (encoding T1) on input line 2088.
+LaTeX Encoding Info:    Redeclaring text command \IJ (encoding T1) on input line 2089.
+LaTeX Encoding Info:    Ignoring declaration for text command \ij (encoding ?) on input line 2090.
+LaTeX Encoding Info:    Ignoring declaration for text command \IJ (encoding ?) on input line 2092.
+LaTeX Encoding Info:    Redeclaring text command \dj (encoding OT1) on input line 2110.
+LaTeX Encoding Info:    Redeclaring text command \DJ (encoding OT1) on input line 2111.
+LaTeX Encoding Info:    Ignoring declaration for text command \SS (encoding ?) on input line 2117.
 \U@D=\dimen172
 \l@unhyphenated=\language79
-
-(C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/babel\txtbabel.d
-ef)
+ (C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/babel\txtbabel.def)
 \bbl@readstream=\read2
 \bbl@dirlevel=\count301
 Package babel Info: Configuration files are deprecated, as
@@ -233,16 +185,11 @@ Package babel Info: Configuration files are deprecated, as
 * Local config file bblopts.cfg used
 *
 (C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/latex/arabi\bblopts.cfg
-File: bblopts.cfg 2005/09/08 v0.1 add Arabic and Farsi to "declared" options of
- babel
-)
-(C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/babel/locale/en\
-babel-english.tex)
+File: bblopts.cfg 2005/09/08 v0.1 add Arabic and Farsi to "declared" options of babel
+) (C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/babel/locale/en\babel-english.tex)
 Package babel Info: Importing font and identification data for english
 (babel)             from babel-en.ini. Reported on input line 4356.
-
-(C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/latex/babel-english\engl
-ish.ldf
+ (C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/latex/babel-english\english.ldf
 Language: english 2017/06/06 v3.3r English support from the babel system
 Package babel Info: Hyphen rules for 'canadian' set to \l@english
 (babel)             (\language0). Reported on input line 102.
@@ -250,11 +197,8 @@ Package babel Info: Hyphen rules for 'australian' set to \l@ukenglish
 (babel)             (\language73). Reported on input line 105.
 Package babel Info: Hyphen rules for 'newzealand' set to \l@ukenglish
 (babel)             (\language73). Reported on input line 108.
-))
-(C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/latex/fancyhdr\fancyhdr.
-sty
+)) (C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/latex/fancyhdr\fancyhdr.sty
 Package: fancyhdr 2025/02/07 v5.2 Extensive control of page headers and footers
-
 \f@nch@headwidth=\skip59
 \f@nch@offset@elh=\skip60
 \f@nch@offset@erh=\skip61
@@ -270,9 +214,7 @@ Package: fancyhdr 2025/02/07 v5.2 Extensive control of page headers and footers
 \f@nch@widthC=\skip71
 \f@nch@widthR=\skip72
 \@temptokenb=\toks30
-)
-(C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/latex/titlesec\titlesec.
-sty
+) (C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/latex/titlesec\titlesec.sty
 Package: titlesec 2025/01/04 v2.17 Sectioning titles
 \ttl@box=\box57
 \beforetitleunit=\skip73
@@ -283,9 +225,7 @@ Package: titlesec 2025/01/04 v2.17 Sectioning titles
 \titlewidth=\dimen175
 \titlewidthlast=\dimen176
 \titlewidthfirst=\dimen177
-)
-(C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/latex/enumitem\enumitem.
-sty
+) (C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/latex/enumitem\enumitem.sty
 Package: enumitem 2025/02/06 v3.11 Customized lists
 \labelindent=\skip75
 \enit@outerparindent=\dimen178
@@ -293,19 +233,14 @@ Package: enumitem 2025/02/06 v3.11 Customized lists
 \enit@inbox=\box58
 \enit@count@id=\count302
 \enitdp@description=\count303
-)
-(C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/latex/etoolbox\etoolbox.
-sty
+) (C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/latex/etoolbox\etoolbox.sty
 Package: etoolbox 2025/10/02 v2.5m e-TeX tools for LaTeX (JAW)
 \etb@tempcnta=\count304
-)
-(C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/latex/base\inputenc.sty
+) (C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/latex/base\inputenc.sty
 Package: inputenc 2024/02/08 v1.3d Input encoding file
 \inpenc@prehook=\toks33
 \inpenc@posthook=\toks34
-)
-(C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/latex/csquotes\csquotes.
-sty
+) (C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/latex/csquotes\csquotes.sty
 Package: csquotes 2026-05-19 v5.2p context-sensitive quotations (JAW)
 \csq@reset=\count305
 \csq@gtype=\count306
@@ -314,75 +249,40 @@ Package: csquotes 2026-05-19 v5.2p context-sensitive quotations (JAW)
 \csq@maxlvl=\count309
 \csq@tshold=\count310
 \csq@ltx@everypar=\toks35
-
-(C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/latex/csquotes\csquotes.
-def
+ (C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/latex/csquotes\csquotes.def
 File: csquotes.def 2026-05-19 v5.2p csquotes generic definitions (JAW)
 )
 Package csquotes Info: Trying to load configuration file 'csquotes.cfg'...
 Package csquotes Info: ... configuration file loaded successfully.
-
-(C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/latex/csquotes\csquotes.
-cfg
+ (C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/latex/csquotes\csquotes.cfg
 File: csquotes.cfg 
-))
-(C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/latex/acronym\acronym.st
-y
+)) (C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/latex/acronym\acronym.sty
 Package: acronym 2025/01/17 v1.50 Support for acronyms (Tobias Oetiker)
-
-(C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/latex/bigfoot\suffix.sty
+ (C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/latex/bigfoot\suffix.sty
 Package: suffix 2006/07/15 1.5a Variant command support
-)
-(C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/latex/xstring\xstring.st
-y
-(C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/xstring\xstring.
-tex
+) (C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/latex/xstring\xstring.sty (C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/xstring\xstring.tex
 \xs_counta=\count311
 \xs_countb=\count312
 )
 Package: xstring 2023/08/22 v1.86 String manipulations (CT)
 )
 \AC@clearlist=\toks36
-)
-(C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/latex/pgf/frontendlayer\
-tikz.sty
-(C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/latex/pgf/basiclayer\pgf
-.sty
-(C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/latex/pgf/utilities\pgfr
-cs.sty
-(C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/pgf/utilities\pg
-futil-common.tex
+) (C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/latex/pgf/frontendlayer\tikz.sty (C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/latex/pgf/basiclayer\pgf.sty (C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/latex/pgf/utilities\pgfrcs.sty (C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/pgf/utilities\pgfutil-common.tex
 \pgfutil@everybye=\toks37
 \pgfutil@tempdima=\dimen179
 \pgfutil@tempdimb=\dimen180
-)
-(C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/pgf/utilities\pg
-futil-latex.def
+) (C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/pgf/utilities\pgfutil-latex.def
 \pgfutil@abb=\box59
-)
-(C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/pgf/utilities\pg
-frcs.code.tex
-(C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/pgf\pgf.revision
-.tex)
+) (C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/pgf/utilities\pgfrcs.code.tex (C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/pgf\pgf.revision.tex)
 Package: pgfrcs 2025-08-29 v3.1.11a (3.1.11a)
 ))
 Package: pgf 2025-08-29 v3.1.11a (3.1.11a)
-
-(C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/latex/pgf/basiclayer\pgf
-core.sty
-(C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/latex/pgf/systemlayer\pg
-fsys.sty
-(C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/pgf/systemlayer\
-pgfsys.code.tex
+ (C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/latex/pgf/basiclayer\pgfcore.sty (C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/latex/pgf/systemlayer\pgfsys.sty (C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/pgf/systemlayer\pgfsys.code.tex
 Package: pgfsys 2025-08-29 v3.1.11a (3.1.11a)
-
-(C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/pgf/utilities\pg
-fkeys.code.tex
+ (C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/pgf/utilities\pgfkeys.code.tex
 \pgfkeys@pathtoks=\toks38
 \pgfkeys@temptoks=\toks39
-
-(C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/pgf/utilities\pg
-fkeyslibraryfiltered.code.tex
+ (C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/pgf/utilities\pgfkeyslibraryfiltered.code.tex
 \pgfkeys@tmptoks=\toks40
 ))
 \pgf@x=\dimen181
@@ -405,42 +305,27 @@ fkeyslibraryfiltered.code.tex
 \t@pgf@tokb=\toks42
 \t@pgf@tokc=\toks43
 \pgf@sys@id@count=\count317
-
-(C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/pgf/systemlayer\
-pgf.cfg
+ (C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/pgf/systemlayer\pgf.cfg
 File: pgf.cfg 2025-08-29 v3.1.11a (3.1.11a)
 )
 Driver file for pgf: pgfsys-pdftex.def
-
-(C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/pgf/systemlayer\
-pgfsys-pdftex.def
+ (C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/pgf/systemlayer\pgfsys-pdftex.def
 File: pgfsys-pdftex.def 2025-08-29 v3.1.11a (3.1.11a)
-
-(C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/pgf/systemlayer\
-pgfsys-common-pdf.def
+ (C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/pgf/systemlayer\pgfsys-common-pdf.def
 File: pgfsys-common-pdf.def 2025-08-29 v3.1.11a (3.1.11a)
-)))
-(C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/pgf/systemlayer\
-pgfsyssoftpath.code.tex
+))) (C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/pgf/systemlayer\pgfsyssoftpath.code.tex
 File: pgfsyssoftpath.code.tex 2025-08-29 v3.1.11a (3.1.11a)
 \pgfsyssoftpath@smallbuffer@items=\count318
 \pgfsyssoftpath@bigbuffer@items=\count319
-)
-(C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/pgf/systemlayer\
-pgfsysprotocol.code.tex
+) (C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/pgf/systemlayer\pgfsysprotocol.code.tex
 File: pgfsysprotocol.code.tex 2025-08-29 v3.1.11a (3.1.11a)
-))
-(C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/latex/xcolor\xcolor.sty
+)) (C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/latex/xcolor\xcolor.sty
 Package: xcolor 2024/09/29 v3.02 LaTeX color extensions (UK)
-
-(C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/latex/graphics-cfg\color
-.cfg
+ (C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/latex/graphics-cfg\color.cfg
 File: color.cfg 2016/01/02 v1.6 sample color configuration
 )
 Package xcolor Info: Driver file: pdftex.def on input line 274.
-
-(C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/latex/graphics\mathcolor
-.ltx)
+ (C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/latex/graphics\mathcolor.ltx)
 Package xcolor Info: Model `cmy' substituted by `cmy0' on input line 1349.
 Package xcolor Info: Model `hsb' substituted by `rgb' on input line 1353.
 Package xcolor Info: Model `RGB' extended on input line 1365.
@@ -450,52 +335,18 @@ Package xcolor Info: Model `tHsb' substituted by `hsb' on input line 1369.
 Package xcolor Info: Model `HSB' substituted by `hsb' on input line 1370.
 Package xcolor Info: Model `Gray' substituted by `gray' on input line 1371.
 Package xcolor Info: Model `wave' substituted by `hsb' on input line 1372.
-)
-(C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\p
-gfcore.code.tex
+) (C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcore.code.tex
 Package: pgfcore 2025-08-29 v3.1.11a (3.1.11a)
-
-(C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmath
-.code.tex
-(C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmath
-util.code.tex)
-(C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmath
-parser.code.tex
+ (C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmath.code.tex (C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathutil.code.tex) (C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathparser.code.tex
 \pgfmath@dimen=\dimen191
 \pgfmath@count=\count320
 \pgfmath@box=\box60
 \pgfmath@toks=\toks44
 \pgfmath@stack@operand=\toks45
 \pgfmath@stack@operation=\toks46
-)
-(C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmath
-functions.code.tex)
-(C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmath
-functions.basic.code.tex)
-(C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmath
-functions.trigonometric.code.tex)
-(C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmath
-functions.random.code.tex)
-(C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmath
-functions.comparison.code.tex)
-(C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmath
-functions.base.code.tex)
-(C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmath
-functions.round.code.tex)
-(C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmath
-functions.misc.code.tex)
-(C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmath
-functions.integerarithmetics.code.tex)
-(C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmath
-calc.code.tex)
-(C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmath
-float.code.tex
+) (C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfunctions.code.tex) (C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfunctions.basic.code.tex) (C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfunctions.trigonometric.code.tex) (C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfunctions.random.code.tex) (C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfunctions.comparison.code.tex) (C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfunctions.base.code.tex) (C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfunctions.round.code.tex) (C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfunctions.misc.code.tex) (C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfunctions.integerarithmetics.code.tex) (C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathcalc.code.tex) (C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfloat.code.tex
 \c@pgfmathroundto@lastzeros=\count321
-))
-(C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfint.
-code.tex)
-(C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\p
-gfcorepoints.code.tex
+)) (C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfint.code.tex) (C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcorepoints.code.tex
 File: pgfcorepoints.code.tex 2025-08-29 v3.1.11a (3.1.11a)
 \pgf@picminx=\dimen192
 \pgf@picmaxx=\dimen193
@@ -511,131 +362,75 @@ File: pgfcorepoints.code.tex 2025-08-29 v3.1.11a (3.1.11a)
 \pgf@yy=\dimen259
 \pgf@zx=\dimen260
 \pgf@zy=\dimen261
-)
-(C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\p
-gfcorepathconstruct.code.tex
+) (C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcorepathconstruct.code.tex
 File: pgfcorepathconstruct.code.tex 2025-08-29 v3.1.11a (3.1.11a)
 \pgf@path@lastx=\dimen262
 \pgf@path@lasty=\dimen263
-)
-(C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\p
-gfcorepathusage.code.tex
+) (C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcorepathusage.code.tex
 File: pgfcorepathusage.code.tex 2025-08-29 v3.1.11a (3.1.11a)
 \pgf@shorten@end@additional=\dimen264
 \pgf@shorten@start@additional=\dimen265
-)
-(C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\p
-gfcorescopes.code.tex
+) (C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcorescopes.code.tex
 File: pgfcorescopes.code.tex 2025-08-29 v3.1.11a (3.1.11a)
 \pgfpic=\box61
 \pgf@hbox=\box62
 \pgf@layerbox@main=\box63
 \pgf@picture@serial@count=\count322
-)
-(C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\p
-gfcoregraphicstate.code.tex
+) (C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcoregraphicstate.code.tex
 File: pgfcoregraphicstate.code.tex 2025-08-29 v3.1.11a (3.1.11a)
 \pgflinewidth=\dimen266
-)
-(C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\p
-gfcoretransformations.code.tex
+) (C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcoretransformations.code.tex
 File: pgfcoretransformations.code.tex 2025-08-29 v3.1.11a (3.1.11a)
 \pgf@pt@x=\dimen267
 \pgf@pt@y=\dimen268
 \pgf@pt@temp=\dimen269
-)
-(C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\p
-gfcorequick.code.tex
+) (C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcorequick.code.tex
 File: pgfcorequick.code.tex 2025-08-29 v3.1.11a (3.1.11a)
-)
-(C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\p
-gfcoreobjects.code.tex
+) (C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcoreobjects.code.tex
 File: pgfcoreobjects.code.tex 2025-08-29 v3.1.11a (3.1.11a)
-)
-(C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\p
-gfcorepathprocessing.code.tex
+) (C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcorepathprocessing.code.tex
 File: pgfcorepathprocessing.code.tex 2025-08-29 v3.1.11a (3.1.11a)
-)
-(C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\p
-gfcorearrows.code.tex
+) (C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcorearrows.code.tex
 File: pgfcorearrows.code.tex 2025-08-29 v3.1.11a (3.1.11a)
 \pgfarrowsep=\dimen270
-)
-(C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\p
-gfcoreshade.code.tex
+) (C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcoreshade.code.tex
 File: pgfcoreshade.code.tex 2025-08-29 v3.1.11a (3.1.11a)
 \pgf@max=\dimen271
 \pgf@sys@shading@range@num=\count323
 \pgf@shadingcount=\count324
-)
-(C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\p
-gfcoreimage.code.tex
+) (C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcoreimage.code.tex
 File: pgfcoreimage.code.tex 2025-08-29 v3.1.11a (3.1.11a)
-)
-(C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\p
-gfcoreexternal.code.tex
+) (C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcoreexternal.code.tex
 File: pgfcoreexternal.code.tex 2025-08-29 v3.1.11a (3.1.11a)
 \pgfexternal@startupbox=\box64
-)
-(C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\p
-gfcorelayers.code.tex
+) (C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcorelayers.code.tex
 File: pgfcorelayers.code.tex 2025-08-29 v3.1.11a (3.1.11a)
-)
-(C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\p
-gfcoretransparency.code.tex
+) (C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcoretransparency.code.tex
 File: pgfcoretransparency.code.tex 2025-08-29 v3.1.11a (3.1.11a)
-)
-(C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\p
-gfcorepatterns.code.tex
+) (C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcorepatterns.code.tex
 File: pgfcorepatterns.code.tex 2025-08-29 v3.1.11a (3.1.11a)
-)
-(C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\p
-gfcorerdf.code.tex
+) (C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcorerdf.code.tex
 File: pgfcorerdf.code.tex 2025-08-29 v3.1.11a (3.1.11a)
-)))
-(C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/pgf/modules\pgfm
-oduleshapes.code.tex
+))) (C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/pgf/modules\pgfmoduleshapes.code.tex
 File: pgfmoduleshapes.code.tex 2025-08-29 v3.1.11a (3.1.11a)
 \pgfnodeparttextbox=\box65
-)
-(C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/pgf/modules\pgfm
-oduleplot.code.tex
+) (C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/pgf/modules\pgfmoduleplot.code.tex
 File: pgfmoduleplot.code.tex 2025-08-29 v3.1.11a (3.1.11a)
-)
-(C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/latex/pgf/compatibility\
-pgfcomp-version-0-65.sty
+) (C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/latex/pgf/compatibility\pgfcomp-version-0-65.sty
 Package: pgfcomp-version-0-65 2025-08-29 v3.1.11a (3.1.11a)
 \pgf@nodesepstart=\dimen272
 \pgf@nodesepend=\dimen273
-)
-(C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/latex/pgf/compatibility\
-pgfcomp-version-1-18.sty
+) (C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/latex/pgf/compatibility\pgfcomp-version-1-18.sty
 Package: pgfcomp-version-1-18 2025-08-29 v3.1.11a (3.1.11a)
-))
-(C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/latex/pgf/utilities\pgff
-or.sty
-(C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/latex/pgf/utilities\pgfk
-eys.sty
-(C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/pgf/utilities\pg
-fkeys.code.tex))
-(C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/latex/pgf/math\pgfmath.s
-ty
-(C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmath
-.code.tex))
-(C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/pgf/utilities\pg
-ffor.code.tex
+)) (C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/latex/pgf/utilities\pgffor.sty (C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/latex/pgf/utilities\pgfkeys.sty (C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/pgf/utilities\pgfkeys.code.tex)) (C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/latex/pgf/math\pgfmath.sty (C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmath.code.tex)) (C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/pgf/utilities\pgffor.code.tex
 Package: pgffor 2025-08-29 v3.1.11a (3.1.11a)
 \pgffor@iter=\dimen274
 \pgffor@skip=\dimen275
 \pgffor@stack=\toks47
 \pgffor@toks=\toks48
-))
-(C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlaye
-r/tikz\tikz.code.tex
+)) (C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/tikz\tikz.code.tex
 Package: tikz 2025-08-29 v3.1.11a (3.1.11a)
-
-(C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/pgf/libraries\pg
-flibraryplothandlers.code.tex
+ (C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/pgf/libraries\pgflibraryplothandlers.code.tex
 File: pgflibraryplothandlers.code.tex 2025-08-29 v3.1.11a (3.1.11a)
 \pgf@plot@mark@count=\count325
 \pgfplotmarksize=\dimen276
@@ -656,115 +451,39 @@ File: pgflibraryplothandlers.code.tex 2025-08-29 v3.1.11a (3.1.11a)
 \tikznumberofchildren=\count327
 \tikznumberofcurrentchild=\count328
 \tikz@fig@count=\count329
-
-(C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/pgf/modules\pgfm
-odulematrix.code.tex
+ (C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/pgf/modules\pgfmodulematrix.code.tex
 File: pgfmodulematrix.code.tex 2025-08-29 v3.1.11a (3.1.11a)
 \pgfmatrixcurrentrow=\count330
 \pgfmatrixcurrentcolumn=\count331
 \pgf@matrix@numberofcolumns=\count332
 )
 \tikz@expandcount=\count333
-
-(C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlaye
-r/tikz/libraries\tikzlibrarytopaths.code.tex
+ (C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/tikz/libraries\tikzlibrarytopaths.code.tex
 File: tikzlibrarytopaths.code.tex 2025-08-29 v3.1.11a (3.1.11a)
-)))
-(C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlaye
-r/tikz/libraries\tikzlibrarypositioning.code.tex
+))) (C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/tikz/libraries\tikzlibrarypositioning.code.tex
 File: tikzlibrarypositioning.code.tex 2025-08-29 v3.1.11a (3.1.11a)
-)
-(C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/latex/pgfplots\pgfplots.
-sty
-(C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots\pgfplot
-s.revision.tex)
+) (C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/latex/pgfplots\pgfplots.sty (C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots\pgfplots.revision.tex)
 Package: pgfplots 2021/05/15 v1.18.1 Data Visualization (1.18.1)
-
-(C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots\pgfplot
-s.code.tex
-(C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots\pgfplot
-score.code.tex
+ (C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots\pgfplots.code.tex (C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots\pgfplotscore.code.tex
 \t@pgfplots@toka=\toks49
 \t@pgfplots@tokb=\toks50
 \t@pgfplots@tokc=\toks51
 \pgfplots@tmpa=\dimen285
 \c@pgfplots@coordindex=\count334
 \c@pgfplots@scanlineindex=\count335
-
-(C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots/sys\pgf
-plotssysgeneric.code.tex))
-(C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots/libs\pg
-fplotslibrary.code.tex)
-(C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots/oldpgfc
-ompatib\pgfplotsoldpgfsupp_loader.code.tex
-(C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/pgf/libraries\pg
-flibraryfpu.code.tex)
+ (C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots/sys\pgfplotssysgeneric.code.tex)) (C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots/libs\pgfplotslibrary.code.tex) (C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots/oldpgfcompatib\pgfplotsoldpgfsupp_loader.code.tex (C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/pgf/libraries\pgflibraryfpu.code.tex)
 Package pgfplots: loading complementary utilities for your pgf version...
 \t@pgf@toka=\toks52
 \t@pgf@tokb=\toks53
 \t@pgf@tokc=\toks54
-
-(C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots/oldpgfc
-ompatib\pgfplotsoldpgfsupp_pgfutil-common-lists.tex))
-(C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots/util\pg
-fplotsutil.code.tex
-(C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots/liststr
-ucture\pgfplotsliststructure.code.tex)
-(C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots/liststr
-ucture\pgfplotsliststructureext.code.tex)
-(C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots/liststr
-ucture\pgfplotsarray.code.tex
+(C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots/oldpgfcompatib\pgfplotsoldpgfsupp_pgfutil-common-lists.tex)) (C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots/util\pgfplotsutil.code.tex (C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots/liststructure\pgfplotsliststructure.code.tex) (C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots/liststructure\pgfplotsliststructureext.code.tex) (C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots/liststructure\pgfplotsarray.code.tex
 \c@pgfplotsarray@tmp=\count336
-)
-(C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots/liststr
-ucture\pgfplotsmatrix.code.tex)
-(C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots/numtabl
-e\pgfplotstableshared.code.tex
+) (C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots/liststructure\pgfplotsmatrix.code.tex) (C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots/numtable\pgfplotstableshared.code.tex
 \c@pgfplotstable@counta=\count337
 \t@pgfplotstable@a=\toks55
-)
-(C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots/liststr
-ucture\pgfplotsdeque.code.tex)
-(C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots/util\pg
-fplotsbinary.code.tex
-(C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots/util\pg
-fplotsbinary.data.code.tex))
-(C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots/util\pg
-fplotsutil.verb.code.tex)
-(C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots/libs\pg
-flibrarypgfplots.surfshading.code.tex
+) (C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots/liststructure\pgfplotsdeque.code.tex) (C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots/util\pgfplotsbinary.code.tex (C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots/util\pgfplotsbinary.data.code.tex)) (C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots/util\pgfplotsutil.verb.code.tex) (C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots/libs\pgflibrarypgfplots.surfshading.code.tex
 \c@pgfplotslibrarysurf@no=\count338
-
-(C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots/sys\pgf
-librarypgfplots.surfshading.pgfsys-pdftex.def)))
-(C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots/util\pg
-fplotscolormap.code.tex
-(C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots/util\pg
-fplotscolor.code.tex))
-(C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots\pgfplot
-sstackedplots.code.tex)
-(C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots\pgfplot
-splothandlers.code.tex
-(C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots\pgfplot
-smeshplothandler.code.tex
-(C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots\pgfplot
-smeshplotimage.code.tex)))
-(C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots\pgfplot
-s.scaling.code.tex)
-(C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots\pgfplot
-scoordprocessing.code.tex)
-(C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots\pgfplot
-s.errorbars.code.tex)
-(C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots\pgfplot
-s.markers.code.tex)
-(C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots\pgfplot
-sticks.code.tex)
-(C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots\pgfplot
-s.paths.code.tex)
-(C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlaye
-r/tikz/libraries\tikzlibrarydecorations.code.tex
-(C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/pgf/modules\pgfm
-oduledecorations.code.tex
+ (C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots/sys\pgflibrarypgfplots.surfshading.pgfsys-pdftex.def))) (C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots/util\pgfplotscolormap.code.tex (C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots/util\pgfplotscolor.code.tex)) (C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots\pgfplotsstackedplots.code.tex) (C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots\pgfplotsplothandlers.code.tex (C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots\pgfplotsmeshplothandler.code.tex (C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots\pgfplotsmeshplotimage.code.tex))) (C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots\pgfplots.scaling.code.tex) (C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots\pgfplotscoordprocessing.code.tex) (C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots\pgfplots.errorbars.code.tex) (C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots\pgfplots.markers.code.tex) (C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots\pgfplotsticks.code.tex) (C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots\pgfplots.paths.code.tex) (C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/tikz/libraries\tikzlibrarydecorations.code.tex (C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/pgf/modules\pgfmoduledecorations.code.tex
 \pgfdecoratedcompleteddistance=\dimen286
 \pgfdecoratedremainingdistance=\dimen287
 \pgfdecoratedinputsegmentcompleteddistance=\dimen288
@@ -775,17 +494,7 @@ oduledecorations.code.tex
 \pgfdecorationsegmentlength=\dimen292
 )
 \tikz@lib@dec@box=\box70
-)
-(C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlaye
-r/tikz/libraries\tikzlibrarydecorations.pathmorphing.code.tex
-(C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/pgf/libraries/de
-corations\pgflibrarydecorations.pathmorphing.code.tex))
-(C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlaye
-r/tikz/libraries\tikzlibrarydecorations.pathreplacing.code.tex
-(C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/pgf/libraries/de
-corations\pgflibrarydecorations.pathreplacing.code.tex))
-(C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots/libs\ti
-kzlibrarypgfplots.contourlua.code.tex)
+) (C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/tikz/libraries\tikzlibrarydecorations.pathmorphing.code.tex (C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/pgf/libraries/decorations\pgflibrarydecorations.pathmorphing.code.tex)) (C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/tikz/libraries\tikzlibrarydecorations.pathreplacing.code.tex (C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/pgf/libraries/decorations\pgflibrarydecorations.pathreplacing.code.tex)) (C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots/libs\tikzlibrarypgfplots.contourlua.code.tex)
 \pgfplots@numplots=\count340
 \pgfplots@xmin@reg=\dimen293
 \pgfplots@xmax@reg=\dimen294
@@ -793,61 +502,35 @@ kzlibrarypgfplots.contourlua.code.tex)
 \pgfplots@ymax@reg=\dimen296
 \pgfplots@zmin@reg=\dimen297
 \pgfplots@zmax@reg=\dimen298
-)
-(C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlaye
-r/tikz/libraries\tikzlibraryplotmarks.code.tex
+) (C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/tikz/libraries\tikzlibraryplotmarks.code.tex
 File: tikzlibraryplotmarks.code.tex 2025-08-29 v3.1.11a (3.1.11a)
-
-(C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/pgf/libraries\pg
-flibraryplotmarks.code.tex
+ (C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/pgf/libraries\pgflibraryplotmarks.code.tex
 File: pgflibraryplotmarks.code.tex 2025-08-29 v3.1.11a (3.1.11a)
-)))
-(C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/latex/pgf-pie\pgf-pie.st
-y
-Package: pgf-pie 2022/06/14 v0.7 Some LaTeX macros for pie chart by using PGF/T
-ikz package.
-
-(C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/latex/pgf-pie\tikzlibrar
-ypie.code.tex
-(C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/latex/carlisle\scalefnt.
-sty)
+))) (C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/latex/pgf-pie\pgf-pie.sty
+Package: pgf-pie 2022/06/14 v0.7 Some LaTeX macros for pie chart by using PGF/Tikz package.
+ (C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/latex/pgf-pie\tikzlibrarypie.code.tex (C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/latex/carlisle\scalefnt.sty)
 \pgfpie@angleEnd=\dimen299
 \pgfpie@explodeLength=\count341
 \pgfpie@colorLength=\count342
 \pgfpie@sliceLength=\count343
-))
-(C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlaye
-r/tikz/libraries\tikzlibrarycalc.code.tex
+)) (C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/tikz/libraries\tikzlibrarycalc.code.tex
 File: tikzlibrarycalc.code.tex 2025-08-29 v3.1.11a (3.1.11a)
-)
-(C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/latex/float\float.sty
+) (C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/latex/float\float.sty
 Package: float 2001/11/08 v1.3d Float enhancements (AL)
 \c@float@type=\count344
 \float@exts=\toks56
 \float@box=\box71
 \@float@everytoks=\toks57
 \@floatcapt=\box72
-)
-(C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlaye
-r/tikz/libraries\tikzlibraryshapes.geometric.code.tex
+) (C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/tikz/libraries\tikzlibraryshapes.geometric.code.tex
 File: tikzlibraryshapes.geometric.code.tex 2025-08-29 v3.1.11a (3.1.11a)
-
-(C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/pgf/libraries/sh
-apes\pgflibraryshapes.geometric.code.tex
+ (C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/pgf/libraries/shapes\pgflibraryshapes.geometric.code.tex
 File: pgflibraryshapes.geometric.code.tex 2025-08-29 v3.1.11a (3.1.11a)
-))
-(C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/latex/venndiagram\venndi
-agram.sty
+)) (C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/latex/venndiagram\venndiagram.sty
 Package: venndiagram 2018/06/07 v1.2 (NLCT) Venn diagrams
-
-(C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/latex/xkeyval\xkeyval.st
-y
+ (C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/latex/xkeyval\xkeyval.sty
 Package: xkeyval 2022/06/16 v2.9 package option processing (HA)
-
-(C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/xkeyval\xkeyval.
-tex
-(C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/xkeyval\xkvutils
-.tex
+ (C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/xkeyval\xkeyval.tex (C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/xkeyval\xkvutils.tex
 \XKV@toks=\toks58
 \XKV@tempa@toks=\toks59
 )
@@ -866,41 +549,26 @@ File: xkeyval.tex 2014/12/03 v2.7a key=value parser (HA)
 \@venn@intersect@i@y=\skip85
 \@venn@intersect@ii@x=\skip86
 \@venn@intersect@ii@y=\skip87
-)
-(C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/latex/biblatex\biblatex.
-sty
+) (C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/latex/biblatex\biblatex.sty
 Package: biblatex 2025/07/10 v3.21 programmable bibliographies (PK/MW)
-
-(C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/pdftexcmds\pdfte
-xcmds.sty
-Package: pdftexcmds 2020-06-27 v0.33 Utility functions of pdfTeX for LuaTeX (HO
-)
-
-(C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/infwarerr\infwar
-err.sty
+ (C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/pdftexcmds\pdftexcmds.sty
+Package: pdftexcmds 2020-06-27 v0.33 Utility functions of pdfTeX for LuaTeX (HO)
+ (C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/infwarerr\infwarerr.sty
 Package: infwarerr 2019/12/03 v1.5 Providing info/warning/error messages (HO)
-)
-(C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/ltxcmds\ltxcmds.
-sty
+) (C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/ltxcmds\ltxcmds.sty
 Package: ltxcmds 2023-12-04 v1.26 LaTeX kernel commands for general use (HO)
 )
 Package pdftexcmds Info: \pdf@primitive is available.
 Package pdftexcmds Info: \pdf@ifprimitive is available.
 Package pdftexcmds Info: \pdfdraftmode found.
-)
-(C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/latex/kvoptions\kvoption
-s.sty
+) (C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/latex/kvoptions\kvoptions.sty
 Package: kvoptions 2022-06-15 v3.15 Key value format for package options (HO)
-
-(C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/latex/kvsetkeys\kvsetkey
-s.sty
+ (C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/latex/kvsetkeys\kvsetkeys.sty
 Package: kvsetkeys 2022-10-05 v1.19 Key value parser (HO)
-))
-(C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/latex/logreq\logreq.sty
+)) (C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/latex/logreq\logreq.sty
 Package: logreq 2010/08/04 v1.0 xml request logger
 \lrq@indent=\count346
-
-(C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/latex/logreq\logreq.def
+ (C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/latex/logreq\logreq.def
 File: logreq.def 2010/08/04 v1.0 logreq spec v1.0
 )) (C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/latex/base\ifthen.sty
 Package: ifthen 2024/03/16 v1.1e Standard LaTeX ifthen package (DPC)
@@ -967,9 +635,7 @@ Package: url 2013/09/16  ver 3.4  Verb mode for urls, etc.
 \c@mincompwidth=\count392
 Package biblatex Info: Trying to load biblatex default data model...
 Package biblatex Info: ... file 'blx-dm.def' found.
-
-(C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/latex/biblatex\blx-dm.de
-f
+ (C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/latex/biblatex\blx-dm.def
 File: blx-dm.def 2025/07/10 v3.21 biblatex datamodel (PK/MW)
 )
 Package biblatex Info: Trying to load biblatex style data model...
@@ -1060,16 +726,12 @@ Package biblatex Info: ... file 'biblatex-dm.cfg' not found.
 \localshorteditorwidth=\skip109
 Package biblatex Info: Trying to load compatibility code...
 Package biblatex Info: ... file 'blx-compat.def' found.
-
-(C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/latex/biblatex\blx-compa
-t.def
+ (C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/latex/biblatex\blx-compat.def
 File: blx-compat.def 2025/07/10 v3.21 biblatex compatibility (PK/MW)
 )
 Package biblatex Info: Trying to load generic definitions...
 Package biblatex Info: ... file 'biblatex.def' found.
-
-(C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/latex/biblatex\biblatex.
-def
+ (C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/latex/biblatex\biblatex.def
 File: biblatex.def 2025/07/10 v3.21 biblatex compatibility (PK/MW)
 \c@textcitecount=\count461
 \c@textcitetotal=\count462
@@ -1087,42 +749,30 @@ File: biblatex.def 2025/07/10 v3.21 biblatex compatibility (PK/MW)
 )
 Package biblatex Info: Trying to load bibliography style 'ieee'...
 Package biblatex Info: ... file 'ieee.bbx' found.
-
-(C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/latex/biblatex-ieee\ieee
-.bbx
+ (C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/latex/biblatex-ieee\ieee.bbx
 File: ieee.bbx 2025-08-01 v1.4f biblatex bibliography style
 Package biblatex Info: Trying to load bibliography style 'numeric-comp'...
 Package biblatex Info: ... file 'numeric-comp.bbx' found.
-
-(C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/latex/biblatex/bbx\numer
-ic-comp.bbx
+ (C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/latex/biblatex/bbx\numeric-comp.bbx
 File: numeric-comp.bbx 2025/07/10 v3.21 biblatex bibliography style (PK/MW)
 Package biblatex Info: Trying to load bibliography style 'numeric'...
 Package biblatex Info: ... file 'numeric.bbx' found.
-
-(C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/latex/biblatex/bbx\numer
-ic.bbx
+ (C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/latex/biblatex/bbx\numeric.bbx
 File: numeric.bbx 2025/07/10 v3.21 biblatex bibliography style (PK/MW)
 Package biblatex Info: Trying to load bibliography style 'standard'...
 Package biblatex Info: ... file 'standard.bbx' found.
-
-(C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/latex/biblatex/bbx\stand
-ard.bbx
+ (C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/latex/biblatex/bbx\standard.bbx
 File: standard.bbx 2025/07/10 v3.21 biblatex bibliography style (PK/MW)
 \c@bbx:relatedcount=\count470
 \c@bbx:relatedtotal=\count471
 ))))
 Package biblatex Info: Trying to load citation style 'ieee'...
 Package biblatex Info: ... file 'ieee.cbx' found.
-
-(C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/latex/biblatex-ieee\ieee
-.cbx
+ (C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/latex/biblatex-ieee\ieee.cbx
 File: ieee.cbx 2025-08-01 v1.4f biblatex citation style
 Package biblatex Info: Trying to load citation style 'numeric-verb'...
 Package biblatex Info: ... file 'numeric-verb.cbx' found.
-
-(C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/latex/biblatex/cbx\numer
-ic-verb.cbx
+ (C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/latex/biblatex/cbx\numeric-verb.cbx
 File: numeric-verb.cbx 2025/07/10 v3.21 biblatex citation style (PK/MW)
 Package biblatex Info: Redefining '\cite'.
 Package biblatex Info: Redefining '\parencite'.
@@ -1137,19 +787,14 @@ Package biblatex Info: Redefining '\textcites'.
 ))
 Package biblatex Info: Trying to load configuration file...
 Package biblatex Info: ... file 'biblatex.cfg' found.
-
-(C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/latex/biblatex\biblatex.
-cfg
+ (C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/latex/biblatex\biblatex.cfg
 File: biblatex.cfg 
 )
 Package biblatex Info: Input encoding 'utf8' detected.
 Package biblatex Info: Document encoding is UTF8 ....
-
-(C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/latex/l3kernel\expl3.sty
+ (C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/latex/l3kernel\expl3.sty
 Package: expl3 2026-05-26 L3 programming layer (loader) 
-
-(C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/latex/l3backend\l3backen
-d-pdftex.def
+ (C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/latex/l3backend\l3backend-pdftex.def
 File: l3backend-pdftex.def 2026-02-18 L3 backend support: PDF output (pdfTeX)
 \l__color_backend_stack_int=\count472
 ))
@@ -1157,11 +802,7 @@ Package biblatex Info: ... and expl3
 (biblatex)             2026-05-26 L3 programming layer (loader) 
 (biblatex)             is new enough (at least 2020/04/06),
 (biblatex)             setting 'casechanger=expl3'.
-
-(C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/latex/biblatex\blx-case-
-expl3.sty
-(C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/latex/l3packages/xparse\
-xparse.sty
+ (C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/latex/biblatex\blx-case-expl3.sty (C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/latex/l3packages/xparse\xparse.sty
 Package: xparse 2025-10-09 L3 Experimental document command parser
 )
 Package: blx-case-expl3 2025/07/10 v3.21 expl3 case changing code for biblatex
@@ -1187,22 +828,15 @@ Package: blx-case-expl3 2025/07/10 v3.21 expl3 case changing code for biblatex
 \c@solution=\count491
 \c@summary=\count492
 \c@theorem=\count493
-
-(C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/latex/montserrat\montser
-rat.sty
+ (C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/latex/montserrat\montserrat.sty
 Package: montserrat 2019/11/07 v1.03
-
-`montserrat' v1.03, 2019/11/07 Style file for Montserrat and Alternates (msharp
-e)
-(C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/latex/base\fontenc.sty
+ `montserrat' v1.03, 2019/11/07 Style file for Montserrat and Alternates (msharpe) (C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/latex/base\fontenc.sty
 Package: fontenc 2025/07/18 v2.1d Standard LaTeX package
-
-(C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/latex/ly1\ly1enc.def
+ (C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/latex/ly1\ly1enc.def
 File: ly1enc.def 2022/06/11 v0.8 TeX 'n ANSI encoding (DPC/KB)
 Now handling font encoding LY1 ...
 ... processing UTF-8 mapping file for font encoding LY1
-
-(C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/latex/base\ly1enc.dfu
+ (C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/latex/base\ly1enc.dfu
 File: ly1enc.dfu 2022/06/07 v1.3c UTF-8 support
    defining Unicode char U+00A0 (decimal 160)
    defining Unicode char U+00A1 (decimal 161)
@@ -1329,30 +963,23 @@ File: ly1enc.dfu 2022/06/07 v1.3c UTF-8 support
    defining Unicode char U+FB04 (decimal 64260)
    defining Unicode char U+FB05 (decimal 64261)
    defining Unicode char U+FB06 (decimal 64262)
-))) (C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/latex/base\textcomp.
-sty
+))) (C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/latex/base\textcomp.sty
 Package: textcomp 2024/04/24 v2.1b Standard LaTeX package
-)
-(C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/latex/fontaxes\fontaxes.
-sty
+) (C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/latex/fontaxes\fontaxes.sty
 Package: fontaxes 2026-01-02 v2.0.2 Font selection axes (deprecated)
 Applying: [2024-11-01] Use figureversions if present on input line 74.
-
-(C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/latex/figureversions\fig
-ureversions.sty
+ (C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/latex/figureversions\figureversions.sty
 Package: figureversions 2025-04-29 v1.0.1 Figure versions
 )
 Already applied: [0000-00-00] Fall back to v1 on input line 76.
-))
-(C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/latex/base\fontenc.sty
+)) (C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/latex/base\fontenc.sty
 Package: fontenc 2025/07/18 v2.1d Standard LaTeX package
 )
 Package csquotes Info: Checking for multilingual support...
 Package csquotes Info: ... found 'babel' package.
 Package csquotes Info: Adjusting default style.
 Package csquotes Info: Redefining alias 'default' -> 'english'.
-
-(main.aux)
+ (main.aux)
 \openout1 = `main.aux'.
 
 LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 133.
@@ -1370,27 +997,19 @@ LaTeX Font Info:    ... okay on input line 133.
 LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 133.
 LaTeX Font Info:    ... okay on input line 133.
 LaTeX Font Info:    Checking defaults for LY1/ptm/m/n on input line 133.
-LaTeX Font Info:    Trying to load font information for LY1+ptm on input line 1
-33.
-
-(C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/latex/ly1\ly1ptm.fd
+LaTeX Font Info:    Trying to load font information for LY1+ptm on input line 133.
+ (C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/latex/ly1\ly1ptm.fd
 File: ly1ptm.fd 2001/02/01 font definitions for LY1/ptm using Berry names.
 )
 LaTeX Font Info:    ... okay on input line 133.
-LaTeX Font Info:    Trying to load font information for U+msa on input line 133
-.
-
-(C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\umsa.fd
+LaTeX Font Info:    Trying to load font information for U+msa on input line 133.
+ (C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\umsa.fd
 File: umsa.fd 2013/01/14 v3.01 AMS symbols A
 )
-LaTeX Font Info:    Trying to load font information for U+msb on input line 133
-.
-
-(C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\umsb.fd
+LaTeX Font Info:    Trying to load font information for U+msb on input line 133.
+ (C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\umsb.fd
 File: umsb.fd 2013/01/14 v3.01 AMS symbols B
-)
-(C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/context/base/mkii\supp-p
-df.mkii
+) (C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/context/base/mkii\supp-pdf.mkii
 [Loading MPS to PDF converter (version 2006.09.02).]
 \scratchcounter=\count494
 \scratchdimen=\dimen300
@@ -1403,27 +1022,18 @@ df.mkii
 \MPnumerator=\count498
 \makeMPintoPDFobject=\count499
 \everyMPtoPDFconversion=\toks61
-)
-(C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/latex/epstopdf-pkg\epsto
-pdf-base.sty
+) (C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/latex/epstopdf-pkg\epstopdf-base.sty
 Package: epstopdf-base 2020-01-24 v2.11 Base part for package epstopdf
-
-(C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/latex/grfext\grfext.sty
+ (C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/latex/grfext\grfext.sty
 Package: grfext 2019/12/03 v1.3 Manage graphics extensions (HO)
-
-(C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/kvdefinekeys\kvd
-efinekeys.sty
+ (C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/generic/kvdefinekeys\kvdefinekeys.sty
 Package: kvdefinekeys 2019-12-19 v1.6 Define keys (HO)
 ))
-Package epstopdf-base Info: Redefining graphics rule for `.eps' on input line 4
-85.
+Package epstopdf-base Info: Redefining graphics rule for `.eps' on input line 485.
 Package grfext Info: Graphics extension search list:
-(grfext)             [.pdf,.png,.jpg,.mps,.jpeg,.jbig2,.jb2,.PDF,.PNG,.JPG,.JPE
-G,.JBIG2,.JB2,.eps]
+(grfext)             [.pdf,.png,.jpg,.mps,.jpeg,.jbig2,.jb2,.PDF,.PNG,.JPG,.JPEG,.JBIG2,.JB2,.eps]
 (grfext)             \AppendGraphicsExtensions on input line 504.
-
-(C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/latex/00miktex\epstopdf-
-sys.cfg
+ (C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/latex/00miktex\epstopdf-sys.cfg
 File: epstopdf-sys.cfg 2021/03/18 v2.0 Configuration of epstopdf for MiKTeX
 ))
 *geometry* driver: auto-detecting
@@ -1460,14 +1070,11 @@ File: epstopdf-sys.cfg 2021/03/18 v2.0 Configuration of epstopdf for MiKTeX
 * \@reversemarginfalse
 * (1in=72.27pt=25.4mm, 1cm=28.453pt)
 
-Package pgfplots notification 'compat/show suggested version=true': document ha
-s been generated with the most recent feature set (\pgfplotsset{compat=1.18}).
+Package pgfplots notification 'compat/show suggested version=true': document has been generated with the most recent feature set (\pgfplotsset{compat=1.18}).
 
 Package biblatex Info: Trying to load language 'english'...
 Package biblatex Info: ... file 'english.lbx' found.
-
-(C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/latex/biblatex/lbx\engli
-sh.lbx
+(C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/latex/biblatex/lbx\english.lbx
 File: english.lbx 2025/07/10 v3.21 biblatex localization (PK/MW)
 )
 Package biblatex Info: Input encoding 'utf8' detected.
@@ -1482,43 +1089,63 @@ Package biblatex Info: Reference section=0 on input line 133.
 Package biblatex Info: Reference segment=0 on input line 133.
 \c@mv@tabular=\count500
 \c@mv@boldtabular=\count501
-LaTeX Font Info:    Trying to load font information for T1+Montserrat-LF on inp
-ut line 135.
-
-(C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/latex/montserrat\t1monts
-errat-lf.fd
-File: T1Montserrat-LF.fd 2019/11/07 (autoinst) Font definitions for T1/Montserr
-at-LF.
+LaTeX Font Info:    Trying to load font information for T1+Montserrat-LF on input line 135.
+ (C:\Users\Utilizador\AppData\Local\Programs\MiKTeX\tex/latex/montserrat\t1montserrat-lf.fd
+File: T1Montserrat-LF.fd 2019/11/07 (autoinst) Font definitions for T1/Montserrat-LF.
 )
 LaTeX Font Info:    Font shape `T1/Montserrat-LF/regular/n' will be
 (Font)              scaled to size 12.0pt on input line 135.
 LaTeX Font Info:    Font shape `T1/Montserrat-LF/regular/n' will be
 (Font)              scaled to size 14.4pt on input line 136.
-<imagens/iscte.png, id=4, 2370.8575pt x 1200.485pt>
-File: imagens/iscte.png Graphic file (type png)
-<use imagens/iscte.png>
-Package pdftex.def Info: imagens/iscte.png  used on input line 138.
-(pdftex.def)             Requested size: 171.57007pt x 86.8635pt.
+
+
+LaTeX Warning: File `imagens/iscte.png' not found on input line 138.
+
+
+c:/Users/Utilizador/Desktop/Tese/main/main.tex:138: Package pdftex.def Error: File `imagens/iscte.png' not found: using draft setting.
+
+See the pdftex.def package documentation for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.138 ...graphics[width=6.03cm]{imagens/iscte.png}
+                                                  \\[3.3mm]
+Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
+
 LaTeX Font Info:    Font shape `T1/Montserrat-LF/bold/n' will be
 (Font)              scaled to size 14.4pt on input line 144.
 LaTeX Font Info:    Font shape `T1/Montserrat-LF/regular/it' will be
 (Font)              scaled to size 14.4pt on input line 149.
- [1{C:/Users/Utilizador/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map}{C:/Us
-ers/Utilizador/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/montserrat/zmo_umr
-hwx.enc} <./imagens/iscte.png>] [2
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [1{C:/Users/Utilizador/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map}{C:/Users/Utilizador/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/montserrat/zmo_umrhwx.enc}] [2]
+
+LaTeX Warning: File `imagens/ista.png' not found on input line 175.
 
 
-]
-<imagens/ista.png, id=17, 2395.95125pt x 1071.00125pt>
-File: imagens/ista.png Graphic file (type png)
-<use imagens/ista.png>
-Package pdftex.def Info: imagens/ista.png  used on input line 175.
-(pdftex.def)             Requested size: 171.57007pt x 76.67732pt.
- [3 <./imagens/ista.png>]
-[4
+c:/Users/Utilizador/Desktop/Tese/main/main.tex:175: Package pdftex.def Error: File `imagens/ista.png' not found: using draft setting.
+
+See the pdftex.def package documentation for explanation.
+Type  H <return>  for immediate help.
+ ...                                              
+                                                  
+l.175 ...egraphics[width=6.03cm]{imagens/ista.png}
+                                                  \\[7mm]
+Try typing  <return>  to proceed.
+If that doesn't work, type  X <return>  to quit.
 
 
-] [1] [2
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [3
+
+
+] [4] [1
+
+
+] [2
 
 
 ]
@@ -1580,18 +1207,15 @@ Underfull \vbox (badness 2772) has occurred while \output is active []
 
 
 ]
-Package acronym Info: Label `acro:MOOCs' newly defined as it shall be overridde
-n
+Package acronym Info: Label `acro:MOOCs' newly defined as it shall be overridden
 although it is yet undefined on input line 288.
 Package acronym Info: Label `acro:SUS' newly defined as it shall be overridden
 although it is yet undefined on input line 299.
 Package acronym Info: Label `acro:GEQ' newly defined as it shall be overridden
 although it is yet undefined on input line 299.
 Package acronym Info: Label `acro:IPIP' newly defined as it shall be overridden
-
 although it is yet undefined on input line 299.
-
-[2] [3] [4]
+ [2] [3] [4]
 Chapter 2
 Package acronym Info: Label `acro:GMA' newly defined as it shall be overridden
 although it is yet undefined on input line 342.
@@ -1608,7 +1232,6 @@ Overfull \hbox (6.09085pt too wide) in paragraph at lines 373--374
 
 [6]
 Package acronym Info: Label `acro:SJTs' newly defined as it shall be overridden
-
 although it is yet undefined on input line 406.
 
 Underfull \vbox (badness 10000) has occurred while \output is active []
@@ -1616,8 +1239,7 @@ Underfull \vbox (badness 10000) has occurred while \output is active []
  [7]
 Package acronym Info: Label `acro:CBT' newly defined as it shall be overridden
 although it is yet undefined on input line 410.
-Package pgfplots info on input line 429: Using 'lua backend=false' for axis: x 
-coord trafo unsupported.
+Package pgfplots info on input line 429: Using 'lua backend=false' for axis: x coord trafo unsupported.
 
 Overfull \hbox (14.79932pt too wide) in paragraph at lines 432--433
  [][] 
@@ -1633,15 +1255,13 @@ Overfull \hbox (9.49167pt too wide) in paragraph at lines 474--475
 
 
 Overfull \hbox (3.33443pt too wide) in paragraph at lines 444--477
-[]\T1/cmr/m/n/12 However, de-spite their wide-spread use and his-tor-i-cal sig-
-nif-i-cance, these meth-ods present
+[]\T1/cmr/m/n/12 However, de-spite their wide-spread use and his-tor-i-cal sig-nif-i-cance, these meth-ods present
  []
 
 
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [9]
-[10]
+ [9] [10]
 Overfull \hbox (10.77182pt too wide) in paragraph at lines 533--534
  [][] 
  []
@@ -1655,21 +1275,18 @@ although it is yet undefined on input line 539.
 
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [12]
-[13]
+ [12] [13]
 Package acronym Info: Label `acro:SDT' newly defined as it shall be overridden
 although it is yet undefined on input line 633.
 
 Overfull \hbox (4.68948pt too wide) in paragraph at lines 633--634
-[]\T1/cmr/m/n/12 Gamification also in-ter-sects with the-o-ries of mo-ti-va-tio
-n, par-tic-u-larly [][]Self-Determination
+[]\T1/cmr/m/n/12 Gamification also in-ter-sects with the-o-ries of mo-ti-va-tion, par-tic-u-larly [][]Self-Determination
  []
 
 [14]
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [15]
-[16]
+ [15] [16]
 Underfull \hbox (badness 10000) in paragraph at lines 717--717
 []\T1/cmr/m/n/12 Enhance mo-ti-va-tion
  []
@@ -1737,10 +1354,8 @@ Overfull \hbox (11.54721pt too wide) in paragraph at lines 713--726
 
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [17]
-[18]
-Package acronym Info: Label `acro:LM-GM' newly defined as it shall be overridde
-n
+ [17] [18]
+Package acronym Info: Label `acro:LM-GM' newly defined as it shall be overridden
 although it is yet undefined on input line 772.
  [19] [20]
 Chapter 3
@@ -1753,8 +1368,7 @@ Underfull \vbox (badness 10000) has occurred while \output is active []
 ]
 Underfull \vbox (badness 10000) has occurred while \output is active []
 
- [22]
-[23] [24
+ [22] [23] [24
 
 
 ]
@@ -1802,8 +1416,7 @@ Underfull \vbox (badness 10000) has occurred while \output is active []
 
  [26]
 Overfull \hbox (8.416pt too wide) in paragraph at lines 934--935
-[]\T1/cmr/m/n/12 Two com-ple-men-tary test-ing ap-proaches were em-ployed. Firs
-t, it-er-a-tive in-ter-nal playtest-
+[]\T1/cmr/m/n/12 Two com-ple-men-tary test-ing ap-proaches were em-ployed. First, it-er-a-tive in-ter-nal playtest-
  []
 
 [27] [28] [29] [30
@@ -1817,8 +1430,7 @@ Underfull \vbox (badness 10000) has occurred while \output is active []
  [31]
 Underfull \vbox (badness 3428) has occurred while \output is active []
 
- [32]
-[33] [34]
+ [32] [33] [34]
 Chapter 6
 [35
 
@@ -1853,50 +1465,22 @@ Appendix C
 LaTeX2e <2026-06-01>
 L3 programming layer <2026-05-26>
  ***********
-
-
-LaTeX Warning: There were undefined references.
-
-
-Package biblatex Warning: Please rerun LaTeX.
-
 Package logreq Info: Writing requests to 'main.run.xml'.
 \openout1 = `main.run.xml'.
 
  ) 
 Here is how much of TeX's memory you used:
- 39430 strings out of 467509
- 927483 string characters out of 5406350
- 1841601 words of memory out of 5000000
- 67877 multiletter control sequences out of 15000+600000
- 708235 words of font info for 84 fonts, out of 8000000 for 9000
+ 39480 strings out of 467509
+ 928932 string characters out of 5406350
+ 1843629 words of memory out of 5000000
+ 67924 multiletter control sequences out of 15000+600000
+ 708548 words of font info for 85 fonts, out of 8000000 for 9000
  1306 hyphenation exceptions out of 8191
- 84i,12n,104p,1018b,2720s stack positions out of 10000i,1000n,20000p,200000b,200000s
- <C:\Users\Utilizador\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600
-\ecrm0600.pk> <C:\Users\Utilizador\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappe
-n/ec/dpi600\ectt1200.pk> <C:\Users\Utilizador\AppData\Local\MiKTeX\fonts/pk/ljf
-our/jknappen/ec/dpi600\ecrm1000.pk> <C:\Users\Utilizador\AppData\Local\MiKTeX\f
-onts/pk/ljfour/jknappen/ec/dpi600\ecrm1095.pk> <C:\Users\Utilizador\AppData\Loc
-al\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecbx1200.pk> <C:\Users\Utilizador\
-AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\eccc1200.pk> <C:\Users\
-Utilizador\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecrm0900.pk>
- <C:\Users\Utilizador\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\e
-crm1200.pk> <C:\Users\Utilizador\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/
-ec/dpi600\ecbx1440.pk> <C:\Users\Utilizador\AppData\Local\MiKTeX\fonts/pk/ljfou
-r/jknappen/ec/dpi600\ecti1200.pk><C:/Users/Utilizador/AppData/Local/Programs/Mi
-KTeX/fonts/type1/public/montserrat/Montserrat-Bold.pfb><C:/Users/Utilizador/App
-Data/Local/Programs/MiKTeX/fonts/type1/public/montserrat/Montserrat-Italic.pfb>
-<C:/Users/Utilizador/AppData/Local/Programs/MiKTeX/fonts/type1/public/montserra
-t/Montserrat-Regular.pfb><C:/Users/Utilizador/AppData/Local/Programs/MiKTeX/fon
-ts/type1/public/amsfonts/cm/cmmi12.pfb><C:/Users/Utilizador/AppData/Local/Progr
-ams/MiKTeX/fonts/type1/public/amsfonts/cm/cmr12.pfb><C:/Users/Utilizador/AppDat
-a/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr8.pfb><C:/Users/Utili
-zador/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy10.pfb><
-C:/Users/Utilizador/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/c
-m/cmsy8.pfb>
-Output written on main.pdf (69 pages, 544254 bytes).
+ 84i,12n,104p,1054b,2720s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ <C:\Users\Utilizador\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecrm0600.pk> <C:\Users\Utilizador\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ectt1200.pk> <C:\Users\Utilizador\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecrm1000.pk> <C:\Users\Utilizador\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecrm1095.pk> <C:\Users\Utilizador\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecbx1200.pk> <C:\Users\Utilizador\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\eccc1200.pk> <C:\Users\Utilizador\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecbx1440.pk> <C:\Users\Utilizador\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecti1200.pk> <C:\Users\Utilizador\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecrm1200.pk> <C:\Users\Utilizador\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ecrm0900.pk> <C:\Users\Utilizador\AppData\Local\MiKTeX\fonts/pk/ljfour/jknappen/ec/dpi600\ectt1440.pk><C:/Users/Utilizador/AppData/Local/Programs/MiKTeX/fonts/type1/public/montserrat/Montserrat-Bold.pfb><C:/Users/Utilizador/AppData/Local/Programs/MiKTeX/fonts/type1/public/montserrat/Montserrat-Italic.pfb><C:/Users/Utilizador/AppData/Local/Programs/MiKTeX/fonts/type1/public/montserrat/Montserrat-Regular.pfb><C:/Users/Utilizador/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi12.pfb><C:/Users/Utilizador/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr12.pfb><C:/Users/Utilizador/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr8.pfb><C:/Users/Utilizador/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy10.pfb><C:/Users/Utilizador/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy8.pfb>
+Output written on main.pdf (69 pages, 464695 bytes).
 PDF statistics:
- 739 PDF objects out of 1000 (max. 8388607)
+ 750 PDF objects out of 1000 (max. 8388607)
  0 named destinations out of 1000 (max. 500000)
- 23 words of extra memory for PDF output out of 10000 (max. 10000000)
+ 13 words of extra memory for PDF output out of 10000 (max. 10000000)
 
