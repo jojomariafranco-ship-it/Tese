@@ -1,0 +1,2225 @@
+% $ biblatex auxiliary file $
+% $ biblatex bbl format version 3.3 $
+% Do not modify the above lines!
+%
+% This is an auxiliary file used by the 'biblatex' package.
+% This file may safely be deleted. It will be recreated by
+% biber as required.
+%
+\begingroup
+\makeatletter
+\@ifundefined{ver@biblatex.sty}
+  {\@latex@error
+     {Missing 'biblatex' package}
+     {The bibliography requires the 'biblatex' package.}
+      \aftergroup\endinput}
+  {}
+\endgroup
+
+
+\refsection{0}
+  \datalist[entry]{none/global//global/global/global}
+    \entry{dineen2012recruitment}{article}{}{}
+      \name{author}{2}{}{%
+        {{hash=08175c3eb9acc48a394331ef1fe4e98d}{%
+           family={Dineen},
+           familyi={D\bibinitperiod},
+           given={Brian\bibnamedelima R},
+           giveni={B\bibinitperiod\bibinitdelim R\bibinitperiod}}}%
+        {{hash=ad644d37cb6dc7a2de8a004e71312f06}{%
+           family={Williamson},
+           familyi={W\bibinitperiod},
+           given={Ian\bibnamedelima O},
+           giveni={I\bibinitperiod\bibinitdelim O\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {Wiley Online Library}%
+      }
+      \strng{namehash}{dea7b1c86609d93aab35711d6912b582}
+      \strng{fullhash}{dea7b1c86609d93aab35711d6912b582}
+      \strng{fullhashraw}{dea7b1c86609d93aab35711d6912b582}
+      \strng{bibnamehash}{dea7b1c86609d93aab35711d6912b582}
+      \strng{authorbibnamehash}{dea7b1c86609d93aab35711d6912b582}
+      \strng{authornamehash}{dea7b1c86609d93aab35711d6912b582}
+      \strng{authorfullhash}{dea7b1c86609d93aab35711d6912b582}
+      \strng{authorfullhashraw}{dea7b1c86609d93aab35711d6912b582}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Human Resource Management}
+      \field{number}{3}
+      \field{title}{Screening-oriented recruitment messages: Antecedents and relationships with applicant pool quality}
+      \field{volume}{51}
+      \field{year}{2012}
+      \field{pages}{343\bibrangedash 360}
+      \range{pages}{18}
+    \endentry
+    \entry{campion2019practice}{article}{}{}
+      \name{author}{3}{}{%
+        {{hash=4a3af8959662bbeeeff16328b937dffb}{%
+           family={Campion},
+           familyi={C\bibinitperiod},
+           given={Michael\bibnamedelima C.},
+           giveni={M\bibinitperiod\bibinitdelim C\bibinitperiod}}}%
+        {{hash=7428a9bce53f35f232c18da433fe9eae}{%
+           family={Campion},
+           familyi={C\bibinitperiod},
+           given={Eric\bibnamedelima D.},
+           giveni={E\bibinitperiod\bibinitdelim D\bibinitperiod}}}%
+        {{hash=01cb526a57add8aa783320b0a0ba9c08}{%
+           family={Campion},
+           familyi={C\bibinitperiod},
+           given={Michael\bibnamedelima A.},
+           giveni={M\bibinitperiod\bibinitdelim A\bibinitperiod}}}%
+      }
+      \strng{namehash}{18334b4fb7d93e1b9aa58b89a4c1b4b1}
+      \strng{fullhash}{c33b13cdd88584e9eb6b6f2b54b6ed33}
+      \strng{fullhashraw}{c33b13cdd88584e9eb6b6f2b54b6ed33}
+      \strng{bibnamehash}{c33b13cdd88584e9eb6b6f2b54b6ed33}
+      \strng{authorbibnamehash}{c33b13cdd88584e9eb6b6f2b54b6ed33}
+      \strng{authornamehash}{18334b4fb7d93e1b9aa58b89a4c1b4b1}
+      \strng{authorfullhash}{c33b13cdd88584e9eb6b6f2b54b6ed33}
+      \strng{authorfullhashraw}{c33b13cdd88584e9eb6b6f2b54b6ed33}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Journal of Applied Psychology}
+      \field{number}{9}
+      \field{title}{Using practice employment tests to improve recruitment and personnel selection outcomes for organizations and job seekers}
+      \field{volume}{104}
+      \field{year}{2019}
+      \field{pages}{1089\bibrangedash 1102}
+      \range{pages}{14}
+      \verb{doi}
+      \verb 10.1037/apl0000396
+      \endverb
+    \endentry
+    \entry{schmidt1998}{article}{}{}
+      \name{author}{2}{}{%
+        {{hash=815423931da5bf3d960e4fa9de4e6860}{%
+           family={Schmidt},
+           familyi={S\bibinitperiod},
+           given={Frank\bibnamedelima L.},
+           giveni={F\bibinitperiod\bibinitdelim L\bibinitperiod}}}%
+        {{hash=68a4867fb99b21b6f8276b96ff1ebcaa}{%
+           family={Hunter},
+           familyi={H\bibinitperiod},
+           given={John\bibnamedelima E.},
+           giveni={J\bibinitperiod\bibinitdelim E\bibinitperiod}}}%
+      }
+      \strng{namehash}{1f8e968f25432a50814511dc6a35a70c}
+      \strng{fullhash}{1f8e968f25432a50814511dc6a35a70c}
+      \strng{fullhashraw}{1f8e968f25432a50814511dc6a35a70c}
+      \strng{bibnamehash}{1f8e968f25432a50814511dc6a35a70c}
+      \strng{authorbibnamehash}{1f8e968f25432a50814511dc6a35a70c}
+      \strng{authornamehash}{1f8e968f25432a50814511dc6a35a70c}
+      \strng{authorfullhash}{1f8e968f25432a50814511dc6a35a70c}
+      \strng{authorfullhashraw}{1f8e968f25432a50814511dc6a35a70c}
+      \field{extraname}{1}
+      \field{sortinit}{3}
+      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Psychological Bulletin}
+      \field{number}{2}
+      \field{title}{The validity and utility of selection methods in personnel psychology: Practical and theoretical implications of 85 years of research findings}
+      \field{volume}{124}
+      \field{year}{1998}
+      \field{pages}{262\bibrangedash 274}
+      \range{pages}{13}
+    \endentry
+    \entry{hausknecht2004}{article}{}{}
+      \name{author}{3}{}{%
+        {{hash=3e78c9dc7ef9ee7f2fb951bd0d0f1c57}{%
+           family={Hausknecht},
+           familyi={H\bibinitperiod},
+           given={John\bibnamedelima P},
+           giveni={J\bibinitperiod\bibinitdelim P\bibinitperiod}}}%
+        {{hash=c72df9478c8d3aa0bc5868a5258db129}{%
+           family={Day},
+           familyi={D\bibinitperiod},
+           given={David\bibnamedelima V},
+           giveni={D\bibinitperiod\bibinitdelim V\bibinitperiod}}}%
+        {{hash=ddb9e3ddc3cd40945f9afcac20ea6833}{%
+           family={Thomas},
+           familyi={T\bibinitperiod},
+           given={Scott\bibnamedelima C},
+           giveni={S\bibinitperiod\bibinitdelim C\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {Wiley Online Library}%
+      }
+      \strng{namehash}{18808e25ddc5df2d3f40c080342072a7}
+      \strng{fullhash}{58eeae908b037a599551b22be1069cd0}
+      \strng{fullhashraw}{58eeae908b037a599551b22be1069cd0}
+      \strng{bibnamehash}{58eeae908b037a599551b22be1069cd0}
+      \strng{authorbibnamehash}{58eeae908b037a599551b22be1069cd0}
+      \strng{authornamehash}{18808e25ddc5df2d3f40c080342072a7}
+      \strng{authorfullhash}{58eeae908b037a599551b22be1069cd0}
+      \strng{authorfullhashraw}{58eeae908b037a599551b22be1069cd0}
+      \field{sortinit}{4}
+      \field{sortinithash}{9381316451d1b9788675a07e972a12a7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Personnel psychology}
+      \field{number}{3}
+      \field{title}{Applicant reactions to selection procedures: An updated model and meta-analysis}
+      \field{volume}{57}
+      \field{year}{2004}
+      \field{pages}{639\bibrangedash 683}
+      \range{pages}{45}
+    \endentry
+    \entry{schmidt2016validity}{article}{}{}
+      \name{author}{1}{}{%
+        {{hash=815423931da5bf3d960e4fa9de4e6860}{%
+           family={Schmidt},
+           familyi={S\bibinitperiod},
+           given={Frank\bibnamedelima L.},
+           giveni={F\bibinitperiod\bibinitdelim L\bibinitperiod}}}%
+      }
+      \strng{namehash}{815423931da5bf3d960e4fa9de4e6860}
+      \strng{fullhash}{815423931da5bf3d960e4fa9de4e6860}
+      \strng{fullhashraw}{815423931da5bf3d960e4fa9de4e6860}
+      \strng{bibnamehash}{815423931da5bf3d960e4fa9de4e6860}
+      \strng{authorbibnamehash}{815423931da5bf3d960e4fa9de4e6860}
+      \strng{authornamehash}{815423931da5bf3d960e4fa9de4e6860}
+      \strng{authorfullhash}{815423931da5bf3d960e4fa9de4e6860}
+      \strng{authorfullhashraw}{815423931da5bf3d960e4fa9de4e6860}
+      \field{sortinit}{6}
+      \field{sortinithash}{b33bc299efb3c36abec520a4c896a66d}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Personnel Psychology}
+      \field{number}{1}
+      \field{title}{The validity and utility of selection methods in personnel psychology: Practical and theoretical implications of 100 years of research findings}
+      \field{volume}{69}
+      \field{year}{2016}
+      \field{pages}{147\bibrangedash 236}
+      \range{pages}{90}
+      \verb{doi}
+      \verb 10.1111/peps.12173
+      \endverb
+    \endentry
+    \entry{schmidt1998validity}{article}{}{}
+      \name{author}{2}{}{%
+        {{hash=815423931da5bf3d960e4fa9de4e6860}{%
+           family={Schmidt},
+           familyi={S\bibinitperiod},
+           given={Frank\bibnamedelima L.},
+           giveni={F\bibinitperiod\bibinitdelim L\bibinitperiod}}}%
+        {{hash=68a4867fb99b21b6f8276b96ff1ebcaa}{%
+           family={Hunter},
+           familyi={H\bibinitperiod},
+           given={John\bibnamedelima E.},
+           giveni={J\bibinitperiod\bibinitdelim E\bibinitperiod}}}%
+      }
+      \strng{namehash}{1f8e968f25432a50814511dc6a35a70c}
+      \strng{fullhash}{1f8e968f25432a50814511dc6a35a70c}
+      \strng{fullhashraw}{1f8e968f25432a50814511dc6a35a70c}
+      \strng{bibnamehash}{1f8e968f25432a50814511dc6a35a70c}
+      \strng{authorbibnamehash}{1f8e968f25432a50814511dc6a35a70c}
+      \strng{authornamehash}{1f8e968f25432a50814511dc6a35a70c}
+      \strng{authorfullhash}{1f8e968f25432a50814511dc6a35a70c}
+      \strng{authorfullhashraw}{1f8e968f25432a50814511dc6a35a70c}
+      \field{extraname}{2}
+      \field{sortinit}{7}
+      \field{sortinithash}{108d0be1b1bee9773a1173443802c0a3}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Psychological Bulletin}
+      \field{number}{2}
+      \field{title}{The validity and utility of selection methods in personnel psychology: Practical and theoretical implications of 85 years of research findings}
+      \field{volume}{124}
+      \field{year}{1998}
+      \field{pages}{262\bibrangedash 274}
+      \range{pages}{13}
+    \endentry
+    \entry{arthur2003ac}{article}{}{}
+      \name{author}{4}{}{%
+        {{hash=d808746b402ee97dc22920c3d4850a5f}{%
+           family={Arthur},
+           familyi={A\bibinitperiod},
+           given={Winfred\bibnamedelima Jr.},
+           giveni={W\bibinitperiod\bibinitdelim J\bibinitperiod}}}%
+        {{hash=949c48d456977c7e0d38f51be879bac1}{%
+           family={Day},
+           familyi={D\bibinitperiod},
+           given={Eric\bibnamedelima A.},
+           giveni={E\bibinitperiod\bibinitdelim A\bibinitperiod}}}%
+        {{hash=66dc78c124f653cf21e1c0a95ae8a702}{%
+           family={McNelly},
+           familyi={M\bibinitperiod},
+           given={Tara\bibnamedelima L.},
+           giveni={T\bibinitperiod\bibinitdelim L\bibinitperiod}}}%
+        {{hash=517a0cd7676cea3d8ba7064a3d402ac2}{%
+           family={Edens},
+           familyi={E\bibinitperiod},
+           given={Paula\bibnamedelima S.},
+           giveni={P\bibinitperiod\bibinitdelim S\bibinitperiod}}}%
+      }
+      \strng{namehash}{61eef85f10c164f2f963e7bf254e134d}
+      \strng{fullhash}{5147a6d0ea6a0d6ea931a836a32d096a}
+      \strng{fullhashraw}{5147a6d0ea6a0d6ea931a836a32d096a}
+      \strng{bibnamehash}{5147a6d0ea6a0d6ea931a836a32d096a}
+      \strng{authorbibnamehash}{5147a6d0ea6a0d6ea931a836a32d096a}
+      \strng{authornamehash}{61eef85f10c164f2f963e7bf254e134d}
+      \strng{authorfullhash}{5147a6d0ea6a0d6ea931a836a32d096a}
+      \strng{authorfullhashraw}{5147a6d0ea6a0d6ea931a836a32d096a}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Personnel Psychology}
+      \field{number}{1}
+      \field{title}{A meta-analysis of assessment center validity}
+      \field{volume}{56}
+      \field{year}{2003}
+      \field{pages}{125\bibrangedash 154}
+      \range{pages}{30}
+      \verb{doi}
+      \verb 10.1111/j.1744-6570.2003.tb00146.x
+      \endverb
+    \endentry
+    \entry{barrick1991bigfive}{article}{}{}
+      \name{author}{2}{}{%
+        {{hash=c8ef7ff0d99f07be501e7dbc284e5d2d}{%
+           family={Barrick},
+           familyi={B\bibinitperiod},
+           given={Murray\bibnamedelima R.},
+           giveni={M\bibinitperiod\bibinitdelim R\bibinitperiod}}}%
+        {{hash=9394e0f6cf3166f033a60d786417c02a}{%
+           family={Mount},
+           familyi={M\bibinitperiod},
+           given={Michael\bibnamedelima K.},
+           giveni={M\bibinitperiod\bibinitdelim K\bibinitperiod}}}%
+      }
+      \strng{namehash}{cf3ce990711c710084dc80a8cde067b5}
+      \strng{fullhash}{cf3ce990711c710084dc80a8cde067b5}
+      \strng{fullhashraw}{cf3ce990711c710084dc80a8cde067b5}
+      \strng{bibnamehash}{cf3ce990711c710084dc80a8cde067b5}
+      \strng{authorbibnamehash}{cf3ce990711c710084dc80a8cde067b5}
+      \strng{authornamehash}{cf3ce990711c710084dc80a8cde067b5}
+      \strng{authorfullhash}{cf3ce990711c710084dc80a8cde067b5}
+      \strng{authorfullhashraw}{cf3ce990711c710084dc80a8cde067b5}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Personnel Psychology}
+      \field{number}{1}
+      \field{title}{The Big Five personality dimensions and job performance: A meta-analysis}
+      \field{volume}{44}
+      \field{year}{1991}
+      \field{pages}{1\bibrangedash 26}
+      \range{pages}{26}
+      \verb{doi}
+      \verb 10.1111/j.1744-6570.1991.tb00688.x
+      \endverb
+    \endentry
+    \entry{salgado1997}{article}{}{}
+      \name{author}{1}{}{%
+        {{hash=661e79e5bcf25883ad2fce1719c1459d}{%
+           family={Salgado},
+           familyi={S\bibinitperiod},
+           given={Jesus\bibnamedelima F.},
+           giveni={J\bibinitperiod\bibinitdelim F\bibinitperiod}}}%
+      }
+      \strng{namehash}{661e79e5bcf25883ad2fce1719c1459d}
+      \strng{fullhash}{661e79e5bcf25883ad2fce1719c1459d}
+      \strng{fullhashraw}{661e79e5bcf25883ad2fce1719c1459d}
+      \strng{bibnamehash}{661e79e5bcf25883ad2fce1719c1459d}
+      \strng{authorbibnamehash}{661e79e5bcf25883ad2fce1719c1459d}
+      \strng{authornamehash}{661e79e5bcf25883ad2fce1719c1459d}
+      \strng{authorfullhash}{661e79e5bcf25883ad2fce1719c1459d}
+      \strng{authorfullhashraw}{661e79e5bcf25883ad2fce1719c1459d}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Journal of Applied Psychology}
+      \field{number}{1}
+      \field{title}{The five factor model of personality and job performance in the European Community}
+      \field{volume}{82}
+      \field{year}{1997}
+      \field{pages}{30\bibrangedash 43}
+      \range{pages}{14}
+      \verb{doi}
+      \verb 10.1037/0021-9010.82.1.30
+      \endverb
+    \endentry
+    \entry{birkeland2006}{article}{}{}
+      \name{author}{5}{}{%
+        {{hash=b38af8c1ecbb640355c967aa0b72f392}{%
+           family={Birkeland},
+           familyi={B\bibinitperiod},
+           given={Sarah\bibnamedelima A.},
+           giveni={S\bibinitperiod\bibinitdelim A\bibinitperiod}}}%
+        {{hash=3d52b7aa66c6a07dd4e8e31d0f26bb17}{%
+           family={Manson},
+           familyi={M\bibinitperiod},
+           given={T.\bibnamedelimi Michelle},
+           giveni={T\bibinitperiod\bibinitdelim M\bibinitperiod}}}%
+        {{hash=f2465fa2c0388fdeef91d34a121d55ad}{%
+           family={Kisamore},
+           familyi={K\bibinitperiod},
+           given={Jennifer\bibnamedelima L.},
+           giveni={J\bibinitperiod\bibinitdelim L\bibinitperiod}}}%
+        {{hash=b3b58e639c80a5bf5a4fc7635899526e}{%
+           family={Brannick},
+           familyi={B\bibinitperiod},
+           given={Michael\bibnamedelima T.},
+           giveni={M\bibinitperiod\bibinitdelim T\bibinitperiod}}}%
+        {{hash=ced319f98be5c5118d6ec962c15f3cdf}{%
+           family={Smith},
+           familyi={S\bibinitperiod},
+           given={Michael\bibnamedelima A.},
+           giveni={M\bibinitperiod\bibinitdelim A\bibinitperiod}}}%
+      }
+      \strng{namehash}{c0bc0cd69d1159aa05e491beb10b294d}
+      \strng{fullhash}{17c6b7bb0959c160aa81ca58b07850b8}
+      \strng{fullhashraw}{17c6b7bb0959c160aa81ca58b07850b8}
+      \strng{bibnamehash}{17c6b7bb0959c160aa81ca58b07850b8}
+      \strng{authorbibnamehash}{17c6b7bb0959c160aa81ca58b07850b8}
+      \strng{authornamehash}{c0bc0cd69d1159aa05e491beb10b294d}
+      \strng{authorfullhash}{17c6b7bb0959c160aa81ca58b07850b8}
+      \strng{authorfullhashraw}{17c6b7bb0959c160aa81ca58b07850b8}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Personnel Psychology}
+      \field{number}{4}
+      \field{title}{A meta-analytic investigation of job applicant faking on personality measures}
+      \field{volume}{59}
+      \field{year}{2006}
+      \field{pages}{1017\bibrangedash 1047}
+      \range{pages}{31}
+      \verb{doi}
+      \verb 10.1111/j.1744-6570.2006.00054.x
+      \endverb
+    \endentry
+    \entry{ones1993integrity}{article}{}{}
+      \name{author}{3}{}{%
+        {{hash=e29fd543f20348efab1c2af433d51ea1}{%
+           family={Ones},
+           familyi={O\bibinitperiod},
+           given={Deniz\bibnamedelima S.},
+           giveni={D\bibinitperiod\bibinitdelim S\bibinitperiod}}}%
+        {{hash=e9a0ffa967412f10bb45e7ea7538f033}{%
+           family={Viswesvaran},
+           familyi={V\bibinitperiod},
+           given={Chockalingam},
+           giveni={C\bibinitperiod}}}%
+        {{hash=815423931da5bf3d960e4fa9de4e6860}{%
+           family={Schmidt},
+           familyi={S\bibinitperiod},
+           given={Frank\bibnamedelima L.},
+           giveni={F\bibinitperiod\bibinitdelim L\bibinitperiod}}}%
+      }
+      \strng{namehash}{fc0e10a09ea83f031d47d1c0b52e0148}
+      \strng{fullhash}{b2f9a29abc7fbfbd27da1dd7ca698abe}
+      \strng{fullhashraw}{b2f9a29abc7fbfbd27da1dd7ca698abe}
+      \strng{bibnamehash}{b2f9a29abc7fbfbd27da1dd7ca698abe}
+      \strng{authorbibnamehash}{b2f9a29abc7fbfbd27da1dd7ca698abe}
+      \strng{authornamehash}{fc0e10a09ea83f031d47d1c0b52e0148}
+      \strng{authorfullhash}{b2f9a29abc7fbfbd27da1dd7ca698abe}
+      \strng{authorfullhashraw}{b2f9a29abc7fbfbd27da1dd7ca698abe}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Journal of Applied Psychology}
+      \field{number}{4}
+      \field{title}{Comprehensive meta-analysis of integrity test validities: Findings and implications for personnel selection}
+      \field{volume}{78}
+      \field{year}{1993}
+      \field{pages}{679\bibrangedash 703}
+      \range{pages}{25}
+      \verb{doi}
+      \verb 10.1037/0021-9010.78.4.679
+      \endverb
+    \endentry
+    \entry{mcdaniel2007sjt}{article}{}{}
+      \name{author}{4}{}{%
+        {{hash=7ab96e6599001af9726234f21caebe87}{%
+           family={McDaniel},
+           familyi={M\bibinitperiod},
+           given={Michael\bibnamedelima A.},
+           giveni={M\bibinitperiod\bibinitdelim A\bibinitperiod}}}%
+        {{hash=3498108c80252dd53f5b50f623e9abbc}{%
+           family={Hartman},
+           familyi={H\bibinitperiod},
+           given={Nathan\bibnamedelima S.},
+           giveni={N\bibinitperiod\bibinitdelim S\bibinitperiod}}}%
+        {{hash=a3b9a123f8b00fe6554e28ab17f531a9}{%
+           family={Whetzel},
+           familyi={W\bibinitperiod},
+           given={Deborah\bibnamedelima L.},
+           giveni={D\bibinitperiod\bibinitdelim L\bibinitperiod}}}%
+        {{hash=96a776dfe0de505a978bbc0cdbb9dbec}{%
+           family={Grubb},
+           familyi={G\bibinitperiod},
+           given={W.\bibnamedelimi Lee},
+           giveni={W\bibinitperiod\bibinitdelim L\bibinitperiod}}}%
+      }
+      \strng{namehash}{1463755c0641ecff793ebb4c47b97c2c}
+      \strng{fullhash}{71229c0c77cdd28f386a7fd1d792bea3}
+      \strng{fullhashraw}{71229c0c77cdd28f386a7fd1d792bea3}
+      \strng{bibnamehash}{71229c0c77cdd28f386a7fd1d792bea3}
+      \strng{authorbibnamehash}{71229c0c77cdd28f386a7fd1d792bea3}
+      \strng{authornamehash}{1463755c0641ecff793ebb4c47b97c2c}
+      \strng{authorfullhash}{71229c0c77cdd28f386a7fd1d792bea3}
+      \strng{authorfullhashraw}{71229c0c77cdd28f386a7fd1d792bea3}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Personnel Psychology}
+      \field{number}{1}
+      \field{title}{Situational judgment tests, response instructions, and validity: A meta-analysis}
+      \field{volume}{60}
+      \field{year}{2007}
+      \field{pages}{63\bibrangedash 91}
+      \range{pages}{29}
+      \verb{doi}
+      \verb 10.1111/j.1744-6570.2007.00065.x
+      \endverb
+    \endentry
+    \entry{sackett2001highstakes}{article}{}{}
+      \name{author}{4}{}{%
+        {{hash=d1f4b64441efe15e07c42c458decb47b}{%
+           family={Sackett},
+           familyi={S\bibinitperiod},
+           given={Paul\bibnamedelima R.},
+           giveni={P\bibinitperiod\bibinitdelim R\bibinitperiod}}}%
+        {{hash=2d5fb631984b88db728b4328ff4a31ec}{%
+           family={Schmitt},
+           familyi={S\bibinitperiod},
+           given={Neal},
+           giveni={N\bibinitperiod}}}%
+        {{hash=4b51171728abb089185e47a97d3fa754}{%
+           family={Ellingson},
+           familyi={E\bibinitperiod},
+           given={Jill\bibnamedelima E.},
+           giveni={J\bibinitperiod\bibinitdelim E\bibinitperiod}}}%
+        {{hash=376de6441d5bd67b78d29f17109cf09b}{%
+           family={Kabin},
+           familyi={K\bibinitperiod},
+           given={May\bibnamedelima H.},
+           giveni={M\bibinitperiod\bibinitdelim H\bibinitperiod}}}%
+      }
+      \strng{namehash}{b56f73752fc3696d315d8e08c6b2e893}
+      \strng{fullhash}{3d970f39ddf833c50b47d7cac4c26331}
+      \strng{fullhashraw}{3d970f39ddf833c50b47d7cac4c26331}
+      \strng{bibnamehash}{3d970f39ddf833c50b47d7cac4c26331}
+      \strng{authorbibnamehash}{3d970f39ddf833c50b47d7cac4c26331}
+      \strng{authornamehash}{b56f73752fc3696d315d8e08c6b2e893}
+      \strng{authorfullhash}{3d970f39ddf833c50b47d7cac4c26331}
+      \strng{authorfullhashraw}{3d970f39ddf833c50b47d7cac4c26331}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{American Psychologist}
+      \field{number}{10}
+      \field{title}{High-stakes testing in employment, credentialing, and higher education: Prospects in a post-affirmative-action world}
+      \field{volume}{56}
+      \field{year}{2001}
+      \field{pages}{902\bibrangedash 918}
+      \range{pages}{17}
+      \verb{doi}
+      \verb 10.1037/0003-066X.56.10.902
+      \endverb
+    \endentry
+    \entry{roth2001ethnic}{article}{}{}
+      \name{author}{4}{}{%
+        {{hash=572378a2793860a3c4cb8ceb81b6f995}{%
+           family={Roth},
+           familyi={R\bibinitperiod},
+           given={Philip\bibnamedelima L.},
+           giveni={P\bibinitperiod\bibinitdelim L\bibinitperiod}}}%
+        {{hash=04a55af897b789bc95673113d73879ad}{%
+           family={BeVier},
+           familyi={B\bibinitperiod},
+           given={Cheryl\bibnamedelima Ann},
+           giveni={C\bibinitperiod\bibinitdelim A\bibinitperiod}}}%
+        {{hash=848d010f3987ad67c4aee247521b84c5}{%
+           family={Switzer},
+           familyi={S\bibinitperiod},
+           given={Fred\bibnamedelima S.},
+           giveni={F\bibinitperiod\bibinitdelim S\bibinitperiod}}}%
+        {{hash=8527b1b2a5da4996f1655271a6da3897}{%
+           family={Schippmann},
+           familyi={S\bibinitperiod},
+           given={Jeff\bibnamedelima S.},
+           giveni={J\bibinitperiod\bibinitdelim S\bibinitperiod}}}%
+      }
+      \strng{namehash}{ff9af2f0195d31a643cc46326781bf39}
+      \strng{fullhash}{f849d479d3c4823bd1ea975ee15aa612}
+      \strng{fullhashraw}{f849d479d3c4823bd1ea975ee15aa612}
+      \strng{bibnamehash}{f849d479d3c4823bd1ea975ee15aa612}
+      \strng{authorbibnamehash}{f849d479d3c4823bd1ea975ee15aa612}
+      \strng{authornamehash}{ff9af2f0195d31a643cc46326781bf39}
+      \strng{authorfullhash}{f849d479d3c4823bd1ea975ee15aa612}
+      \strng{authorfullhashraw}{f849d479d3c4823bd1ea975ee15aa612}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Personnel Psychology}
+      \field{number}{2}
+      \field{title}{Ethnic group differences in cognitive ability in employment and educational settings: A meta-analysis}
+      \field{volume}{54}
+      \field{year}{2001}
+      \field{pages}{297\bibrangedash 330}
+      \range{pages}{34}
+      \verb{doi}
+      \verb 10.1111/j.1744-6570.2001.tb00094.x
+      \endverb
+    \endentry
+    \entry{mead1993equivalence}{article}{}{}
+      \name{author}{2}{}{%
+        {{hash=dd5c9948b4a90fa88eb0e1473d1a75ae}{%
+           family={Mead},
+           familyi={M\bibinitperiod},
+           given={Andrew\bibnamedelima D.},
+           giveni={A\bibinitperiod\bibinitdelim D\bibinitperiod}}}%
+        {{hash=a14a20737fdc43861c45023d978a883e}{%
+           family={Drasgow},
+           familyi={D\bibinitperiod},
+           given={Fritz},
+           giveni={F\bibinitperiod}}}%
+      }
+      \strng{namehash}{e9b0642926957dd0e2bcae615fbd45ba}
+      \strng{fullhash}{e9b0642926957dd0e2bcae615fbd45ba}
+      \strng{fullhashraw}{e9b0642926957dd0e2bcae615fbd45ba}
+      \strng{bibnamehash}{e9b0642926957dd0e2bcae615fbd45ba}
+      \strng{authorbibnamehash}{e9b0642926957dd0e2bcae615fbd45ba}
+      \strng{authornamehash}{e9b0642926957dd0e2bcae615fbd45ba}
+      \strng{authorfullhash}{e9b0642926957dd0e2bcae615fbd45ba}
+      \strng{authorfullhashraw}{e9b0642926957dd0e2bcae615fbd45ba}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Psychological Bulletin}
+      \field{number}{3}
+      \field{title}{Equivalence of computerized and paper-and-pencil cognitive ability tests: A meta-analysis}
+      \field{volume}{114}
+      \field{year}{1993}
+      \field{pages}{449\bibrangedash 458}
+      \range{pages}{10}
+      \verb{doi}
+      \verb 10.1037/0033-2909.114.3.449
+      \endverb
+    \endentry
+    \entry{landers2014}{article}{}{}
+      \name{author}{1}{}{%
+        {{hash=9709de5385915e543eb23ff1650273a1}{%
+           family={Landers},
+           familyi={L\bibinitperiod},
+           given={Richard\bibnamedelima N.},
+           giveni={R\bibinitperiod\bibinitdelim N\bibinitperiod}}}%
+      }
+      \strng{namehash}{9709de5385915e543eb23ff1650273a1}
+      \strng{fullhash}{9709de5385915e543eb23ff1650273a1}
+      \strng{fullhashraw}{9709de5385915e543eb23ff1650273a1}
+      \strng{bibnamehash}{9709de5385915e543eb23ff1650273a1}
+      \strng{authorbibnamehash}{9709de5385915e543eb23ff1650273a1}
+      \strng{authornamehash}{9709de5385915e543eb23ff1650273a1}
+      \strng{authorfullhash}{9709de5385915e543eb23ff1650273a1}
+      \strng{authorfullhashraw}{9709de5385915e543eb23ff1650273a1}
+      \field{sortinit}{3}
+      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Simulation \& Gaming}
+      \field{number}{6}
+      \field{title}{Developing a theory of gamified learning: Linking serious games and gamification of learning}
+      \field{volume}{45}
+      \field{year}{2014}
+      \field{pages}{752\bibrangedash 768}
+      \range{pages}{17}
+    \endentry
+    \entry{georgiou2020}{article}{}{}
+      \name{author}{2}{}{%
+        {{hash=e635019c51c12815f1f866da5f474e12}{%
+           family={Georgiou},
+           familyi={G\bibinitperiod},
+           given={Konstantinos},
+           giveni={K\bibinitperiod}}}%
+        {{hash=30421c68f0021830eec2408f79a872e6}{%
+           family={Nikolaou},
+           familyi={N\bibinitperiod},
+           given={Ioannis},
+           giveni={I\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {Elsevier}%
+      }
+      \strng{namehash}{f82f8bee40c61ecc247f9d2a4e61a99e}
+      \strng{fullhash}{f82f8bee40c61ecc247f9d2a4e61a99e}
+      \strng{fullhashraw}{f82f8bee40c61ecc247f9d2a4e61a99e}
+      \strng{bibnamehash}{f82f8bee40c61ecc247f9d2a4e61a99e}
+      \strng{authorbibnamehash}{f82f8bee40c61ecc247f9d2a4e61a99e}
+      \strng{authornamehash}{f82f8bee40c61ecc247f9d2a4e61a99e}
+      \strng{authorfullhash}{f82f8bee40c61ecc247f9d2a4e61a99e}
+      \strng{authorfullhashraw}{f82f8bee40c61ecc247f9d2a4e61a99e}
+      \field{sortinit}{3}
+      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Computers in Human Behavior}
+      \field{title}{Gamification in assessment: Examining the impact on test-taker performance and engagement}
+      \field{volume}{114}
+      \field{year}{2020}
+      \field{pages}{106570}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.1016/j.chb.2020.106570
+      \endverb
+    \endentry
+    \entry{owiwi}{misc}{}{}
+      \name{author}{1}{}{%
+        {{hash=437513e4b3a9831abf79d57e51745a87}{%
+           family={Owiwi},
+           familyi={O\bibinitperiod}}}%
+      }
+      \strng{namehash}{437513e4b3a9831abf79d57e51745a87}
+      \strng{fullhash}{437513e4b3a9831abf79d57e51745a87}
+      \strng{fullhashraw}{437513e4b3a9831abf79d57e51745a87}
+      \strng{bibnamehash}{437513e4b3a9831abf79d57e51745a87}
+      \strng{authorbibnamehash}{437513e4b3a9831abf79d57e51745a87}
+      \strng{authornamehash}{437513e4b3a9831abf79d57e51745a87}
+      \strng{authorfullhash}{437513e4b3a9831abf79d57e51745a87}
+      \strng{authorfullhashraw}{437513e4b3a9831abf79d57e51745a87}
+      \field{extraname}{1}
+      \field{sortinit}{3}
+      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{\url{https://owiwi.co}}
+      \field{note}{Accessed: 2025-08-26}
+      \field{title}{Gamified assessments for recruitment: White paper}
+    \endentry
+    \entry{equalture}{misc}{}{}
+      \name{author}{1}{}{%
+        {{hash=b8057198b3fcd1b7f0e99645d0f9a692}{%
+           family={Equalture},
+           familyi={E\bibinitperiod}}}%
+      }
+      \strng{namehash}{b8057198b3fcd1b7f0e99645d0f9a692}
+      \strng{fullhash}{b8057198b3fcd1b7f0e99645d0f9a692}
+      \strng{fullhashraw}{b8057198b3fcd1b7f0e99645d0f9a692}
+      \strng{bibnamehash}{b8057198b3fcd1b7f0e99645d0f9a692}
+      \strng{authorbibnamehash}{b8057198b3fcd1b7f0e99645d0f9a692}
+      \strng{authornamehash}{b8057198b3fcd1b7f0e99645d0f9a692}
+      \strng{authorfullhash}{b8057198b3fcd1b7f0e99645d0f9a692}
+      \strng{authorfullhashraw}{b8057198b3fcd1b7f0e99645d0f9a692}
+      \field{extraname}{1}
+      \field{sortinit}{3}
+      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{\url{https://equalture.com}}
+      \field{note}{Accessed: 2025-08-26}
+      \field{title}{Hiring through gamified assessments}
+    \endentry
+    \entry{leutner2023}{article}{}{}
+      \name{author}{5}{}{%
+        {{hash=585cf96951d02d243a0069352f097b46}{%
+           family={Leutner},
+           familyi={L\bibinitperiod},
+           given={Franziska},
+           giveni={F\bibinitperiod}}}%
+        {{hash=6a485a57f7a8425b45586041dd6f9487}{%
+           family={Yearsley},
+           familyi={Y\bibinitperiod},
+           given={James\bibnamedelima M.},
+           giveni={J\bibinitperiod\bibinitdelim M\bibinitperiod}}}%
+        {{hash=ae14b231e2cf943d418fae26884789a2}{%
+           family={Codreanu},
+           familyi={C\bibinitperiod},
+           given={Sabina\bibnamedelima C.},
+           giveni={S\bibinitperiod\bibinitdelim C\bibinitperiod}}}%
+        {{hash=49701cd1e0b17fcf60a576708c80b21d}{%
+           family={Borenstein},
+           familyi={B\bibinitperiod},
+           given={Yochanan},
+           giveni={Y\bibinitperiod}}}%
+        {{hash=d5bbcd76f826d5d76efdef7173ce4319}{%
+           family={Ahmetoglu},
+           familyi={A\bibinitperiod},
+           given={Gorkan},
+           giveni={G\bibinitperiod}}}%
+      }
+      \strng{namehash}{31213add5fb6dfe15981218b682e6c9d}
+      \strng{fullhash}{a31d8cd694ede6d76c41c04856bbf70d}
+      \strng{fullhashraw}{a31d8cd694ede6d76c41c04856bbf70d}
+      \strng{bibnamehash}{a31d8cd694ede6d76c41c04856bbf70d}
+      \strng{authorbibnamehash}{a31d8cd694ede6d76c41c04856bbf70d}
+      \strng{authornamehash}{31213add5fb6dfe15981218b682e6c9d}
+      \strng{authorfullhash}{a31d8cd694ede6d76c41c04856bbf70d}
+      \strng{authorfullhashraw}{a31d8cd694ede6d76c41c04856bbf70d}
+      \field{sortinit}{3}
+      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Human Resource Management Journal}
+      \field{number}{1}
+      \field{title}{Using gamification to improve the reliability and validity of personality assessment: a mixed methods approach}
+      \field{volume}{33}
+      \field{year}{2023}
+      \field{pages}{78\bibrangedash 95}
+      \range{pages}{18}
+      \verb{doi}
+      \verb 10.1111/1748-8583.12432
+      \endverb
+    \endentry
+    \entry{georgiou2019}{article}{}{}
+      \name{author}{3}{}{%
+        {{hash=e635019c51c12815f1f866da5f474e12}{%
+           family={Georgiou},
+           familyi={G\bibinitperiod},
+           given={Konstantinos},
+           giveni={K\bibinitperiod}}}%
+        {{hash=8be57d0e38e84adce1d3a1d8811ac900}{%
+           family={Gouras},
+           familyi={G\bibinitperiod},
+           given={Alexandros},
+           giveni={A\bibinitperiod}}}%
+        {{hash=30421c68f0021830eec2408f79a872e6}{%
+           family={Nikolaou},
+           familyi={N\bibinitperiod},
+           given={Ioannis},
+           giveni={I\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {Elsevier}%
+      }
+      \strng{namehash}{b435339e7c63af3974c32f864fb3c649}
+      \strng{fullhash}{a3f65b1b9779478e6a70e5d359887626}
+      \strng{fullhashraw}{a3f65b1b9779478e6a70e5d359887626}
+      \strng{bibnamehash}{a3f65b1b9779478e6a70e5d359887626}
+      \strng{authorbibnamehash}{a3f65b1b9779478e6a70e5d359887626}
+      \strng{authornamehash}{b435339e7c63af3974c32f864fb3c649}
+      \strng{authorfullhash}{a3f65b1b9779478e6a70e5d359887626}
+      \strng{authorfullhashraw}{a3f65b1b9779478e6a70e5d359887626}
+      \field{sortinit}{3}
+      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Computers in Human Behavior}
+      \field{title}{Gamification in assessment: Examining the impact on test-taker performance and engagement}
+      \field{volume}{98}
+      \field{year}{2019}
+      \field{pages}{350\bibrangedash 357}
+      \range{pages}{8}
+      \verb{doi}
+      \verb 10.1016/j.chb.2019.04.023
+      \endverb
+    \endentry
+    \entry{aouam2023}{article}{}{}
+      \name{author}{3}{}{%
+        {{hash=6d29011647fba290c307f43f1cf6e811}{%
+           family={Aouam},
+           familyi={A\bibinitperiod},
+           given={Tarik},
+           giveni={T\bibinitperiod}}}%
+        {{hash=56d7a8d7c8f7bc91d8ea7f7c58b29a61}{%
+           family={Zabelina},
+           familyi={Z\bibinitperiod},
+           given={Darya},
+           giveni={D\bibinitperiod}}}%
+        {{hash=30421c68f0021830eec2408f79a872e6}{%
+           family={Nikolaou},
+           familyi={N\bibinitperiod},
+           given={Ioannis},
+           giveni={I\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {Frontiers}%
+      }
+      \strng{namehash}{20d9f10c83c94a86898ff2d7a6a5b9be}
+      \strng{fullhash}{08cc237e41ef1803351cf418d9c67a44}
+      \strng{fullhashraw}{08cc237e41ef1803351cf418d9c67a44}
+      \strng{bibnamehash}{08cc237e41ef1803351cf418d9c67a44}
+      \strng{authorbibnamehash}{08cc237e41ef1803351cf418d9c67a44}
+      \strng{authornamehash}{20d9f10c83c94a86898ff2d7a6a5b9be}
+      \strng{authorfullhash}{08cc237e41ef1803351cf418d9c67a44}
+      \strng{authorfullhashraw}{08cc237e41ef1803351cf418d9c67a44}
+      \field{sortinit}{3}
+      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Frontiers in Psychology}
+      \field{title}{Game-based assessment: A systematic review of validity evidence and practical implications}
+      \field{volume}{14}
+      \field{year}{2023}
+      \field{pages}{1212340}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.3389/fpsyg.2023.1212340
+      \endverb
+    \endentry
+    \entry{ramos2022}{article}{}{}
+      \name{author}{4}{}{%
+        {{hash=96e6941b8f5a008d51a4674177f5b648}{%
+           family={Ramos-Villagrasa},
+           familyi={R\bibinithyphendelim V\bibinitperiod},
+           given={Pedro\bibnamedelima J},
+           giveni={P\bibinitperiod\bibinitdelim J\bibinitperiod}}}%
+        {{hash=3e5ff8fc630bec3bdb192fe380e174c8}{%
+           family={Oliván},
+           familyi={O\bibinitperiod},
+           given={Berta},
+           giveni={B\bibinitperiod}}}%
+        {{hash=03cc93be794a9da417b440f4572eca6a}{%
+           family={Ferreres},
+           familyi={F\bibinitperiod},
+           given={Daniel},
+           giveni={D\bibinitperiod}}}%
+        {{hash=c313850d3001485d2de91424c2d1dea3}{%
+           family={Jódar},
+           familyi={J\bibinitperiod},
+           given={Marta},
+           giveni={M\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {Springer}%
+      }
+      \strng{namehash}{c9a825209005f575ea5b6988548b5f25}
+      \strng{fullhash}{f6aa7bb26965083909c55d7527136d20}
+      \strng{fullhashraw}{f6aa7bb26965083909c55d7527136d20}
+      \strng{bibnamehash}{f6aa7bb26965083909c55d7527136d20}
+      \strng{authorbibnamehash}{f6aa7bb26965083909c55d7527136d20}
+      \strng{authornamehash}{c9a825209005f575ea5b6988548b5f25}
+      \strng{authorfullhash}{f6aa7bb26965083909c55d7527136d20}
+      \strng{authorfullhashraw}{f6aa7bb26965083909c55d7527136d20}
+      \field{sortinit}{3}
+      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Current Psychology}
+      \field{number}{12}
+      \field{title}{Game-based assessment: Current state and future directions}
+      \field{volume}{41}
+      \field{year}{2022}
+      \field{pages}{8399\bibrangedash 8415}
+      \range{pages}{17}
+      \verb{doi}
+      \verb 10.1007/s12144-020-01228-3
+      \endverb
+    \endentry
+    \entry{landers2022}{article}{}{}
+      \name{author}{2}{}{%
+        {{hash=9709de5385915e543eb23ff1650273a1}{%
+           family={Landers},
+           familyi={L\bibinitperiod},
+           given={Richard\bibnamedelima N.},
+           giveni={R\bibinitperiod\bibinitdelim N\bibinitperiod}}}%
+        {{hash=1bc37737bef124d504c273cc44963bfd}{%
+           family={Sanchez},
+           familyi={S\bibinitperiod},
+           given={Daniel\bibnamedelima R.},
+           giveni={D\bibinitperiod\bibinitdelim R\bibinitperiod}}}%
+      }
+      \strng{namehash}{ebd9f5ddae84d15100e002660e59da65}
+      \strng{fullhash}{ebd9f5ddae84d15100e002660e59da65}
+      \strng{fullhashraw}{ebd9f5ddae84d15100e002660e59da65}
+      \strng{bibnamehash}{ebd9f5ddae84d15100e002660e59da65}
+      \strng{authorbibnamehash}{ebd9f5ddae84d15100e002660e59da65}
+      \strng{authornamehash}{ebd9f5ddae84d15100e002660e59da65}
+      \strng{authorfullhash}{ebd9f5ddae84d15100e002660e59da65}
+      \strng{authorfullhashraw}{ebd9f5ddae84d15100e002660e59da65}
+      \field{sortinit}{3}
+      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{International Journal of Selection and Assessment}
+      \field{number}{1}
+      \field{title}{Gamified, game-based, and gamefully designed assessments: Definitions and distinctions}
+      \field{volume}{30}
+      \field{year}{2022}
+      \field{pages}{3\bibrangedash 16}
+      \range{pages}{14}
+      \verb{doi}
+      \verb 10.1111/ijsa.12345
+      \endverb
+    \endentry
+    \entry{owiwi2025}{misc}{}{}
+      \name{author}{1}{}{%
+        {{hash=437513e4b3a9831abf79d57e51745a87}{%
+           family={{Owiwi}},
+           familyi={O\bibinitperiod}}}%
+      }
+      \strng{namehash}{437513e4b3a9831abf79d57e51745a87}
+      \strng{fullhash}{437513e4b3a9831abf79d57e51745a87}
+      \strng{fullhashraw}{437513e4b3a9831abf79d57e51745a87}
+      \strng{bibnamehash}{437513e4b3a9831abf79d57e51745a87}
+      \strng{authorbibnamehash}{437513e4b3a9831abf79d57e51745a87}
+      \strng{authornamehash}{437513e4b3a9831abf79d57e51745a87}
+      \strng{authorfullhash}{437513e4b3a9831abf79d57e51745a87}
+      \strng{authorfullhashraw}{437513e4b3a9831abf79d57e51745a87}
+      \field{extraname}{2}
+      \field{sortinit}{4}
+      \field{sortinithash}{9381316451d1b9788675a07e972a12a7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{Accessed: 2025-08-26}
+      \field{title}{The Future of Talent Assessment: White Paper}
+      \field{year}{2025}
+      \verb{urlraw}
+      \verb https://owiwi.co
+      \endverb
+      \verb{url}
+      \verb https://owiwi.co
+      \endverb
+    \endentry
+    \entry{leutner2023gamified}{article}{}{}
+      \name{author}{2}{}{%
+        {{hash=d937641365096dc1b476fdf11daf111e}{%
+           family={Leutner},
+           familyi={L\bibinitperiod},
+           given={F.},
+           giveni={F\bibinitperiod}}}%
+        {{hash=7801ef7e930d2e49cf6e071f5fc43c63}{%
+           family={colleagues},
+           familyi={c\bibinitperiod}}}%
+      }
+      \strng{namehash}{a8c899e2d248272099d8c41e7baa4cbb}
+      \strng{fullhash}{a8c899e2d248272099d8c41e7baa4cbb}
+      \strng{fullhashraw}{a8c899e2d248272099d8c41e7baa4cbb}
+      \strng{bibnamehash}{a8c899e2d248272099d8c41e7baa4cbb}
+      \strng{authorbibnamehash}{a8c899e2d248272099d8c41e7baa4cbb}
+      \strng{authornamehash}{a8c899e2d248272099d8c41e7baa4cbb}
+      \strng{authorfullhash}{a8c899e2d248272099d8c41e7baa4cbb}
+      \strng{authorfullhashraw}{a8c899e2d248272099d8c41e7baa4cbb}
+      \field{sortinit}{4}
+      \field{sortinithash}{9381316451d1b9788675a07e972a12a7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Educational Assessment}
+      \field{title}{Gamification to reduce test anxiety and improve completion}
+      \field{year}{2023}
+    \endentry
+    \entry{deterding2011}{inproceedings}{}{}
+      \name{author}{4}{}{%
+        {{hash=4ad251c02d478d38f2fe79e126ae6bf1}{%
+           family={Deterding},
+           familyi={D\bibinitperiod},
+           given={Sebastian},
+           giveni={S\bibinitperiod}}}%
+        {{hash=77b7f2834ada9e806200ca66ed3767a4}{%
+           family={Dixon},
+           familyi={D\bibinitperiod},
+           given={Dan},
+           giveni={D\bibinitperiod}}}%
+        {{hash=6693a49677bd64d91668dccd98fe0d4e}{%
+           family={Khaled},
+           familyi={K\bibinitperiod},
+           given={Rilla},
+           giveni={R\bibinitperiod}}}%
+        {{hash=f8dcd6b16d5cfe0d1191e77e5f709c16}{%
+           family={Nacke},
+           familyi={N\bibinitperiod},
+           given={Lennart},
+           giveni={L\bibinitperiod}}}%
+      }
+      \strng{namehash}{74ba12e04f1a6f9417ee0406ccd7ba89}
+      \strng{fullhash}{5900b306a627b766e3160b1c23b117f2}
+      \strng{fullhashraw}{5900b306a627b766e3160b1c23b117f2}
+      \strng{bibnamehash}{5900b306a627b766e3160b1c23b117f2}
+      \strng{authorbibnamehash}{5900b306a627b766e3160b1c23b117f2}
+      \strng{authornamehash}{74ba12e04f1a6f9417ee0406ccd7ba89}
+      \strng{authorfullhash}{5900b306a627b766e3160b1c23b117f2}
+      \strng{authorfullhashraw}{5900b306a627b766e3160b1c23b117f2}
+      \field{sortinit}{4}
+      \field{sortinithash}{9381316451d1b9788675a07e972a12a7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{Proceedings of the 15th International Academic MindTrek Conference}
+      \field{title}{From game design elements to gamefulness: Defining “gamification”}
+      \field{year}{2011}
+      \field{pages}{9\bibrangedash 15}
+      \range{pages}{7}
+    \endentry
+    \entry{hamari2014}{article}{}{}
+      \name{author}{3}{}{%
+        {{hash=57c059873972ac3bb360bc05ba0a18f1}{%
+           family={Hamari},
+           familyi={H\bibinitperiod},
+           given={Juho},
+           giveni={J\bibinitperiod}}}%
+        {{hash=8094ef3cdc640cff0e290d32d85869c6}{%
+           family={Koivisto},
+           familyi={K\bibinitperiod},
+           given={Jonna},
+           giveni={J\bibinitperiod}}}%
+        {{hash=5dd89d1ebd375757b8466f2a4fc7f33f}{%
+           family={Sarsa},
+           familyi={S\bibinitperiod},
+           given={Harri},
+           giveni={H\bibinitperiod}}}%
+      }
+      \strng{namehash}{abbbc8908f6e89738e74c6165985a45a}
+      \strng{fullhash}{d0a428170cd0c96f6811c01b642b11bc}
+      \strng{fullhashraw}{d0a428170cd0c96f6811c01b642b11bc}
+      \strng{bibnamehash}{d0a428170cd0c96f6811c01b642b11bc}
+      \strng{authorbibnamehash}{d0a428170cd0c96f6811c01b642b11bc}
+      \strng{authornamehash}{abbbc8908f6e89738e74c6165985a45a}
+      \strng{authorfullhash}{d0a428170cd0c96f6811c01b642b11bc}
+      \strng{authorfullhashraw}{d0a428170cd0c96f6811c01b642b11bc}
+      \field{sortinit}{4}
+      \field{sortinithash}{9381316451d1b9788675a07e972a12a7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Proceedings of the 47th Hawaii International Conference on System Sciences}
+      \field{title}{Does gamification work? A literature review of empirical studies on gamification}
+      \field{year}{2014}
+      \field{pages}{3025\bibrangedash 3034}
+      \range{pages}{10}
+    \endentry
+    \entry{dominguez2013}{article}{}{}
+      \name{author}{6}{}{%
+        {{hash=313e3c671d1475958fa4a90a70b416d5}{%
+           family={Domínguez},
+           familyi={D\bibinitperiod},
+           given={Adrián},
+           giveni={A\bibinitperiod}}}%
+        {{hash=dd5cc77d07d48194517d531968416ce7}{%
+           family={Saenz-de-Navarrete},
+           familyi={S\bibinithyphendelim N\bibinitperiod},
+           given={Jose},
+           giveni={J\bibinitperiod}}}%
+        {{hash=7441ec7cfafc4292865037bd3574295e}{%
+           family={de-Marcos},
+           familyi={M\bibinitperiod},
+           given={Luis},
+           giveni={L\bibinitperiod}}}%
+        {{hash=5a8a0ddda2a7bcd94f379bafb25bebcd}{%
+           family={Fernández-Sanz},
+           familyi={F\bibinithyphendelim S\bibinitperiod},
+           given={Luis},
+           giveni={L\bibinitperiod}}}%
+        {{hash=e26d8bf623ad31167bacb73b64d87777}{%
+           family={Pagés},
+           familyi={P\bibinitperiod},
+           given={Carmen},
+           giveni={C\bibinitperiod}}}%
+        {{hash=74d63021e2897bb8f93a422e4b979d24}{%
+           family={Martínez-Herráiz},
+           familyi={M\bibinithyphendelim H\bibinitperiod},
+           given={José\bibnamedelima J.},
+           giveni={J\bibinitperiod\bibinitdelim J\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {Elsevier}%
+      }
+      \strng{namehash}{825b26ee2a998a1a885a7ce73e354a3d}
+      \strng{fullhash}{4f2d39992e287dd4bff023773c259a05}
+      \strng{fullhashraw}{4f2d39992e287dd4bff023773c259a05}
+      \strng{bibnamehash}{4f2d39992e287dd4bff023773c259a05}
+      \strng{authorbibnamehash}{4f2d39992e287dd4bff023773c259a05}
+      \strng{authornamehash}{825b26ee2a998a1a885a7ce73e354a3d}
+      \strng{authorfullhash}{4f2d39992e287dd4bff023773c259a05}
+      \strng{authorfullhashraw}{4f2d39992e287dd4bff023773c259a05}
+      \field{sortinit}{4}
+      \field{sortinithash}{9381316451d1b9788675a07e972a12a7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Computers \& Education}
+      \field{title}{Gamifying learning experiences: Practical implications and outcomes}
+      \field{volume}{63}
+      \field{year}{2013}
+      \field{pages}{380\bibrangedash 392}
+      \range{pages}{13}
+      \verb{doi}
+      \verb 10.1016/j.compedu.2012.12.020
+      \endverb
+    \endentry
+    \entry{armstrong2016}{article}{}{}
+      \name{author}{4}{}{%
+        {{hash=e7c63053308bf42f1a199dc04b2a90b6}{%
+           family={Armstrong},
+           familyi={A\bibinitperiod},
+           given={Michael\bibnamedelima B.},
+           giveni={M\bibinitperiod\bibinitdelim B\bibinitperiod}}}%
+        {{hash=7c696148fd1b17246d1659208c5b8ffc}{%
+           family={Ferrell},
+           familyi={F\bibinitperiod},
+           given={Jessica\bibnamedelima Z.},
+           giveni={J\bibinitperiod\bibinitdelim Z\bibinitperiod}}}%
+        {{hash=c7d30f3ad02f770f5bb38d130901ba0f}{%
+           family={Collmus},
+           familyi={C\bibinitperiod},
+           given={April\bibnamedelima B.},
+           giveni={A\bibinitperiod\bibinitdelim B\bibinitperiod}}}%
+        {{hash=9709de5385915e543eb23ff1650273a1}{%
+           family={Landers},
+           familyi={L\bibinitperiod},
+           given={Richard\bibnamedelima N.},
+           giveni={R\bibinitperiod\bibinitdelim N\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {Cambridge University Press}%
+      }
+      \strng{namehash}{5355ea8fa4e6e9c579dc8487eb61b063}
+      \strng{fullhash}{7c555f5f77a07cf930d00eacbea2cfc3}
+      \strng{fullhashraw}{7c555f5f77a07cf930d00eacbea2cfc3}
+      \strng{bibnamehash}{7c555f5f77a07cf930d00eacbea2cfc3}
+      \strng{authorbibnamehash}{7c555f5f77a07cf930d00eacbea2cfc3}
+      \strng{authornamehash}{5355ea8fa4e6e9c579dc8487eb61b063}
+      \strng{authorfullhash}{7c555f5f77a07cf930d00eacbea2cfc3}
+      \strng{authorfullhashraw}{7c555f5f77a07cf930d00eacbea2cfc3}
+      \field{sortinit}{4}
+      \field{sortinithash}{9381316451d1b9788675a07e972a12a7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Industrial and Organizational Psychology}
+      \field{number}{3}
+      \field{title}{Correcting misconceptions about gamification of assessment: More than SJTs and badges}
+      \field{volume}{9}
+      \field{year}{2016}
+      \field{pages}{671\bibrangedash 677}
+      \range{pages}{7}
+      \verb{doi}
+      \verb 10.1017/iop.2016.77
+      \endverb
+    \endentry
+    \entry{michael2005}{book}{}{}
+      \name{author}{2}{}{%
+        {{hash=bca76a25f6eeacb1f1948b36de5ade06}{%
+           family={Michael},
+           familyi={M\bibinitperiod},
+           given={David},
+           giveni={D\bibinitperiod}}}%
+        {{hash=2dedf1ef5ac837568bd49421d73d8520}{%
+           family={Chen},
+           familyi={C\bibinitperiod},
+           given={Sande},
+           giveni={S\bibinitperiod}}}%
+      }
+      \list{location}{1}{%
+        {Boston, MA}%
+      }
+      \list{publisher}{1}{%
+        {Thomson Course Technology}%
+      }
+      \strng{namehash}{8caa0e7a37ca1f610cdd0504772f5452}
+      \strng{fullhash}{8caa0e7a37ca1f610cdd0504772f5452}
+      \strng{fullhashraw}{8caa0e7a37ca1f610cdd0504772f5452}
+      \strng{bibnamehash}{8caa0e7a37ca1f610cdd0504772f5452}
+      \strng{authorbibnamehash}{8caa0e7a37ca1f610cdd0504772f5452}
+      \strng{authornamehash}{8caa0e7a37ca1f610cdd0504772f5452}
+      \strng{authorfullhash}{8caa0e7a37ca1f610cdd0504772f5452}
+      \strng{authorfullhashraw}{8caa0e7a37ca1f610cdd0504772f5452}
+      \field{extraname}{1}
+      \field{sortinit}{4}
+      \field{sortinithash}{9381316451d1b9788675a07e972a12a7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{isbn}{978-1-59200-622-9}
+      \field{title}{Serious Games: Games that Educate, Train, and Inform}
+      \field{year}{2005}
+    \endentry
+    \entry{alvarez2018}{book}{}{}
+      \name{author}{2}{}{%
+        {{hash=9e604e7c9fb643f2919acf7763819fab}{%
+           family={Alvarez},
+           familyi={A\bibinitperiod},
+           given={Julian},
+           giveni={J\bibinitperiod}}}%
+        {{hash=46f44c2874cdd6687a600ffb0509af15}{%
+           family={Djaouti},
+           familyi={D\bibinitperiod},
+           given={Damien},
+           giveni={D\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {Presses Universitaires de France}%
+      }
+      \strng{namehash}{1a1c9f5c413a2002f305627c2d07a8f5}
+      \strng{fullhash}{1a1c9f5c413a2002f305627c2d07a8f5}
+      \strng{fullhashraw}{1a1c9f5c413a2002f305627c2d07a8f5}
+      \strng{bibnamehash}{1a1c9f5c413a2002f305627c2d07a8f5}
+      \strng{authorbibnamehash}{1a1c9f5c413a2002f305627c2d07a8f5}
+      \strng{authornamehash}{1a1c9f5c413a2002f305627c2d07a8f5}
+      \strng{authorfullhash}{1a1c9f5c413a2002f305627c2d07a8f5}
+      \strng{authorfullhashraw}{1a1c9f5c413a2002f305627c2d07a8f5}
+      \field{sortinit}{4}
+      \field{sortinithash}{9381316451d1b9788675a07e972a12a7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{isbn}{978-2-13-080311-4}
+      \field{series}{Que sais-je?}
+      \field{title}{Introduction aux serious games}
+      \field{year}{2018}
+    \endentry
+    \entry{owiwipaper}{misc}{}{}
+      \name{author}{1}{}{%
+        {{hash=437513e4b3a9831abf79d57e51745a87}{%
+           family={{Owiwi}},
+           familyi={O\bibinitperiod}}}%
+      }
+      \strng{namehash}{437513e4b3a9831abf79d57e51745a87}
+      \strng{fullhash}{437513e4b3a9831abf79d57e51745a87}
+      \strng{fullhashraw}{437513e4b3a9831abf79d57e51745a87}
+      \strng{bibnamehash}{437513e4b3a9831abf79d57e51745a87}
+      \strng{authorbibnamehash}{437513e4b3a9831abf79d57e51745a87}
+      \strng{authornamehash}{437513e4b3a9831abf79d57e51745a87}
+      \strng{authorfullhash}{437513e4b3a9831abf79d57e51745a87}
+      \strng{authorfullhashraw}{437513e4b3a9831abf79d57e51745a87}
+      \field{extraname}{3}
+      \field{sortinit}{4}
+      \field{sortinithash}{9381316451d1b9788675a07e972a12a7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{\url{https://owiwi.co/}}
+      \field{note}{White Paper}
+      \field{title}{Gamification in Recruitment}
+      \field{year}{2019}
+    \endentry
+    \entry{equalture2020}{misc}{}{}
+      \name{author}{1}{}{%
+        {{hash=b8057198b3fcd1b7f0e99645d0f9a692}{%
+           family={{Equalture}},
+           familyi={E\bibinitperiod}}}%
+      }
+      \strng{namehash}{b8057198b3fcd1b7f0e99645d0f9a692}
+      \strng{fullhash}{b8057198b3fcd1b7f0e99645d0f9a692}
+      \strng{fullhashraw}{b8057198b3fcd1b7f0e99645d0f9a692}
+      \strng{bibnamehash}{b8057198b3fcd1b7f0e99645d0f9a692}
+      \strng{authorbibnamehash}{b8057198b3fcd1b7f0e99645d0f9a692}
+      \strng{authornamehash}{b8057198b3fcd1b7f0e99645d0f9a692}
+      \strng{authorfullhash}{b8057198b3fcd1b7f0e99645d0f9a692}
+      \strng{authorfullhashraw}{b8057198b3fcd1b7f0e99645d0f9a692}
+      \field{extraname}{2}
+      \field{sortinit}{4}
+      \field{sortinithash}{9381316451d1b9788675a07e972a12a7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{\url{https://equalture.com/}}
+      \field{note}{Company report}
+      \field{title}{Scientific foundations of gamified assessments}
+      \field{year}{2020}
+    \endentry
+    \entry{talentgames2021}{misc}{}{}
+      \name{author}{1}{}{%
+        {{hash=682197d0d1e1caba8ec750a0c0246da5}{%
+           family={{The Talent Games}},
+           familyi={T\bibinitperiod}}}%
+      }
+      \strng{namehash}{682197d0d1e1caba8ec750a0c0246da5}
+      \strng{fullhash}{682197d0d1e1caba8ec750a0c0246da5}
+      \strng{fullhashraw}{682197d0d1e1caba8ec750a0c0246da5}
+      \strng{bibnamehash}{682197d0d1e1caba8ec750a0c0246da5}
+      \strng{authorbibnamehash}{682197d0d1e1caba8ec750a0c0246da5}
+      \strng{authornamehash}{682197d0d1e1caba8ec750a0c0246da5}
+      \strng{authorfullhash}{682197d0d1e1caba8ec750a0c0246da5}
+      \strng{authorfullhashraw}{682197d0d1e1caba8ec750a0c0246da5}
+      \field{sortinit}{4}
+      \field{sortinithash}{9381316451d1b9788675a07e972a12a7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{\url{https://thetalentgames.com/}}
+      \field{note}{Company report}
+      \field{title}{Gamified assessment insights}
+      \field{year}{2021}
+    \endentry
+    \entry{nah2014}{inproceedings}{}{}
+      \name{author}{5}{}{%
+        {{hash=214d4b6802de2b4291892a10aaa39450}{%
+           family={Nah},
+           familyi={N\bibinitperiod},
+           given={Fiona\bibnamedelima Fui-Hoon},
+           giveni={F\bibinitperiod\bibinitdelim F\bibinithyphendelim H\bibinitperiod}}}%
+        {{hash=a70b6a9db41d4839e07762f2e4d29f3e}{%
+           family={Zeng},
+           familyi={Z\bibinitperiod},
+           given={Qimei},
+           giveni={Q\bibinitperiod}}}%
+        {{hash=3c76eba1508e10f27e7b72263b1c9dc5}{%
+           family={Telaprolu},
+           familyi={T\bibinitperiod},
+           given={Venkata\bibnamedelima Rajasekhar},
+           giveni={V\bibinitperiod\bibinitdelim R\bibinitperiod}}}%
+        {{hash=b763fa63ca8fe22a3f1701999148c496}{%
+           family={Ayyappa},
+           familyi={A\bibinitperiod},
+           given={Ajay},
+           giveni={A\bibinitperiod}}}%
+        {{hash=dc14e9b189ab38c24c0c10a9c5f21926}{%
+           family={Eschenbrenner},
+           familyi={E\bibinitperiod},
+           given={Brenda},
+           giveni={B\bibinitperiod}}}%
+      }
+      \strng{namehash}{c76fc4bc996bc5e1a7772e4b7131381a}
+      \strng{fullhash}{e9e6909ae3dc345cb4c7d8aad803ac68}
+      \strng{fullhashraw}{e9e6909ae3dc345cb4c7d8aad803ac68}
+      \strng{bibnamehash}{e9e6909ae3dc345cb4c7d8aad803ac68}
+      \strng{authorbibnamehash}{e9e6909ae3dc345cb4c7d8aad803ac68}
+      \strng{authornamehash}{c76fc4bc996bc5e1a7772e4b7131381a}
+      \strng{authorfullhash}{e9e6909ae3dc345cb4c7d8aad803ac68}
+      \strng{authorfullhashraw}{e9e6909ae3dc345cb4c7d8aad803ac68}
+      \field{sortinit}{5}
+      \field{sortinithash}{20e9b4b0b173788c5dace24730f47d8c}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{Proceedings of the First International Conference on Information Systems (ICIS)}
+      \field{title}{Gamification of education: A review of literature}
+      \field{year}{2014}
+      \field{pages}{1\bibrangedash 14}
+      \range{pages}{14}
+      \verb{urlraw}
+      \verb https://aisel.aisnet.org/icis2014/proceedings/ConferenceTheme/13
+      \endverb
+      \verb{url}
+      \verb https://aisel.aisnet.org/icis2014/proceedings/ConferenceTheme/13
+      \endverb
+    \endentry
+    \entry{sailer2017}{article}{}{}
+      \name{author}{4}{}{%
+        {{hash=d8d811af5b74abad8cd6b169ab55b1dd}{%
+           family={Sailer},
+           familyi={S\bibinitperiod},
+           given={Michael},
+           giveni={M\bibinitperiod}}}%
+        {{hash=381924d179b9200f612f08fb65cddb7e}{%
+           family={Hense},
+           familyi={H\bibinitperiod},
+           given={Jan\bibnamedelima Ulrich},
+           giveni={J\bibinitperiod\bibinitdelim U\bibinitperiod}}}%
+        {{hash=e2844e1a24b7a8978d0fb0dac6a186ee}{%
+           family={Mayr},
+           familyi={M\bibinitperiod},
+           given={Sarah\bibnamedelima K},
+           giveni={S\bibinitperiod\bibinitdelim K\bibinitperiod}}}%
+        {{hash=ce368859b4c0d12966ee45452f380492}{%
+           family={Mandl},
+           familyi={M\bibinitperiod},
+           given={Heinz},
+           giveni={H\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {Elsevier}%
+      }
+      \strng{namehash}{588d2a7e9ab517ef56b7211a0060a2d1}
+      \strng{fullhash}{7694dbcd5b0089b546f529869d3f00e3}
+      \strng{fullhashraw}{7694dbcd5b0089b546f529869d3f00e3}
+      \strng{bibnamehash}{7694dbcd5b0089b546f529869d3f00e3}
+      \strng{authorbibnamehash}{7694dbcd5b0089b546f529869d3f00e3}
+      \strng{authornamehash}{588d2a7e9ab517ef56b7211a0060a2d1}
+      \strng{authorfullhash}{7694dbcd5b0089b546f529869d3f00e3}
+      \strng{authorfullhashraw}{7694dbcd5b0089b546f529869d3f00e3}
+      \field{sortinit}{5}
+      \field{sortinithash}{20e9b4b0b173788c5dace24730f47d8c}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Computers in Human Behavior}
+      \field{title}{Fostering student motivation through gamification: insights from self-determination theory}
+      \field{volume}{69}
+      \field{year}{2017}
+      \field{pages}{371\bibrangedash 380}
+      \range{pages}{10}
+    \endentry
+    \entry{koivisto2019}{article}{}{}
+      \name{author}{2}{}{%
+        {{hash=8094ef3cdc640cff0e290d32d85869c6}{%
+           family={Koivisto},
+           familyi={K\bibinitperiod},
+           given={Jonna},
+           giveni={J\bibinitperiod}}}%
+        {{hash=57c059873972ac3bb360bc05ba0a18f1}{%
+           family={Hamari},
+           familyi={H\bibinitperiod},
+           given={Juho},
+           giveni={J\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {Elsevier}%
+      }
+      \strng{namehash}{83bce43cdcbff1a0edd209e8c60f3bfc}
+      \strng{fullhash}{83bce43cdcbff1a0edd209e8c60f3bfc}
+      \strng{fullhashraw}{83bce43cdcbff1a0edd209e8c60f3bfc}
+      \strng{bibnamehash}{83bce43cdcbff1a0edd209e8c60f3bfc}
+      \strng{authorbibnamehash}{83bce43cdcbff1a0edd209e8c60f3bfc}
+      \strng{authornamehash}{83bce43cdcbff1a0edd209e8c60f3bfc}
+      \strng{authorfullhash}{83bce43cdcbff1a0edd209e8c60f3bfc}
+      \strng{authorfullhashraw}{83bce43cdcbff1a0edd209e8c60f3bfc}
+      \field{sortinit}{5}
+      \field{sortinithash}{20e9b4b0b173788c5dace24730f47d8c}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{International Journal of Information Management}
+      \field{title}{The rise of motivational information systems: A review of gamification research}
+      \field{volume}{45}
+      \field{year}{2019}
+      \field{pages}{191\bibrangedash 210}
+      \range{pages}{20}
+    \endentry
+    \entry{ryan2000}{article}{}{}
+      \name{author}{2}{}{%
+        {{hash=49ad03aeb3155f395016c49dd507c027}{%
+           family={Ryan},
+           familyi={R\bibinitperiod},
+           given={Richard\bibnamedelima M.},
+           giveni={R\bibinitperiod\bibinitdelim M\bibinitperiod}}}%
+        {{hash=d733c22238af349bac296bb1e5b60deb}{%
+           family={Deci},
+           familyi={D\bibinitperiod},
+           given={Edward\bibnamedelima L.},
+           giveni={E\bibinitperiod\bibinitdelim L\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {American Psychological Association}%
+      }
+      \strng{namehash}{b8fdaf35d2ee9a085c4bd58b7f47fcc4}
+      \strng{fullhash}{b8fdaf35d2ee9a085c4bd58b7f47fcc4}
+      \strng{fullhashraw}{b8fdaf35d2ee9a085c4bd58b7f47fcc4}
+      \strng{bibnamehash}{b8fdaf35d2ee9a085c4bd58b7f47fcc4}
+      \strng{authorbibnamehash}{b8fdaf35d2ee9a085c4bd58b7f47fcc4}
+      \strng{authornamehash}{b8fdaf35d2ee9a085c4bd58b7f47fcc4}
+      \strng{authorfullhash}{b8fdaf35d2ee9a085c4bd58b7f47fcc4}
+      \strng{authorfullhashraw}{b8fdaf35d2ee9a085c4bd58b7f47fcc4}
+      \field{sortinit}{5}
+      \field{sortinithash}{20e9b4b0b173788c5dace24730f47d8c}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{American Psychologist}
+      \field{number}{1}
+      \field{title}{Self-determination theory and the facilitation of intrinsic motivation, social development, and well-being}
+      \field{volume}{55}
+      \field{year}{2000}
+      \field{pages}{68\bibrangedash 78}
+      \range{pages}{11}
+      \verb{doi}
+      \verb 10.1037/0003-066X.55.1.68
+      \endverb
+    \endentry
+    \entry{hanus2015}{article}{}{}
+      \name{author}{2}{}{%
+        {{hash=99fc4e04700298b6060dc59ed3228cf3}{%
+           family={Hanus},
+           familyi={H\bibinitperiod},
+           given={Michael\bibnamedelima D.},
+           giveni={M\bibinitperiod\bibinitdelim D\bibinitperiod}}}%
+        {{hash=1a73b9b7d46da66580e8865ab17a34a9}{%
+           family={Fox},
+           familyi={F\bibinitperiod},
+           given={Jesse},
+           giveni={J\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {Elsevier}%
+      }
+      \strng{namehash}{2438fcb69e45756ec926faa25c055c5c}
+      \strng{fullhash}{2438fcb69e45756ec926faa25c055c5c}
+      \strng{fullhashraw}{2438fcb69e45756ec926faa25c055c5c}
+      \strng{bibnamehash}{2438fcb69e45756ec926faa25c055c5c}
+      \strng{authorbibnamehash}{2438fcb69e45756ec926faa25c055c5c}
+      \strng{authornamehash}{2438fcb69e45756ec926faa25c055c5c}
+      \strng{authorfullhash}{2438fcb69e45756ec926faa25c055c5c}
+      \strng{authorfullhashraw}{2438fcb69e45756ec926faa25c055c5c}
+      \field{sortinit}{5}
+      \field{sortinithash}{20e9b4b0b173788c5dace24730f47d8c}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Computers \& Education}
+      \field{title}{Assessing the effects of gamification in the classroom: A longitudinal study on intrinsic motivation, social comparison, satisfaction, effort, and academic performance}
+      \field{volume}{80}
+      \field{year}{2015}
+      \field{pages}{152\bibrangedash 161}
+      \range{pages}{10}
+      \verb{doi}
+      \verb 10.1016/j.compedu.2014.08.019
+      \endverb
+    \endentry
+    \entry{boyle2016}{article}{}{}
+      \name{author}{4}{}{%
+        {{hash=f40d16fc283631c5b2786505cca951f4}{%
+           family={Boyle},
+           familyi={B\bibinitperiod},
+           given={Elizabeth\bibnamedelima A.},
+           giveni={E\bibinitperiod\bibinitdelim A\bibinitperiod}}}%
+        {{hash=414fffa388c22e42fe8526b136065da8}{%
+           family={Connolly},
+           familyi={C\bibinitperiod},
+           given={Thomas\bibnamedelima M.},
+           giveni={T\bibinitperiod\bibinitdelim M\bibinitperiod}}}%
+        {{hash=d51d28879d5e59861485e77dc0f8e67c}{%
+           family={Hainey},
+           familyi={H\bibinitperiod},
+           given={Thomas},
+           giveni={T\bibinitperiod}}}%
+        {{hash=d8fc01ad6e46e995267557b2d8a7108b}{%
+           family={Boyle},
+           familyi={B\bibinitperiod},
+           given={James\bibnamedelima M.},
+           giveni={J\bibinitperiod\bibinitdelim M\bibinitperiod}}}%
+      }
+      \strng{namehash}{4a36d9bf9ee2b3db2f7705195779f1d9}
+      \strng{fullhash}{d7ab72bd2d73c9563f5de84e323be1a6}
+      \strng{fullhashraw}{d7ab72bd2d73c9563f5de84e323be1a6}
+      \strng{bibnamehash}{d7ab72bd2d73c9563f5de84e323be1a6}
+      \strng{authorbibnamehash}{d7ab72bd2d73c9563f5de84e323be1a6}
+      \strng{authornamehash}{4a36d9bf9ee2b3db2f7705195779f1d9}
+      \strng{authorfullhash}{d7ab72bd2d73c9563f5de84e323be1a6}
+      \strng{authorfullhashraw}{d7ab72bd2d73c9563f5de84e323be1a6}
+      \field{sortinit}{6}
+      \field{sortinithash}{b33bc299efb3c36abec520a4c896a66d}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Computers \& Education}
+      \field{title}{An update to the systematic literature review of empirical evidence of the impacts and outcomes of computer games and serious games}
+      \field{volume}{94}
+      \field{year}{2016}
+      \field{pages}{178\bibrangedash 192}
+      \range{pages}{15}
+      \verb{doi}
+      \verb 10.1016/j.compedu.2015.11.003
+      \endverb
+    \endentry
+    \entry{susi2007}{report}{}{}
+      \name{author}{3}{}{%
+        {{hash=169ab8a31e03691cedd4953851acdbef}{%
+           family={Susi},
+           familyi={S\bibinitperiod},
+           given={Tobias},
+           giveni={T\bibinitperiod}}}%
+        {{hash=50070dc1fba8ac251d913bb66dfd9f24}{%
+           family={Johannesson},
+           familyi={J\bibinitperiod},
+           given={Mikael},
+           giveni={M\bibinitperiod}}}%
+        {{hash=00c3c13cec1e75bd1e1fc21137570207}{%
+           family={Backlund},
+           familyi={B\bibinitperiod},
+           given={Per},
+           giveni={P\bibinitperiod}}}%
+      }
+      \list{institution}{2}{%
+        {School of Humanities}%
+        {Informatics, University of Skövde}%
+      }
+      \strng{namehash}{0369f3f96db8be29d220102a2e971c9f}
+      \strng{fullhash}{a5bcfe8f81393e982a68f0b1a4e40a6d}
+      \strng{fullhashraw}{a5bcfe8f81393e982a68f0b1a4e40a6d}
+      \strng{bibnamehash}{a5bcfe8f81393e982a68f0b1a4e40a6d}
+      \strng{authorbibnamehash}{a5bcfe8f81393e982a68f0b1a4e40a6d}
+      \strng{authornamehash}{0369f3f96db8be29d220102a2e971c9f}
+      \strng{authorfullhash}{a5bcfe8f81393e982a68f0b1a4e40a6d}
+      \strng{authorfullhashraw}{a5bcfe8f81393e982a68f0b1a4e40a6d}
+      \field{sortinit}{6}
+      \field{sortinithash}{b33bc299efb3c36abec520a4c896a66d}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{number}{HS-IKI-TR-07-001}
+      \field{title}{Serious Games – An Overview}
+      \field{type}{Technical Report}
+      \field{year}{2007}
+    \endentry
+    \entry{connolly2012}{article}{}{}
+      \name{author}{5}{}{%
+        {{hash=414fffa388c22e42fe8526b136065da8}{%
+           family={Connolly},
+           familyi={C\bibinitperiod},
+           given={Thomas\bibnamedelima M.},
+           giveni={T\bibinitperiod\bibinitdelim M\bibinitperiod}}}%
+        {{hash=f40d16fc283631c5b2786505cca951f4}{%
+           family={Boyle},
+           familyi={B\bibinitperiod},
+           given={Elizabeth\bibnamedelima A.},
+           giveni={E\bibinitperiod\bibinitdelim A\bibinitperiod}}}%
+        {{hash=1410a56be481486e17d1826b4c2f5dbc}{%
+           family={MacArthur},
+           familyi={M\bibinitperiod},
+           given={Ewan},
+           giveni={E\bibinitperiod}}}%
+        {{hash=d51d28879d5e59861485e77dc0f8e67c}{%
+           family={Hainey},
+           familyi={H\bibinitperiod},
+           given={Thomas},
+           giveni={T\bibinitperiod}}}%
+        {{hash=d8fc01ad6e46e995267557b2d8a7108b}{%
+           family={Boyle},
+           familyi={B\bibinitperiod},
+           given={James\bibnamedelima M.},
+           giveni={J\bibinitperiod\bibinitdelim M\bibinitperiod}}}%
+      }
+      \strng{namehash}{c465899ef3e9eb024519f727c45e683b}
+      \strng{fullhash}{998f3f916f398cdaad15fff7547204a1}
+      \strng{fullhashraw}{998f3f916f398cdaad15fff7547204a1}
+      \strng{bibnamehash}{998f3f916f398cdaad15fff7547204a1}
+      \strng{authorbibnamehash}{998f3f916f398cdaad15fff7547204a1}
+      \strng{authornamehash}{c465899ef3e9eb024519f727c45e683b}
+      \strng{authorfullhash}{998f3f916f398cdaad15fff7547204a1}
+      \strng{authorfullhashraw}{998f3f916f398cdaad15fff7547204a1}
+      \field{sortinit}{6}
+      \field{sortinithash}{b33bc299efb3c36abec520a4c896a66d}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Computers \& Education}
+      \field{number}{2}
+      \field{title}{A systematic literature review of empirical evidence on computer games and serious games}
+      \field{volume}{59}
+      \field{year}{2012}
+      \field{pages}{661\bibrangedash 686}
+      \range{pages}{26}
+      \verb{doi}
+      \verb 10.1016/j.compedu.2012.03.004
+      \endverb
+    \endentry
+    \entry{arnab2015}{article}{}{}
+      \name{author}{3}{}{%
+        {{hash=a6396874efb0a882faecc71e6b717c28}{%
+           family={Arnab},
+           familyi={A\bibinitperiod},
+           given={Sylvester},
+           giveni={S\bibinitperiod}}}%
+        {{hash=5f5ebc104115b40cbca748ee5c2366c9}{%
+           family={Dunwell},
+           familyi={D\bibinitperiod},
+           given={Ioana},
+           giveni={I\bibinitperiod}}}%
+        {{hash=2e4da40d56c4a805ccbea94a2b0c767f}{%
+           family={Debattista},
+           familyi={D\bibinitperiod},
+           given={Kurt},
+           giveni={K\bibinitperiod}}}%
+      }
+      \strng{namehash}{73a866f9c30d13755e3f47b58e4a7d13}
+      \strng{fullhash}{8098ef3af0b560a6fbfd0be596a732ba}
+      \strng{fullhashraw}{8098ef3af0b560a6fbfd0be596a732ba}
+      \strng{bibnamehash}{8098ef3af0b560a6fbfd0be596a732ba}
+      \strng{authorbibnamehash}{8098ef3af0b560a6fbfd0be596a732ba}
+      \strng{authornamehash}{73a866f9c30d13755e3f47b58e4a7d13}
+      \strng{authorfullhash}{8098ef3af0b560a6fbfd0be596a732ba}
+      \strng{authorfullhashraw}{8098ef3af0b560a6fbfd0be596a732ba}
+      \field{sortinit}{6}
+      \field{sortinithash}{b33bc299efb3c36abec520a4c896a66d}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{British Journal of Educational Technology}
+      \field{number}{3}
+      \field{title}{Mapping learning and game mechanics for serious games analysis}
+      \field{volume}{44}
+      \field{year}{2015}
+      \field{pages}{391\bibrangedash 411}
+      \range{pages}{21}
+      \verb{doi}
+      \verb 10.1111/j.1467-8535.2012.01396.x
+      \endverb
+    \endentry
+    \entry{alvarez2007}{incollection}{}{}
+      \name{author}{4}{}{%
+        {{hash=9e604e7c9fb643f2919acf7763819fab}{%
+           family={Alvarez},
+           familyi={A\bibinitperiod},
+           given={Julian},
+           giveni={J\bibinitperiod}}}%
+        {{hash=31d56577021fe6737632d44a213b8582}{%
+           family={Rampnoux},
+           familyi={R\bibinitperiod},
+           given={Olivier},
+           giveni={O\bibinitperiod}}}%
+        {{hash=b672c6fb5118c2e9fe1f69740a19bcba}{%
+           family={Jessel},
+           familyi={J\bibinitperiod},
+           given={Jean-Pierre},
+           giveni={J\bibinithyphendelim P\bibinitperiod}}}%
+        {{hash=63eea7409957c93815fb0cdf3db901c7}{%
+           family={Méthel},
+           familyi={M\bibinitperiod},
+           given={Gilles},
+           giveni={G\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {AISB}%
+      }
+      \strng{namehash}{c94a027380b3816704b54486639b107c}
+      \strng{fullhash}{6cc464f3bc7954c1fb00fee11bd4bd9b}
+      \strng{fullhashraw}{6cc464f3bc7954c1fb00fee11bd4bd9b}
+      \strng{bibnamehash}{6cc464f3bc7954c1fb00fee11bd4bd9b}
+      \strng{authorbibnamehash}{6cc464f3bc7954c1fb00fee11bd4bd9b}
+      \strng{authornamehash}{c94a027380b3816704b54486639b107c}
+      \strng{authorfullhash}{6cc464f3bc7954c1fb00fee11bd4bd9b}
+      \strng{authorfullhashraw}{6cc464f3bc7954c1fb00fee11bd4bd9b}
+      \field{sortinit}{6}
+      \field{sortinithash}{b33bc299efb3c36abec520a4c896a66d}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{AI and Narrative Games for Education}
+      \field{series}{AISB Symposium Series}
+      \field{title}{Serious Games: just a question of posture?}
+      \field{year}{2007}
+    \endentry
+    \entry{michael2006}{book}{}{}
+      \name{author}{2}{}{%
+        {{hash=6c79f3a09439140bad8a3585b36597b8}{%
+           family={Michael},
+           familyi={M\bibinitperiod},
+           given={David\bibnamedelima R.},
+           giveni={D\bibinitperiod\bibinitdelim R\bibinitperiod}}}%
+        {{hash=6d6a0ba4a08b11f9a3217c229324c3a9}{%
+           family={Chen},
+           familyi={C\bibinitperiod},
+           given={Sandra\bibnamedelima L.},
+           giveni={S\bibinitperiod\bibinitdelim L\bibinitperiod}}}%
+      }
+      \list{location}{1}{%
+        {Boston, MA}%
+      }
+      \list{publisher}{1}{%
+        {Thomson Course Technology}%
+      }
+      \strng{namehash}{17e651b266ab65c801b6674b2f5f54ad}
+      \strng{fullhash}{17e651b266ab65c801b6674b2f5f54ad}
+      \strng{fullhashraw}{17e651b266ab65c801b6674b2f5f54ad}
+      \strng{bibnamehash}{17e651b266ab65c801b6674b2f5f54ad}
+      \strng{authorbibnamehash}{17e651b266ab65c801b6674b2f5f54ad}
+      \strng{authornamehash}{17e651b266ab65c801b6674b2f5f54ad}
+      \strng{authorfullhash}{17e651b266ab65c801b6674b2f5f54ad}
+      \strng{authorfullhashraw}{17e651b266ab65c801b6674b2f5f54ad}
+      \field{extraname}{2}
+      \field{sortinit}{6}
+      \field{sortinithash}{b33bc299efb3c36abec520a4c896a66d}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{isbn}{978-1-59200-622-9}
+      \field{title}{Serious Games: Games That Educate, Train, and Inform}
+      \field{year}{2006}
+    \endentry
+    \entry{garris2002}{article}{}{}
+      \name{author}{3}{}{%
+        {{hash=393716ccde69e6d708d69d6d7d1d2e82}{%
+           family={Garris},
+           familyi={G\bibinitperiod},
+           given={Rosemary},
+           giveni={R\bibinitperiod}}}%
+        {{hash=d2065b4cf2e1bf1eb02d42aef5adecf5}{%
+           family={Ahlers},
+           familyi={A\bibinitperiod},
+           given={Robert},
+           giveni={R\bibinitperiod}}}%
+        {{hash=bc5c5deb065fea5e23b3f785abe99e64}{%
+           family={Driskell},
+           familyi={D\bibinitperiod},
+           given={James\bibnamedelima E.},
+           giveni={J\bibinitperiod\bibinitdelim E\bibinitperiod}}}%
+      }
+      \strng{namehash}{0da0120947ddcad7b3fefbfee85057a4}
+      \strng{fullhash}{e1f78f0f627c84aa55889465ad0b1f7b}
+      \strng{fullhashraw}{e1f78f0f627c84aa55889465ad0b1f7b}
+      \strng{bibnamehash}{e1f78f0f627c84aa55889465ad0b1f7b}
+      \strng{authorbibnamehash}{e1f78f0f627c84aa55889465ad0b1f7b}
+      \strng{authornamehash}{0da0120947ddcad7b3fefbfee85057a4}
+      \strng{authorfullhash}{e1f78f0f627c84aa55889465ad0b1f7b}
+      \strng{authorfullhashraw}{e1f78f0f627c84aa55889465ad0b1f7b}
+      \field{sortinit}{7}
+      \field{sortinithash}{108d0be1b1bee9773a1173443802c0a3}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Simulation \& Gaming}
+      \field{number}{4}
+      \field{title}{Games, Motivation, and Learning: A Research and Practice Model}
+      \field{volume}{33}
+      \field{year}{2002}
+      \field{pages}{441\bibrangedash 467}
+      \range{pages}{27}
+      \verb{doi}
+      \verb 10.1177/1046878102238607
+      \endverb
+    \endentry
+    \entry{vesselinov2012}{misc}{}{}
+      \name{author}{2}{}{%
+        {{hash=a326cf89b7aa1ca592e7fa6327e562aa}{%
+           family={Vesselinov},
+           familyi={V\bibinitperiod},
+           given={Roumen},
+           giveni={R\bibinitperiod}}}%
+        {{hash=17d2be30b827a4b710914315ab3eccc8}{%
+           family={Grego},
+           familyi={G\bibinitperiod},
+           given={John},
+           giveni={J\bibinitperiod}}}%
+      }
+      \strng{namehash}{fd994ee0f538417611ac321c460892cb}
+      \strng{fullhash}{fd994ee0f538417611ac321c460892cb}
+      \strng{fullhashraw}{fd994ee0f538417611ac321c460892cb}
+      \strng{bibnamehash}{fd994ee0f538417611ac321c460892cb}
+      \strng{authorbibnamehash}{fd994ee0f538417611ac321c460892cb}
+      \strng{authornamehash}{fd994ee0f538417611ac321c460892cb}
+      \strng{authorfullhash}{fd994ee0f538417611ac321c460892cb}
+      \strng{authorfullhashraw}{fd994ee0f538417611ac321c460892cb}
+      \field{sortinit}{7}
+      \field{sortinithash}{108d0be1b1bee9773a1173443802c0a3}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{howpublished}{City University of New York, USA}
+      \field{note}{Available at: \url{https://static.duolingo.com/s3/DuolingoReport_Final.pdf}}
+      \field{title}{Duolingo Effectiveness Study}
+      \field{year}{2012}
+    \endentry
+    \entry{loewen2019}{article}{}{}
+      \name{author}{7}{}{%
+        {{hash=da6af085e6162fcbead6fb05c8fe7acb}{%
+           family={Loewen},
+           familyi={L\bibinitperiod},
+           given={Shawn},
+           giveni={S\bibinitperiod}}}%
+        {{hash=8c6e73477d7e42c6eb032f43138db8f7}{%
+           family={Crowther},
+           familyi={C\bibinitperiod},
+           given={Dustin},
+           giveni={D\bibinitperiod}}}%
+        {{hash=ae337222955a6683d5d5f01aa581619d}{%
+           family={Isbell},
+           familyi={I\bibinitperiod},
+           given={Daniel\bibnamedelima R.},
+           giveni={D\bibinitperiod\bibinitdelim R\bibinitperiod}}}%
+        {{hash=4672f473ab7dc1ea0d741313ce4d7dd2}{%
+           family={Kim},
+           familyi={K\bibinitperiod},
+           given={Kang\bibnamedelima Min},
+           giveni={K\bibinitperiod\bibinitdelim M\bibinitperiod}}}%
+        {{hash=c412ce4988040d924b647997b69e348c}{%
+           family={Maloney},
+           familyi={M\bibinitperiod},
+           given={Jared},
+           giveni={J\bibinitperiod}}}%
+        {{hash=160685511bf762efac4aec8e84871f70}{%
+           family={Miller},
+           familyi={M\bibinitperiod},
+           given={Zachary\bibnamedelima F.},
+           giveni={Z\bibinitperiod\bibinitdelim F\bibinitperiod}}}%
+        {{hash=a1ff04154e3b2f8d5788dee57e675190}{%
+           family={Rawal},
+           familyi={R\bibinitperiod},
+           given={Hardip},
+           giveni={H\bibinitperiod}}}%
+      }
+      \strng{namehash}{cd8b09ad13bab44773fcba6c1daccf34}
+      \strng{fullhash}{fa0c2e99ec0429fbfbb4090f18c9afd5}
+      \strng{fullhashraw}{fa0c2e99ec0429fbfbb4090f18c9afd5}
+      \strng{bibnamehash}{cd8b09ad13bab44773fcba6c1daccf34}
+      \strng{authorbibnamehash}{cd8b09ad13bab44773fcba6c1daccf34}
+      \strng{authornamehash}{cd8b09ad13bab44773fcba6c1daccf34}
+      \strng{authorfullhash}{fa0c2e99ec0429fbfbb4090f18c9afd5}
+      \strng{authorfullhashraw}{fa0c2e99ec0429fbfbb4090f18c9afd5}
+      \field{sortinit}{7}
+      \field{sortinithash}{108d0be1b1bee9773a1173443802c0a3}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Computer Assisted Language Learning}
+      \field{number}{7}
+      \field{title}{Second Language Learners’ Beliefs about the Effectiveness of Smartphone Apps for Language Learning}
+      \field{volume}{32}
+      \field{year}{2019}
+      \field{pages}{667\bibrangedash 691}
+      \range{pages}{25}
+      \verb{doi}
+      \verb 10.1080/09588221.2019.1598460
+      \endverb
+    \endentry
+    \entry{plump2017}{article}{}{}
+      \name{author}{2}{}{%
+        {{hash=0453d94a8f0afac335e635c6cc117d57}{%
+           family={Plump},
+           familyi={P\bibinitperiod},
+           given={Carolyn\bibnamedelima M.},
+           giveni={C\bibinitperiod\bibinitdelim M\bibinitperiod}}}%
+        {{hash=3032df302331f5c6304e3426b5de9a6a}{%
+           family={LaRosa},
+           familyi={L\bibinitperiod},
+           given={Jennifer},
+           giveni={J\bibinitperiod}}}%
+      }
+      \strng{namehash}{fafea39a9142556cde554f4ecd7639ce}
+      \strng{fullhash}{fafea39a9142556cde554f4ecd7639ce}
+      \strng{fullhashraw}{fafea39a9142556cde554f4ecd7639ce}
+      \strng{bibnamehash}{fafea39a9142556cde554f4ecd7639ce}
+      \strng{authorbibnamehash}{fafea39a9142556cde554f4ecd7639ce}
+      \strng{authornamehash}{fafea39a9142556cde554f4ecd7639ce}
+      \strng{authorfullhash}{fafea39a9142556cde554f4ecd7639ce}
+      \strng{authorfullhashraw}{fafea39a9142556cde554f4ecd7639ce}
+      \field{sortinit}{7}
+      \field{sortinithash}{108d0be1b1bee9773a1173443802c0a3}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Management Teaching Review}
+      \field{number}{2}
+      \field{title}{Using Kahoot! in the Classroom to Create Engagement and Active Learning: A Game-Based Technology Solution for eLearning Novices}
+      \field{volume}{2}
+      \field{year}{2017}
+      \field{pages}{151\bibrangedash 158}
+      \range{pages}{8}
+      \verb{doi}
+      \verb 10.1177/2379298116689783
+      \endverb
+    \endentry
+    \entry{banfield2015}{article}{}{}
+      \name{author}{2}{}{%
+        {{hash=ca44f223ebf67f515eb46d9e08ed655e}{%
+           family={Banfield},
+           familyi={B\bibinitperiod},
+           given={Jeff},
+           giveni={J\bibinitperiod}}}%
+        {{hash=b95bc574c7b167badc51e59962c667a9}{%
+           family={Wilkerson},
+           familyi={W\bibinitperiod},
+           given={Brent},
+           giveni={B\bibinitperiod}}}%
+      }
+      \strng{namehash}{3bc9b46c886857c2f4a370102cfeef5c}
+      \strng{fullhash}{3bc9b46c886857c2f4a370102cfeef5c}
+      \strng{fullhashraw}{3bc9b46c886857c2f4a370102cfeef5c}
+      \strng{bibnamehash}{3bc9b46c886857c2f4a370102cfeef5c}
+      \strng{authorbibnamehash}{3bc9b46c886857c2f4a370102cfeef5c}
+      \strng{authornamehash}{3bc9b46c886857c2f4a370102cfeef5c}
+      \strng{authorfullhash}{3bc9b46c886857c2f4a370102cfeef5c}
+      \strng{authorfullhashraw}{3bc9b46c886857c2f4a370102cfeef5c}
+      \field{sortinit}{7}
+      \field{sortinithash}{108d0be1b1bee9773a1173443802c0a3}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Contemporary Issues in Education Research (CIER)}
+      \field{number}{4}
+      \field{title}{Increasing Student Intrinsic Motivation and Self-Efficacy through Gamification Pedagogy}
+      \field{volume}{7}
+      \field{year}{2015}
+      \field{pages}{291\bibrangedash 298}
+      \range{pages}{8}
+      \verb{doi}
+      \verb 10.19030/cier.v7i4.8843
+      \endverb
+    \endentry
+    \entry{gee2003}{book}{}{}
+      \name{author}{1}{}{%
+        {{hash=934a7b4202e551863647e9eecc2b19bb}{%
+           family={Gee},
+           familyi={G\bibinitperiod},
+           given={James\bibnamedelima Paul},
+           giveni={J\bibinitperiod\bibinitdelim P\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {Computers in Entertainment (CIE)}%
+      }
+      \strng{namehash}{934a7b4202e551863647e9eecc2b19bb}
+      \strng{fullhash}{934a7b4202e551863647e9eecc2b19bb}
+      \strng{fullhashraw}{934a7b4202e551863647e9eecc2b19bb}
+      \strng{bibnamehash}{934a7b4202e551863647e9eecc2b19bb}
+      \strng{authorbibnamehash}{934a7b4202e551863647e9eecc2b19bb}
+      \strng{authornamehash}{934a7b4202e551863647e9eecc2b19bb}
+      \strng{authorfullhash}{934a7b4202e551863647e9eecc2b19bb}
+      \strng{authorfullhashraw}{934a7b4202e551863647e9eecc2b19bb}
+      \field{sortinit}{7}
+      \field{sortinithash}{108d0be1b1bee9773a1173443802c0a3}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{number}{1}
+      \field{title}{What Video Games Have to Teach Us About Learning and Literacy}
+      \field{volume}{1}
+      \field{year}{2003}
+      \field{pages}{20\bibrangedash 20}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.1145/950566.950595
+      \endverb
+    \endentry
+    \entry{chou2019}{book}{}{}
+      \name{author}{1}{}{%
+        {{hash=910f3b76aa4aa7a4e48e910838260fe6}{%
+           family={Chou},
+           familyi={C\bibinitperiod},
+           given={Yu-kai},
+           giveni={Y\bibinithyphendelim k\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {Octalysis Media}%
+      }
+      \strng{namehash}{910f3b76aa4aa7a4e48e910838260fe6}
+      \strng{fullhash}{910f3b76aa4aa7a4e48e910838260fe6}
+      \strng{fullhashraw}{910f3b76aa4aa7a4e48e910838260fe6}
+      \strng{bibnamehash}{910f3b76aa4aa7a4e48e910838260fe6}
+      \strng{authorbibnamehash}{910f3b76aa4aa7a4e48e910838260fe6}
+      \strng{authornamehash}{910f3b76aa4aa7a4e48e910838260fe6}
+      \strng{authorfullhash}{910f3b76aa4aa7a4e48e910838260fe6}
+      \strng{authorfullhashraw}{910f3b76aa4aa7a4e48e910838260fe6}
+      \field{sortinit}{7}
+      \field{sortinithash}{108d0be1b1bee9773a1173443802c0a3}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{isbn}{978-1511744041}
+      \field{title}{Actionable Gamification: Beyond Points, Badges, and Leaderboards}
+      \field{year}{2019}
+    \endentry
+    \entry{dicheva2015}{article}{}{}
+      \name{author}{4}{}{%
+        {{hash=558758eedd4bb6eb3dc633b711cf8c64}{%
+           family={Dicheva},
+           familyi={D\bibinitperiod},
+           given={Darina},
+           giveni={D\bibinitperiod}}}%
+        {{hash=48a561a04f455ae1b27c05cda5287736}{%
+           family={Dichev},
+           familyi={D\bibinitperiod},
+           given={Christo},
+           giveni={C\bibinitperiod}}}%
+        {{hash=b06879b291c1f48344955e84d262fbb5}{%
+           family={Agre},
+           familyi={A\bibinitperiod},
+           given={Galia},
+           giveni={G\bibinitperiod}}}%
+        {{hash=949e2a92332e71f675a3d74c43f553cc}{%
+           family={Angelova},
+           familyi={A\bibinitperiod},
+           given={Gennady},
+           giveni={G\bibinitperiod}}}%
+      }
+      \strng{namehash}{0f3124f199d001531dca8f6690ac0a95}
+      \strng{fullhash}{305ac3337f72c3dc2a88e37004c96ddf}
+      \strng{fullhashraw}{305ac3337f72c3dc2a88e37004c96ddf}
+      \strng{bibnamehash}{305ac3337f72c3dc2a88e37004c96ddf}
+      \strng{authorbibnamehash}{305ac3337f72c3dc2a88e37004c96ddf}
+      \strng{authornamehash}{0f3124f199d001531dca8f6690ac0a95}
+      \strng{authorfullhash}{305ac3337f72c3dc2a88e37004c96ddf}
+      \strng{authorfullhashraw}{305ac3337f72c3dc2a88e37004c96ddf}
+      \field{sortinit}{7}
+      \field{sortinithash}{108d0be1b1bee9773a1173443802c0a3}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Educational Technology \& Society}
+      \field{number}{3}
+      \field{title}{Gamification in Education: A Systematic Mapping Study}
+      \field{volume}{18}
+      \field{year}{2015}
+      \field{pages}{75\bibrangedash 88}
+      \range{pages}{14}
+    \endentry
+    \entry{ijsselsteijn2013geq}{report}{}{}
+      \name{author}{3}{}{%
+        {{hash=ac9cc738077701cc4be529e91310a56a}{%
+           family={Ijsselsteijn},
+           familyi={I\bibinitperiod},
+           given={W.\bibnamedelimi A.},
+           giveni={W\bibinitperiod\bibinitdelim A\bibinitperiod}}}%
+        {{hash=d08735433011862e5471bce17b024cca}{%
+           family={Kort},
+           familyi={K\bibinitperiod},
+           given={Y.\bibnamedelimi A.\bibnamedelimi W.},
+           giveni={Y\bibinitperiod\bibinitdelim A\bibinitperiod\bibinitdelim W\bibinitperiod},
+           prefix={de},
+           prefixi={d\bibinitperiod}}}%
+        {{hash=8786b9452bb5901c50ead6755250364e}{%
+           family={Poels},
+           familyi={P\bibinitperiod},
+           given={K.},
+           giveni={K\bibinitperiod}}}%
+      }
+      \list{institution}{1}{%
+        {Technische Universiteit Eindhoven}%
+      }
+      \strng{namehash}{5dd140fc487ae81aab0c9a23f6defdd3}
+      \strng{fullhash}{474c2b933644c0804e4ca843be7d389b}
+      \strng{fullhashraw}{474c2b933644c0804e4ca843be7d389b}
+      \strng{bibnamehash}{474c2b933644c0804e4ca843be7d389b}
+      \strng{authorbibnamehash}{474c2b933644c0804e4ca843be7d389b}
+      \strng{authornamehash}{5dd140fc487ae81aab0c9a23f6defdd3}
+      \strng{authorfullhash}{474c2b933644c0804e4ca843be7d389b}
+      \strng{authorfullhashraw}{474c2b933644c0804e4ca843be7d389b}
+      \field{sortinit}{8}
+      \field{sortinithash}{a231b008ebf0ecbe0b4d96dcc159445f}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{The Game Experience Questionnaire}
+      \field{type}{techreport}
+      \field{year}{2013}
+    \endentry
+    \entry{ipip20}{article}{}{}
+      \name{author}{5}{}{%
+        {{hash=1bea54d4b146861ce219963cfc4e756d}{%
+           family={Topolewska},
+           familyi={T\bibinitperiod},
+           given={Ewa},
+           giveni={E\bibinitperiod}}}%
+        {{hash=9971f7599ee6510334e8cc3efc566f1d}{%
+           family={Skimina},
+           familyi={S\bibinitperiod},
+           given={Ewa},
+           giveni={E\bibinitperiod}}}%
+        {{hash=a9eb7a3a32e950aa6217a952daae52dc}{%
+           family={Strus},
+           familyi={S\bibinitperiod},
+           given={Włodzimierz},
+           giveni={W\bibinitperiod}}}%
+        {{hash=39ef6ff9f2b8f7b73091c02194c07b70}{%
+           family={Cieciuch},
+           familyi={C\bibinitperiod},
+           given={Jan},
+           giveni={J\bibinitperiod}}}%
+        {{hash=5ef7ff2a0540c5a9be86a11233a183d6}{%
+           family={Rowiński},
+           familyi={R\bibinitperiod},
+           given={Tomasz},
+           giveni={T\bibinitperiod}}}%
+      }
+      \strng{namehash}{a9053affde7f0e09dcd97558471a86ca}
+      \strng{fullhash}{1139586ad5ceea7a7e129d072604a373}
+      \strng{fullhashraw}{1139586ad5ceea7a7e129d072604a373}
+      \strng{bibnamehash}{1139586ad5ceea7a7e129d072604a373}
+      \strng{authorbibnamehash}{1139586ad5ceea7a7e129d072604a373}
+      \strng{authornamehash}{a9053affde7f0e09dcd97558471a86ca}
+      \strng{authorfullhash}{1139586ad5ceea7a7e129d072604a373}
+      \strng{authorfullhashraw}{1139586ad5ceea7a7e129d072604a373}
+      \field{sortinit}{8}
+      \field{sortinithash}{a231b008ebf0ecbe0b4d96dcc159445f}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Roczniki Psychologiczne / Annals of Psychology}
+      \field{note}{Polish short version of IPIP-BFM-20, presenting the 20-item Big Five measure}
+      \field{number}{2}
+      \field{title}{The Short IPIP–BFM\textendash20 Questionnaire for Measuring the Big Five}
+      \field{volume}{17}
+      \field{year}{2014}
+      \field{pages}{385\bibrangedash 402}
+      \range{pages}{18}
+    \endentry
+    \entry{ghetau2022}{article}{}{}
+      \name{author}{1}{}{%
+        {{hash=0b962d5e85645e0518cb97d584ce1b80}{%
+           family={Ghețău},
+           familyi={G\bibinitperiod},
+           given={Cosmin},
+           giveni={C\bibinitperiod}}}%
+      }
+      \strng{namehash}{0b962d5e85645e0518cb97d584ce1b80}
+      \strng{fullhash}{0b962d5e85645e0518cb97d584ce1b80}
+      \strng{fullhashraw}{0b962d5e85645e0518cb97d584ce1b80}
+      \strng{bibnamehash}{0b962d5e85645e0518cb97d584ce1b80}
+      \strng{authorbibnamehash}{0b962d5e85645e0518cb97d584ce1b80}
+      \strng{authornamehash}{0b962d5e85645e0518cb97d584ce1b80}
+      \strng{authorfullhash}{0b962d5e85645e0518cb97d584ce1b80}
+      \strng{authorfullhashraw}{0b962d5e85645e0518cb97d584ce1b80}
+      \field{sortinit}{8}
+      \field{sortinithash}{a231b008ebf0ecbe0b4d96dcc159445f}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Journal of Media Research}
+      \field{number}{42}
+      \field{title}{Measuring Video Game Dedication: The Development and Validation of Casual Hardcore Assortment Scale}
+      \field{volume}{15}
+      \field{year}{2022}
+      \field{pages}{80\bibrangedash 90}
+      \range{pages}{11}
+      \verb{doi}
+      \verb 10.24193/jmr.42.5
+      \endverb
+    \endentry
+  \enddatalist
+\endrefsection
+\endinput
+
