@@ -7,8 +7,9 @@
 \usepackage[onehalfspacing]{setspace}
 \usepackage{chngcntr}
 \usepackage{graphicx}
+\graphicspath{{../}{../imagens/}{./}}
 \usepackage[a4paper, margin=2.5cm]{geometry}
-\usepackage[english]{babel}
+\usepackage[portuguese,english]{babel}
 \usepackage{fancyhdr}
 \usepackage{titlesec}
 \usepackage{enumitem}
@@ -22,6 +23,7 @@
 \usepackage{pgf-pie}
  \usetikzlibrary{calc}
 \usepackage{float}
+\usepackage{multirow}
 \usetikzlibrary{shapes.geometric, positioning}
 
 \usepackage{venndiagram}
@@ -226,11 +228,13 @@ February, 2025
 Write here the acknowledgments and grants, if any
 
 \chapter*{Resumo}
+\begin{otherlanguage}{portuguese}
 
 Escrever aqui o resumo em Português.
 
 \vspace{3ex}
 \textsc{Palavras Chave:} \textit{palavra\_1}, \textit{palavra\_2}, \dots
+\end{otherlanguage}
 
 \chapter*{Abstract}
 
@@ -246,24 +250,20 @@ Write here your abstract in English.
 %\printglossary[type=\acronymtype, nonumberlist, nogroupskip]
 \chapter*{List of Acronyms}
 \begin{acronym}
-  \acro{HR}{Human Resources}
-  \acro{MOOCs}{Massive Open Online Courses}
+  \acro{MOOC}{Massive Open Online Course}
   \acro{GMA}{General Mental Ability}
   \acro{PP}{Paper-and-Pencil}
-  \acro{SJTs}{Situational Judgment Tests}
+  \acro{SJT}{Situational Judgment Test}
   \acro{CBT}{Computer-Based Testing}
   \acro{SUS}{System Usability Scale}
   \acro{GEQ}{Game Experience Questionnaire}
   \acro{IPIP}{International Personality Item Pool}
-  \acro{GAs}{Gamified Assessments}
+  \acro{GA}{Gamified Assessment}
   \acro{SDT}{Self-Determination Theory}
   \acro{LM-GM}{Learning Mechanics - Game Mechanics}
 \end{acronym}
 
 \mainmatter
-
-\hyphenation{wri-te he-re pro-per hy-phe-ni-za-tion
-}%
 
 \setcounter{page}{1} \pagenumbering{arabic}
 
@@ -275,9 +275,9 @@ The introduction of this dissertation lays the foundation for understanding the 
 
 The process of assessment has long been central to both educational and professional domains. From school examinations to corporate recruitment processes, assessments serve as tools to evaluate knowledge, skills, and potential. However, despite their importance, traditional assessment methods are often perceived as stressful, disengaging, and poorly aligned with the skills demanded in modern contexts. Written exams, psychometric tests, and multiple-choice questionnaires frequently reduce complex abilities to narrow metrics, failing to capture broader competencies such as creativity, collaboration, or adaptability. 
 
-In recent years, organizations have increasingly recognized that traditional assessments struggle to measure not only technical competence but also the so-called \textit{soft skills}-interpersonal communication, teamwork, and problem-solving that are vital in today's dynamic professional environments. Similarly, in education, conventional examinations tend to encourage rote memorization rather than deep learning, discouraging learners from engaging with content in meaningful ways.
+In recent years, organizations have increasingly recognized that traditional assessments struggle to measure not only technical competence but also the so-called \textit{soft skills}---interpersonal communication, teamwork, and problem-solving that are vital in today's dynamic professional environments. Similarly, in education, conventional examinations tend to encourage rote memorization rather than deep learning, discouraging learners from engaging with content in meaningful ways.
 
-Gamification has emerged as a promising response to these limitations. By incorporating elements of game design-such as points, leaderboards, challenges, and feedback-into non-game contexts, gamification has the potential to increase engagement and motivation. In educational settings, gamification has been used to make learning more interactive and enjoyable, while in corporate recruitment it has been applied to reduce candidate anxiety and create immersive experiences that simulate real-world tasks. Global companies such as PwC and Deloitte have already experimented with game-based assessments, where applicants engage in problem-solving activities within game-like environments. These examples demonstrate how gamification can serve not only to evaluate but also to engage candidates, providing richer data on their performance.
+Gamification has emerged as a promising response to these limitations. By incorporating elements of game design---such as points, leaderboards, challenges, and feedback-into non-game contexts, gamification has the potential to increase engagement and motivation. In educational settings, gamification has been used to make learning more interactive and enjoyable, while in corporate recruitment it has been applied to reduce candidate anxiety and create immersive experiences that simulate real-world tasks. Global companies such as PwC and Deloitte have already experimented with game-based assessments, where applicants engage in problem-solving activities within game-like environments. These examples demonstrate how gamification can serve not only to evaluate but also to engage candidates, providing richer data on their performance.
 
 From a research perspective, the motivation of this dissertation lies in addressing a gap between theory and practice. While gamification has been widely studied in education and training, there is still a lack of comprehensive studies applying gamification directly to professional assessment contexts. Moreover, there is a pressing need to better understand whether gamified assessments can produce valid and reliable results, and how they correlate with traditional evaluation tools. This thesis seeks to contribute to that discussion by exploring the effectiveness of gamified assessments in comparison with conventional approaches.
 
@@ -285,7 +285,7 @@ From a research perspective, the motivation of this dissertation lies in address
 
 The growing interest in gamification must be understood within the broader context of digital transformation. Over the last two decades, technology has increasingly permeated educational and workplace environments, enabling the rise of e-learning platforms, online certifications, and digital recruitment systems. Within this landscape, gamification has been adopted as an approach to enhance user experience, aiming to overcome disengagement and dropout rates that often accompany digital learning and testing.
 
-In education, gamification has been successfully integrated into \ac{MOOCs} and language learning platforms such as Duolingo, which rely heavily on reward systems and progress tracking to sustain user motivation. In the workplace, gamification has found applications in employee training, where game-like modules help employees practice scenarios in a safe and engaging environment. In recruitment, game-based assessments are becoming increasingly popular as organizations seek to identify candidates who are not only technically competent but also resilient, adaptive, and able to collaborate effectively.
+In education, gamification has been successfully integrated into \acp{MOOC} and language learning platforms such as Duolingo, which rely heavily on reward systems and progress tracking to sustain user motivation. In the workplace, gamification has found applications in employee training, where game-like modules help employees practice scenarios in a safe and engaging environment. In recruitment, game-based assessments are becoming increasingly popular as organizations seek to identify candidates who are not only technically competent but also resilient, adaptive, and able to collaborate effectively.
 
 This thesis positions itself at the intersection of these developments, focusing specifically on recruitment and selection through gamified assessments. The study is aligned with global trends emphasizing the importance of soft skills and the need for innovative evaluation methods that move beyond static, paper-based examinations. By situating gamification within the broader transformation of assessment practices, this work aims to explore its potential to offer richer, more valid insights into candidate performance.
 
@@ -295,9 +295,10 @@ The overarching objective of this research is to evaluate the potential of gamif
 
 \begin{itemize}
     \item Design and implement a gamified assessment system using Unity, integrating elements of challenge, feedback, and interactivity.
-    \item Develop and conduct user testing sessions to compare the gamified approach with conventional assessments.
-    \item Employ validated questionnaires-including the \ac{SUS}, \ac{GEQ}, the \ac{IPIP}, and a Player Type assessment-to evaluate user perceptions, experiences, and personality traits.
-    \item Analyze correlations between performance in the gamified assessment and the results obtained from the questionnaires, exploring the relationship between personality, player types, and user experience.
+    \item Develop and conduct user testing sessions in which each participant completes both a traditional paper-and-pencil battery and the gamified system, so that the two modes can be compared within the same individuals.
+    \item Construct a paper-and-pencil battery whose exercises target the same cognitive constructs as the mini-games, enabling a task-by-task comparison between the two assessment modes.
+    \item Employ validated questionnaires---including the \ac{SUS}, \ac{GEQ}, the \ac{IPIP}, and a Player Type assessment---to evaluate user perceptions, experiences, and personality traits.
+    \item Analyze correlations between performance in the gamified assessment, performance in the equivalent paper-and-pencil exercises, and the results obtained from the questionnaires, exploring the relationship between personality, player types, and user experience.
     \item Discuss the implications of gamified assessments for recruitment and selection, highlighting opportunities, challenges, and directions for future research.
 \end{itemize}
 
@@ -305,15 +306,15 @@ These objectives combine technical development with empirical evaluation, ensuri
 
 \section{Methodology}
 
-The methodology employed in this dissertation follows a structured sequence of phases. First, a review of existing literature was conducted to establish a theoretical foundation and identify research gaps. This informed the design of the gamified system, which was implemented in Unity and iteratively refined through testing. The system was then deployed in user testing sessions, where participants engaged with the gamified assessment and provided feedback through questionnaires.
+The methodology employed in this dissertation follows a structured sequence of phases. First, a review of existing literature was conducted to establish a theoretical foundation and identify research gaps. This informed the design of the gamified system, which was implemented in Unity and iteratively refined through testing. The system was then deployed in user testing sessions following a within-subjects design: each participant first completed a paper-and-pencil battery built to mirror the constructs assessed by the mini-games, then engaged with the gamified assessment, and finally provided feedback through questionnaires.
 
-Quantitative and qualitative data were collected from these sessions. Quantitative data include user performance metrics within the game as well as responses to standardized questionnaires, while qualitative data derive from user feedback and observations during testing. Statistical analyses will be employed to identify correlations between variables, particularly between gameplay results and questionnaire outcomes. The methodology thus combines design, development, and empirical evaluation in a mixed-methods approach.
+Quantitative and qualitative data were collected from these sessions. Quantitative data include user performance metrics within the game as well as responses to standardized questionnaires, while qualitative data derive from user feedback and observations during testing. Statistical analyses were employed to identify correlations between variables, particularly between gameplay results, the scores obtained on the matched paper-and-pencil exercises, and questionnaire outcomes. The methodology thus combines design, development, and empirical evaluation in a mixed-methods approach.
 
 \section{Scope of the Work}
 
-The scope of this dissertation is deliberately focused on gamified assessments for recruitment and selection. While gamification is applicable to many domains-education, marketing, healthcare, and beyond-this study narrows its lens to professional contexts where assessments play a critical role. Within this scope, the emphasis lies on evaluating user experience, usability, and the relationship between game performance and questionnaire outcomes.
+The scope of this dissertation is deliberately focused on gamified assessments for recruitment and selection. While gamification is applicable to many domains---education, marketing, healthcare, and beyond---this study narrows its lens to professional contexts where assessments play a critical role. Within this scope, the emphasis lies on evaluating user experience, usability, and the relationship between game performance, performance on an equivalent paper-and-pencil battery, and questionnaire outcomes.
 
-Certain aspects remain outside the scope of this work. For instance, the study does not aim to establish the long-term predictive validity of gamified assessments in actual hiring outcomes, nor does it attempt to compare different game genres or mechanics. Similarly, while the dissertation employs validated questionnaires such as SUS, GEQ, and IPIP, it does not aim to develop new psychometric instruments. Instead, it focuses on analyzing the interplay between gameplay and existing evaluation tools within the defined context.
+Certain aspects remain outside the scope of this work. For instance, the study does not aim to establish the long-term predictive validity of gamified assessments in actual hiring outcomes, nor does it attempt to compare different game genres or mechanics. The paper-and-pencil battery is used as a concurrent reference point for the constructs measured in the game, not as a validated psychometric instrument in its own right. Similarly, while the dissertation employs validated questionnaires such as SUS, GEQ, and IPIP, it does not aim to develop new psychometric instruments. Instead, it focuses on analyzing the interplay between gameplay and existing evaluation tools within the defined context.
 
 \section{Structure of the Dissertation}
 
@@ -336,8 +337,9 @@ Through this structure, the dissertation moves from conceptual foundations to sy
 This chapter reviews the literature relevant to this dissertation. It begins by presenting the context of recruitment and selection exams and their limitations, which motivate the need for alternative approaches. It then examines gamification in educational and professional settings, reviews serious games and simulations, surveys existing platforms and frameworks, and concludes by identifying the research gaps that this work addresses.
 
 \section{Recruitment and Selection Exams}
+\label{sec:recruitment}
 
-The primary goal of recruitment in professional occupations is not merely to attract a large pool of applicants but rather to ensure that the candidates who apply are qualified for the position. Nevertheless, many recruitment practices still unintentionally emphasize quantity over quality. In fact, it is not uncommon for organizations to evaluate the success of their recruitment strategies based on the number of applicants attracted, regardless of their suitability for the role. This dynamic has been described as the quality-quantity dilemma, where organizations invest time and resources in assessing candidates with little realistic chance of being selected \cite{dineen2012recruitment}. More recent research reinforces this challenge, highlighting that recruitment processes often prioritize volume over predictive validity, which may undermine the overall effectiveness of personnel selection systems \cite{campion2019practice}.
+The primary goal of recruitment in professional occupations is not merely to attract a large pool of applicants but rather to ensure that the candidates who apply are qualified for the position. Nevertheless, many recruitment practices still unintentionally emphasize quantity over quality. In fact, it is not uncommon for organizations to evaluate the success of their recruitment strategies based on the number of applicants attracted, regardless of their suitability for the role. This dynamic has been described as the quality-quantity dilemma, where organizations invest time and resources in assessing candidates with little realistic chance of being selected \cite{dineen2012}. More recent research reinforces this challenge, highlighting that recruitment processes often prioritize volume over predictive validity, which may undermine the overall effectiveness of personnel selection systems \cite{campion2019}.
 
 Beyond the number of candidates attracted, recruitment and selection have long been recognized as critical to organizational success. Decades of research in industrial and organizational psychology have shown that the choice of selection methods has a significant impact on job performance and long-term employee retention. In their seminal meta-analysis, Schmidt and Hunter \cite{schmidt1998} demonstrated that different selection instruments vary widely in their predictive validity, with  \ac{GMA} tests, structured interviews, and work samples ranking among the most effective tools. Their findings emphasize that relying solely on low-cost or traditional recruitment strategies may compromise the quality of hires and, consequently, organizational performance.
 
@@ -345,12 +347,13 @@ The costs of poor hiring decisions are substantial, extending beyond immediate f
 
 Another important aspect concerns the candidate experience. Recruitment methods do not only evaluate applicants; they also send signals about organizational culture and values. Research has shown that perceptions of fairness and transparency in selection processes can influence candidate attitudes and their likelihood of accepting a job offer \cite{hausknecht2004}. Thus, organizations face the dual challenge of designing procedures that are both valid predictors of performance and positively perceived by candidates.
 
-Finally, recruitment and selection systems must balance predictive accuracy with equity and compliance with legal frameworks. The well-documented adverse impact-validity tradeoff illustrates how highly predictive methods, such as cognitive ability tests, can disproportionately disadvantage certain demographic groups \cite{campion2019practice}. This tension has fueled the search for innovative solutions, such as gamified assessments and simulation-based tasks, which aim to combine predictive validity, candidate engagement, and fairness. Recruitment and selection exams, therefore, play a crucial role in addressing these multidimensional challenges and serve as a foundation for exploring alternative approaches in subsequent sections.
+Finally, recruitment and selection systems must balance predictive accuracy with equity and compliance with legal frameworks. The well-documented adverse impact--validity tradeoff illustrates how highly predictive methods, such as cognitive ability tests, can disproportionately disadvantage certain demographic groups \cite{campion2019}. This tension has fueled the search for innovative solutions, such as gamified assessments and simulation-based tasks, which aim to combine predictive validity, candidate engagement, and fairness. Recruitment and selection exams, therefore, play a crucial role in addressing these multidimensional challenges and serve as a foundation for exploring alternative approaches in subsequent sections.
 
 
 \subsection{Traditional Methods}
+\label{sec:traditional}
 
-Recruitment and selection exams in their traditional \ac{PP} form have been a cornerstone of personnel selection for much of the twentieth century and remain influential today. Their appeal stems from several practical advantages: standardized administration, ease of large-scale delivery, relatively low unit cost, and straightforward scoring procedures. From a scientific standpoint, traditional tests also provided one of the earliest platforms for accumulating psychometric evidence on reliability and validity, enabling organizations to compare candidates against common, job-relevant criteria with a defensible methodological basis \cite{schmidt1998,schmidt2016validity}.
+Recruitment and selection exams in their traditional \ac{PP} form have been a cornerstone of personnel selection for much of the twentieth century and remain influential today. Their appeal stems from several practical advantages: standardized administration, ease of large-scale delivery, relatively low unit cost, and straightforward scoring procedures. From a scientific standpoint, traditional tests also provided one of the earliest platforms for accumulating psychometric evidence on reliability and validity, enabling organizations to compare candidates against common, job-relevant criteria with a defensible methodological basis \cite{schmidt1998,schmidt2016}.
 
 \medskip
 
@@ -377,41 +380,32 @@ Recruitment and selection exams in their traditional \ac{PP} form have been a co
 
 \medskip
 
-Traditional \ac{PP} instruments were designed to address core goals of selection: predicting job performance, ensuring procedural fairness through standardized administration, and controlling costs and cycle time. They typically drew on classical test theory (e.g., internal-consistency reliability, test-retest reliability) and relied on norm-referenced interpretations against representative samples. When properly developed, such instruments achieve acceptable reliability and produce evidence of criterion-related validity (i.e., correlations with job performance or training outcomes), making them highly scalable decision aids in staffing systems \cite{schmidt1998validity,schmidt2016validity}.
-\vspace{1ex}
+Traditional \ac{PP} instruments were designed to address core goals of selection: predicting job performance, ensuring procedural fairness through standardized administration, and controlling costs and cycle time. They typically drew on classical test theory (e.g., internal-consistency reliability, test-retest reliability) and relied on norm-referenced interpretations against representative samples. When properly developed, such instruments achieve acceptable reliability and produce evidence of criterion-related validity (i.e., correlations with job performance or training outcomes), making them highly scalable decision aids in staffing systems \cite{schmidt1998,schmidt2016}.
+\subsubsection{Cognitive and Knowledge-Based Assessments}
 
-\textbf{Cognitive and Knowledge-Based Assessments}
-\vspace{0.5em}
-\paragraph{}
-Cognitive ability tests, covering verbal, quantitative, and reasoning components, are among the most researched \ac{PP} instruments. Meta-analyses consistently show that  \ac{GMA} is one of the strongest single predictors of job and training performance across occupations. Schmidt and Hunter \cite{schmidt1998} reported substantial corrected validities for \ac{GMA}, and their 100-year update reaffirmed its centrality in selection decisions, especially when combined with other measures to enhance prediction and reduce error variance \cite{schmidt2016validity}. Cognitive tests are valued for their high predictive validity, broad applicability, low administration cost, and relatively brief testing times. They are particularly effective across a wide range of occupational contexts, from entry-level positions to complex professional roles.
+Cognitive ability tests, covering verbal, quantitative, and reasoning components, are among the most researched \ac{PP} instruments. Meta-analyses consistently show that  \ac{GMA} is one of the strongest single predictors of job and training performance across occupations. Schmidt and Hunter \cite{schmidt1998} reported substantial corrected validities for \ac{GMA}, and their 100-year update reaffirmed its centrality in selection decisions, especially when combined with other measures to enhance prediction and reduce error variance \cite{schmidt2016}. Cognitive tests are valued for their high predictive validity, broad applicability, low administration cost, and relatively brief testing times. They are particularly effective across a wide range of occupational contexts, from entry-level positions to complex professional roles.
 
 Job knowledge tests assess declarative knowledge specific to a role or domain (e.g., accounting principles, compliance rules). They often demonstrate strong validities, particularly in experienced populations, reflecting prior learning and exposure to critical job content \cite{schmidt1998}. As \ac{PP} instruments, they are relatively easy to design and score using multiple-choice or short-answer formats, providing a transparent link between test content and job requirements.
 
-Work sample-like exercises, including in-basket and written exercises, simulate real job tasks such as prioritization, problem solving, and written communication. While many work samples now use digital simulation, traditional \ac{PP} in-basket exercises were historically scored manually by trained raters. Standardized scoring rubrics ensure reliability and substantial criterion-related validities \cite{arthur2003ac}. These exercises, particularly when combined with cognitive and job knowledge tests, offer complementary assessment of applied skills that pure cognitive measures cannot capture alone.
+Work sample-like exercises, including in-basket and written exercises, simulate real job tasks such as prioritization, problem solving, and written communication. While many work samples now use digital simulation, traditional \ac{PP} in-basket exercises were historically scored manually by trained raters. Standardized scoring rubrics ensure reliability and substantial criterion-related validities \cite{arthur2003}. These exercises, particularly when combined with cognitive and job knowledge tests, offer complementary assessment of applied skills that pure cognitive measures cannot capture alone.
 
-\vspace{1ex}
-\textbf{Personality, Integrity, and Biographical Measures}
-\vspace{0.5em}
-\paragraph{}
-Personality inventories, particularly those based on the Big Five, are widely used in \ac{PP} form. Evidence shows that Conscientiousness is a consistent predictor of job performance, while other traits exhibit more situational specificity \cite{barrick1991bigfive,salgado1997}. These instruments add incremental validity over cognitive measures for criteria such as teamwork, safety behavior, and counterproductive work behaviors. While susceptible to response distortion, meta-analytic studies indicate that mean score shifts do not substantially reduce criterion-related validity in high-stakes contexts \cite{birkeland2006}.
+\subsubsection{Personality, Integrity, and Biographical Measures}
 
-Integrity tests, both overt and personality-based, target counterproductive work behaviors such as theft, absenteeism, and rule violations. Meta-analyses show meaningful validities for predicting such outcomes and incremental validity over cognitive measures for specific criteria \cite{ones1993integrity}. When carefully administered and explained to candidates, these tests are quick to score and provide valuable screening data for high-risk positions.
+Personality inventories, particularly those based on the Big Five, are widely used in \ac{PP} form. Evidence shows that Conscientiousness is a consistent predictor of job performance, while other traits exhibit more situational specificity \cite{barrick1991,salgado1997}. These instruments add incremental validity over cognitive measures for criteria such as teamwork, safety behavior, and counterproductive work behaviors. While susceptible to response distortion, meta-analytic studies indicate that mean score shifts do not substantially reduce criterion-related validity in high-stakes contexts \cite{birkeland2006}.
+
+Integrity tests, both overt and personality-based, target counterproductive work behaviors such as theft, absenteeism, and rule violations. Meta-analyses show meaningful validities for predicting such outcomes and incremental validity over cognitive measures for specific criteria \cite{ones1993}. When carefully administered and explained to candidates, these tests are quick to score and provide valuable screening data for high-risk positions.
 
 Biodata questionnaires capture applicants' prior experiences and behaviors empirically linked to job success (e.g., leadership roles, persistence in goal pursuit). Correct development, including keying and cross-validation, is critical to avoid overfitting and ensure stability across cohorts \cite{schmidt1998}. Historically administered in \ac{PP} form, biodata remains a cost-effective, rapid assessment tool, often digitized in contemporary practice for automated scoring and better recordkeeping.
 
-\vspace{1ex}
-\textbf{Situational Judgment, Applicant Reactions, and Modern Considerations}
-\vspace{0.5em}
-\paragraph{}
-\ac{SJTs} present job-relevant scenarios and ask candidates to choose responses reflecting sound judgment. They can be administered in \ac{PP} format and demonstrate meaningful validities for performance and training outcomes, especially when empirically keyed and aligned with job constructs \cite{mcdaniel2007sjt}. \ac{SJTs} provide more contextually rich assessment than abstract cognitive tests, often improving candidate perception of relevance and fairness.
+\subsubsection{Situational Judgment, Applicant Reactions, and Modern Considerations}
 
-Fairness and legal compliance remain central concerns in selection. High-validity measures, particularly cognitive tests, can produce subgroup mean differences, raising adverse impact concerns under anti-discrimination law \cite{sackett2001highstakes,roth2001ethnic}. Organizations aim to balance predictive accuracy with ethical and legal obligations \cite{campion2019practice}. Applicant reactions, including perceived fairness, transparency, and job-relatedness, affect behaviors such as job acceptance intentions and organizational reputation \cite{hausknecht2004}. Clear instructions, transparent scoring, and relevance explanations can mitigate negative perceptions and support procedural justice.
+\acp{SJT} present job-relevant scenarios and ask candidates to choose responses reflecting sound judgment. They can be administered in \ac{PP} format and demonstrate meaningful validities for performance and training outcomes, especially when empirically keyed and aligned with job constructs \cite{mcdaniel2007}. \acp{SJT} provide more contextually rich assessment than abstract cognitive tests, often improving candidate perception of relevance and fairness.
 
-From an administrative perspective, \ac{PP} exams provide advantages such as low per-candidate cost and minimal equipment needs. Challenges include proctoring, secure storage, and manual scoring for open-ended items. Test security requires countermeasures like multiple forms, item randomization, and periodic refreshes. Migration to \ac{CBT} improves logistics, reporting speed, and scalability, but measurement equivalence must be established. Meta-analytic evidence generally supports equivalence for cognitive tests across \ac{PP} and \ac{CBT} when item content and administration conditions are comparable \cite{mead1993equivalence}.
+Fairness and legal compliance remain central concerns in selection. High-validity measures, particularly cognitive tests, can produce subgroup mean differences, raising adverse impact concerns under anti-discrimination law \cite{sackett2001,roth2001}. Organizations aim to balance predictive accuracy with ethical and legal obligations \cite{campion2019}. Applicant reactions, including perceived fairness, transparency, and job-relatedness, affect behaviors such as job acceptance intentions and organizational reputation \cite{hausknecht2004}. Clear instructions, transparent scoring, and relevance explanations can mitigate negative perceptions and support procedural justice.
 
-Overall, combining predictors-cognitive, personality, integrity, biodata, \ac{SJTs}-yields higher validity than individual measures alone \cite{schmidt1998,schmidt2016validity}. Traditional exams, \ac{PP} or digitally adapted, provide a foundation for modern selection systems: standardization, scalability, and predictive power, while highlighting persistent challenges such as fairness, applicant experience, and security considerations. These considerations motivate research into complementary approaches integrating psychometric robustness with candidate-centric design \cite{campion2019practice,schmidt2016validity}.
+From an administrative perspective, \ac{PP} exams provide advantages such as low per-candidate cost and minimal equipment needs. Challenges include proctoring, secure storage, and manual scoring for open-ended items. Test security requires countermeasures like multiple forms, item randomization, and periodic refreshes. Migration to \ac{CBT} improves logistics, reporting speed, and scalability, but measurement equivalence must be established. Meta-analytic evidence generally supports equivalence for cognitive tests across \ac{PP} and \ac{CBT} when item content and administration conditions are comparable \cite{mead1993}.
 
-
+Overall, combining predictors---cognitive, personality, integrity, biodata, \acp{SJT}---yields higher validity than individual measures alone \cite{schmidt1998,schmidt2016}. Traditional exams, \ac{PP} or digitally adapted, provide a foundation for modern selection systems: standardization, scalability, and predictive power, while highlighting persistent challenges such as fairness, applicant experience, and security considerations. These considerations motivate research into complementary approaches integrating psychometric robustness with candidate-centric design \cite{campion2019,schmidt2016}.
 
 \begin{figure}[H]
     \centering
@@ -430,18 +424,19 @@ Overall, combining predictors-cognitive, personality, integrity, biodata, \ac{SJ
         \addplot coordinates {(Cognitive Ability,0.65) (Structured Interview,0.58) (Work Samples,0.54) (Assessment Centers,0.37) (Reference Checks,0.26)};
         \end{axis}
     \end{tikzpicture}
-    \caption{Meta-analytic evidence on predictive validity of common selection methods (adapted from \cite{schmidt1998validity,schmidt2016validity}).}
+    \caption{Meta-analytic evidence on predictive validity of common selection methods (adapted from \cite{schmidt1998,schmidt2016}).}
     \label{fig:validity_methods}
 \end{figure}
 
 \medskip
 
-As shown in Figure \ref{fig:validity_methods}, meta-analytic evidence has consistently demonstrated the superior predictive validity of cognitive ability and structured assessment methods compared to alternatives \cite{schmidt1998,schmidt2016validity}.
+As shown in Figure \ref{fig:validity_methods}, meta-analytic evidence has consistently demonstrated the superior predictive validity of cognitive ability and structured assessment methods compared to alternatives \cite{schmidt1998,schmidt2016}.
 
 
 \subsection{Limitations and Challenges}
+\label{sec:limitations}
 
-However, despite their widespread use and historical significance, these methods present several limitations that can affect the fairness, efficiency, and overall effectiveness of hiring practices. One of the most significant challenges is the adverse impact-validity tradeoff. Cognitive ability tests, often lauded for their high predictive validity regarding job performance, have been shown to produce mean score differences between racial and ethnic groups. This disparity can lead to adverse impact, where certain groups are disproportionately affected by the selection process. Such outcomes raise concerns about potential discrimination and legal compliance, prompting organizations to seek a balance between maintaining predictive accuracy and ensuring fairness in their hiring practices \cite{sackett2001highstakes,campion2019practice}.
+However, despite their widespread use and historical significance, these methods present several limitations that can affect the fairness, efficiency, and overall effectiveness of hiring practices. One of the most significant challenges is the adverse impact--validity tradeoff. Cognitive ability tests, often lauded for their high predictive validity regarding job performance, have been shown to produce mean score differences between racial and ethnic groups. This disparity can lead to adverse impact, where certain groups are disproportionately affected by the selection process. Such outcomes raise concerns about potential discrimination and legal compliance, prompting organizations to seek a balance between maintaining predictive accuracy and ensuring fairness in their hiring practices \cite{sackett2001,campion2019}.
 \medskip
 \begin{figure}[H]
     \centering
@@ -472,24 +467,24 @@ However, despite their widespread use and historical significance, these methods
         \node at (axis cs:0.22,0.18) [anchor=west] {Personality};
         \end{axis}
     \end{tikzpicture}
-    \caption{Illustration of the predictive validity-adverse impact trade-off across selection methods (validity benchmarks adapted from \cite{schmidt1998validity,schmidt2016validity}; subgroup differences discussion from \cite{sackett2001highstakes,roth2001ethnic}).}
+    \caption{Illustration of the predictive validity--adverse impact trade-off across selection methods (validity benchmarks adapted from \cite{schmidt1998,schmidt2016}; subgroup differences discussion from \cite{sackett2001,roth2001}).}
     \label{fig:tradeoff}
 \end{figure}
 \medskip
 
-This trade-off is frequently visualized as a balance between predictive validity and subgroup differences across methods (Figure \ref{fig:tradeoff}), illustrating why organizations rarely rely on a single assessment tool \cite{sackett2001highstakes, roth2001ethnic}.
+This trade-off is frequently visualized as a balance between predictive validity and subgroup differences across methods (Figure \ref{fig:tradeoff}), illustrating why organizations rarely rely on a single assessment tool \cite{sackett2001,roth2001}.
 
 Beyond the concerns of fairness and legal compliance, traditional selection exams often struggle with issues related to candidate engagement and test anxiety. The standardized nature of these assessments, while ensuring consistency, can make the process feel impersonal and daunting to candidates, leading to disengagement or suboptimal performance. The pressure associated with high-stakes testing environments can exacerbate test anxiety, further hindering candidate performance and potentially affecting the validity of assessment outcomes \cite{hausknecht2004}.
 
-Another notable limitation of traditional recruitment exams is their limited ability to assess behavioral competencies. While these exams are effective in evaluating cognitive abilities and technical knowledge, they often fail to capture essential soft skills such as teamwork, adaptability, and communication. These behavioral competencies are increasingly recognized as critical determinants of job success, yet traditional assessments may overlook them, leading to hiring decisions that do not fully reflect a candidate's potential \cite{schmidt1998,schmidt2016validity}.
+Another notable limitation of traditional recruitment exams is their limited ability to assess behavioral competencies. While these exams are effective in evaluating cognitive abilities and technical knowledge, they often fail to capture essential soft skills such as teamwork, adaptability, and communication. These behavioral competencies are increasingly recognized as critical determinants of job success, yet traditional assessments may overlook them, leading to hiring decisions that do not fully reflect a candidate's potential \cite{schmidt1998,schmidt2016}.
 
-Operational and logistical challenges also pose significant obstacles to the effectiveness of traditional selection exams. The administration of \ac{PP} tests requires substantial resources, including physical materials, venues, and personnel to oversee the testing process. Coordinating these logistics can be time-consuming and prone to errors, leading to inefficiencies and increased costs. Additionally, the manual scoring of these assessments is labor-intensive and susceptible to inconsistencies, further complicating the recruitment process \cite{dineen2012recruitment}. 
+Operational and logistical challenges also pose significant obstacles to the effectiveness of traditional selection exams. The administration of \ac{PP} tests requires substantial resources, including physical materials, venues, and personnel to oversee the testing process. Coordinating these logistics can be time-consuming and prone to errors, leading to inefficiencies and increased costs. Additionally, the manual scoring of these assessments is labor-intensive and susceptible to inconsistencies, further complicating the recruitment process \cite{dineen2012}. 
 
 The ecological validity of traditional recruitment exams is another area of concern. Ecological validity refers to the extent to which the results of an assessment predict real-world job performance. Traditional exams, often designed in controlled environments and standardized formats, may not accurately reflect the complexities and nuances of actual job tasks. This discrepancy can lead to assessments that do not fully capture the skills and abilities required for success in the workplace \cite{schmidt1998}.
 
 The digital transformation of recruitment processes introduces both opportunities and challenges. While digital assessments can offer efficiencies and scalability, they also present new obstacles. Implementing digital testing platforms requires significant investment in technology and infrastructure, as well as training for both administrators and candidates. Furthermore, the shift to digital assessments may inadvertently exclude candidates who lack access to the necessary technology or digital literacy skills, thereby introducing new forms of inequity into the selection process \cite{hausknecht2004}.
 
-Ethical considerations and transparency remain central to the administration of recruitment and selection exams. Clear communication regarding evaluation criteria, scoring methods, and the use of results is essential for maintaining candidate trust and procedural fairness. Compliance with data protection regulations and respect for candidate privacy are also critical to ensure the ethical integrity of the selection process \cite{campion2019practice}. Without transparency and ethical safeguards, organizations risk undermining the legitimacy of their recruitment efforts and eroding public trust.
+Ethical considerations and transparency remain central to the administration of recruitment and selection exams. Clear communication regarding evaluation criteria, scoring methods, and the use of results is essential for maintaining candidate trust and procedural fairness. Compliance with data protection regulations and respect for candidate privacy are also critical to ensure the ethical integrity of the selection process \cite{campion2019}. Without transparency and ethical safeguards, organizations risk undermining the legitimacy of their recruitment efforts and eroding public trust.
 
 In summary, while traditional recruitment and selection exams have served as foundational tools in personnel selection, they present several limitations that can impact fairness, candidate experience, and the overall effectiveness of hiring practices. Addressing these challenges requires a holistic approach that considers the complexities of human behavior, the demands of modern workplaces, and the ethical implications of selection decisions. By acknowledging and mitigating these limitations, organizations can develop more inclusive, effective, and ethical recruitment processes that better align with the diverse needs of today's workforce.
 
@@ -531,12 +526,12 @@ While traditional recruitment exams present significant challenges, emerging alt
     \draw[->, thick] (t5.east) -- (g5.west);
 
     \end{tikzpicture}
-    \caption{Conceptual comparison of traditional and gamified assessments, adapted from \cite{landers2014,georgiou2020,owiwi,equalture,leutner2023}.}
+    \caption{Conceptual comparison of traditional and gamified assessments, adapted from \cite{landers2014,georgiou2020,owiwi2025,equalture2025,armstrong2016}.}
     \label{fig:trad_vs_gamified}
 \end{figure}
 
 Beyond these limitations, an increasing body of research has explored the use of 
-\ac{GAs} as an alternative to traditional recruitment exams. 
+\acp{GA} as an alternative to traditional recruitment exams. 
 Gamification aims to reduce the impersonal and stressful nature of standardized tests 
 by introducing game elements such as narratives, challenges, and feedback. Several 
 studies indicate that this approach can enhance candidate engagement and satisfaction. 
@@ -547,7 +542,7 @@ from providers such as Owiwi, The Talent Games, and Equalture echo these finding
 suggesting that candidates perceive gamified assessments as less intimidating and 
 more motivating.  
 
-In terms of predictive validity, systematic reviews \cite{ramos2022,landers2022} 
+In terms of predictive validity, systematic reviews \cite{aouam2023,landers2022} 
 suggest that gamified assessments can reliably measure the same constructs as 
 traditional methods, such as cognitive ability and personality traits. However, 
 evidence that they outperform established tests on predictive validity remains 
@@ -563,19 +558,15 @@ candidates motivated until the end.
 Finally, gamified assessments have been argued to offer advantages in 
 ecological validity. By simulating work-like situations and embedding decisions 
 in realistic contexts, they can better capture behavioral competencies such as 
-teamwork, adaptability, and communication \cite{leutner2023gamified,aouam2023}. This 
+teamwork, adaptability, and communication \cite{armstrong2016,aouam2023}. This 
 dimension is especially relevant in modern workplaces, where soft skills often 
 play a decisive role in performance but are overlooked in traditional written 
 tests.
 
-
-
 \section{Gamification in Educational and Professional Contexts}
+\label{sec:gamification}
 
-Gamification has emerged over the past decade as a prominent approach for increasing engagement and motivation in domains beyond entertainment, such as education, training, and professional contexts. Deterding et al.\ \cite{deterding2011} defined gamification as the use of game design elements in non-game contexts, an idea that rapidly gained traction both in academic research and industry practice.
-
-In the educational domain, gamification has been shown to enhance student engagement, foster persistence, and improve learning outcomes \cite{hamari2014, dominguez2013}. Similar approaches have been adopted in professional and organizational settings, where gamified solutions have been applied to recruitment, training, and employee motivation \cite{landers2014, armstrong2016}.
-\medskip
+Gamification, broadly defined as the use of game design elements in non-game contexts \cite{deterding2011}, has gained significant traction over the past two decades, particularly in education and professional training. The underlying principle is to leverage mechanisms traditionally associated with games---such as points, leaderboards, badges, and narratives---in order to enhance user engagement, motivation, and learning outcomes \cite{hamari2014,dominguez2013}. While the concept initially found fertile ground in educational settings, where researchers and practitioners explored its potential to increase student motivation and persistence, it has since expanded into workplace environments, including professional development, training, and recruitment \cite{landers2014,armstrong2016}. Figure~\ref{fig:gamification_contexts} summarises this progression.
 
 \begin{figure}[H]
     \centering
@@ -600,11 +591,6 @@ In the educational domain, gamification has been shown to enhance student engage
     \label{fig:gamification_contexts}
 \end{figure}
 \medskip
-Beyond gamification, related approaches include serious games and simulations, which differ in their design purpose but share the goal of leveraging interactive, game-like experiences for skill development and assessment \cite{michael2005, alvarez2018}. Additionally, a number of platforms and frameworks have emerged to support the design and deployment of gamified assessments in professional contexts \cite{owiwipaper, equalture2020, talentgames2021}.
-
-
-
-Gamification, broadly defined as the use of game design elements in non-game contexts, has gained significant traction over the past two decades, particularly in education and professional training. The underlying principle of gamification is to leverage mechanisms traditionally associated with games-such as points, leaderboards, badges, and narratives-in order to enhance user engagement, motivation, and learning outcomes \cite{deterding2011,hamari2014}. While the concept initially found fertile ground in educational settings, where researchers and practitioners explored its potential to increase student motivation and persistence, gamification has since expanded into workplace environments, including professional development, training, and even recruitment.
 
 \begin{figure}[ht]
     \centering
@@ -665,9 +651,9 @@ Gamification also intersects with theories of motivation, particularly \ac{SDT},
 
 However, the evidence is not uniformly positive. While many studies report beneficial effects, others caution that poorly designed gamification systems may result in superficial engagement or even counterproductive outcomes, such as excessive competition or extrinsic motivation that undermines intrinsic interest \cite{hanus2015}. This highlights the importance of thoughtful implementation, where the design of game elements must be carefully tailored to the specific learning or professional context.
 
-In recent years, digital transformation has further amplified the reach of gamification. The proliferation of mobile learning platforms, \ac{MOOCs}, and corporate e-learning systems has created fertile ground for gamification to scale globally. For example, Coursera and Duolingo integrate gamification extensively to maintain learner engagement, while multinational corporations employ gamified platforms to train employees across geographically dispersed teams. Such practices illustrate the versatility of gamification in addressing the diverse needs of learners and professionals alike.
+In recent years, digital transformation has further amplified the reach of gamification. The proliferation of mobile learning platforms, \acp{MOOC}, and corporate e-learning systems has created fertile ground for gamification to scale globally. For example, Coursera and Duolingo integrate gamification extensively to maintain learner engagement, while multinational corporations employ gamified platforms to train employees across geographically dispersed teams. Such practices illustrate the versatility of gamification in addressing the diverse needs of learners and professionals alike.
 
-Although gamification has become a widely adopted concept across different domains, the intensity of research varies significantly by context. Early systematic reviews demonstrated that the education sector dominates the gamification literature, reflecting both the accessibility of educational settings for experimental studies and the strong alignment of gamification with pedagogical goals such as motivation and engagement. In contrast, workplace applications-including employee training, recruitment, and organizational development-remain comparatively underrepresented, despite their potential strategic importance \cite{koivisto2019}.
+Although gamification has become a widely adopted concept across different domains, the intensity of research varies significantly by context. Early systematic reviews demonstrated that the education sector dominates the gamification literature, reflecting both the accessibility of educational settings for experimental studies and the strong alignment of gamification with pedagogical goals such as motivation and engagement. In contrast, workplace applications---including employee training, recruitment, and organizational development---remain comparatively underrepresented, despite their potential strategic importance \cite{koivisto2019}.
 
 Approximately 40\% of published studies are situated in educational contexts, followed by marketing and health-related interventions. Workplace-focused research represents less than one-fifth of the literature, while recruitment and selection in particular have received only limited attention. This imbalance indicates not only a research gap but also an opportunity to expand the role of gamification beyond learning and consumer engagement, toward addressing critical organizational challenges such as talent acquisition and workforce development \cite{koivisto2019}.
 
@@ -692,11 +678,12 @@ Approximately 40\% of published studies are situated in educational contexts, fo
 
 Overall, gamification in educational and professional contexts demonstrates the potential of game-based elements to transform traditional models of learning and training. By leveraging motivational theories and digital technologies, gamification has evolved from an experimental pedagogical tool into a widespread strategy that is reshaping how individuals acquire knowledge and skills. The lessons learned from these contexts provide valuable foundations for understanding how gamification can also be extended to recruitment and selection, where similar challenges of engagement, motivation, and fairness are highly relevant.
 \section{Serious Games and Simulations}
+\label{sec:seriousgames}
 The concept of serious games refers to digital or physical games that are designed with a primary purpose beyond entertainment, such as education, training, health promotion, or professional development. While traditional games are usually developed for leisure and amusement, serious games leverage similar mechanics to foster learning outcomes, behavioral change, or skill acquisition \cite{michael2005}. This makes them conceptually distinct from gamification: whereas gamification incorporates game-like elements into non-game contexts, serious games are full-fledged games built around serious purposes \cite{deterding2011}.
 
 A related but slightly different category is that of simulations, which aim to reproduce real-world environments and processes with high fidelity. Simulations are frequently used in aviation, healthcare, military, and corporate training, where realism is essential to prepare individuals for complex scenarios. Unlike gamification, which often relies on motivational triggers such as points or badges, simulations focus on immersion and authenticity. Nevertheless, overlaps exist, as simulations can also integrate gamification elements to enhance engagement and performance monitoring.
 
-Serious games and simulations have been successfully deployed across a wide range of domains. In education, serious games such as \textit{Quest to Learn} or \textit{DragonBox} foster problem-solving, mathematics learning, and literacy in engaging ways. In healthcare, projects such as \textit{Re-Mission}-a game designed for young cancer patients-have been shown to increase adherence to treatment protocols and improve medical knowledge \cite{boyle2016}. Similarly, motion-based systems like the Nintendo Wii have been adapted to rehabilitation programs, providing patients with enjoyable pathways for physical recovery.
+Serious games and simulations have been successfully deployed across a wide range of domains. In education, serious games such as \textit{Quest to Learn} or \textit{DragonBox} foster problem-solving, mathematics learning, and literacy in engaging ways. In healthcare, projects such as \textit{Re-Mission}---a game designed for young cancer patients-have been shown to increase adherence to treatment protocols and improve medical knowledge \cite{boyle2016}. Similarly, motion-based systems like the Nintendo Wii have been adapted to rehabilitation programs, providing patients with enjoyable pathways for physical recovery.
 
 In professional and corporate contexts, serious games and simulations are widely applied in leadership training, negotiation, customer service, and decision-making. For example, simulation platforms are frequently used in consultancy and business schools to immerse learners in realistic market scenarios where they must make strategic decisions under uncertainty. In defense and aviation, flight simulators and military training games such as \textit{America’s Army} have long histories of being used to prepare soldiers and pilots for real-world tasks under safe but challenging conditions \cite{susi2007}. These applications illustrate the broad adaptability of serious games and simulations to different industries.
 
@@ -727,7 +714,7 @@ Typical Use & Education, marketing, workplace training & Education, awareness, p
 
 Several authors have highlighted that gamification, serious games, and simulations can be distinguished by their degree of gamefulness (the extent to which game elements are integrated into the design) and fidelity (the realism of the experience in mirroring real-world contexts). 
 Gamification typically involves the use of isolated game elements such as points, badges, or leaderboards in otherwise non-game contexts \cite{deterding2011}. 
-Serious games, by contrast, integrate complete game experiences with explicit educational or training goals \cite{alvarez2007,michael2006}. 
+Serious games, by contrast, integrate complete game experiences with explicit educational or training goals \cite{alvarez2007,michael2005}. 
 Simulations are often positioned as high-fidelity models designed to replicate real-world processes or environments, sometimes overlapping with serious games in their application \cite{garris2002}. 
 Figure~\ref{fig:conceptual_positioning} provides a conceptual positioning of these approaches along the two dimensions.
 
@@ -759,12 +746,13 @@ Figure~\ref{fig:conceptual_positioning} provides a conceptual positioning of the
 
     \end{axis}
     \end{tikzpicture}
-    \caption{Conceptual positioning of gamification, serious games, and simulations along dimensions of gamefulness and fidelity, adapted from \cite{deterding2011,alvarez2007,michael2006,garris2002}.}
+    \caption{Conceptual positioning of gamification, serious games, and simulations along dimensions of gamefulness and fidelity, adapted from \cite{deterding2011,alvarez2007,michael2005,garris2002}.}
     \label{fig:conceptual_positioning}
 \end{figure}
 
 In summary, serious games and simulations represent a powerful paradigm for applied learning and training. While distinct from gamification in their scope and design, they share common motivational foundations and can complement each other in practice. The next section explores how these approaches have been implemented within existing platforms and frameworks.
 \section{Existing Platforms and Frameworks}
+\label{sec:platforms}
 Over the past two decades, a wide range of platforms and frameworks have been developed to support the design, implementation, and evaluation of gamified learning experiences and serious games. These solutions can be broadly categorized into (i) commercial platforms aimed at large-scale adoption in education and professional training, and (ii) academic frameworks designed primarily for research, experimentation, and theory testing.
 
 One of the most widely recognized commercial platforms is Duolingo, a language learning application that has become a benchmark for gamification in education. Its design combines elements such as points, levels, streaks, and leaderboards to motivate sustained learner engagement \cite{vesselinov2012,loewen2019}. Similarly, Kahoot! has been extensively adopted in classrooms and corporate training sessions. By incorporating real-time quizzes with immediate feedback and competitive ranking, Kahoot! leverages social dynamics and playful competition to enhance participation \cite{plump2017}. Other notable examples include Classcraft, which transforms classroom management into a role-playing experience, and Habitica, a gamified productivity tool that applies RPG mechanics to everyday tasks \cite{banfield2015}.
@@ -773,7 +761,8 @@ In parallel, the research community has proposed frameworks that provide structu
 
 Despite their widespread use, existing platforms and frameworks present several limitations. Commercial platforms often rely on standardized mechanics (points, badges, leaderboards) that may lack depth and adaptability to specific learning scenarios \cite{dicheva2015}. Academic frameworks, on the other hand, frequently remain conceptual, offering valuable insights but lacking robust tools or standardized implementations for practitioners. Furthermore, empirical studies highlight that over-reliance on extrinsic motivators can reduce long-term engagement if intrinsic motivation is not carefully nurtured \cite{hanus2015,koivisto2019}.
 \section{Summary and Research Gaps}
-This chapter has reviewed the literature on gamification, serious games, and existing platforms and frameworks. Section 3.1 outlined the diverse applications of gamification across education, professional training, and workplace assessment. Section 3.2 examined serious games and simulations as well-established tools for experiential learning, while Section 3.3 analyzed existing platforms and frameworks that provide practical foundations for gamified interventions. 
+\label{sec:gaps}
+This chapter has reviewed the literature on gamification, serious games, and existing platforms and frameworks. Section~\ref{sec:gamification} outlined the diverse applications of gamification across education, professional training, and workplace assessment. Section~\ref{sec:seriousgames} examined serious games and simulations as well-established tools for experiential learning, while Section~\ref{sec:platforms} analyzed existing platforms and frameworks that provide practical foundations for gamified interventions. 
 
 From this review, several research gaps relevant to the present work can be identified:
 
@@ -792,34 +781,35 @@ From this review, several research gaps relevant to the present work can be iden
 These gaps highlight the need for research that systematically analyzes correlations between gameplay results and standardized questionnaires across multiple dimensions (system design, engagement, personality, and player types). The following chapters present the system architecture and implementation developed to address this gap, combining behavioral data from a gamified system with validated psychometric and experiential measures.
 
 \chapter{System Architecture}
+\label{chap:architecture}
 
 The architecture of the developed system is designed to support a seamless integration between the interactive game environment and the data collection processes necessary for subsequent analysis. Broadly, the system consists of two complementary data sources: (i) performance data generated during gameplay, and (ii) survey data collected through a post-game questionnaire. Figure~\ref{fig:system_flow} illustrates the main components and their interactions.
 
-The system begins with an introductory phase where candidates are presented with the study rules, the objectives of the game, and the informed consent form. This ensures ethical compliance and provides participants with the necessary context to engage in the following activities. After the introduction, players proceed to a short tutorial, which allows them to become familiar with the game controls and mechanics before engaging in the actual mini-games. This stage was designed to reduce potential learning effects during the evaluation and ensure more reliable performance data.
+The system begins with an introductory phase presenting the study rules, the objectives of the game, and the informed consent form, whose contents and ethical rationale are detailed in Section~\ref{sec:user_testing}. After the introduction, players proceed to a short tutorial, which allows them to become familiar with the game controls and mechanics before engaging in the actual mini-games. This stage was designed to reduce potential learning effects during the evaluation and ensure more reliable performance data.
 
 Following the tutorial, participants complete a linear sequence of mini-games. These mini-games are designed to assess different cognitive, problem-solving, and memory-related skills. An exception is the \textit{Paintings} mini-game, which is interleaved throughout the session and concluded at the end of the game. At the conclusion of each mini-game, key performance metrics (e.g., completion time, number of correct and incorrect attempts, skipped attempts, or level progression) are automatically exported to a shared Google Sheet through the Google Sheets API. This continuous data export mechanism ensures that no data is lost and that results are logged immediately after each task, reducing the dependency on post-session manual data collection.
 
 Once the gameplay is complete, participants are redirected to a final questionnaire implemented in Google Forms. Unlike the game, this component does not interact with the Unity environment or export data into the same repository. Instead, responses are stored directly in Google Forms and accessed separately for analysis. The questionnaire captures multiple dimensions of the participant experience, including usability (SUS), engagement (GEQ), and personality traits (IPIP-based inventory), as well as player type assessment and custom-designed items related to system design.
 
-To conclude the experimental flow, the system provides participants with a debriefing screen immediately after the questionnaire is completed. This stage is not interactive but serves an important purpose: it informs participants about the study’s objectives, reassures them of the confidentiality of their data, and thanks them for their contribution. By including a debriefing, the system ensures that participants leave the experience with a clear understanding of how their input will be used, which contributes both to the ethical soundness of the project and to maintaining transparency between researchers and participants.
+To conclude the experimental flow, the system presents a debriefing screen immediately after the questionnaire is completed. This stage is not interactive; its purpose and ethical justification are discussed in Section~\ref{sec:user_testing}.
 
 Thus, the overall architecture can be characterized by two parallel data pipelines: (i) in-game behavioral and performance metrics automatically logged in Google Sheets, and (ii) subjective post-game feedback stored in Google Forms. This separation reflects both the technical constraints of the platforms and the methodological aim of triangulating objective behavioral measures with subjective self-reported data. The combination of these two sources provides a robust dataset for analyzing correlations between game performance, player profiles, and user experience.
 
 
-The system integrates nine mini-games, of which seven were directly implemented by the author. The full set is as follows:
+The system integrates ten activities---a tutorial and nine mini-games---of which seven mini-games were directly implemented by the author. The full set is as follows:
 \begin{itemize}
     \item \textbf{Tutorial (not implemented by the author):} Introduces the participant to the control scheme and mechanics in a safe environment without performance pressure.
-    \item \textbf{Cards:} A memory-based game where participants match cards. Data collected: Timestamp, ID, Game Type, Total time to complete, Levels completed, Final Level, Correct Attempts, Wrong Attempts.
-    \item \textbf{Computer Bugs:} Participants identify bugs in a sequence. Data collected: Timestamp, ID, Game Type, Total time to complete, Levels Completed, Final Level, Correct Attempts, Wrong Attempts, Attempts Skipped.
-    \item \textbf{Prison:} A puzzle where players must escape captivity by finding the correct code. Data collected: Timestamp, ID, Game Type, Total time to complete, Code, Attempts until correct, Time until free.
-    \item \textbf{Symbols:} A perception task requiring recognition of valid symbols among distractors. Data collected: Timestamp, ID, Game Type, Total time to complete, Correct Attempts, Wrong Attempts.
-    \item \textbf{Letters:} A sequence-completion mini-game. Data collected: Timestamp, ID, Game Type, Total time to complete, Correct Attempts, Wrong Attempts.
-    \item \textbf{Synonyms:} A language-based game where participants match synonyms. This game is restricted to Portuguese-speaking participants. Data collected: Timestamp, ID, Game Type, Total time to complete, Correct Attempts, Wrong Attempts.
-    \item \textbf{Paintings:} Integrated throughout the experience, this game requires remembering paintings seen throughout the game. It is the last mini-game to conclude. Data collected: Timestamp, ID, Game Type, Total time to complete, Correct Attempts, Wrong Attempts, Missed Paintings.
+    \item \textbf{Cards:} A short-term memory task in which participants reproduce a sequence of cards.
+    \item \textbf{Computer Bugs:} A visual discrimination task in which participants locate target symbols among distractors.
+    \item \textbf{Prison:} A problem-solving puzzle in which players must escape captivity by inferring the correct code.
+    \item \textbf{Symbols:} A spatial reasoning task requiring identification of mirrored variants of a reference symbol.
+    \item \textbf{Letters:} A sequence-completion task assessing inductive reasoning.
+    \item \textbf{Synonyms:} A semantic reasoning task, available only in Portuguese and therefore restricted to Portuguese-speaking participants.
+    \item \textbf{Paintings:} A long-term memory task interleaved throughout the session and concluded at the end.
     \item \textbf{Beach and Maze (not implemented by the author):} Additional exploratory and navigational tasks used in the system.
 \end{itemize}
 
-Each mini-game automatically records performance metrics in real time. These include completion times, number of correct and incorrect attempts, skipped attempts, and other game-specific details. All collected data is exported to a Google Spreadsheet via Google Docs integration. This ensures that results are stored securely and can be easily accessed for later statistical analysis. 
+Each mini-game automatically records its own performance metrics in real time and exports them to a Google Spreadsheet, so that results are stored securely and remain available for later statistical analysis. The specific variables logged by each mini-game are listed in Table~\ref{tab:minigames_overview}. 
 
 The questionnaire administered at the end of the game is also designed for digital data collection. Its results are exported in the same manner, enabling researchers to align gameplay metrics with questionnaire responses at the participant level.
 
@@ -861,7 +851,8 @@ To visualize the architecture and flow of the system, Figure~\ref{fig:system_flo
     \caption{Flow of the system architecture, highlighting continuous data export from mini-games to Google Sheets, and survey responses stored directly in Google Forms.}
     \label{fig:system_flow}
 \end{figure}
-\chapter{System Implementation}
+\chapter{System Implementation and Assessment Instruments}
+\label{chap:implementation}
 
 \section{Development in Unity and Core Features}
 \label{sec:development}
@@ -877,9 +868,10 @@ The user interface (UI) was designed with both usability and immersion in mind. 
 To ensure reliable data collection for later analysis, all logged variables were stored as integers (e.g., number of correct/incorrect attempts, level reached, or time in seconds). This decision was made to simplify statistical analysis and integration with external tools.  
 \medskip
 
+\section{Mini-Games}
 \label{sec:minigames}
 
-The system integrates a set of seven mini-games, each designed to assess specific cognitive or behavioral aspects of the players. These mini-games were inspired by well-established cognitive tasks but were adapted to fit the game’s narrative context and technical constraints of WebGL deployment.  
+The system integrates a set of seven mini-games implemented by the author, each designed to assess specific cognitive or behavioral aspects of the players. These mini-games were inspired by well-established cognitive tasks but were adapted to fit the game’s narrative context and technical constraints of WebGL deployment.  
 
 The \textit{Cards} mini-game is a short-term memory task. The player is shown a sequence of cards for a limited time and must subsequently recall and order the correct cards in a selection area. The task runs for a maximum of three minutes, during which each correct attempt increases the sequence length, progressively testing memory capacity. Logged metrics include total time, levels completed, final level reached, and the number of correct and incorrect attempts.  
 
@@ -943,13 +935,12 @@ Several categories of bugs were identified during development:
 In addition to bug fixing, several quality of life (QoL) improvements were introduced based on player feedback and iterative testing:
 \begin{itemize}
     \item A compass bar or directional arrow was implemented to help players navigate between objectives.
-    \item Each minigame was structured into three phases: an explanation/tutorial, the gameplay itself, and a results screen providing immediate feedback.
     \item Key bindings and on-screen instructions were standardized across all scenes to reduce confusion.
     \item Menu accessibility was improved by ensuring that the \texttt{ESC} key consistently opened the in-game menu.
     \item Load times and reset functions were optimized to minimize waiting and maximize fluidity of the experience.
 \end{itemize}
 
-Since the game was intended to be hosted on \texttt{itch.io}, significant effort was made to ensure compliance with WebGL constraints. The final build was optimized to remain under the platform’s maximum file size (approximately 300 MB) while maintaining visual fidelity. The performance of the WebGL build was compared with the Unity editor, and while reduced graphical quality was unavoidable in the browser version, optimizations ensured the game was playable across major browsers including Chrome, Firefox, and Edge.
+The size and performance constraints described in Section~\ref{sec:development} were verified against the final build. Performance in the browser was compared with the Unity editor, and while some loss of graphical quality was unavoidable, the optimizations ensured the game remained playable across Chrome, Firefox, and Edge.
 
 The feedback questionnaire distributed after user testing sessions provided valuable insights. Participants reported common bugs and technical issues, indicated the average time required to complete the full experience, and highlighted difficulties with specific minigames. This information was used to prioritize fixes and improvements, ensuring that the final system was both stable and user-friendly. The iterative loop between user testing, feedback collection, and development adjustments played a crucial role in refining the quality of the game.
 
@@ -974,55 +965,183 @@ Through this process, it became evident that performance optimization for WebGL 
 \label{fig:minimal-testing-loop}
 \end{figure}
 
+\section{The Paper-and-Pencil Comparison Condition}
+\label{sec:paper_battery}
 
+Evaluating whether a gamified system can stand in for a conventional assessment
+requires a conventional assessment to compare it against. Traditional cognitive
+instruments remain the reference point in personnel selection, both because of
+the accumulated evidence on their criterion-related validity
+\cite{schmidt1998,sackett2022} and because they are the format candidates and
+practitioners actually recognise. A \ac{PP} battery was therefore constructed
+and administered to every participant immediately before the gamified session.
 
-\chapter{Experimental Evaluation}
-\section{User Testing with the Final System}
-The experimental evaluation of the final system was conducted through controlled user testing sessions. The goal of these tests was not only to validate the functionality and playability of the gamified assessment but also to ensure that the process respected ethical standards and produced data suitable for subsequent analysis. To this end, several safeguards were put in place regarding recruitment, consent, data collection, and testing conditions. 
+Two considerations shaped its design. First, the comparison is only informative
+if the two modes are aimed at the same targets: a correlation between an
+arbitrary paper test and an arbitrary mini-game would say little about
+measurement equivalence. Each exercise was consequently written to address the
+construct exercised by one specific mini-game, following the broad ability
+distinctions of the Cattell--Horn--Carroll framework \cite{mcgrew2009}. Second,
+the battery had to remain short enough to precede a full gameplay session
+without exhausting participants, which ruled out adopting complete standardised
+instruments and favoured brief, purpose-built exercises modelled on classical
+task paradigms.
 
-The expected number of participants was set at approximately 40, a sample size considered sufficient to capture a variety of perspectives while minimizing the risk of bias from smaller or more homogeneous groups. A minimum age requirement of 18 years was enforced to ensure that all individuals could legally provide informed consent without parental or guardian involvement. Recruitment took place on a voluntary basis, with interested individuals contacting one of the examiners (the author or a colleague) to express their willingness to participate. This approach allowed for transparent and participant-driven engagement in the study. 
+\subsection{Structure of the Battery}
 
-Ethical considerations were central to the design of the evaluation. In order to comply with data protection standards and to avoid legal complications, no personally identifiable information was collected at any stage of the process. Participants were assigned a random identification code, which was used exclusively for data organization. As a result, it was impossible to link gameplay outcomes or questionnaire responses to specific individuals.
+The battery comprises seven exercises. Six are scored and each corresponds to
+one mini-game; the seventh is a set of situational scenarios that was retained
+for qualitative purposes but excluded from scoring, for reasons explained below.
+Table~\ref{tab:paper_battery} summarises the correspondence.
 
-Before beginning the experiment, each participant was provided with an informed consent form. This document clearly described the purpose of the study, the type of data to be collected, and how these data would be used. It also outlined the potential benefits (e.g., receiving a shopping coupon as compensation), and reassured participants of their right to withdraw at any time without negative consequences. Only after reading, understanding, and signing this consent form could a participant proceed with the testing session. This process ensured that participation was both informed and voluntary. 
+The short-term memory exercise presents a word list for a limited period and
+requires reproduction in the exact order presented, following the logic of
+classical span tasks \cite{conway2005}. The symbols exercise asks participants
+to locate target figures among rotated and mirrored distractors across four
+levels of increasing difficulty, while the mirrored-symbols exercise isolates
+the mental-rotation component that underlies the corresponding mini-game
+\cite{shepard1971,vandenberg1978}. The letter-sequence exercise presents
+alphabetic series to be continued, a paradigm long used to operationalise
+inductive reasoning over sequential patterns \cite{simon1963}. The synonyms
+exercise targets verbal and semantic ability, and the long-term memory exercise
+asks participants to recognise material encountered earlier in the session.
 
-All user testing sessions were conducted in a controlled environment designed to minimize external influences. The assessment took place in a safe and quiet setting, with only the participant (acting as the player) and the two examiners present. The system was deployed on a laptop to reflect a typical usage scenario, but standardized to maintain uniform testing conditions across all sessions. The game was accessed via a browser through the \textit{itch.io} platform, ensuring compatibility with the final distribution medium. 
+\begin{table}[H]
+\centering
+\caption{Correspondence between the paper-and-pencil exercises, the constructs
+targeted, and the mini-games they mirror.}
+\label{tab:paper_battery}
+\small
+\begin{tabular}{|p{0.5cm}|p{3.1cm}|p{3.6cm}|p{1.1cm}|p{3.1cm}|}
+\hline
+\textbf{\#} & \textbf{Exercise} & \textbf{Construct} & \textbf{Max.} & \textbf{Mini-game} \\
+\hline
+1 & Short-term memory & Immediate recall, order retention & 10 & Cards \\
+\hline
+2 & Symbols (4 levels) & Visual discrimination, pattern recognition & 21 & Computer Bugs \\
+\hline
+3 & Mirrored symbols & Spatial reasoning, mental rotation & 19 & Symbols \\
+\hline
+4 & Letter sequences & Inductive reasoning & 30 & Letters \\
+\hline
+5 & Situational scenarios & Situational judgment & --- & (none) \\
+\hline
+6 & Synonyms & Verbal and semantic ability & 51 & Synonyms \\
+\hline
+7 & Long-term memory & Delayed recognition memory & 10 & Paintings \\
+\hline
+\end{tabular}
+\end{table}
 
-This controlled setup guaranteed that the collected data were not influenced by extraneous variables such as device performance or uncontrolled interruptions. Moreover, by having the examiners present, it was possible to monitor the session, provide clarifications if necessary, and ensure adherence to the ethical guidelines. Importantly, the examiners refrained from interfering with gameplay itself, allowing the participant to engage naturally with the system.
+Three mini-games have no counterpart in the battery. \textit{Prison} depends on
+spatial exploration and environmental inference that cannot be reproduced on
+paper without changing the task entirely, and \textit{Beach} and \textit{Maze}
+are navigational activities that were not implemented by the author. The
+comparison between modes is therefore restricted to the six matched pairs.
 
-Although ethical considerations could be treated as a separate section, they were intrinsically linked to the design and execution of the user testing process. The anonymity of the data, the use of informed consent, the right to withdraw, and the presence of a debriefing session at the end of the questionnaire all highlight the commitment to responsible research practices. The debriefing was particularly important, as it provided participants with additional context on the goals of the study, reassured them about the use of their data, and ensured closure of the testing experience. 
+\subsection{Scoring and Normalisation}
 
-By integrating these ethical and methodological safeguards into the experimental design, the evaluation process not only preserved participant well-being but also enhanced the credibility and reliability of the collected data. The resulting dataset, composed exclusively of anonymized gameplay metrics and questionnaire responses, thus provides a strong foundation for subsequent analysis.
+Scoring was deliberately strict: an item counts as correct only when it is
+entirely correct. In the short-term memory exercise this means that all words
+must be recalled and in the exact order presented; a partially correct sequence
+scores zero. This rule removes the need for judgement calls by the examiner and
+keeps the paper scores on the same all-or-nothing footing as the automatic
+scoring applied in the mini-games.
 
+The six scored exercises differ greatly in length, from ten items in the memory
+tasks to fifty-one in the synonyms exercise. Summing raw scores would therefore
+let the longest exercise dominate the total. Each exercise was instead converted
+to a percentage of its own maximum, and the six percentages averaged with equal
+weight, so that every construct contributes equally to the composite regardless
+of how many items it contains. The individual percentages are retained in the
+dataset, which allows the composite to be recomputed under different weighting
+schemes should later analyses require it.
+
+\subsection{The Unscored Situational Exercise}
+
+Exercise~5 presented short workplace scenarios and asked participants to
+describe how they would respond. It was included because \acp{SJT} are a
+standard component of contemporary selection batteries and because the
+gamified system makes implicit behavioural demands that a purely cognitive
+battery does not capture \cite{mcdaniel2007}. It was ultimately excluded from
+scoring: the responses were open-ended and no empirically keyed scoring
+protocol had been developed in advance, and scoring \acp{SJT} post hoc against
+an improvised key would produce numbers without defensible psychometric
+meaning. The responses were retained as qualitative material and the exercise
+is excluded from every quantitative analysis reported in this dissertation.
+
+\subsection{Administration}
+
+The battery was administered on paper, in the same quiet room and under the same
+supervision as the gameplay session described in
+Section~\ref{sec:user_testing}. Participants recorded only their session
+identifier, the date, the start time, and their answers, so that the paper
+records carry no more identifying information than the game logs. The examiner
+provided clarification on the instructions when asked but gave no feedback on
+performance, and no time pressure was applied beyond the limits stated in each
+exercise.
+
+Administering the reference battery on paper rather than on screen was a
+deliberate choice, since the comparison of interest in this dissertation is
+between a conventional assessment and a gamified one, and the conventional
+format that candidates still encounter is the printed test. It does, however,
+introduce a second difference between the conditions alongside gamification,
+namely the delivery medium. Meta-analytic work on testing mode indicates that
+paper and computer administrations of cognitive measures are broadly equivalent
+when content and conditions are comparable
+\cite{mead1993,wang2008}, which supports treating the medium as a
+secondary factor here; it does not eliminate it, and the point is taken up again
+in Section~\ref{sec:study_limitations}.
+
+\subsection{Interpreting the Comparison}
+
+The purpose of the battery is convergent: if the mini-games measure what they
+were designed to measure, participants who score well on an exercise should tend
+to score well on the mini-game matched to it. Evidence that game-like tasks can
+recover variance captured by conventional cognitive measures is well established
+\cite{quiroga2015,mcpherson2008,quiroga2019}, and studies of gamified selection
+instruments report comparable, if context-dependent, patterns
+\cite{georgiou2019,landers2022,nikolaou2025}.
+
+Two limits on this interpretation should be stated at the outset. The battery is
+purpose-built rather than a validated instrument, so it provides a concurrent
+reference point rather than a criterion in any formal sense; a weak correlation
+is as easily attributed to the exercise as to the mini-game. And with thirty
+participants the confidence intervals around any correlation coefficient are
+wide, so the analysis in Section~\ref{sec:results} is framed as exploratory
+throughout.
 
 \section{Questionnaires and Measures}
+\label{sec:questionnaires}
 In order to complement gameplay data with insights into user perception, motivation, and experience, a series of validated questionnaires were employed. These instruments were selected to cover different but complementary dimensions: usability, player experience, personality traits, and player type orientation. The combined use of these measures enabled a multidimensional analysis of how participants interacted with the gamified assessment system. 
 
 \subsection{System Usability Scale}
 
-The System Usability Scale (SUS) is one of the most widely used tools for assessing the usability of interactive systems. It consists of 10 items with responses on a five-point Likert scale ranging from "strongly disagree" to "strongly agree." The SUS provides a single score that reflects the overall usability of a system, making it particularly useful in contexts where comparative benchmarks are relevant. 
+The \ac{SUS} \cite{brooke1996} is one of the most widely used tools for assessing the usability of interactive systems. It consists of 10 items with responses on a five-point Likert scale ranging from \enquote{strongly disagree} to \enquote{strongly agree}. The SUS provides a single score that reflects the overall usability of a system, making it particularly useful in contexts where comparative benchmarks are relevant. 
 
-In this study, the SUS was administered immediately after gameplay. Participants’ responses allowed for the evaluation of whether the gamified assessment environment was intuitive, easy to use, and appropriately designed for its intended purpose. The SUS items were drawn directly from a standardized version available through SurveyLab, which preserves the original wording and scale to ensure comparability across studies. 
+In this study the \ac{SUS} was administered twice, once with the \ac{PP} battery as its referent and once with the gamified system as its referent, using the same ten items in both cases. This yields two usability scores per participant and, with them, a direct within-subject comparison of how the two assessment modes were perceived. The items follow the original wording; responses were recorded on a five-point scale and stored on a 0--4 range, so that odd-numbered items are scored directly, even-numbered items are reversed as $4 - x$, and the sum is multiplied by 2.5 to yield the conventional 0--100 score.
+
+Two published reference points support the interpretation of these scores. Bangor et al.\ \cite{bangor2009} derived adjective bands from a large corpus of \ac{SUS} administrations, placing the boundary between \enquote{OK} and \enquote{Good} at 71.4 and between \enquote{Good} and \enquote{Excellent} at 85.5, together with acceptability ranges that treat scores below 50 as not acceptable and above 70 as acceptable \cite{bangor2008}. A mean of approximately 68 is commonly used as the benchmark separating above- from below-average systems \cite{lewis2018}. These bands are used throughout this dissertation; the corresponding bands reported for the other instruments are descriptive conventions rather than published norms, as explained in each subsection below. 
 
 \subsection{Game Experience Questionnaire}
 
-To capture the subjective experience of playing the game, the Game Experience Questionnaire (GEQ) was employed. The GEQ measures multiple dimensions of player experience, such as immersion, flow, competence, challenge, positive affect, and tension. By doing so, it provides a detailed picture of how players engage emotionally and cognitively with a game. 
+To capture the subjective experience of playing the game, the \ac{GEQ} was employed. The GEQ measures multiple dimensions of player experience, such as immersion, flow, competence, challenge, positive affect, and tension. By doing so, it provides a detailed picture of how players engage emotionally and cognitively with a game. 
 
-In this evaluation, the GEQ was used to assess whether the gamified environment could replicate or approximate the engagement levels typically observed in entertainment-focused games, while still serving its assessment-oriented purpose. This measure was selected based on its extensive use in the literature and its strong validation history \cite{ijsselsteijn2013geq}. Responses to the GEQ provided critical insights into whether the system successfully balanced fun and functionality. 
+In this evaluation, the GEQ was used to assess whether the gamified environment could replicate or approximate the engagement levels typically observed in entertainment-focused games, while still serving its assessment-oriented purpose. This measure was selected based on its extensive use in the literature and its strong validation history \cite{ijsselsteijn2013}. Responses to the GEQ provided critical insights into whether the system successfully balanced fun and functionality. 
 
 \subsection{Personality Inventory (IPIP-BFM-20)}
 
-Because personality can influence both gameplay style and performance in assessment tasks, the study incorporated a personality inventory based on the International Personality Item Pool (IPIP). Specifically, the short IPIP-BFM-20 questionnaire was used, which is a validated tool for measuring the Big Five personality traits: openness, conscientiousness, extraversion, agreeableness, and neuroticism. 
+Because personality can influence both gameplay style and performance in assessment tasks, the study incorporated a personality inventory drawn from the \ac{IPIP} \cite{goldberg2006}, a public-domain pool of items developed to provide freely usable alternatives to proprietary personality inventories. The instrument administered is a twenty-item subset of Goldberg's Big-Five Factor Markers \cite{goldberg1992,goldberg2006}, comprising four items for each of the five factors: openness, conscientiousness, extraversion, agreeableness, and neuroticism. 
 
-The decision to use this shortened version was motivated by the need to reduce participant fatigue, while still capturing robust data on personality. The adaptation was drawn from the validated short IPIP-BFM-20 version \cite{ipip20}, ensuring that results could be compared with other studies in the field. By integrating personality data, it became possible to analyze whether individual differences influenced not only in-game behavior but also responses to the usability and experience questionnaires. 
+The decision to use a shortened form was motivated by the need to reduce participant fatigue while still obtaining usable data on all five factors. Eight of the twenty items are negatively keyed and were reversed as $6 - x$ before averaging; each factor score is the mean of its four items on the 1--5 scale. Two caveats should be recorded. The items were administered in English to a predominantly Portuguese sample, and a twenty-item subset is necessarily less reliable than the full fifty-item marker set, so the factor scores are treated here as broad indicators rather than precise trait estimates. Furthermore, personality scores of this kind are normally interpreted against a normative sample; no Portuguese normative sample was available for this subset, so the descriptive bands reported in Section~\ref{sec:results} refer to position on the response scale and not to standing relative to any population. 
 
 \subsection{Player Type Assessment}
 
 Finally, a Player Type Assessment was included to evaluate participants’ orientation towards casual or hardcore gameplay styles. This dimension was considered important because the degree of familiarity and commitment to video games could affect both performance in the mini-games and the subjective perception of the system. 
 
-The instrument chosen was the Casual-Hardcore Assortment Scale, developed and validated by Ghețău \cite{ghetau2022}. This scale consists of items designed to measure the extent to which a participant identifies with casual versus hardcore gaming attitudes. Integrating this assessment ensured that potential differences in user experience could be interpreted not only in terms of general usability or personality, but also through the lens of prior gaming dedication. 
+The instrument chosen was the Casual-Hardcore Assortment Scale, developed and validated by Ghețău \cite{ghetau2022}. Five items were administered, all keyed in the same direction on a 1--5 scale and averaged, so that a higher score indicates a more hardcore profile. As with the personality inventory, no published cut-points are available for this scale, and the categories reported in Section~\ref{sec:results} are descriptive divisions of the response range rather than established classifications. Integrating this assessment ensured that potential differences in user experience could be interpreted not only in terms of general usability or personality, but also through the lens of prior gaming dedication. 
 
-Together, these four instruments-SUS, GEQ, IPIP-BFM-20, and the Player Type Assessment-provided a comprehensive understanding of how users perceived and interacted with the gamified assessment system. While the SUS focused on usability, the GEQ provided insights into the emotional and cognitive experience of gameplay. The IPIP-BFM-20 accounted for stable individual differences in personality, and the Player Type Assessment contextualized responses within participants’ gaming habits. This multidimensional approach ensured that the evaluation captured not only system functionality but also the human factors that critically shape interaction and engagement. 
+Together, these four instruments---SUS, GEQ, IPIP-BFM-20, and the Player Type Assessment---provided a comprehensive understanding of how users perceived and interacted with the gamified assessment system. While the SUS focused on usability, the GEQ provided insights into the emotional and cognitive experience of gameplay. The IPIP-BFM-20 accounted for stable individual differences in personality, and the Player Type Assessment contextualized responses within participants’ gaming habits. This multidimensional approach ensured that the evaluation captured not only system functionality but also the human factors that critically shape interaction and engagement. 
 
 \begin{figure}[H]
 \centering
@@ -1044,16 +1163,258 @@ Together, these four instruments-SUS, GEQ, IPIP-BFM-20, and the Player Type Asse
 
 \end{tikzpicture}
 \caption{Overview of questionnaires and their contribution to the evaluation.}
+\label{fig:questionnaires_overview}
 \end{figure}
 
+\chapter{Experimental Evaluation}
+\label{chap:evaluation}
 
+\section{Experimental Design}
+\label{sec:design}
 
-\section{Data Extraction and Results Analysis}
+The evaluation followed a within-subjects design in which every participant
+completed both assessment conditions: a traditional \ac{PP} battery and the
+gamified system described in Chapters~\ref{chap:architecture}
+and~\ref{chap:implementation}. This design was chosen because it holds
+individual differences in ability constant across conditions. The question at
+stake is whether the two modes rank the same person in the same way, and
+answering it requires both measurements from each individual; splitting
+participants into two independent groups would have left nobody with a score in
+both modes, making the comparison impossible.
+
+Both conditions were administered within a single session, the \ac{PP} battery
+first and the gamified system after a short break. This order was fixed rather
+than counterbalanced: all thirty
+participants took the paper battery first. The consequence is that any practice,
+fatigue, or carry-over effect is confounded with the assessment mode, and the
+meta-analytic evidence on retesting shows that such effects are not negligible
+even across short intervals \cite{hausknecht2007}. This constraint is revisited
+in Section~\ref{sec:study_limitations}.
+
+\section{Participants, Procedure and Ethical Considerations}
+\label{sec:user_testing}
+The experimental evaluation of the final system was conducted through controlled user testing sessions. The goal of these tests was not only to validate the functionality and playability of the gamified assessment but also to ensure that the process respected ethical standards and produced data suitable for subsequent analysis. To this end, several safeguards were put in place regarding recruitment, consent, data collection, and testing conditions. 
+
+The expected number of participants was set at approximately 40, a sample size considered sufficient to capture a variety of perspectives while minimizing the risk of bias from smaller or more homogeneous groups. A minimum age requirement of 18 years was enforced to ensure that all individuals could legally provide informed consent without parental or guardian involvement. Recruitment took place on a voluntary basis, with interested individuals contacting one of the examiners (the author or a colleague) to express their willingness to participate. This approach allowed for transparent and participant-driven engagement in the study. 
+
+Ethical considerations were central to the design of the evaluation. In order to comply with data protection standards and to avoid legal complications, no personally identifiable information was collected at any stage of the process. Participants were assigned a random identification code, which was used exclusively for data organization. As a result, it was impossible to link gameplay outcomes or questionnaire responses to specific individuals.
+
+Before beginning the experiment, each participant was provided with an informed consent form. This document clearly described the purpose of the study, the type of data to be collected, and how these data would be used. It also outlined the potential benefits (e.g., receiving a shopping coupon as compensation), and reassured participants of their right to withdraw at any time without negative consequences. Only after reading, understanding, and signing this consent form could a participant proceed with the testing session. This process ensured that participation was both informed and voluntary. 
+
+All user testing sessions were conducted in a controlled environment designed to minimize external influences. The assessment took place in a safe and quiet setting, with only the participant (acting as the player) and one examiner present. The system was deployed on a laptop to reflect a typical usage scenario, but standardized to maintain uniform testing conditions across all sessions. The game was accessed via a browser through the \textit{itch.io} platform, ensuring compatibility with the final distribution medium. 
+
+This controlled setup guaranteed that the collected data were not influenced by extraneous variables such as device performance or uncontrolled interruptions. Moreover, the presence of an examiner made it possible to monitor the session, provide clarifications if necessary, and ensure adherence to the ethical guidelines. Importantly, the examiner refrained from interfering with gameplay itself, allowing the participant to engage naturally with the system.
+
+Although ethical considerations could be treated as a separate section, they were intrinsically linked to the design and execution of the user testing process. The anonymity of the data, the use of informed consent, the right to withdraw, and the presence of a debriefing session at the end of the questionnaire all highlight the commitment to responsible research practices. The debriefing was particularly important, as it provided participants with additional context on the goals of the study, reassured them about the use of their data, and ensured closure of the testing experience. 
+
+By integrating these ethical and methodological safeguards into the experimental design, the evaluation process not only preserved participant well-being but also enhanced the credibility and reliability of the collected data. The resulting dataset, composed exclusively of anonymized gameplay metrics and questionnaire responses, thus provides a strong foundation for subsequent analysis.
+
+\section{Results}
+\label{sec:results}
+
+This section reports the descriptive results of the three datasets collected:
+the in-game performance logs, the paper-and-pencil battery, and the
+post-session questionnaire. The purpose here is to establish what was observed;
+the interpretation of these observations, and the correlational analysis between
+the two assessment modes, are the subject of Chapter~\ref{chap:discussion}.
+
+The three datasets were cleaned and cross-checked before analysis, and records
+that were incomplete or irrelevant to the comparison were discarded. Thirty
+complete cases remained.
+
+\subsection{Sample}
+
+Thirty participants completed the full protocol. Twenty identified as male,
+eight as female, and two preferred not to state their gender. The sample is
+young: twenty-three participants were in the 18--25 bracket, six in the 26--35
+bracket, and one above 35. This concentration reflects the voluntary,
+convenience-based recruitment described in
+Section~\ref{sec:user_testing} and is a relevant constraint on the
+generalisability of what follows.
+
+Self-reported prior experience with video games was high
+($M = 3.83$, $SD = 1.29$ on a 1--5 scale). On the Casual--Hardcore
+Assortment Scale the sample was distributed across the whole range
+($M = 2.69$, $SD = 1.14$): seven participants fell in the lowest band, seven in
+the second, four in the middle, eleven in the fourth, and one in the highest.
+The sample is therefore not composed predominantly of either non-players or
+dedicated players.
+
+\subsection{Usability: The Two SUS Administrations}
+
+Because the \ac{SUS} was administered once for each assessment mode, the two
+scores can be compared within each participant. The gamified system scored
+higher on average ($M = 81.67$, $SD = 11.57$) than the paper battery
+($M = 75.08$, $SD = 11.59$), a mean within-subject difference of $6.58$ points
+($SD = 10.03$). Both means sit above the benchmark of approximately 68
+\cite{lewis2018}, and both fall in the \enquote{Good} band of the adjective
+scale \cite{bangor2009}.
+
+The spread of the difference is wider than the difference itself, ranging from
+$-22.5$ to $+27.5$ points. Twenty-two participants gave the game the higher
+score, six gave the paper battery the higher score, and two rated the two modes
+equally. On the acceptability ranges \cite{bangor2008}, twenty-four of the
+thirty game scores fall in the acceptable range against twenty-one of the paper
+scores.
+
+\subsection{Player Experience}
+
+Table~\ref{tab:geq_results} reports the seven components of the \ac{GEQ} Core
+Module. The profile is one of positive engagement with low negative affect:
+Positive affect is the highest component and Tension/Annoyance and Negative
+affect are the two lowest, each below 0.6 on the 0--4 scale. Competence,
+Immersion, Flow, and Challenge cluster together between 2.3 and 2.6.
+
+\begin{table}[H]
+\centering
+\caption{Game Experience Questionnaire, Core Module ($N = 30$, scale 0--4).}
+\label{tab:geq_results}
+\begin{tabular}{|l|c|c|c|}
+\hline
+\textbf{Component} & \textbf{Mean} & \textbf{SD} & \textbf{Range} \\
+\hline
+Positive affect & 3.15 & 0.60 & 1.80--4.00 \\
+\hline
+Sensory and imaginative immersion & 2.56 & 0.63 & 1.50--4.00 \\
+\hline
+Competence & 2.53 & 0.76 & 0.20--3.40 \\
+\hline
+Flow & 2.48 & 0.71 & 1.20--4.00 \\
+\hline
+Challenge & 2.32 & 0.62 & 0.60--3.20 \\
+\hline
+Tension/Annoyance & 0.60 & 0.68 & 0.00--2.33 \\
+\hline
+Negative affect & 0.56 & 0.59 & 0.00--2.25 \\
+\hline
+\end{tabular}
+\end{table}
+
+\subsection{Personality}
+
+Scores on the five factors of the personality inventory were, on a 1--5 scale:
+Agreeableness $M = 3.44$ ($SD = 0.71$), Openness $M = 3.43$ ($SD = 0.74$),
+Conscientiousness $M = 3.28$ ($SD = 0.86$), Neuroticism $M = 2.74$
+($SD = 1.00$), and Extraversion $M = 2.69$ ($SD = 1.15$). As noted in
+Section~\ref{sec:questionnaires}, these values describe position on the response
+scale and not standing relative to a normative population. The standard
+deviations for Extraversion and Neuroticism are large relative to the scale,
+indicating substantial dispersion on those two factors.
+
+\subsection{Paper-and-Pencil Battery}
+
+Table~\ref{tab:paper_results} reports performance on the six scored exercises.
+The exercises differ markedly in difficulty. The symbols exercise was the
+easiest, with participants averaging 81.4\% of the maximum; the
+letter-sequence exercise was the hardest, at 28.2\% of the maximum, with no
+participant exceeding thirteen of the thirty items. The composite
+score, computed as the unweighted mean of the six percentages, has a mean of
+54.1\% ($SD = 6.7$) and a range of 37.6\% to 63.6\%.
+
+\begin{table}[H]
+\centering
+\caption{Paper-and-pencil battery results ($N = 30$).}
+\label{tab:paper_results}
+\begin{tabular}{|l|c|c|c|c|c|}
+\hline
+\textbf{Exercise} & \textbf{Max.} & \textbf{Mean} & \textbf{SD} & \textbf{Range} & \textbf{\% of max.} \\
+\hline
+Symbols (total) & 21 & 17.10 & 2.93 & 9--21 & 81.4 \\
+\hline
+Long-term memory & 10 & 7.77 & 1.99 & 5--10 & 77.7 \\
+\hline
+Synonyms & 51 & 28.40 & 5.46 & 8--34 & 55.7 \\
+\hline
+Short-term memory & 10 & 4.47 & 1.07 & 2--7 & 44.7 \\
+\hline
+Mirrored symbols & 19 & 7.07 & 3.07 & 0--15 & 37.2 \\
+\hline
+Letter sequences & 30 & 8.47 & 2.66 & 3--13 & 28.2 \\
+\hline
+\multicolumn{5}{|l|}{\textbf{Composite (mean of the six percentages)}} & \textbf{54.1} \\
+\hline
+\end{tabular}
+\end{table}
+
+\subsection{Mini-Game Performance}
+
+Table~\ref{tab:game_results} reports the principal metrics logged by each of the
+seven mini-games implemented by the author. Three observations are worth
+recording at this descriptive stage.
+
+First, the time-limited mini-games were genuinely time-limited: in
+\textit{Cards}, \textit{Computer Bugs}, and \textit{Letters} every participant
+reached the three-minute cap, so completion time carries no information for
+those tasks and only the accuracy counts are informative.
+
+Second, the difficulty of the mini-games varies as widely as that of the paper
+exercises, and in the same direction. \textit{Computer Bugs} produced far more
+correct than incorrect attempts ($M = 13.40$ against $M = 1.80$), while
+\textit{Cards} produced the opposite pattern ($M = 4.80$ correct against
+$M = 9.90$ incorrect). The paper exercises matched to these two mini-games show
+the same ordering, the symbols exercise being the easiest and short-term memory
+among the hardest.
+
+Third, \textit{Prison}, the only mini-game without a time limit, was completed
+in a mean of 108.4 seconds ($SD = 45.2$), with participants needing on average
+2.73 attempts to find the correct code.
+
+\begin{table}[H]
+\centering
+\caption{Principal mini-game metrics ($N = 30$). Times in seconds.}
+\label{tab:game_results}
+\small
+\begin{tabular}{|l|c|c|c|}
+\hline
+\textbf{Mini-game} & \textbf{Metric} & \textbf{Mean} & \textbf{SD} \\
+\hline
+\multirow{3}{*}{Cards} & Levels completed & 3.80 & 0.96 \\
+ & Correct attempts & 4.80 & 0.96 \\
+ & Wrong attempts & 9.90 & 3.27 \\
+\hline
+\multirow{3}{*}{Computer Bugs} & Levels completed & 11.40 & 1.89 \\
+ & Correct attempts & 13.40 & 1.89 \\
+ & Wrong attempts & 1.80 & 1.27 \\
+\hline
+\multirow{3}{*}{Prison} & Total time & 108.42 & 45.17 \\
+ & Attempts until correct & 2.73 & 2.30 \\
+ & Time until free of shackles & 27.01 & 33.08 \\
+\hline
+\multirow{2}{*}{Symbols} & Correct attempts & 7.70 & 4.04 \\
+ & Wrong attempts & 3.83 & 3.44 \\
+\hline
+\multirow{2}{*}{Letters} & Correct attempts & 9.57 & 3.51 \\
+ & Wrong attempts & 2.10 & 2.51 \\
+\hline
+\multirow{2}{*}{Synonyms} & Correct attempts & 31.20 & 8.53 \\
+ & Wrong attempts & 10.80 & 4.37 \\
+\hline
+\multirow{3}{*}{Paintings} & Correct identifications & 3.30 & 0.75 \\
+ & Wrong identifications & 1.40 & 1.50 \\
+ & Missed paintings & 0.70 & 0.75 \\
+\hline
+\end{tabular}
+\end{table}
+
+\subsection{Perceived Value of the Gamified Format}
+
+The final block of the questionnaire consisted of items written for this study
+rather than drawn from a published instrument, and its results are therefore
+reported separately and interpreted with corresponding caution. Participants
+reported understanding the mini-games well ($M = 4.48$, $SD = 0.42$ on a 1--5
+scale, with no participant below 3.5) and expressed a clear preference for the
+gamified format over the paper equivalent ($M = 3.97$, $SD = 0.67$). These two
+indicators are consistent with the \ac{SUS} comparison reported above, but they
+are not validated measures and are treated throughout as supporting rather than
+primary evidence.
+
 
 \chapter{Discussion and Validation}
+\label{chap:discussion}
 \section{Interpretation of Results}
 \section{Comparison with Traditional Methods}
 \section{Limitations of the Study}
+\label{sec:study_limitations}
 \section{Validation of the Proposed Approach}
 
 \chapter{Conclusions and Future Work}
