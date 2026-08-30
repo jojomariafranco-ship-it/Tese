@@ -169,7 +169,7 @@ Doctor \textit{Pedro Lopes da Silva Mariano}, \textit{Assistant} Researcher,\\
 ~\\
 ~\\
 ~\\
-February, 2025
+September, 2027
 \end{flushleft}
 \thispagestyle{empty}
 \cleardoublepage
@@ -205,7 +205,7 @@ Doctor \textit{Pedro Lopes da Silva Mariano}, \textit{Assistant} Researcher,\\
 ~\\
 ~\\
 ~\\
-February, 2025
+September, 2027
   \end{flushleft}
   \thispagestyle{empty}
 \rmfamily
@@ -290,6 +290,7 @@ In education, gamification has been successfully integrated into \acp{MOOC} and 
 This thesis positions itself at the intersection of these developments, focusing specifically on recruitment and selection through gamified assessments. The study is aligned with global trends emphasizing the importance of soft skills and the need for innovative evaluation methods that move beyond static, paper-based examinations. By situating gamification within the broader transformation of assessment practices, this work aims to explore its potential to offer richer, more valid insights into candidate performance.
 
 \section{Objectives}
+\label{sec:objectives}
 
 The overarching objective of this research is to evaluate the potential of gamified assessments as an alternative to traditional methods in professional contexts. More specifically, the dissertation seeks to:
 
@@ -1743,6 +1744,93 @@ fit.}
 The interpretation of this pattern, and in particular the question of why the two
 memory pairs fail to converge while the two reasoning pairs do, is taken up in
 Chapter~\ref{chap:discussion}.
+
+\subsection{Personality, Player Profile and Performance}
+\label{sec:personality_results}
+
+One of the objectives stated in Section~\ref{sec:objectives} was to examine
+whether individual differences relate to how participants perform in, and
+experience, a gamified assessment. This subsection reports those relationships.
+It is exploratory throughout, and the reasons are worth stating before the
+numbers rather than after them. Five personality factors were crossed with
+fourteen outcomes covering performance in both modes, usability, and player
+experience, giving seventy correlations computed on thirty participants. A
+family of that size will produce apparently notable coefficients by chance
+alone, and the Holm--Bonferroni correction \cite{holm1979} was therefore applied
+across all seventy tests.
+
+\textbf{No correlation between a personality factor and any outcome survived
+that correction.} Two reached significance at the uncorrected level, and are
+reported below as observations worth following up rather than as findings. For
+calibration: seventy tests at a nominal five per cent level would be expected to
+yield around three such hits by chance, and two were obtained, which is fewer
+than chance alone would produce.
+
+\begin{table}[H]
+\centering
+\caption{Spearman correlations between the five personality factors and selected
+outcomes ($N = 30$). Coefficients marked $^{\dagger}$ are significant before
+correction only; none survives Holm--Bonferroni correction across the full family
+of seventy tests.}
+\label{tab:personality_corr}
+\small
+\begin{tabular}{|l|c|c|c|c|c|c|}
+\hline
+\textbf{Factor} & \textbf{Game} & \textbf{Game} & \textbf{Paper} & \textbf{SUS} & \textbf{GEQ} & \textbf{GEQ} \\
+ & \textbf{score} & \textbf{accuracy} & \textbf{composite} & \textbf{game} & \textbf{Flow} & \textbf{Tension} \\
+\hline
+Neuroticism & $-$0.184 & $-$0.151 & $-$0.022 & $-$0.236 & $-$0.053 & 0.315 \\
+\hline
+Extraversion & 0.228 & 0.245 & $-$0.170 & $-$0.063 & 0.007 & $-$0.129 \\
+\hline
+Agreeableness & 0.039 & 0.076 & $-$0.152 & $-$0.161 & 0.034 & 0.101 \\
+\hline
+Conscientiousness & $-$0.163 & $-$0.527$^{\dagger}$ & $-$0.291 & $-$0.285 & 0.392$^{\dagger}$ & $-$0.076 \\
+\hline
+Openness & 0.038 & $-$0.030 & $-$0.015 & 0.103 & 0.032 & $-$0.150 \\
+\hline
+\end{tabular}
+\end{table}
+
+The larger of the two uncorrected associations involves Conscientiousness and
+accuracy in the mini-games, defined as correct attempts over total attempts
+($\rho = -0.527$, 95\% CI $[-0.75, -0.21]$, uncorrected $p = 0.003$, adjusted
+$p = 0.132$). Its direction is the opposite of what the selection literature
+would lead one to expect, since Conscientiousness is the Big Five factor most
+consistently associated with job performance
+\cite{barrick1991,salgado1997}. Two checks were run on it. It is not an artefact
+of more conscientious participants simply attempting more: the correlation with
+total attempts is small and non-significant ($\rho = 0.235$, $p = 0.211$), so
+the effect is on accuracy rather than volume. Nor is it driven by a single task,
+being present in five of the six mini-games and strongest in \textit{Paintings}
+($\rho = 0.438$) and \textit{Letters} ($\rho = 0.425$) when computed on errors.
+The same factor also shows the second uncorrected association, with the Flow
+component of the \ac{GEQ} ($\rho = 0.392$, $p = 0.032$). Neither observation is
+claimed as a result here; both are noted in Chapter~\ref{chap:discussion} as
+candidates for a study designed to test them.
+
+A second set of relationships deserves attention precisely because the
+coefficients are near zero. A standing criticism of game-based assessment is
+that it may advantage candidates who play games regularly, converting a measure
+of ability into a partial measure of gaming familiarity. In this sample it did
+not. Neither position on the Casual--Hardcore Assortment Scale ($\rho = -0.044$,
+$p = 0.818$) nor self-reported prior experience with video games
+($\rho = 0.114$, $p = 0.548$) predicted performance in the mini-games, and
+neither predicted performance on the paper battery either ($\rho = -0.042$ and
+$\rho = 0.101$ respectively). Prior gaming experience did relate to how the
+system was rated for usability ($\rho = 0.409$, uncorrected $p = 0.025$), which
+is a different matter: experienced players found the interface easier to get on
+with, without that advantage showing up in their scores.
+
+This last observation is the most consequential in the subsection, and also the
+one most constrained by the sample. A null result on thirty participants is not
+evidence that no relationship exists; the confidence interval around
+$\rho = -0.044$ runs from $-0.40$ to $0.32$, which is wide enough to
+accommodate a moderate association in either direction. What can be said is
+that no advantage for experienced players was detectable here, which is
+consistent with the mini-games measuring something other than familiarity with
+games, and that the question deserves a study powered to settle it
+\cite{schonbrodt2013}.
 
 \subsection{Perceived Value of the Gamified Format}
 
