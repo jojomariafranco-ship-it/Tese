@@ -1257,6 +1257,32 @@ equally. On the acceptability ranges \cite{bangor2008}, twenty-four of the
 thirty game scores fall in the acceptable range against twenty-one of the paper
 scores.
 
+\begin{figure}[H]
+\centering
+\begin{tikzpicture}
+\begin{axis}[
+    width=0.84\textwidth, height=6.2cm,
+    ybar, bar width=10pt,
+    symbolic x coords={{[50,60)},{[60,70)},{[70,80)},{[80,90)},{[90,100]}},
+    xtick=data,
+    ymin=0, ymax=12,
+    ylabel={Participants}, xlabel={SUS score},
+    legend style={at={(0.02,0.97)}, anchor=north west, draw=none,
+                  fill=none, font=\small},
+    ymajorgrids, grid style={gray!25},
+    tick label style={font=\small}, label style={font=\small},
+]
+\addplot+[fill=gray!45, draw=gray!70!black]
+    coordinates {({[50,60)},2) ({[60,70)},7) ({[70,80)},10) ({[80,90)},7) ({[90,100]},4)};
+\addplot+[fill=blue!35, draw=blue!60!black]
+    coordinates {({[50,60)},1) ({[60,70)},5) ({[70,80)},5) ({[80,90)},10) ({[90,100]},9)};
+\legend{Paper battery, Gamified system}
+\end{axis}
+\end{tikzpicture}
+\caption{Distribution of SUS scores for the two assessment modes ($N = 30$).}
+\label{fig:sus_distribution}
+\end{figure}
+
 \subsection{Player Experience}
 
 Table~\ref{tab:geq_results} reports the seven components of the \ac{GEQ} Core
@@ -1289,6 +1315,32 @@ Negative affect & 0.56 & 0.59 & 0.00--2.25 \\
 \hline
 \end{tabular}
 \end{table}
+
+\begin{figure}[H]
+\centering
+\begin{tikzpicture}
+\begin{axis}[
+    width=0.84\textwidth, height=6.4cm,
+    xbar, bar width=11pt,
+    symbolic y coords={Negative affect,Tension/Annoyance,Challenge,Flow,
+                       Competence,Immersion,Positive affect},
+    ytick=data, xmin=0, xmax=4.2,
+    xlabel={Mean score (0--4)},
+    nodes near coords, nodes near coords style={font=\scriptsize},
+    xmajorgrids, grid style={gray!25},
+    tick label style={font=\small}, label style={font=\small},
+    enlarge y limits=0.10,
+]
+\addplot+[fill=blue!35, draw=blue!60!black] coordinates {
+    (0.56,Negative affect) (0.60,Tension/Annoyance) (2.32,Challenge)
+    (2.48,Flow) (2.53,Competence) (2.56,Immersion) (3.15,Positive affect)};
+\end{axis}
+\end{tikzpicture}
+\caption{Mean scores on the seven components of the GEQ Core Module
+($N = 30$). High values on Tension/Annoyance and Negative affect denote a worse
+experience, not a better one.}
+\label{fig:geq_profile}
+\end{figure}
 
 \subsection{Personality}
 
@@ -1395,6 +1447,210 @@ in a mean of 108.4 seconds ($SD = 45.2$), with participants needing on average
 \hline
 \end{tabular}
 \end{table}
+
+\subsection{Internal Consistency of the Scales}
+\label{sec:reliability}
+
+Before the questionnaire scores are used in any comparison, it is worth asking
+whether the scales behaved coherently in this sample. Internal consistency was
+estimated with Cronbach's $\alpha$ \cite{cronbach1951}, which expresses the
+proportion of total score variance attributable to what the items share. It was
+chosen for two reasons: it can be computed from a single administration, which
+matters here because participants answered the questionnaire only once and no
+test--retest estimate was available; and it is the coefficient most commonly
+reported for these instruments, so the values obtained can be placed alongside
+those published elsewhere \cite{tavakol2011}.
+
+Its limitations deserve equal clarity. Coefficient $\alpha$ assumes that the
+items of a scale are essentially tau-equivalent, and where that assumption fails
+it underestimates reliability; $\omega$ and other model-based coefficients are
+preferable when the data support estimating them \cite{mcneish2018,dunn2014}.
+It is also sensitive to the number of items, so a long scale can reach a
+respectable $\alpha$ on weak inter-item correlations alone \cite{cortina1993}.
+Finally, the familiar $0.70$ threshold is a convention rather than a rule:
+Lance et al.\ \cite{lance2006} traced it to a passage in which it was proposed
+for early-stage research and not as a general criterion, and Taber
+\cite{taber2018} documents how inconsistently it is applied in practice. The
+values in Table~\ref{tab:reliability} are therefore read as descriptive
+indicators of coherence, not as pass-or-fail tests.
+
+\begin{table}[H]
+\centering
+\caption{Internal consistency of the scales ($N = 30$). Confidence intervals
+follow Feldt's method.}
+\label{tab:reliability}
+\small
+\begin{tabular}{|l|c|c|c|}
+\hline
+\textbf{Scale} & \textbf{Items} & \textbf{$\alpha$} & \textbf{95\% CI} \\
+\hline
+SUS --- paper battery & 10 & 0.771 & [0.63, 0.88] \\
+\hline
+SUS --- gamified system & 10 & 0.816 & [0.70, 0.90] \\
+\hline
+GEQ --- Competence & 5 & 0.866 & [0.77, 0.93] \\
+\hline
+GEQ --- Positive affect & 5 & 0.866 & [0.77, 0.93] \\
+\hline
+GEQ --- Sensory and imaginative immersion & 6 & 0.797 & [0.66, 0.89] \\
+\hline
+GEQ --- Tension/Annoyance & 3 & 0.743 & [0.53, 0.87] \\
+\hline
+GEQ --- Flow & 5 & 0.727 & [0.53, 0.86] \\
+\hline
+GEQ --- Challenge & 5 & 0.589 & [0.30, 0.78] \\
+\hline
+GEQ --- Negative affect & 4 & 0.582 & [0.27, 0.78] \\
+\hline
+Personality --- Extraversion & 4 & 0.897 & [0.82, 0.95] \\
+\hline
+Personality --- Neuroticism & 4 & 0.721 & [0.51, 0.85] \\
+\hline
+Personality --- Openness & 4 & 0.632 & [0.36, 0.81] \\
+\hline
+Personality --- Conscientiousness & 4 & 0.586 & [0.28, 0.78] \\
+\hline
+Personality --- Agreeableness & 4 & 0.584 & [0.27, 0.78] \\
+\hline
+Casual--Hardcore Assortment Scale & 5 & 0.879 & [0.79, 0.94] \\
+\hline
+Mini-game comprehension (not validated) & 10 & 0.441 & [0.09, 0.70] \\
+\hline
+\end{tabular}
+\end{table}
+
+Both \ac{SUS} administrations, the Casual--Hardcore scale, and five of the seven
+\ac{GEQ} components reach or exceed the conventional threshold. Three groups fall
+below it. The two weakest \ac{GEQ} components, Challenge and Negative affect, are
+also among the shortest, which is consistent with the sensitivity of $\alpha$ to
+scale length \cite{cortina1993}. Three of the five personality factors sit
+between $0.58$ and $0.63$, unsurprising for four-item factors administered in a
+second language, and reinforcing the caution stated in
+Section~\ref{sec:questionnaires} that these scores are broad indicators rather
+than precise trait estimates. The mini-game comprehension index, written for
+this study and never validated, is the weakest scale of all at $0.441$; it is
+reported for completeness and no weight is placed on it.
+
+Two caveats apply to the whole table. All intervals are wide, because with thirty
+participants they cannot be otherwise. And since $\alpha$ presupposes a
+unidimensional scale, it is reported per subscale and never for a composite
+spanning several constructs.
+
+\subsection{Convergence Between the Two Assessment Modes}
+\label{sec:convergence}
+
+The central question of the evaluation is whether the mini-games and the paper
+exercises order participants in the same way. For each of the six matched pairs
+described in Section~\ref{sec:paper_battery}, the paper score was correlated
+with the number of correct attempts recorded in the corresponding mini-game.
+
+Spearman's $\rho$ is reported as the primary coefficient. Several of the
+variables are bounded counts with visible floor or ceiling effects, and rank
+correlation assumes neither linearity nor normality; Pearson's $r$ is given
+alongside it for comparison. Because six correlations are computed on the same
+sample, the $p$ values are adjusted with the Holm--Bonferroni procedure
+\cite{holm1979}. One caveat applies throughout: at $N = 30$ a correlation
+coefficient is still an unstable estimate, and the confidence intervals below are
+correspondingly wide \cite{schonbrodt2013}.
+
+\begin{table}[H]
+\centering
+\caption{Correlations between each paper exercise and the mini-game matched to
+it ($N = 30$). Adjusted $p$ values use the Holm--Bonferroni correction across the
+six tests.}
+\label{tab:correlations}
+\small
+\begin{tabular}{|l|l|c|c|c|c|}
+\hline
+\textbf{Paper exercise} & \textbf{Mini-game} & \textbf{$r$} & \textbf{$\rho$} & \textbf{95\% CI ($\rho$)} & \textbf{$p_{\text{adj}}$} \\
+\hline
+Mirrored symbols & Symbols & 0.726 & 0.603 & [0.31, 0.79] & 0.003 \\
+\hline
+Letter sequences & Letters & 0.546 & 0.527 & [0.21, 0.75] & 0.014 \\
+\hline
+Synonyms & Synonyms & 0.199 & 0.321 & [$-$0.04, 0.61] & 0.335 \\
+\hline
+Symbols battery & Computer Bugs & 0.423 & 0.195 & [$-$0.18, 0.52] & 0.909 \\
+\hline
+Short-term memory & Cards & $-$0.207 & $-$0.083 & [$-$0.43, 0.29] & 1.000 \\
+\hline
+Long-term memory & Paintings & 0.025 & 0.026 & [$-$0.34, 0.38] & 1.000 \\
+\hline
+\end{tabular}
+\end{table}
+
+Two of the six pairs show a correlation that survives correction for multiple
+testing. The mirrored-symbols exercise and the \textit{Symbols} mini-game
+correlate at $\rho = 0.603$, and the letter-sequence exercise and the
+\textit{Letters} mini-game at $\rho = 0.527$; by conventional benchmarks these
+are large and moderate-to-large associations respectively \cite{cohen1988}. The
+synonyms pair points the same way but does not reach significance once corrected.
+The remaining three pairs are indistinguishable from zero.
+
+At the aggregate level the picture is more favourable.
+Figure~\ref{fig:composite_scatter} plots the composite paper score against the
+total number of correct attempts across the six matched mini-games. The two
+aggregates correlate at $r = 0.748$ (95\% CI $[0.53, 0.87]$) and $\rho = 0.592$
+(95\% CI $[0.29, 0.78]$), both significant at $p < 0.001$. The battery as a whole
+and the mini-games as a whole therefore rank participants similarly, even though
+four of the six individual pairs do not.
+
+\begin{figure}[H]
+\centering
+\begin{tikzpicture}
+\begin{axis}[
+    width=0.74\textwidth, height=6.6cm,
+    xlabel={Composite paper score (\% of maximum)},
+    ylabel={Correct attempts, six mini-games},
+    xmin=35, xmax=66, ymin=30, ymax=100,
+    grid=both, grid style={gray!22},
+    tick label style={font=\small}, label style={font=\small},
+]
+\addplot+[only marks, mark=*, mark size=1.9pt,
+          draw=blue!70!black, fill=blue!45] table {
+37.6 35
+41.9 39
+44.0 71
+44.2 41
+47.2 61
+49.1 75
+49.8 63
+50.2 65
+51.0 65
+52.1 76
+52.4 68
+52.5 71
+53.0 75
+53.8 71
+54.1 78
+54.3 69
+54.6 69
+55.5 65
+56.4 74
+58.1 85
+58.7 65
+59.8 68
+59.9 94
+60.3 84
+60.6 72
+61.5 91
+61.6 73
+63.1 92
+63.3 78
+63.6 66
+};
+\addplot[domain=37:64, thick, dashed, red!70!black] {1.529*x - 12.790};
+\end{axis}
+\end{tikzpicture}
+\caption{Composite paper score against total correct attempts across the six
+matched mini-games ($N = 30$, $r = 0.748$). The dashed line is the least-squares
+fit.}
+\label{fig:composite_scatter}
+\end{figure}
+
+The interpretation of this pattern, and in particular the question of why the two
+memory pairs fail to converge while the two reasoning pairs do, is taken up in
+Chapter~\ref{chap:discussion}.
 
 \subsection{Perceived Value of the Gamified Format}
 
