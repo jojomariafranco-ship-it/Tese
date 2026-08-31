@@ -24,6 +24,13 @@
  \usetikzlibrary{calc}
 \usepackage{float}
 \usepackage{multirow}
+\usepackage{longtable}
+%
+%%% Marcador de imagem por colocar. Para inserir a captura, substituir
+%%% \imgph{...} por \includegraphics[width=\linewidth]{imagens/ficheiro.png}
+\newcommand{\imgph}[2][3.4cm]{%
+  \fbox{\parbox[c][#1][c]{\dimexpr\linewidth-2\fboxsep-2\fboxrule}{\centering\footnotesize\itshape #2}}}
+%
 \usetikzlibrary{shapes.geometric, positioning}
 
 \usepackage{venndiagram}
@@ -1147,9 +1154,51 @@ the movement keys and escape menu are permanently available. Every mini-game
 follows the same three phases: an introduction explaining the task, the task
 itself, and a results panel.
 
+Table~\ref{tab:interface} shows these elements as the player encounters them.
+
 All logged variables are stored as integers --- counts of correct and incorrect
 attempts, level reached, time in seconds --- which keeps the exported data
 directly usable in external analysis tools without further conversion.
+
+\begin{table}[H]
+\centering
+\caption{Interface and accessibility features. Each element is permanently
+available or shown at a fixed point in the mini-game cycle, so that players
+never have to remember how to orient themselves or what they are being asked
+to do.}
+\label{tab:interface}
+\small
+\begin{tabular}{|p{3.0cm}|p{5.4cm}|p{5.0cm}|}
+\hline
+\textbf{Element} & \textbf{Appearance} & \textbf{Purpose} \\
+\hline
+Orientation aid &
+\imgph[2.6cm]{Screenshot: compass bar, and the arrow alternative from the
+settings menu} &
+Keeps the player oriented in the 3D environment. A compass bar is shown by
+default; an arrow pointing to the current objective can be selected instead
+from the settings menu. \\
+\hline
+On-screen controls &
+\imgph[2.6cm]{Screenshot: movement keys and the \texttt{ESC} menu prompt} &
+Movement keys and the escape menu are permanently visible, so the control
+scheme never has to be recalled from the tutorial. \\
+\hline
+Current objective &
+\imgph[2.6cm]{Screenshot: objective text displayed on screen} &
+The current objective is displayed as text at all times, which removes the
+memory load of tracking what the task is while performing it. \\
+\hline
+Mini-game introduction &
+\imgph[2.6cm]{Screenshot: introduction screen for one mini-game, for example
+\textit{Cards}} &
+Every mini-game opens with a screen explaining the task before the timer
+starts, so that no part of the measured performance reflects reading the
+instructions. \\
+\hline
+\end{tabular}
+\end{table}
+
 
 \section{Mini-Games}
 \label{sec:minigames}
@@ -1196,7 +1245,8 @@ ones they have already seen from a set of options. It is capped at three minutes
 and logs correct and incorrect identifications and paintings missed.
 
 Table~\ref{tab:minigames_overview} summarises the skill each mini-game targets,
-its time limit, and the data it records.
+its time limit, and the data it records, and
+Table~\ref{tab:minigame_gallery} shows each one as the player sees it.
 
 \begin{table}[H]
 \centering
@@ -1222,6 +1272,74 @@ Paintings & Long-term memory, recognition & 3 min & Correct/incorrect identifica
 \hline
 \end{tabular}
 \end{table}
+
+
+\begingroup
+\setlength{\LTcapwidth}{\textwidth}
+\small
+\begin{longtable}{|p{6.3cm}|p{7.4cm}|}
+\caption{The seven mini-games implemented by the author, as the player sees
+them.}
+\label{tab:minigame_gallery} \\
+\hline
+\textbf{Screen} & \textbf{Task} \\
+\hline
+\endfirsthead
+\multicolumn{2}{l}{\small\itshape Table~\thetable\ (continued)} \\
+\hline
+\textbf{Screen} & \textbf{Task} \\
+\hline
+\endhead
+\hline
+\multicolumn{2}{r}{\small\itshape continued on the next page} \\
+\endfoot
+\hline
+\endlastfoot
+
+\imgph{Screenshot: \textit{Cards}} &
+\textbf{Cards} --- short-term memory. A sequence of cards is shown briefly and
+must be reproduced in order. Each correct attempt lengthens the sequence.
+Three-minute limit. \\
+\hline
+
+\imgph{Screenshot: \textit{Computer Bugs}} &
+\textbf{Computer Bugs} --- visual discrimination and pattern recognition. Target
+symbols must be located in a grid of rotated and mirrored distractors.
+Difficulty rises to a cap. Three-minute limit. \\
+\hline
+
+\imgph{Screenshot: \textit{Prison}} &
+\textbf{Prison} --- problem-solving. The player frees themselves from shackles,
+then infers an exit code from numbers distributed around the cell and the order
+suggested by statues placed as clues. No time limit. \\
+\hline
+
+\imgph{Screenshot: \textit{Symbols}} &
+\textbf{Symbols} --- spatial reasoning. A reference symbol is shown with six
+options, some rotated and some rotated and mirrored; the mirrored variants must
+be identified. Three-minute limit. \\
+\hline
+
+\imgph{Screenshot: \textit{Letters}} &
+\textbf{Letters} --- inductive reasoning. An alphabetic sequence such as
+\texttt{A, C, E} is shown and the continuation must be selected. Three-minute
+limit. \\
+\hline
+
+\imgph{Screenshot: \textit{Synonyms}} &
+\textbf{Synonyms} --- semantic reasoning. A target word is shown with four
+options, one of which is its synonym. Portuguese only, so restricted to fluent
+speakers. Three-minute limit. \\
+\hline
+
+\imgph{Screenshot: \textit{Paintings}} &
+\textbf{Paintings} --- long-term memory. Paintings are encountered throughout
+the environment; on reaching the castle the player identifies those already
+seen from a set of options. Three-minute limit. \\
+\hline
+
+\end{longtable}
+\endgroup
 
 Together the seven cover memory, logical reasoning, visual recognition, and
 problem-solving, at a spread of difficulties intended to keep the set accessible
