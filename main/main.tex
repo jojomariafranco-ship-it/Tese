@@ -1670,6 +1670,129 @@ direction of the change also matters: ethical scrutiny of incentives exists
 because an inducement may be large enough to compromise free consent, and
 reducing it lessens that risk rather than creating it.
 
+\section{Analytical Methods}
+\label{sec:analysis}
+
+The analysis had to work with thirty participants, several bounded count
+variables, and a large number of possible comparisons. Those three facts drove
+every choice described below. This section states what was chosen and what was
+rejected, before any result is reported, so that the reader can judge the
+choices independently of what they produced.
+
+\subsection{Data Preparation}
+
+The three datasets --- gameplay logs, paper battery, and questionnaire --- are
+joined by session identifier. Records that could not be matched across sources,
+or that were incomplete, were discarded before analysis. Thirty complete cases
+remained.
+
+Choosing which gameplay variable represents performance required a decision.
+Completion time is unusable for \textit{Cards}, \textit{Computer Bugs}, and
+\textit{Letters}, because every participant reached the three-minute cap in all
+three, leaving the variable constant. The number of correct attempts was
+therefore adopted as the primary performance metric throughout, with accuracy
+--- correct attempts over total attempts --- used where the distinction between
+volume and precision matters.
+
+\subsection{Correlation Coefficients}
+
+Spearman's $\rho$ is the primary coefficient. Most of the performance variables
+are bounded counts with visible floor or ceiling effects, and several
+questionnaire scales are ordinal, so rank correlation is the safer choice: it
+assumes neither linearity nor normality. Pearson's $r$ is reported alongside it
+for comparison, since it remains the coefficient most readers will expect and
+any large discrepancy between the two is itself informative about the shape of
+the data.
+
+Kendall's $\tau$ was considered and not used. It handles ties better than
+Spearman and is less sensitive to outliers in small samples, which are real
+advantages here, but its values are not directly comparable to the correlations
+reported in the literature this work is measured against.
+
+Confidence intervals for correlations use the Fisher $z$ transformation.
+Bootstrapping would make fewer distributional assumptions, but with thirty
+observations the resampling gains little and the intervals would remain wide for
+the same underlying reason.
+
+\subsection{Correction for Multiple Comparisons}
+
+Two families of tests are computed: six correlations for the paper--game
+comparison, and seventy for the personality analysis. Testing that many
+hypotheses on one sample guarantees apparently notable coefficients by chance,
+so correction is not optional.
+
+The Holm--Bonferroni procedure \cite{holm1979} was applied within each family.
+It controls the familywise error rate, as the simple Bonferroni correction does,
+but is uniformly more powerful, so it rejects fewer true effects for the same
+protection against false ones. Controlling the false discovery rate instead,
+through the Benjamini--Hochberg procedure, would have been more permissive and
+is defensible for exploratory screening; the stricter criterion was chosen
+because the alternative would have meant reporting results under a weaker
+guarantee than most readers assume when they see a corrected $p$ value.
+
+\subsection{Reliability}
+
+Internal consistency is estimated with Cronbach's $\alpha$ \cite{cronbach1951},
+which expresses the proportion of total score variance attributable to what the
+items share. Two reasons drove the choice. It can be computed from a single
+administration, which matters because participants answered the questionnaire
+once and no test--retest estimate exists. And it is the coefficient most
+commonly reported for these instruments, so the values can be placed against
+those published elsewhere \cite{tavakol2011}.
+
+Its limitations are equally clear. Coefficient $\alpha$ assumes the items of a
+scale are essentially tau-equivalent, and underestimates reliability where that
+fails. McDonald's $\omega$ and other model-based coefficients are preferable
+where the data support estimating them \cite{mcneish2018,dunn2014}, but they
+require a factor model, and thirty cases cannot support one: the \ac{GEQ} alone
+has thirty-three items. Coefficient $\alpha$ is also sensitive to scale length,
+so a long scale can reach a respectable value on weak inter-item correlations
+\cite{cortina1993}.
+
+The familiar $0.70$ threshold is a convention rather than a rule. Lance et al.\
+\cite{lance2006} traced it to a passage proposing it for early-stage research
+and not as a general criterion, and Taber \cite{taber2018} documents how
+inconsistently it is applied. Values are therefore read as descriptive
+indicators of coherence, not as pass-or-fail tests. Because $\alpha$ presupposes
+a unidimensional scale, it is reported per subscale and never for a composite
+spanning several constructs. Confidence intervals follow Feldt's method.
+
+\subsection{Comparing the Two Usability Scores}
+
+The two \ac{SUS} administrations produce paired measurements on the same
+participants, so the comparison is within-subject. The Wilcoxon signed-rank test
+is used, with the sign test reported alongside it as a distribution-free check.
+A paired $t$-test was rejected because it assumes the differences are normally
+distributed, which cannot be established with confidence at this sample size.
+The Hodges--Lehmann estimator gives the accompanying location estimate, and the
+effect size is reported as $r = z/\sqrt{N}$.
+
+\subsection{Analyses Not Performed}
+
+No multivariate model was fitted. Multiple regression, factor analysis, and
+structural equation modelling would all address questions this study raises ---
+how personality, player profile, and mode interact in predicting performance ---
+but each requires far more cases than thirty. Conventional guidance calls for
+ten to twenty observations per predictor, which puts even a five-predictor
+regression out of reach. Fitting one anyway would produce coefficients with no
+stability.
+
+For the same reason, no attempt is made to model the mini-games as indicators of
+a latent ability factor, which would be the natural way to test whether the
+seven tasks measure a common construct. That analysis requires a sample several
+times larger and is identified in Chapter~\ref{chap:conclusions} as the obvious
+next step.
+
+\subsection{Interpretive Stance}
+
+One constraint applies to everything reported in Section~\ref{sec:results}. At
+$N = 30$, a correlation coefficient is an unstable estimate: Schönbrodt and
+Perugini \cite{schonbrodt2013} show that correlations do not stabilise until
+sample sizes considerably larger than this. Every interval reported is
+correspondingly wide, and the analysis is framed as exploratory throughout. A
+result that survives correction here is worth following up; it is not, on this
+evidence alone, established.
+
 \section{Results}
 \label{sec:results}
 
@@ -1713,6 +1836,13 @@ $+27.5$ points. Twenty-two participants rated the game higher, six rated the
 paper battery higher, and two rated them equally. On the acceptability ranges
 \cite{bangor2008}, twenty-four of the thirty game scores are acceptable against
 twenty-one of the paper scores.
+
+A Wilcoxon signed-rank test on the twenty-eight non-zero differences confirms
+that the advantage is not attributable to chance ($z = -3.28$, $p = 0.001$),
+with an effect size of $r = 0.60$. The Hodges--Lehmann estimator places the
+median difference at $6.25$ points in favour of the gamified system. The sign
+test agrees ($p = 0.004$). This is the largest and most clearly established
+effect in the study.
 
 \begin{figure}[H]
 \centering
@@ -1902,28 +2032,8 @@ seconds ($SD = 45.2$), with 2.73 attempts on average to find the code.
 \subsection{Internal Consistency of the Scales}
 \label{sec:reliability}
 
-Before the questionnaire scores are used in any comparison, it is worth asking
-whether the scales behaved coherently in this sample. Internal consistency was
-estimated with Cronbach's $\alpha$ \cite{cronbach1951}, which expresses the
-proportion of total score variance attributable to what the items share. It was
-chosen for two reasons: it can be computed from a single administration, which
-matters here because participants answered the questionnaire only once and no
-test--retest estimate was available; and it is the coefficient most commonly
-reported for these instruments, so the values obtained can be placed alongside
-those published elsewhere \cite{tavakol2011}.
-
-Its limitations deserve equal clarity. Coefficient $\alpha$ assumes that the
-items of a scale are essentially tau-equivalent, and where that assumption fails
-it underestimates reliability; $\omega$ and other model-based coefficients are
-preferable when the data support estimating them \cite{mcneish2018,dunn2014}.
-It is also sensitive to the number of items, so a long scale can reach a
-respectable $\alpha$ on weak inter-item correlations alone \cite{cortina1993}.
-Finally, the familiar $0.70$ threshold is a convention rather than a rule:
-Lance et al.\ \cite{lance2006} traced it to a passage in which it was proposed
-for early-stage research and not as a general criterion, and Taber
-\cite{taber2018} documents how inconsistently it is applied in practice. The
-values in Table~\ref{tab:reliability} are therefore read as descriptive
-indicators of coherence, not as pass-or-fail tests.
+Table~\ref{tab:reliability} reports Cronbach's $\alpha$ for every scale used,
+computed as described in Section~\ref{sec:analysis}.
 
 \begin{table}[H]
 \centering
@@ -1971,21 +2081,11 @@ Mini-game comprehension (not validated) & 10 & 0.441 & [0.09, 0.70] \\
 \end{table}
 
 Both \ac{SUS} administrations, the Casual--Hardcore scale, and five of the seven
-\ac{GEQ} components reach or exceed the conventional threshold. Three groups fall
-below it. The two weakest \ac{GEQ} components, Challenge and Negative affect, are
-also among the shortest, which is consistent with the sensitivity of $\alpha$ to
-scale length \cite{cortina1993}. Three of the five personality factors sit
-between $0.58$ and $0.63$, unsurprising for four-item factors administered in a
-second language, and reinforcing the caution stated in
-Section~\ref{sec:questionnaires} that these scores are broad indicators rather
-than precise trait estimates. The mini-game comprehension index, written for
-this study and never validated, is the weakest scale of all at $0.441$; it is
-reported for completeness and no weight is placed on it.
-
-Two caveats apply to the whole table. All intervals are wide, because with thirty
-participants they cannot be otherwise. And since $\alpha$ presupposes a
-unidimensional scale, it is reported per subscale and never for a composite
-spanning several constructs.
+\ac{GEQ} components reach or exceed the conventional $0.70$ threshold. Six
+scales fall below it: the \ac{GEQ} Challenge ($0.589$) and Negative affect
+($0.582$) components, three of the five personality factors, which sit between
+$0.584$ and $0.632$, and the mini-game comprehension index at $0.441$. All
+intervals are wide.
 
 \subsection{Convergence Between the Two Assessment Modes}
 \label{sec:convergence}
@@ -1995,14 +2095,6 @@ exercises order participants in the same way. For each of the six matched pairs
 described in Section~\ref{sec:paper_battery}, the paper score was correlated
 with the number of correct attempts recorded in the corresponding mini-game.
 
-Spearman's $\rho$ is reported as the primary coefficient. Several of the
-variables are bounded counts with visible floor or ceiling effects, and rank
-correlation assumes neither linearity nor normality; Pearson's $r$ is given
-alongside it for comparison. Because six correlations are computed on the same
-sample, the $p$ values are adjusted with the Holm--Bonferroni procedure
-\cite{holm1979}. One caveat applies throughout: at $N = 30$ a correlation
-coefficient is still an unstable estimate, and the confidence intervals below are
-correspondingly wide \cite{schonbrodt2013}.
 
 \begin{table}[H]
 \centering
@@ -2099,24 +2191,17 @@ fit.}
 \label{fig:composite_scatter}
 \end{figure}
 
-The interpretation of this pattern, and in particular the question of why the two
-memory pairs fail to converge while the two reasoning pairs do, is taken up in
-Chapter~\ref{chap:discussion}.
 
 \subsection{Personality, Player Profile and Performance}
 \label{sec:personality_results}
 
 One of the objectives stated in Section~\ref{sec:objectives} was to examine
-whether individual differences relate to how participants perform in, and
-experience, a gamified assessment. This subsection reports those relationships.
-It is exploratory throughout, and the reasons are worth stating before the
-numbers rather than after them. Five personality factors were crossed with
-fourteen outcomes covering performance in both modes, usability, and player
-experience, giving seventy correlations computed on thirty participants;
-Table~\ref{tab:personality_corr} reports the most relevant of them. A
-family of that size will produce apparently notable coefficients by chance
-alone, and the Holm--Bonferroni correction \cite{holm1979} was therefore applied
-across all seventy tests.
+whether individual differences relate to performance in, and experience of, a
+gamified assessment. Five personality factors were crossed with fourteen
+outcomes covering performance in both modes, usability, and player experience,
+giving seventy correlations, corrected as described in
+Section~\ref{sec:analysis}. Table~\ref{tab:personality_corr} reports the most
+relevant of them.
 
 \textbf{No correlation between a personality factor and any outcome survived
 that correction.} Two reached significance at the uncorrected level, and are
@@ -2154,42 +2239,21 @@ Openness & 0.038 & $-$0.030 & $-$0.015 & 0.103 & 0.032 & $-$0.150 \\
 The larger of the two uncorrected associations involves Conscientiousness and
 accuracy in the mini-games, defined as correct attempts over total attempts
 ($\rho = -0.527$, 95\% CI $[-0.75, -0.21]$, uncorrected $p = 0.003$, adjusted
-$p = 0.132$). Its direction is the opposite of what the selection literature
-would lead one to expect, since Conscientiousness is the Big Five factor most
-consistently associated with job performance
-\cite{barrick1991,salgado1997}. Two checks were run on it. It is not an artefact
-of more conscientious participants simply attempting more: the correlation with
-total attempts is small and non-significant ($\rho = 0.235$, $p = 0.211$), so
-the effect is on accuracy rather than volume. Nor is it driven by a single task,
-being present in five of the six mini-games and strongest in \textit{Paintings}
+$p = 0.132$). Two checks were run on it. It is not an artefact of more
+conscientious participants attempting more: the correlation with total attempts
+is small and non-significant ($\rho = 0.235$, $p = 0.211$), so the effect sits
+on accuracy rather than volume. Nor is it driven by a single task, being present
+in five of the six mini-games and strongest in \textit{Paintings}
 ($\rho = 0.438$) and \textit{Letters} ($\rho = 0.425$) when computed on errors.
-The same factor also shows the second uncorrected association, with the Flow
-component of the \ac{GEQ} ($\rho = 0.392$, $p = 0.032$). Neither observation is
-claimed as a result here; both are noted in Chapter~\ref{chap:discussion} as
-candidates for a study designed to test them.
+The second uncorrected association involves the same factor and the Flow
+component of the \ac{GEQ} ($\rho = 0.392$, $p = 0.032$).
 
-A second set of relationships deserves attention precisely because the
-coefficients are near zero. A standing criticism of game-based assessment is
-that it may advantage candidates who play games regularly, converting a measure
-of ability into a partial measure of gaming familiarity. In this sample it did
-not. Neither position on the Casual--Hardcore Assortment Scale ($\rho = -0.044$,
-$p = 0.818$) nor self-reported prior experience with video games
-($\rho = 0.114$, $p = 0.548$) predicted performance in the mini-games, and
-neither predicted performance on the paper battery either ($\rho = -0.042$ and
-$\rho = 0.101$ respectively). Prior gaming experience did relate to how the
-system was rated for usability ($\rho = 0.409$, uncorrected $p = 0.025$), which
-is a different matter: experienced players found the interface easier to get on
-with, without that advantage showing up in their scores.
-
-This last observation is the most consequential in the subsection, and also the
-one most constrained by the sample. A null result on thirty participants is not
-evidence that no relationship exists; the confidence interval around
-$\rho = -0.044$ runs from $-0.40$ to $0.32$, which is wide enough to
-accommodate a moderate association in either direction. What can be said is
-that no advantage for experienced players was detectable here, which is
-consistent with the mini-games measuring something other than familiarity with
-games, and that the question deserves a study powered to settle it
-\cite{schonbrodt2013}.
+Neither the Casual--Hardcore Assortment Scale ($\rho = -0.044$, $p = 0.818$) nor
+self-reported prior experience with video games ($\rho = 0.114$, $p = 0.548$)
+predicted performance in the mini-games, and neither predicted performance on
+the paper battery ($\rho = -0.042$ and $\rho = 0.101$ respectively). Prior
+gaming experience did relate to the usability rating given to the system
+($\rho = 0.409$, uncorrected $p = 0.025$).
 
 \subsection{Perceived Value of the Gamified Format}
 
@@ -2206,13 +2270,151 @@ primary evidence.
 
 \chapter{Discussion and Validation}
 \label{chap:discussion}
+
 \section{Interpretation of Results}
+
+\subsection{Why Two Pairs Converge and Four Do Not}
+
+The two pairs that survive correction --- mirrored symbols against
+\textit{Symbols} ($\rho = 0.603$) and letter sequences against
+\textit{Letters} ($\rho = 0.527$) --- are both reasoning tasks. The two that
+come closest to zero --- short-term memory against \textit{Cards}
+($\rho = -0.083$) and long-term memory against \textit{Paintings}
+($\rho = 0.026$) --- are both memory tasks. That split is too clean to ignore
+and admits at least three explanations, which the present data cannot separate.
+
+The first is task equivalence. A mental rotation problem is essentially the same
+problem on paper and on screen, and a letter sequence likewise. A memory task is
+not: \textit{Cards} presents material for a fixed exposure inside a game the
+participant is also learning to control, whereas the paper exercise presents a
+word list in silence. The encoding conditions differ enough that the two may
+measure genuinely different things.
+
+The second is the ceiling and floor visible in the data. The symbols exercise
+averaged 81.4\% of maximum and \textit{Computer Bugs} produced 13.40 correct
+attempts against 1.80 incorrect; both are compressed near their upper bound,
+which attenuates any correlation between them. \textit{Cards} shows the
+opposite compression, with more incorrect attempts than correct.
+
+The third is measurement error. The memory mini-games have the shortest
+effective scoring ranges of the seven, and unreliable measures cannot correlate
+strongly with anything.
+
+\subsection{The Aggregate Result}
+
+At the aggregate level the two modes agree: $r = 0.748$ between the composite
+paper score and total correct attempts across the six matched mini-games. That
+figure is worth more than the individual pairs, because aggregation averages out
+the task-specific noise that suppresses them. It supports the modest claim this
+dissertation can make --- that the mini-game battery as a whole ranks
+participants much as a conventional battery does --- while stopping short of the
+stronger claim that any individual mini-game can substitute for its paper
+counterpart.
+
+\subsection{Usability and the Preference for the Gamified Format}
+
+The clearest result in the study is that participants rated the gamified system
+more usable than the paper battery ($z = -3.28$, $p = 0.001$, $r = 0.60$).
+This is consistent with the reactions literature, which finds that candidates
+respond to how an assessment feels and that those reactions carry into their
+view of the employer \cite{hausknecht2004}, and with reports that gamified
+formats produce more positive test-taking experiences
+\cite{georgiou2019,aouam2023}.
+
+The result should be read for what it is. It establishes that the system was
+preferred, not that it measures better. Preference and validity are separate
+properties, and the literature is explicit that engagement gains do not
+automatically bring measurement gains \cite{landers2022}.
+
+\subsection{Personality}
+
+No personality factor correlated with any outcome after correction. The
+strongest uncorrected association, between Conscientiousness and accuracy in the
+mini-games ($\rho = -0.527$), runs opposite to the direction the selection
+literature predicts, since Conscientiousness is the Big Five factor most
+consistently linked to job performance \cite{barrick1991,salgado1997}. One
+speculative reading is that conscientious participants engaged more
+deliberately with time-limited tasks and were penalised by the speed
+requirement, but the data here cannot test that, and with seventy tests and
+thirty participants the association may simply be noise.
+
+\subsection{Player Profile}
+
+Neither player type ($\rho = -0.044$) nor prior gaming experience
+($\rho = 0.114$) predicted mini-game performance. This addresses a standing
+objection to game-based assessment: that it advantages candidates who play games
+regularly, converting a measure of ability into a partial measure of
+familiarity. No such advantage was detectable here.
+
+Prior gaming experience did predict the usability rating ($\rho = 0.409$), which
+separates the two concerns usefully. Experienced players found the interface
+easier to get on with, and that comfort did not translate into higher scores.
+
 \section{Comparison with Traditional Methods}
+
 \section{Limitations of the Study}
 \label{sec:study_limitations}
+
+\subsection{Sample Size and Composition}
+
+Thirty participants is the binding constraint on everything above. Correlations
+do not stabilise at this sample size \cite{schonbrodt2013}, and every confidence
+interval reported is correspondingly wide. The null results are the most
+affected: the interval around $\rho = -0.044$ for player type runs from $-0.40$
+to $0.32$, wide enough to accommodate a moderate association in either
+direction. What can be said is that no advantage was detectable, not that none
+exists.
+
+The sample is also young and self-selected: twenty-three of thirty were aged
+18--25, and recruitment was by informal invitation. Both limit generalisation to
+a working population.
+
+\subsection{Fixed Order of Conditions}
+
+All thirty participants completed the paper battery before the gamified system.
+The order was not counterbalanced, so practice, fatigue, and carry-over effects
+are confounded with the assessment mode. Meta-analytic evidence on retesting
+shows such effects are not negligible even across short intervals
+\cite{hausknecht2007}. This affects the usability comparison in particular,
+since the second instrument encountered may benefit from familiarity with the
+session.
+
+\subsection{Delivery Medium}
+
+The comparison contrasts a paper instrument with a screen-based one, so the
+medium varies alongside gamification. Meta-analytic work finds paper and
+computer administrations of cognitive measures broadly equivalent where content
+and conditions are comparable \cite{mead1993,wang2008}, which makes the medium a
+secondary factor rather than an eliminated one.
+
+\subsection{Measurement Quality}
+
+Six of the sixteen scales fall below the conventional reliability threshold. The
+two weakest \ac{GEQ} components, Challenge and Negative affect, are among the
+shortest, which is consistent with the sensitivity of $\alpha$ to scale length
+\cite{cortina1993}. Three of the five personality factors sit between $0.584$
+and $0.632$, which is unsurprising for four-item factors administered in a
+second language, and reinforces the caution stated in
+Section~\ref{sec:questionnaires} that these scores are broad indicators rather
+than precise trait estimates. The mini-game comprehension index, written for
+this study and never validated, is weakest of all at $0.441$ and carries no
+weight in any conclusion.
+
+The paper battery itself is purpose-built rather than validated. It provides a
+concurrent reference point, not a criterion, so a weak correlation could indict
+the exercise as readily as the mini-game.
+
+\subsection{Protocol Deviations}
+
+The departures from the approved protocol recorded in
+Section~\ref{sec:deviations} --- the instruments added after ethical review, and
+the compensation that was not provided --- do not affect the measurements, but
+they are part of an honest account of how the study was run.
+
 \section{Validation of the Proposed Approach}
 
 \chapter{Conclusions and Future Work}
+\label{chap:conclusions}
 \section{Main Findings}
 \section{Contributions of the Dissertation}
 \section{Directions for Future Work}
