@@ -1258,8 +1258,9 @@ ones they have already seen from a set of options. It is capped at three minutes
 and logs correct and incorrect identifications and paintings missed.
 
 Table~\ref{tab:minigames_overview} summarises the skill each mini-game targets,
-its time limit, and the data it records, and
-Table~\ref{tab:minigame_gallery} shows each one as the player sees it.
+its time limit, and the data it records.
+Table~\ref{tab:minigame_gallery} shows each one on screen, with the elements of
+each interface marked.
 
 \begin{table}[H]
 \centering
@@ -1290,17 +1291,20 @@ Paintings & Long-term memory, recognition & 3 min & Correct/incorrect identifica
 \begingroup
 \setlength{\LTcapwidth}{\textwidth}
 \small
-\begin{longtable}{|p{6.3cm}|p{7.4cm}|}
-\caption{The seven mini-games implemented by the author, as the player sees
-them.}
+\setlength{\tabcolsep}{5pt}
+\begin{longtable}{|p{8.6cm}|p{5.0cm}|}
+\caption{The seven mini-games implemented by the author. Numbered markers on
+each screen identify the elements listed beside it. The orientation aid, the
+on-screen controls, and the objective text described in
+Table~\ref{tab:interface} are present throughout and are not repeated here.}
 \label{tab:minigame_gallery} \\
 \hline
-\textbf{Screen} & \textbf{Task} \\
+\textbf{Screen} & \textbf{Key} \\
 \hline
 \endfirsthead
 \multicolumn{2}{l}{\small\itshape Table~\thetable\ (continued)} \\
 \hline
-\textbf{Screen} & \textbf{Task} \\
+\textbf{Screen} & \textbf{Key} \\
 \hline
 \endhead
 \hline
@@ -1309,46 +1313,56 @@ them.}
 \hline
 \endlastfoot
 
-\imgph{Screenshot: \textit{Cards}} &
-\textbf{Cards} --- short-term memory. A sequence of cards is shown briefly and
-must be reproduced in order. Each correct attempt lengthens the sequence.
-Three-minute limit. \\
+\imgph[4.2cm]{Screenshot: \textit{Cards}, with markers 1--4} &
+\textbf{Cards} \newline
+1.~Card sequence to memorise \newline
+2.~Selection area \newline
+3.~Time remaining \newline
+4.~Current level \\
 \hline
 
-\imgph{Screenshot: \textit{Computer Bugs}} &
-\textbf{Computer Bugs} --- visual discrimination and pattern recognition. Target
-symbols must be located in a grid of rotated and mirrored distractors.
-Difficulty rises to a cap. Three-minute limit. \\
+\imgph[4.2cm]{Screenshot: \textit{Computer Bugs}, with markers 1--4} &
+\textbf{Computer Bugs} \newline
+1.~Target sequence \newline
+2.~Grid of distractors \newline
+3.~Time remaining \newline
+4.~Current level \\
 \hline
 
-\imgph{Screenshot: \textit{Prison}} &
-\textbf{Prison} --- problem-solving. The player frees themselves from shackles,
-then infers an exit code from numbers distributed around the cell and the order
-suggested by statues placed as clues. No time limit. \\
+\imgph[4.2cm]{Screenshot: \textit{Prison}, with markers 1--4} &
+\textbf{Prison} \newline
+1.~Shackle interaction \newline
+2.~Numbers distributed in the cell \newline
+3.~Statues giving the order \newline
+4.~Code entry \\
 \hline
 
-\imgph{Screenshot: \textit{Symbols}} &
-\textbf{Symbols} --- spatial reasoning. A reference symbol is shown with six
-options, some rotated and some rotated and mirrored; the mirrored variants must
-be identified. Three-minute limit. \\
+\imgph[4.2cm]{Screenshot: \textit{Symbols}, with markers 1--3} &
+\textbf{Symbols} \newline
+1.~Reference symbol \newline
+2.~Six response options \newline
+3.~Time remaining \\
 \hline
 
-\imgph{Screenshot: \textit{Letters}} &
-\textbf{Letters} --- inductive reasoning. An alphabetic sequence such as
-\texttt{A, C, E} is shown and the continuation must be selected. Three-minute
-limit. \\
+\imgph[4.2cm]{Screenshot: \textit{Letters}, with markers 1--3} &
+\textbf{Letters} \newline
+1.~Letter sequence \newline
+2.~Response options \newline
+3.~Time remaining \\
 \hline
 
-\imgph{Screenshot: \textit{Synonyms}} &
-\textbf{Synonyms} --- semantic reasoning. A target word is shown with four
-options, one of which is its synonym. Portuguese only, so restricted to fluent
-speakers. Three-minute limit. \\
+\imgph[4.2cm]{Screenshot: \textit{Synonyms}, with markers 1--3} &
+\textbf{Synonyms} \newline
+1.~Target word \newline
+2.~Four response options \newline
+3.~Time remaining \\
 \hline
 
-\imgph{Screenshot: \textit{Paintings}} &
-\textbf{Paintings} --- long-term memory. Paintings are encountered throughout
-the environment; on reaching the castle the player identifies those already
-seen from a set of options. Three-minute limit. \\
+\imgph[4.2cm]{Screenshot: \textit{Paintings}, with markers 1--3} &
+\textbf{Paintings} \newline
+1.~Response options \newline
+2.~Selection made \newline
+3.~Time remaining \\
 \hline
 
 \end{longtable}
