@@ -320,9 +320,9 @@ In education, \acp{MOOC} such as Coursera and language platforms such as
 Duolingo use points, streaks, and progress tracking to keep learners
 returning \cite{loewen2019}.
 In the workplace, gamified modules turn compulsory training into something
-employees finish. In recruitment, game-based assessment has grown as employers
-look for candidates who are resilient and collaborative as well as technically
-competent \cite{robson2015}.
+employees finish. In recruitment, digital and game-based methods have spread
+quickly enough that reviews now treat them as a distinct area of selection
+research \cite{woods2020}.
 
 The research effort has not spread evenly. Reviews of the gamification
 literature find education heavily represented and workplace applications
@@ -420,8 +420,9 @@ available, and closes by naming the gaps this study addresses.
 Recruitment aims to attract qualified applicants, not simply many of them. In
 practice organisations often measure their own success by volume, and end up
 spending effort assessing candidates with little chance of being hired --- the
-quality--quantity dilemma \cite{dineen2012}. Prioritising volume over predictive
-validity weakens the selection system that follows \cite{campion2019}.
+quality--quantity dilemma \cite{dineen2012}. Attracting more applicants does
+nothing for the quality of a hire if the instruments that follow cannot
+discriminate among them.
 
 Which instruments an organisation chooses matters. Schmidt and Hunter's
 meta-analysis \cite{schmidt1998} showed that selection methods differ widely in
@@ -496,8 +497,11 @@ the link between test content and job content easy to demonstrate.
 Work sample exercises reproduce parts of the job itself: prioritising an
 in-basket, solving a problem, writing to a brief. Most are now delivered
 digitally, but the traditional versions were scored by trained raters against
-standard rubrics, which produced reliable scores and substantial validity
-\cite{arthur2003}. They capture applied skill that cognitive tests alone miss.
+standard rubrics \cite{lievens2012}. Assessment centres apply the same logic
+across a battery of exercises, and meta-analytic work on their dimension ratings
+confirms criterion-related validity for constructs such as problem solving and
+communication \cite{arthur2003}. Both capture applied skill that cognitive tests
+alone miss.
 
 \subsubsection{Personality, Integrity, and Biographical Measures}
 
@@ -515,8 +519,9 @@ outcomes meaningfully and add to what cognitive tests explain
 
 Biodata questionnaires record prior experiences and behaviours empirically
 linked to later success, such as leadership roles or persistence towards goals.
-They are cheap and fast, but the keying has to be developed and cross-validated
-properly or it overfits the sample it was built on \cite{schmidt1998}.
+They predict job success in their own right \cite{schmidt1998}, but the keying
+has to be developed and cross-validated properly or it overfits the sample it
+was built on.
 
 \subsubsection{Situational Judgment, Applicant Reactions, and Modern Considerations}
 
@@ -590,7 +595,7 @@ The first is the trade-off between validity and adverse impact. Cognitive
 ability tests predict well, but they also produce mean score differences between
 demographic groups, which exposes employers to disparate impact and raises a
 fairness question that a validity coefficient does not answer
-\cite{sackett2001,campion2019}. Figure~\ref{fig:tradeoff} illustrates the
+\cite{sackett2001,roth2001}. Figure~\ref{fig:tradeoff} illustrates the
 tension.
 
 \begin{figure}[H]
@@ -632,22 +637,23 @@ performance, and a candidate who disengages produces a score that measures
 something other than ability \cite{hausknecht2004}.
 
 The third is coverage. These exams measure cognitive ability and technical
-knowledge well and behaviour poorly. Teamwork, adaptability, and communication
-are increasingly treated as decisive for job success, and a multiple-choice
-instrument reaches none of them directly \cite{schmidt1998,schmidt2016}.
+knowledge well and behaviour poorly. Teamwork, adaptability, and communication have become
+increasingly decisive for labour market outcomes \cite{deming2017}, and a
+multiple-choice instrument reaches none of them directly.
 
 The fourth is ecological validity. A test built in controlled conditions and
-delivered in a standard format does not resemble the work it predicts, and the
-gap between the two limits how much a score can be read as evidence about
-on-the-job behaviour \cite{schmidt1998}.
+delivered in a standard format does not resemble the work it predicts. Closing
+that gap is the argument for simulations and work samples, which reproduce
+parts of the job rather than abstracting from it \cite{lievens2012}.
 
 Alongside these sit operational costs --- venues, materials, invigilators, and
-manual scoring, all of them slow and error-prone \cite{dineen2012} --- and the
-newer question of digital exclusion, since moving assessment online advantages
-candidates with reliable equipment and the literacy to use it
-\cite{hausknecht2004}. Transparency about criteria, scoring, and data use, and
-compliance with data protection law, apply to any format
-\cite{campion2019,aera2014}.
+manual scoring, all of them slow and error-prone. Moving assessment online
+removes most of them, which is why it has become the default, but it introduces
+problems of its own around supervision, security, and equality of access to
+equipment \cite{tippins2006,tippins2015}. Transparency about criteria, scoring, and the use made of
+results applies to any format \cite{aera2014}, and moving assessment onto
+digital platforms adds questions of data protection and candidate privacy that
+paper administration never raised \cite{tippins2015}.
 
 \subsubsection{Gamified Assessments as a Response}
 
@@ -691,7 +697,7 @@ usually claimed for them.
     \draw[->, thick] (t5.east) -- (g5.west);
 
     \end{tikzpicture}
-    \caption{Conceptual comparison of traditional and gamified assessments, adapted from \cite{landers2014,georgiou2020,owiwi2025,equalture2025,armstrong2016}.}
+    \caption{Conceptual comparison of traditional and gamified assessments. The claims on the gamified side are those made in the literature reviewed in this section \cite{armstrong2016,georgiou2020} and in vendor material \cite{owiwi2025,equalture2025}; they are not established findings.}
     \label{fig:trad_vs_gamified}
 \end{figure}
 
@@ -714,7 +720,9 @@ on is the question this dissertation puts to the test.
 Gamification means using game design elements outside games
 \cite{deterding2011}. The mechanisms are familiar --- points, leaderboards,
 badges, narrative --- and the purpose is to raise engagement, motivation, and
-learning \cite{hamari2014,dominguez2013}. It took hold first in education and
+learning \cite{hamari2014,dominguez2013}. Robson et al.\ \cite{robson2015}
+organise them into mechanics, dynamics, and the emotions they are meant to
+produce. It took hold first in education and
 then spread into workplace training and recruitment, a progression shown in
 Figure~\ref{fig:gamification_contexts}. Figure~\ref{fig:gamification_hierarchy}
 separates the layers usually distinguished within it: surface patterns such as
@@ -740,7 +748,7 @@ to produce.
     \draw[->, thick] (pro.south) -- (rec.north);
 
     \end{tikzpicture}
-    \caption{Evolution of gamification applications across contexts: from education to professional training and recruitment \cite{deterding2011,hamari2014,armstrong2016}.}
+    \caption{Evolution of gamification applications across contexts: from education to professional training and recruitment, following the distribution of research reported by Koivisto and Hamari \cite{koivisto2019}.}
     \label{fig:gamification_contexts}
 \end{figure}
 
@@ -864,10 +872,11 @@ corporate training all rely on them, and their appeal is authenticity rather
 than motivation, though the two often combine in practice.
 
 The applications are broad. \textit{Quest to Learn} and \textit{DragonBox}
-support problem-solving and mathematics; \textit{Re-Mission}, built for young
-cancer patients, improved treatment adherence and medical knowledge
-\cite{boyle2016}; motion-based systems such as the Nintendo Wii have been adapted for
-physical rehabilitation. In professional settings, business schools use market
+support problem-solving and mathematics, and motion-based systems such as the
+Nintendo Wii have been adapted for physical rehabilitation. Systematic review
+evidence covers this range of applications and reports, among other results,
+that \textit{Re-Mission}, a game built for young cancer patients, improved
+treatment adherence and medical knowledge \cite{boyle2016}. In professional settings, business schools use market
 simulations for decision-making under uncertainty, and flight simulators and
 training games such as \textit{America's Army} have long histories in aviation
 and defence \cite{susi2007}.
@@ -955,11 +964,14 @@ products built for scale, and academic frameworks built for designing and
 testing interventions.
 
 Duolingo is the reference case on the commercial side, combining points, levels,
-streaks, and leaderboards to sustain engagement \cite{vesselinov2012,loewen2019}.
+streaks, and leaderboards to sustain engagement \cite{loewen2019}; an early
+effectiveness study reported learning gains comparable to a university semester
+of study \cite{vesselinov2012}.
 Kahoot! applies real-time quizzing with immediate feedback and ranking in
 classrooms and corporate training \cite{plump2017}. Classcraft turns classroom
-management into a role-playing game, and Habitica applies role-playing mechanics
-to personal productivity \cite{banfield2015}.
+management into a role-playing game and has been evaluated in higher education,
+where it improved motivation and academic performance \cite{parody2022};
+Habitica applies the same role-playing mechanics to personal productivity.
 
 The academic frameworks address design rather than delivery. The \ac{LM-GM} framework of Arnab et al.\ \cite{arnab2015} maps
 pedagogical strategies onto game mechanics systematically. Gee \cite{gee2003} set out how properties intrinsic to games ---
@@ -977,11 +989,12 @@ engagement where intrinsic motivation is not also cultivated
 A more specific limitation matters here. These are learning platforms. None of
 them is designed for personnel selection, where the requirement is not to teach
 but to measure, and where scores carry consequences for the person being scored.
-Vendors of gamified assessment for recruitment --- Owiwi, Equalture, The Talent
-Games among them --- publish little in the way of peer-reviewed validity
-evidence \cite{owiwi2025,equalture2025,talentgames2025}, which leaves the
-academic literature on gamified selection thin relative to the commercial
-activity.
+A commercial market for gamified selection has nonetheless grown, with vendors
+such as Owiwi, Equalture, and The Talent Games offering assessment products
+built on game mechanics \cite{owiwi2025,equalture2025,talentgames2025}. What
+these products publish is marketing material rather than validity evidence, and
+reviews of the field note how little peer-reviewed work exists relative to the
+commercial activity \cite{landers2022,woods2020}.
 
 \section{Summary and Research Gaps}
 \label{sec:gaps}
@@ -1495,8 +1508,9 @@ recomputed under different weightings if a later analysis calls for it.
 
 Exercise~5 gave short workplace scenarios and asked participants how they would
 respond. It was included because \acp{SJT} are standard in contemporary
-selection batteries, and because a purely cognitive battery captures none of the
-behavioural demands the gamified system makes \cite{mcdaniel2007}.
+selection batteries and predict performance when properly keyed
+\cite{mcdaniel2007}, and because a purely cognitive battery captures none of the
+behavioural demands the gamified system makes.
 
 It was excluded from scoring. The responses were open-ended and no scoring key
 had been developed in advance, and keying an \ac{SJT} after the fact against an
