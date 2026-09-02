@@ -1171,93 +1171,61 @@ the \textit{Paintings} task later draws on. Every mini-game follows the same
 three phases: an introduction explaining the task, the task itself, and a
 results panel summarising performance.
 
-Table~\ref{tab:interface} shows these elements as the player encounters them.
+Figures~\ref{fig:ui_general} to~\ref{fig:ui_results} show these elements as the player encounters them.
 
 All logged variables are stored as integers --- counts of correct and incorrect
 attempts, level reached, time in seconds --- which keeps the exported data
 directly usable in external analysis tools without further conversion.
 
-\begingroup
-\setlength{\LTcapwidth}{\textwidth}
-\small
-\setlength{\tabcolsep}{5pt}
-\begin{longtable}{|p{8.0cm}|p{5.6cm}|}
-\caption{Interface and accessibility features, in the order the player meets
-them. Numbered markers on each screen identify the elements listed beside it.}
-\label{tab:interface} \\
-\hline
-\textbf{Screen} & \textbf{Element} \\
-\hline
-\endfirsthead
-\multicolumn{2}{l}{\small\itshape Table~\thetable\ (continued)} \\
-\hline
-\textbf{Screen} & \textbf{Element} \\
-\hline
-\endhead
-\hline
-\multicolumn{2}{r}{\small\itshape continued on the next page} \\
-\endfoot
-\hline
-\endlastfoot
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.86\textwidth]{ImagemAvgGameScreen.png}
+\caption[A typical gameplay screen]{A typical gameplay screen. The compass runs along the top, the objective panel sits on the left, and the control list stays in the bottom corner. This is what the player sees for most of the session, and it is where the paintings used by the \textit{Paintings} task are encountered.}
+\label{fig:ui_general}
+\end{figure}
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.92\textwidth]{ImagemCB.png}
+\caption[The compass bar]{The compass bar, the default orientation aid. \textbf{1.}~Objective marker with the distance to it. \textbf{2.}~Cardinal heading.}
+\label{fig:ui_compass}
+\end{figure}
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.92\textwidth]{ImageNavigationalArrow.png}
+\caption[The navigational arrow]{The navigational arrow, offered as an alternative to the compass from the settings menu. \textbf{3.}~Arrow pointing at the current objective.}
+\label{fig:ui_arrow}
+\end{figure}
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.36\textwidth]{ImageControllKeys.png}
+\caption[The on-screen control list]{The on-screen control list. \textbf{1.}~Pause menu, movement, jump, run, and focus, permanently visible so that the scheme never has to be recalled from the tutorial.}
+\label{fig:ui_controls}
+\end{figure}
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.80\textwidth]{imagemControlosObjeto.png}
+\caption[Picking up and using an object]{Picking up and using an object. \textbf{1.}~An object that can be taken. \textbf{2.}~The actions available while holding it. These are logged as items picked up, dropped, and thrown.}
+\label{fig:ui_object}
+\end{figure}
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.52\textwidth]{ImageCurrentObjective.png}
+\caption[The objective panel]{The objective panel. \textbf{1.}~The current objective, shown at all times, which removes the memory load of tracking the task while performing it.}
+\label{fig:ui_objective}
+\end{figure}
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.86\textwidth]{ImagemMiniGameTutorial.png}
+\caption[A mini-game introduction screen]{A mini-game introduction screen, the first of the three phases every mini-game follows. \textbf{1.}~The rules of the task. \textbf{2.}~A preview of the play area. \textbf{3.}~Button to begin. The timer starts only afterwards, so no measured performance reflects reading the instructions.}
+\label{fig:ui_intro}
+\end{figure}
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.86\textwidth]{ImageAfterMissionResults.png}
+\caption[A mini-game results screen]{A mini-game results screen, the third phase. \textbf{1.}~Levels completed. \textbf{2.}~Correct and incorrect attempts. \textbf{3.}~Button to leave.}
+\label{fig:ui_results}
+\end{figure}
 
-\includegraphics[width=\linewidth]{ImagemAvgGameScreen.png} &
-\textbf{General gameplay} \newline
-What the player sees for most of the session, with the compass, the objective
-panel, and the control list all visible at once. It carries the narrative
-linking the mini-games and holds the paintings that the \textit{Paintings} task
-later asks about. \\
-\hline
-
-\includegraphics[width=\linewidth]{ImagemCB.png} &
-\textbf{Orientation: compass} \newline
-The default orientation aid. \newline
-1.~Objective marker with the distance to it \newline
-2.~Cardinal heading \\
-\hline
-
-\includegraphics[width=\linewidth]{ImageNavigationalArrow.png} &
-\textbf{Orientation: arrow} \newline
-The alternative, selected from the settings menu. \newline
-3.~Arrow pointing at the current objective \\
-\hline
-
-\includegraphics[width=\linewidth]{ImageControllKeys.png} &
-\textbf{On-screen controls} \newline
-1.~The control list, permanently visible: pause menu, movement, jump, run, and
-focus. The scheme never has to be recalled from the tutorial. \\
-\hline
-
-\includegraphics[width=\linewidth]{imagemControlosObjeto.png} &
-\textbf{Object interaction} \newline
-1.~An object that can be picked up \newline
-2.~The actions available while holding it. These are logged as items picked up,
-dropped, and thrown. \\
-\hline
-
-\includegraphics[width=\linewidth]{ImageCurrentObjective.png} &
-\textbf{Current objective} \newline
-1.~The objective panel, displayed at all times, which removes the memory load of
-tracking the task while performing it. \\
-\hline
-
-\includegraphics[width=\linewidth]{ImagemMiniGameTutorial.png} &
-\textbf{Mini-game introduction} \newline
-Phase one of three, shown before the timer starts. \newline
-1.~The rules of the task \newline
-2.~A preview of the play area \newline
-3.~Button to begin \\
-\hline
-
-\includegraphics[width=\linewidth]{ImageAfterMissionResults.png} &
-\textbf{Mini-game results} \newline
-Phase three, shown immediately after the task. \newline
-1.~Levels completed \newline
-2.~Correct and incorrect attempts \newline
-3.~Button to leave \\
-\hline
-
-\end{longtable}
-\endgroup
 
 
 \section{Mini-Games}
@@ -1304,10 +1272,12 @@ the environment, and when the player reaches the castle they must identify the
 ones they have already seen from a set of options. It is capped at three minutes
 and logs correct and incorrect identifications and paintings missed.
 
-Table~\ref{tab:minigames_overview} summarises the skill each mini-game targets,
-its time limit, and the data it records.
-Table~\ref{tab:minigame_gallery} shows each one on screen, with the elements of
-each interface marked.
+Table~\ref{tab:minigames_overview} summarises the skill each mini-game
+targets, its time limit, and the data it records.
+Figures~\ref{fig:mg_cards} to~\ref{fig:mg_maze} show each activity on screen,
+with the elements of each interface marked. The orientation aid, control list,
+and objective panel described in Section~\ref{sec:development} are present
+throughout and are not marked again.
 
 \begin{table}[H]
 \centering
@@ -1335,115 +1305,73 @@ Paintings & Long-term memory, recognition & 3 min & Correct/incorrect identifica
 \end{table}
 
 
-\begingroup
-\setlength{\LTcapwidth}{\textwidth}
-\small
-\setlength{\tabcolsep}{5pt}
-\begin{longtable}{|p{8.0cm}|p{5.6cm}|}
-\caption{The mini-games on screen. Numbered markers identify the elements listed
-beside each one. The orientation aid, on-screen controls, and objective panel
-shown in Table~\ref{tab:interface} are present throughout and are not repeated
-here. The last three activities were not implemented by the author.}
-\label{tab:minigame_gallery} \\
-\hline
-\textbf{Screen} & \textbf{Key} \\
-\hline
-\endfirsthead
-\multicolumn{2}{l}{\small\itshape Table~\thetable\ (continued)} \\
-\hline
-\textbf{Screen} & \textbf{Key} \\
-\hline
-\endhead
-\hline
-\multicolumn{2}{r}{\small\itshape continued on the next page} \\
-\endfoot
-\hline
-\endlastfoot
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.86\textwidth]{image7.png}
+\caption[The \textit{Cards} mini-game]{The \textit{Cards} mini-game. \textbf{1.}~Card shown for memorisation. \textbf{2.}~Playing area where the sequence is rebuilt. \textbf{3.}~Cards available to the player. \textbf{4.}~Button to submit. \textbf{5.}~Time remaining.}
+\label{fig:mg_cards}
+\end{figure}
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.86\textwidth]{ImageBugs.png}
+\caption[The \textit{Computer Bugs} mini-game]{The \textit{Computer Bugs} mini-game. \textbf{1.}~Target sequence to find. \textbf{2.}~Grid of distractors. \textbf{3.}~Candidate sequence under inspection. \textbf{4.}~Sequence selected. \textbf{5.}~Time remaining. \textbf{6.}~Button to skip, recorded as a skipped attempt.}
+\label{fig:mg_bugs}
+\end{figure}
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.86\textwidth]{imagem5.png}
+\caption[The \textit{Prison} mini-game]{The \textit{Prison} mini-game. \textbf{1a.}~The restraint the player must escape. \textbf{1b.}~The table holding the means to do it. \textbf{2.}~The object to be used. \textbf{3.}~Statues giving the order of the code. \textbf{4.}~Keypad where the code is entered.}
+\label{fig:mg_prison}
+\end{figure}
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.80\textwidth]{image2.png}
+\caption[The \textit{Symbols} mini-game]{The \textit{Symbols} mini-game. \textbf{1.}~Reference symbol. \textbf{2.}~Six response options, some rotated and some mirrored. \textbf{3.}~Time remaining. \textbf{4.}~Button to confirm.}
+\label{fig:mg_symbols}
+\end{figure}
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.80\textwidth]{image3.png}
+\caption[The \textit{Letters} mini-game]{The \textit{Letters} mini-game. \textbf{1.}~The sequence to be continued. \textbf{2.}~Time remaining. \textbf{3.}~Letters available to choose from.}
+\label{fig:mg_letters}
+\end{figure}
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.80\textwidth]{image4.png}
+\caption[The \textit{Synonyms} mini-game]{The \textit{Synonyms} mini-game, the only one written in Portuguese. \textbf{1.}~Target word. \textbf{2.}~Four response options. \textbf{3.}~Time remaining.}
+\label{fig:mg_synonyms}
+\end{figure}
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.86\textwidth]{ImageQuadrosExemplo.png}
+\caption[A painting encountered while exploring]{A painting encountered while exploring, which is how the material for the \textit{Paintings} task is acquired. \textbf{1.}~The painting, hung along the route and seen in passing while another objective is under way. Nothing signals that it will be asked about later, which makes the encoding incidental rather than deliberate.}
+\label{fig:mg_paint_enc}
+\end{figure}
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.86\textwidth]{image1.png}
+\caption[The \textit{Paintings} recognition task]{The \textit{Paintings} recognition task, presented at the end of the session. \textbf{1.}~Description of the painting, with author and year. \textbf{2.}~The painting itself. \textbf{3.}~Time remaining. \textbf{4.}~Button to confirm.}
+\label{fig:mg_paint_rec}
+\end{figure}
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.86\textwidth]{image8.png}
+\caption[The tutorial]{The tutorial, which was not implemented by the author. \textbf{1.}~Instruction panel introducing the controls. \textbf{2.}~The target the player is asked to reach.}
+\label{fig:mg_tutorial}
+\end{figure}
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.86\textwidth]{Image9Aviao.png}
+\caption[The \textit{Beach} activity]{The \textit{Beach} activity, which was not implemented by the author. \textbf{1.}~Aircraft crossing the sky. \textbf{2.}~Objects arranged on the sand. \textbf{3.}~Flock of birds.}
+\label{fig:mg_beach}
+\end{figure}
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.86\textwidth]{image10.png}
+\caption[The \textit{Maze} activity]{The \textit{Maze} activity, which was not implemented by the author. \textbf{1.}~The opening in the hedge marking the route through the maze.}
+\label{fig:mg_maze}
+\end{figure}
 
-\includegraphics[width=\linewidth]{image7.png} &
-\textbf{Cards} \newline
-1.~Card shown for memorisation \newline
-2.~Playing area where the sequence is rebuilt \newline
-3.~Cards available to the player \newline
-4.~Button to submit the sequence \newline
-5.~Time remaining \\
-\hline
-
-\includegraphics[width=\linewidth]{ImageBugs.png} &
-\textbf{Computer Bugs} \newline
-1.~Target sequence to find \newline
-2.~Grid of distractors \newline
-3.~Candidate sequence under inspection \newline
-4.~Sequence selected \newline
-5.~Time remaining \newline
-6.~Button to skip the current sequence \\
-\hline
-
-\includegraphics[width=\linewidth]{imagem5.png} &
-\textbf{Prison} \newline
-1a.~Restraint the player must escape \newline
-1b.~Table holding the means to do it \newline
-2.~Object to be used \newline
-3.~Statues that give the order of the code \newline
-4.~Keypad where the code is entered \\
-\hline
-
-\includegraphics[width=\linewidth]{image2.png} &
-\textbf{Symbols} \newline
-1.~Reference symbol \newline
-2.~Six response options, some rotated and some mirrored \newline
-3.~Time remaining \newline
-4.~Button to confirm \\
-\hline
-
-\includegraphics[width=\linewidth]{image3.png} &
-\textbf{Letters} \newline
-1.~Sequence to be continued \newline
-2.~Time remaining \newline
-3.~Letters available to choose from \\
-\hline
-
-\includegraphics[width=\linewidth]{image4.png} &
-\textbf{Synonyms} \newline
-1.~Target word \newline
-2.~Four response options \newline
-3.~Time remaining \\
-\hline
-
-\includegraphics[width=\linewidth]{ImageQuadrosExemplo.png} &
-\textbf{Paintings: encoding} \newline
-1.~A painting hung along the route, seen in passing while another objective is
-under way. Nothing signals that it will be asked about later. \\
-\hline
-
-\includegraphics[width=\linewidth]{image1.png} &
-\textbf{Paintings: recognition} \newline
-1.~Description of the painting, with author and year \newline
-2.~The painting itself \newline
-3.~Time remaining \newline
-4.~Button to confirm \\
-\hline
-
-\includegraphics[width=\linewidth]{image8.png} &
-\textbf{Tutorial} (not implemented by the author) \newline
-1.~Instruction panel introducing the controls \newline
-2.~Target the player is asked to reach \\
-\hline
-
-\includegraphics[width=\linewidth]{Image9Aviao.png} &
-\textbf{Beach} (not implemented by the author) \newline
-1.~Aircraft crossing the sky \newline
-2.~Objects arranged on the sand \newline
-3.~Flock of birds \\
-\hline
-
-\includegraphics[width=\linewidth]{image10.png} &
-\textbf{Maze} (not implemented by the author) \newline
-1.~Opening in the hedge marking the route through the maze \\
-\hline
-
-\end{longtable}
-\endgroup
 
 Together the seven cover memory, logical reasoning, visual recognition, and
 problem-solving, at a spread of difficulties intended to keep the set accessible
