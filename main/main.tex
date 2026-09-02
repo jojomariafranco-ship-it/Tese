@@ -1181,80 +1181,74 @@ directly usable in external analysis tools without further conversion.
 \setlength{\LTcapwidth}{\textwidth}
 \small
 \setlength{\tabcolsep}{5pt}
-\begin{longtable}{|p{2.7cm}|p{6.2cm}|p{4.6cm}|}
-\caption{Interface and accessibility features. Each element is either
-permanently available or shown at a fixed point in the mini-game cycle, so that
-players never have to remember how to orient themselves, how to act, or what
-they are being asked to do.}
+\begin{longtable}{|p{8.0cm}|p{5.6cm}|}
+\caption{Interface and accessibility features, in the order the player meets
+them. Each element is either permanently available or shown at a fixed point in
+the mini-game cycle.}
 \label{tab:interface} \\
 \hline
-\textbf{Element} & \textbf{Appearance} & \textbf{Purpose} \\
+\textbf{Screen} & \textbf{Element} \\
 \hline
 \endfirsthead
-\multicolumn{3}{l}{\small\itshape Table~\thetable\ (continued)} \\
+\multicolumn{2}{l}{\small\itshape Table~\thetable\ (continued)} \\
 \hline
-\textbf{Element} & \textbf{Appearance} & \textbf{Purpose} \\
+\textbf{Screen} & \textbf{Element} \\
 \hline
 \endhead
 \hline
-\multicolumn{3}{r}{\small\itshape continued on the next page} \\
+\multicolumn{2}{r}{\small\itshape continued on the next page} \\
 \endfoot
 \hline
 \endlastfoot
 
-General gameplay &
-\imgph[2.8cm]{Screenshot: the 3D environment as seen between mini-games} &
-What the player sees for most of the session: the environment they move
-through between tasks. It carries the narrative that links the mini-games and
-is where the paintings used by the \textit{Paintings} task are encountered. \\
+\imgph[3.6cm]{Screenshot: the 3D environment as seen between mini-games} &
+\textbf{General gameplay} \newline
+What the player sees for most of the session. It carries the narrative linking
+the mini-games and holds the paintings that the \textit{Paintings} task later
+asks about. \\
 \hline
 
-Orientation: compass &
-\imgph[2.8cm]{Screenshot: compass bar} &
-The default orientation aid. A compass bar keeps the player oriented in the 3D
-environment without interrupting movement. \\
+\imgph[3.6cm]{Screenshot: compass bar} &
+\textbf{Orientation: compass} \newline
+The default orientation aid. Keeps the player oriented without interrupting
+movement. \\
 \hline
 
-Orientation: arrow &
-\imgph[2.8cm]{Screenshot: navigational arrow} &
-The alternative, selected from the settings menu. An arrow points directly at
-the current objective, which suits players who find a compass harder to read. \\
+\imgph[3.6cm]{Screenshot: navigational arrow} &
+\textbf{Orientation: arrow} \newline
+The alternative, selected from the settings menu. Points directly at the current
+objective. \\
 \hline
 
-On-screen controls &
-\imgph[2.8cm]{Screenshot: movement keys and the \texttt{ESC} menu prompt} &
-Movement keys and the escape menu are permanently visible, so the control
-scheme never has to be recalled from the tutorial. \\
+\imgph[3.6cm]{Screenshot: movement keys and the \texttt{ESC} menu prompt} &
+\textbf{On-screen controls} \newline
+Movement keys and the escape menu, permanently visible, so the control scheme
+never has to be recalled from the tutorial. \\
 \hline
 
-Object interaction &
-\imgph[2.8cm]{Screenshot: prompt shown when an object can be picked up, and the
-controls available while holding it} &
-Objects that can be picked up show a prompt when the player is close enough to
-take them, and the actions available while holding one are displayed alongside
-it. This keeps interaction discoverable without a separate tutorial, and the
-resulting actions are logged as items picked up, dropped, and thrown. \\
+\imgph[3.6cm]{Screenshot: pick-up prompt and the controls available while
+holding an object} &
+\textbf{Object interaction} \newline
+Objects show a prompt when close enough to take, and the available actions
+appear while holding one. Logged as items picked up, dropped, and thrown. \\
 \hline
 
-Current objective &
-\imgph[2.8cm]{Screenshot: objective text displayed on screen} &
-The current objective is displayed as text at all times, which removes the
-memory load of tracking what the task is while performing it. \\
+\imgph[3.6cm]{Screenshot: objective text displayed on screen} &
+\textbf{Current objective} \newline
+Displayed as text at all times, which removes the memory load of tracking the
+task while performing it. \\
 \hline
 
-Mini-game introduction &
-\imgph[2.8cm]{Screenshot: introduction screen for one mini-game, for example
-\textit{Cards}} &
-The first of the three phases every mini-game follows. The task is explained
-before the timer starts, so no part of the measured performance reflects
-reading the instructions. \\
+\imgph[3.6cm]{Screenshot: introduction screen for one mini-game} &
+\textbf{Mini-game introduction} \newline
+Phase one of three. The task is explained before the timer starts, so no
+measured performance reflects reading instructions. \\
 \hline
 
-Mini-game results &
-\imgph[2.8cm]{Screenshot: results panel shown after a mini-game} &
-The third phase. Performance is summarised immediately after the task, which
-closes the loop for the player and makes the scoring visible rather than
-hidden. \\
+\imgph[3.6cm]{Screenshot: results panel shown after a mini-game} &
+\textbf{Mini-game results} \newline
+Phase three. Performance is summarised immediately, which closes the loop for
+the player and makes the scoring visible. \\
 \hline
 
 \end{longtable}
@@ -1340,11 +1334,11 @@ Paintings & Long-term memory, recognition & 3 min & Correct/incorrect identifica
 \setlength{\LTcapwidth}{\textwidth}
 \small
 \setlength{\tabcolsep}{5pt}
-\begin{longtable}{|p{8.6cm}|p{5.0cm}|}
-\caption{The seven mini-games implemented by the author. Numbered markers on
-each screen identify the elements listed beside it. The orientation aid, the
-on-screen controls, and the objective text described in
-Table~\ref{tab:interface} are present throughout and are not repeated here.}
+\begin{longtable}{|p{8.0cm}|p{5.6cm}|}
+\caption{The mini-games on screen. Numbered markers identify the elements listed
+beside each one. The orientation aid, on-screen controls, and objective text
+shown in Table~\ref{tab:interface} are present throughout and are not repeated
+here. The last three activities were not implemented by the author.}
 \label{tab:minigame_gallery} \\
 \hline
 \textbf{Screen} & \textbf{Key} \\
@@ -1361,7 +1355,7 @@ Table~\ref{tab:interface} are present throughout and are not repeated here.}
 \hline
 \endlastfoot
 
-\imgph[4.2cm]{Screenshot: \textit{Cards}, with markers 1--4} &
+\imgph[3.8cm]{Screenshot: \textit{Cards}, markers 1--4} &
 \textbf{Cards} \newline
 1.~Card sequence to memorise \newline
 2.~Selection area \newline
@@ -1369,7 +1363,7 @@ Table~\ref{tab:interface} are present throughout and are not repeated here.}
 4.~Current level \\
 \hline
 
-\imgph[4.2cm]{Screenshot: \textit{Computer Bugs}, with markers 1--4} &
+\imgph[3.8cm]{Screenshot: \textit{Computer Bugs}, markers 1--4} &
 \textbf{Computer Bugs} \newline
 1.~Target sequence \newline
 2.~Grid of distractors \newline
@@ -1377,7 +1371,7 @@ Table~\ref{tab:interface} are present throughout and are not repeated here.}
 4.~Current level \\
 \hline
 
-\imgph[4.2cm]{Screenshot: \textit{Prison}, with markers 1--4} &
+\imgph[3.8cm]{Screenshot: \textit{Prison}, markers 1--4} &
 \textbf{Prison} \newline
 1.~Shackle interaction \newline
 2.~Numbers distributed in the cell \newline
@@ -1385,32 +1379,59 @@ Table~\ref{tab:interface} are present throughout and are not repeated here.}
 4.~Code entry \\
 \hline
 
-\imgph[4.2cm]{Screenshot: \textit{Symbols}, with markers 1--3} &
+\imgph[3.8cm]{Screenshot: \textit{Symbols}, markers 1--3} &
 \textbf{Symbols} \newline
 1.~Reference symbol \newline
 2.~Six response options \newline
 3.~Time remaining \\
 \hline
 
-\imgph[4.2cm]{Screenshot: \textit{Letters}, with markers 1--3} &
+\imgph[3.8cm]{Screenshot: \textit{Letters}, markers 1--3} &
 \textbf{Letters} \newline
 1.~Letter sequence \newline
 2.~Response options \newline
 3.~Time remaining \\
 \hline
 
-\imgph[4.2cm]{Screenshot: \textit{Synonyms}, with markers 1--3} &
+\imgph[3.8cm]{Screenshot: \textit{Synonyms}, markers 1--3} &
 \textbf{Synonyms} \newline
 1.~Target word \newline
 2.~Four response options \newline
 3.~Time remaining \\
 \hline
 
-\imgph[4.2cm]{Screenshot: \textit{Paintings}, with markers 1--3} &
-\textbf{Paintings} \newline
+\imgph[3.8cm]{Screenshot: a painting encountered in the environment, marker 1} &
+\textbf{Paintings: encoding} \newline
+1.~A painting placed along the route, seen in passing while another task is
+under way \\
+\hline
+
+\imgph[3.8cm]{Screenshot: \textit{Paintings} recognition task, markers 1--3} &
+\textbf{Paintings: recognition} \newline
 1.~Response options \newline
 2.~Selection made \newline
 3.~Time remaining \\
+\hline
+
+\imgph[3.8cm]{Screenshot: \textit{Tutorial}, markers 1--3} &
+\textbf{Tutorial} (not implemented by the author) \newline
+1.~Control prompts \newline
+2.~Practice area \newline
+3.~Objective text \\
+\hline
+
+\imgph[3.8cm]{Screenshot: \textit{Beach}, markers 1--3} &
+\textbf{Beach} (not implemented by the author) \newline
+1.~Objects that can be picked up \newline
+2.~Target location \newline
+3.~Open environment to cross \\
+\hline
+
+\imgph[3.8cm]{Screenshot: \textit{Maze}, markers 1--3} &
+\textbf{Maze} (not implemented by the author) \newline
+1.~Route through the maze \newline
+2.~Watch available to consult \newline
+3.~Instructions panel \\
 \hline
 
 \end{longtable}
