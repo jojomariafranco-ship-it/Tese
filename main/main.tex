@@ -1162,10 +1162,13 @@ where narrative continuity mattered more than separation.
 
 The interface was designed for orientation as much as immersion. A compass bar
 keeps players oriented, and the settings menu offers an arrow-based alternative
-for those who prefer it. The current objective is always on screen as text, and
-the movement keys and escape menu are permanently available. Objects that can be
-picked up announce themselves with a prompt, and the actions available while
-holding one are shown alongside it. Between mini-games the player moves freely
+for those who prefer it. The current objective is shown on screen as text, and
+the movement keys and escape menu are available alongside it. These elements
+appear whenever the player is controlling the character in the environment,
+including the mini-games that take place there; those presented as a panel
+replace them with their own interface. Objects that can be picked up announce
+themselves with a prompt, and the actions available while holding one are shown
+alongside it. Between mini-games the player moves freely
 through the 3D environment, which carries the narrative and holds the material
 the \textit{Paintings} task later draws on. Every mini-game follows the same
 three phases: an introduction explaining the task, the task itself, and a
@@ -1180,7 +1183,7 @@ directly usable in external analysis tools without further conversion.
 \begin{figure}[H]
 \centering
 \includegraphics[width=0.86\textwidth]{ImagemAvgGameScreen.png}
-\caption[A typical gameplay screen]{A typical gameplay screen. The compass runs along the top, the objective panel sits on the left, and the control list stays in the bottom corner. This is what the player sees for most of the session, and it is where the paintings used by the \textit{Paintings} task are encountered.}
+\caption[A typical gameplay screen]{A typical gameplay screen. The compass runs along the top, the objective panel sits on the left, and the control list stays in the bottom corner. This is what the player sees for most of the session when out of the minigames.}
 \label{fig:ui_general}
 \end{figure}
 \begin{figure}[H]
@@ -1198,25 +1201,25 @@ directly usable in external analysis tools without further conversion.
 \begin{figure}[H]
 \centering
 \includegraphics[width=0.36\textwidth]{ImageControllKeys.png}
-\caption[The on-screen control list]{The on-screen control list. \textbf{1.}~Pause menu, movement, jump, run, and focus, permanently visible so that the scheme never has to be recalled from the tutorial.}
+\caption[The on-screen control list]{The on-screen control list. \textbf{1.}~Pause menu, movement, jump, run, and focus, shown whenever the player is controlling the character so that the scheme never has to be recalled from the tutorial.}
 \label{fig:ui_controls}
 \end{figure}
 \begin{figure}[H]
 \centering
 \includegraphics[width=0.80\textwidth]{imagemControlosObjeto.png}
-\caption[Picking up and using an object]{Picking up and using an object. \textbf{1.}~An object that can be taken. \textbf{2.}~The actions available while holding it. These are logged as items picked up, dropped, and thrown.}
+\caption[Picking up and using an object]{Picking up and using an object. \textbf{1.}~An object that can be taken. \textbf{2.}~The actions available while holding it.}
 \label{fig:ui_object}
 \end{figure}
 \begin{figure}[H]
 \centering
 \includegraphics[width=0.52\textwidth]{ImageCurrentObjective.png}
-\caption[The objective panel]{The objective panel. \textbf{1.}~The current objective, shown at all times, which removes the memory load of tracking the task while performing it.}
+\caption[The objective panel]{The objective panel. \textbf{1.}~The current objective, shown while the player moves through the environment, which removes the memory load of tracking the task while performing it.}
 \label{fig:ui_objective}
 \end{figure}
 \begin{figure}[H]
 \centering
 \includegraphics[width=0.86\textwidth]{ImagemMiniGameTutorial.png}
-\caption[A mini-game introduction screen]{A mini-game introduction screen, the first of the three phases every mini-game follows. \textbf{1.}~The rules of the task. \textbf{2.}~A preview of the play area. \textbf{3.}~Button to begin. The timer starts only afterwards, so no measured performance reflects reading the instructions.}
+\caption[A mini-game introduction screen]{A mini-game introduction screen, the first of the three phases every mini-game follows. \textbf{1.}~The rules of the task. \textbf{2.}~A short looping video showing how the task plays out. \textbf{3.}~Button to begin. The timer starts only afterwards, so no measured performance reflects reading the instructions.}
 \label{fig:ui_intro}
 \end{figure}
 \begin{figure}[H]
@@ -1267,17 +1270,18 @@ options, one of which is its synonym. It runs three minutes. This mini-game
 exists only in Portuguese, which restricts it to fluent speakers, and it logs
 correct and incorrect answers and words attempted.
 
-\textit{Paintings} tests long-term memory. Paintings are encountered throughout
-the environment, and when the player reaches the castle they must identify the
-ones they have already seen from a set of options. It is capped at three minutes
+\textit{Paintings} tests long-term memory. Paintings are hung throughout the
+environment, and a panel at the first of them tells the player to pay attention
+and to look for the others across the castle. At the end of the session the
+player must identify the ones they have already seen. It is capped at three minutes
 and logs correct and incorrect identifications and paintings missed.
 
 Table~\ref{tab:minigames_overview} summarises the skill each mini-game
 targets, its time limit, and the data it records.
 Figures~\ref{fig:mg_cards} to~\ref{fig:mg_maze} show each activity on screen,
 with the elements of each interface marked. The orientation aid, control list,
-and objective panel described in Section~\ref{sec:development} are present
-throughout and are not marked again.
+and objective panel described in Section~\ref{sec:development} appear in the
+activities that take place in the environment and are not marked again.
 
 \begin{table}[H]
 \centering
@@ -1314,13 +1318,13 @@ Paintings & Long-term memory, recognition & 3 min & Correct/incorrect identifica
 \begin{figure}[H]
 \centering
 \includegraphics[width=0.86\textwidth]{ImageBugs.png}
-\caption[The \textit{Computer Bugs} mini-game]{The \textit{Computer Bugs} mini-game. \textbf{1.}~Target sequence to find. \textbf{2.}~Grid of distractors. \textbf{3.}~Candidate sequence under inspection. \textbf{4.}~Sequence selected. \textbf{5.}~Time remaining. \textbf{6.}~Button to skip, recorded as a skipped attempt.}
+\caption[The \textit{Computer Bugs} mini-game]{The \textit{Computer Bugs} mini-game. \textbf{1.}~Target sequence to find. \textbf{2.}~The grid holding every element the player can inspect. \textbf{3.}~The correct sequence, the one the player should select. \textbf{4.}~The sequence currently under the mouse. \textbf{5.}~Time remaining. \textbf{6.}~Button to skip, recorded as a skipped attempt.}
 \label{fig:mg_bugs}
 \end{figure}
 \begin{figure}[H]
 \centering
 \includegraphics[width=0.86\textwidth]{imagem5.png}
-\caption[The \textit{Prison} mini-game]{The \textit{Prison} mini-game. \textbf{1a.}~The restraint the player must escape. \textbf{1b.}~The table holding the means to do it. \textbf{2.}~The object to be used. \textbf{3.}~Statues giving the order of the code. \textbf{4.}~Keypad where the code is entered.}
+\caption[The \textit{Prison} mini-game]{The \textit{Prison} mini-game. \textbf{1a}, \textbf{1b} and \textbf{3} are among the clues the player must read to escape: the restraint itself, the table beside it, and the statues that give the order of the code. \textbf{2.}~An object the player can interact with. \textbf{4.}~Keypad where the code is entered.}
 \label{fig:mg_prison}
 \end{figure}
 \begin{figure}[H]
@@ -1338,19 +1342,19 @@ Paintings & Long-term memory, recognition & 3 min & Correct/incorrect identifica
 \begin{figure}[H]
 \centering
 \includegraphics[width=0.80\textwidth]{image4.png}
-\caption[The \textit{Synonyms} mini-game]{The \textit{Synonyms} mini-game, the only one written in Portuguese. \textbf{1.}~Target word. \textbf{2.}~Four response options. \textbf{3.}~Time remaining.}
+\caption[The \textit{Synonyms} mini-game]{The \textit{Synonyms} mini-game. \textbf{1.}~Target word. \textbf{2.}~Four response options. \textbf{3.}~Time remaining.}
 \label{fig:mg_synonyms}
 \end{figure}
 \begin{figure}[H]
 \centering
 \includegraphics[width=0.86\textwidth]{ImageQuadrosExemplo.png}
-\caption[A painting encountered while exploring]{A painting encountered while exploring, which is how the material for the \textit{Paintings} task is acquired. \textbf{1.}~The painting, hung along the route and seen in passing while another objective is under way. Nothing signals that it will be asked about later, which makes the encoding incidental rather than deliberate.}
+\caption[A painting encountered while exploring]{A painting encountered while exploring, which is how the material for the \textit{Paintings} task is acquired. \textbf{1.}~A painting hung along the route. When the first one is reached, a panel tells the player to pay attention to the paintings and to look for them throughout the castle, so the task is announced in advance rather than sprung at the end.}
 \label{fig:mg_paint_enc}
 \end{figure}
 \begin{figure}[H]
 \centering
 \includegraphics[width=0.86\textwidth]{image1.png}
-\caption[The \textit{Paintings} recognition task]{The \textit{Paintings} recognition task, presented at the end of the session. \textbf{1.}~Description of the painting, with author and year. \textbf{2.}~The painting itself. \textbf{3.}~Time remaining. \textbf{4.}~Button to confirm.}
+\caption[The \textit{Paintings} recognition task]{The \textit{Paintings} recognition task, presented at the end of the session. \textbf{1.}~Description of the painting, with author and year. \textbf{2.}~The painting itself, which is also the button the player clicks to say they found it. \textbf{3.}~Time remaining. \textbf{4.}~Button to confirm.}
 \label{fig:mg_paint_rec}
 \end{figure}
 \begin{figure}[H]
@@ -1362,7 +1366,7 @@ Paintings & Long-term memory, recognition & 3 min & Correct/incorrect identifica
 \begin{figure}[H]
 \centering
 \includegraphics[width=0.86\textwidth]{Image9Aviao.png}
-\caption[The \textit{Beach} activity]{The \textit{Beach} activity, which was not implemented by the author. \textbf{1.}~Aircraft crossing the sky. \textbf{2.}~Objects arranged on the sand. \textbf{3.}~Flock of birds.}
+\caption[The \textit{Beach} activity]{The \textit{Beach} activity, which was not implemented by the author. \textbf{1.}~An aircraft attacking the player. \textbf{2.}~Objects on the sand that the player is meant to interact with. \textbf{3.}~A flock of birds, also interactive and required to finish the activity.}
 \label{fig:mg_beach}
 \end{figure}
 \begin{figure}[H]
@@ -1373,9 +1377,12 @@ Paintings & Long-term memory, recognition & 3 min & Correct/incorrect identifica
 \end{figure}
 
 
-Together the seven cover memory, logical reasoning, visual recognition, and
-problem-solving, at a spread of difficulties intended to keep the set accessible
-without making it trivial. WebGL imposed real constraints on how much could be
+Together these activities cover memory, logical reasoning, visual recognition,
+problem-solving, and navigation, at a spread of difficulties intended to keep
+the set accessible without making it trivial. The seven implemented by the
+author carry the cognitive comparison that Chapter~\ref{chap:evaluation} rests
+on; the tutorial, \textit{Beach}, and \textit{Maze} frame the session around
+them. WebGL imposed real constraints on how much could be
 rendered and how large the build could be, but the optimisations described above
 kept the experience fluid in a browser, which is what made the comparison in
 Chapter~\ref{chap:evaluation} possible at all.
