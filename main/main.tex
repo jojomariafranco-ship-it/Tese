@@ -556,34 +556,51 @@ the alternatives reviewed later in this chapter.
     \begin{tikzpicture}
         \begin{axis}[
             ybar,
-            symbolic x coords={Cognitive Ability, Structured Interview, Work Samples, Assessment Centers, Reference Checks},
+            symbolic x coords={Work samples, GMA, Structured interview,
+                               Job knowledge, Integrity, Assessment centres,
+                               Biodata, Conscientiousness, References},
             xtick=data,
-            x tick label style={rotate=20, anchor=east},
-            ylabel={Predictive Validity (r)},
-            ymin=0, ymax=0.7,
-            bar width=12pt,
+            x tick label style={rotate=35, anchor=east, font=\small},
+            ylabel={Operational validity ($r$)},
+            ylabel style={font=\small},
+            ymin=0, ymax=0.62,
+            bar width=13pt,
+            nodes near coords, nodes near coords style={font=\scriptsize},
             width=\textwidth,
-            height=7cm
+            height=7cm,
+            ymajorgrids, grid style={gray!25},
         ]
-        \addplot coordinates {(Cognitive Ability,0.65) (Structured Interview,0.58) (Work Samples,0.54) (Assessment Centers,0.37) (Reference Checks,0.26)};
+        \addplot+[fill=blue!35, draw=blue!60!black] coordinates {
+            (Work samples,0.54) (GMA,0.51) (Structured interview,0.51)
+            (Job knowledge,0.48) (Integrity,0.41) (Assessment centres,0.37)
+            (Biodata,0.35) (Conscientiousness,0.31) (References,0.26)};
         \end{axis}
     \end{tikzpicture}
-    \caption{Meta-analytic evidence on predictive validity of common selection methods (adapted from \cite{schmidt1998,schmidt2016}).}
+    \caption{Operational validity of selection methods for predicting overall
+    job performance, as reported in Table~1 of Schmidt and Hunter
+    \cite{schmidt1998}. Values are corrected for measurement error in the
+    criterion and for range restriction.}
     \label{fig:validity_methods}
 \end{figure}
 
-Figure~\ref{fig:validity_methods} summarises the meta-analytic validity
-estimates most often cited for these methods \cite{schmidt1998,schmidt2016}.
-These figures should be read with a caveat that has become important since they
-were published. Sackett et al.\ \cite{sackett2022} re-examined the corrections
-for range restriction underlying the classic estimates and concluded that they
-were systematically applied in the wrong direction, inflating the results. Their
-revised values put cognitive ability nearer $0.31$ and structured interviews
-nearer $0.42$, reordering the methods in the process. The relative standing of
-the instruments discussed above therefore rests on a weaker foundation than the
-older literature suggests, and the comparison in
-Figure~\ref{fig:validity_methods} is retained here as the historical benchmark
-rather than as a current estimate.
+Figure~\ref{fig:validity_methods} reproduces the estimates from Table~1 of
+Schmidt and Hunter \cite{schmidt1998}, the reference point the field used for
+two decades. Work samples lead at $0.54$, with \ac{GMA} and structured
+interviews level at $0.51$. The $0.51$ figure for \ac{GMA} is the average for
+medium-complexity jobs, which cover more than sixty per cent of positions in the
+sample; it rises to $0.58$ for professional and managerial work and falls to
+$0.23$ for unskilled work \cite{schmidt1998}.
+
+These numbers have since been revised in both directions, and the sequence
+matters. An unpublished update circulated in 2016 raised several of them,
+placing \ac{GMA} nearer $0.65$ \cite{schmidt2016}. Sackett et al.\
+\cite{sackett2022} then re-examined the range-restriction corrections
+underlying the whole family of estimates and concluded that they had been
+applied in a way that inflated the results, revising \ac{GMA} down to roughly
+$0.31$ and structured interviews to roughly $0.42$, which reorders the methods.
+Figure~\ref{fig:validity_methods} is therefore presented as the historical
+benchmark rather than as a current estimate, and the ranking it shows should be
+read as contested.
 
 \subsection{Limitations and Challenges}
 \label{sec:limitations}
@@ -602,12 +619,16 @@ tension.
     \centering
     \begin{tikzpicture}
         \begin{axis}[
-            xlabel={Predictive Validity (correlation with job performance)},
-            ylabel={Adverse Impact Risk (conceptual)},
-            xmin=0, xmax=0.7,
-            ymin=0, ymax=1.0,
+            xlabel={Operational validity ($r$), Schmidt and Hunter (1998)},
+            ylabel={Subgroup differences},
+            xmin=0.15, xmax=0.72,
+            ymin=0, ymax=1.05,
+            ytick={0.15,0.5,0.9},
+            yticklabels={smaller,intermediate,larger},
+            y tick label style={font=\small},
+            xlabel style={font=\small}, ylabel style={font=\small},
             width=\textwidth, height=7cm,
-            grid=both
+            xmajorgrids, grid style={gray!25}
         ]
         % Pontos ilustrativos (conceituais) para o trade-off
         \addplot+[only marks, mark=*, mark size=2.5pt] coordinates {
@@ -616,7 +637,7 @@ tension.
             (0.51,0.50) % Structured interviews
             (0.37,0.30) % Assessment centers
             (0.26,0.20) % Reference checks
-            (0.22,0.15) % Personality (Conscientiousness)
+            (0.31,0.15) % Conscientiousness
         };
 
         \node at (axis cs:0.51,0.93) [anchor=west] {Cognitive};
@@ -624,10 +645,10 @@ tension.
         \node at (axis cs:0.51,0.53) [anchor=west] {Structured Interview};
         \node at (axis cs:0.37,0.33) [anchor=west] {Assessment Center};
         \node at (axis cs:0.26,0.23) [anchor=west] {References};
-        \node at (axis cs:0.22,0.18) [anchor=west] {Personality};
+        \node at (axis cs:0.31,0.18) [anchor=west] {Conscientiousness};
         \end{axis}
     \end{tikzpicture}
-    \caption{Illustration of the predictive validity--adverse impact trade-off across selection methods (validity benchmarks adapted from \cite{schmidt1998,schmidt2016}; subgroup differences discussion from \cite{sackett2001,roth2001}).}
+    \caption{Illustration of the predictive validity--adverse impact trade-off across selection methods Validity values on the horizontal axis are those of Table~1 of Schmidt and Hunter \cite{schmidt1998}. The vertical axis is qualitative: it orders the methods by the subgroup differences reported in \cite{sackett2001,roth2001} and carries no numerical scale.}
     \label{fig:tradeoff}
 \end{figure}
 
