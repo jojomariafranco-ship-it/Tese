@@ -2857,10 +2857,156 @@ Section~\ref{sec:future_work} sets out what such a study would involve.
 
 \chapter{Conclusions and Future Work}
 \label{chap:conclusions}
+
+This dissertation asked whether a gamified assessment measures anything a
+conventional test would. It built a system to find out, built a paper battery to
+compare it against, and put thirty people through both. This chapter states what
+came out of that, what the work contributes, and what should be done next.
+
 \section{Main Findings}
+
+\textbf{The two modes agree at the level of the battery.} The composite score
+across the six matched mini-games correlates with the composite paper score at
+$r = 0.748$. Someone who does well on the paper battery tends to do well on the
+game, and the ordering the two produce is substantially the same. This is the
+central result, and it is the one the study was designed to obtain.
+
+\textbf{They do not agree task by task.} Only two of the six matched pairs
+survive correction for multiple testing, and the split between those that
+converge and those that do not is not random. Both surviving pairs are
+reasoning tasks; the two closest to zero are memory tasks. A reasoning problem
+appears to be much the same problem on paper and on screen, while a memory task
+is not, because the encoding conditions differ once the participant is also
+learning to control a game. The aggregate result therefore rests on averaging
+rather than on task-level equivalence.
+
+\textbf{Participants preferred the gamified format, clearly.} The game scored
+$81.67$ on the \ac{SUS} against $75.08$ for the paper battery, a difference
+confirmed by a Wilcoxon signed-rank test ($z = -3.28$, $p = 0.001$) with an
+effect size of $r = 0.60$. Twenty-two of the thirty rated the game higher. This
+is the largest and most securely established effect in the study, and it is a
+result about experience, not about measurement.
+
+\textbf{Playing games did not help anyone score better.} Neither player type
+($\rho = -0.044$) nor prior gaming experience ($\rho = 0.114$) predicted
+mini-game performance. Prior experience did predict the usability rating
+($\rho = 0.409$), which separates the two things cleanly: experienced players
+found the interface easier, and that comfort did not become an advantage in the
+score. This addresses the most common objection to game-based assessment
+directly.
+
+\textbf{Nothing else survived.} No personality factor and no player-type measure
+correlated with any performance outcome once the seventy tests were corrected.
+The strongest uncorrected association ran opposite to the direction the
+selection literature predicts and is most likely noise.
+
+Taken together, the study supports a narrow claim and refuses a broad one. A
+gamified battery of this kind can rank people much as a conventional battery
+does while being better received than one. No individual mini-game has been
+shown to replace the exercise it was matched to, and nothing here bears on
+whether either instrument predicts performance in a job.
+
 \section{Contributions of the Dissertation}
+
+Section~\ref{sec:gaps} identified five gaps. The work contributes against four
+of them, and it is worth being specific about which.
+
+The first contribution is an artefact. The system is a working WebGL build
+containing ten activities, seven of them implemented for this study, with
+automatic logging of every performance variable as integers ready for analysis.
+Alongside it sits a paper-and-pencil battery of six scored exercises built to
+target the same constructs, described in enough detail in
+Section~\ref{sec:paper_battery} to be reconstructed. Both are reusable, and the
+matched-pairs design is the part worth reusing.
+
+The second is methodological, and it addresses the gap in unestablished
+measurement. Claims that gamified assessments measure cognitive constructs are
+common; comparisons against a conventional instrument administered to the same
+people are not. Every participant here completed both conditions, so the
+comparison is within individuals rather than between groups, which removes the
+sample-composition problem that weakens between-group comparisons at this sample
+size.
+
+The third is empirical, and it is the finding most likely to be useful to
+someone building such a system. The reasoning tasks ported to a game format and
+the memory tasks did not. That is a design result, not merely a statistical one:
+it suggests that constructs depending on controlled exposure conditions are
+poorly served by embedding them in an environment the participant is
+simultaneously learning to operate. It also points at a fixable cause, since the
+memory mini-games had the narrowest scoring ranges of the seven.
+
+The fourth is the separation of experience from measurement, which addresses the
+split-evaluation gap. This study measured both on the same participants and
+found them dissociated: the format that was preferred was not the format that
+measured differently, and the participants who found the system easiest to use
+were not the ones who scored highest on it. Reporting engagement and performance
+together is what makes that dissociation visible.
+
+A fifth contribution is negative and deliberate. The null results are reported
+in full, the four pairs that failed are analysed rather than omitted, the
+subscales that fell below conventional reliability thresholds are named, and the
+two departures from the approved ethical protocol are recorded in
+Section~\ref{sec:deviations}. A literature in which gamified assessment is
+mostly promoted by the people selling it benefits from studies that report what
+did not work.
+
 \section{Directions for Future Work}
 \label{sec:future_work}
+
+The limitations in Section~\ref{sec:study_limitations} translate fairly directly
+into a programme of work, and the items below are ordered by how much they would
+change what can be concluded.
+
+\textbf{Collect a criterion.} The decisive study is one that follows candidates
+into employment and correlates mini-game scores against supervisory ratings or
+objective performance data. Until that exists, gamified assessment has
+concurrent evidence and no predictive evidence, which is the whole distance
+between an interesting instrument and a usable one.
+
+\textbf{Counterbalance the order.} Every participant here completed the paper
+battery first, so practice and fatigue effects are confounded with the mode.
+Randomising the order across participants removes that confound at no cost
+beyond scheduling, and it should be treated as a minimum requirement for any
+replication.
+
+\textbf{Enlarge and diversify the sample.} Thirty young volunteers recruited by
+convenience cannot support the multivariate models set aside in
+Section~\ref{sec:analysis}, and they cannot address subgroup differences, which
+is the question on which cognitive testing is most often challenged
+\cite{sackett2001,roth2001}. A sample large enough for regression or factor
+analysis, and broad enough in age, education, and background, would let both
+questions be asked.
+
+\textbf{Redesign the memory tasks.} The diagnosis in
+Section~\ref{sec:comparison_traditional} suggests a specific remedy: widen the
+scoring range, control the exposure phase, and separate learning the controls
+from performing the task. Whether the memory results reflect a genuine
+difference in what is measured or simply an unreliable measure is testable, and
+it is testable with a redesign rather than with a larger sample.
+
+\textbf{Separate the medium from the gamification.} The comparison here contrasts
+paper with a game, so two things vary at once. A third condition, an ungamified
+computer version of the same exercises, would isolate what gamification adds
+over screen delivery. Existing evidence suggests the medium is a secondary
+factor \cite{mead1993,wang2008}, but this study cannot demonstrate that for its
+own instrument.
+
+\textbf{Extend beyond cognitive constructs.} The situational exercise was
+administered but left unscored, for the reasons given in
+Section~\ref{sec:paper_battery}. Scoring it against a rubric, and building an
+in-game equivalent, would move the comparison into judgement and interpersonal
+behaviour, which is where employers increasingly place their emphasis
+\cite{deming2017} and where written tests are weakest.
+
+\medskip
+
+The narrow conclusion of this dissertation is that a gamified battery can order
+people much as a conventional one does, and be better received while doing it.
+That is a smaller claim than the one made by most of the commercial platforms
+reviewed in Section~\ref{sec:platforms}, and it is supported by evidence they do
+not publish. Whether such an instrument should be used to make hiring decisions
+is a question that requires the criterion study described above, and it should
+not be answered before that study is run.
 
 \printbibliography[title={References}]
 
