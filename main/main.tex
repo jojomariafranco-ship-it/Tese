@@ -1163,9 +1163,13 @@ where narrative continuity mattered more than separation.
 The interface was designed for orientation as much as immersion. A compass bar
 keeps players oriented, and the settings menu offers an arrow-based alternative
 for those who prefer it. The current objective is always on screen as text, and
-the movement keys and escape menu are permanently available. Every mini-game
-follows the same three phases: an introduction explaining the task, the task
-itself, and a results panel.
+the movement keys and escape menu are permanently available. Objects that can be
+picked up announce themselves with a prompt, and the actions available while
+holding one are shown alongside it. Between mini-games the player moves freely
+through the 3D environment, which carries the narrative and holds the material
+the \textit{Paintings} task later draws on. Every mini-game follows the same
+three phases: an introduction explaining the task, the task itself, and a
+results panel summarising performance.
 
 Table~\ref{tab:interface} shows these elements as the player encounters them.
 
@@ -1173,44 +1177,88 @@ All logged variables are stored as integers --- counts of correct and incorrect
 attempts, level reached, time in seconds --- which keeps the exported data
 directly usable in external analysis tools without further conversion.
 
-\begin{table}[H]
-\centering
-\caption{Interface and accessibility features. Each element is permanently
-available or shown at a fixed point in the mini-game cycle, so that players
-never have to remember how to orient themselves or what they are being asked
-to do.}
-\label{tab:interface}
+\begingroup
+\setlength{\LTcapwidth}{\textwidth}
 \small
-\begin{tabular}{|p{3.0cm}|p{5.4cm}|p{5.0cm}|}
+\setlength{\tabcolsep}{5pt}
+\begin{longtable}{|p{2.7cm}|p{6.2cm}|p{4.6cm}|}
+\caption{Interface and accessibility features. Each element is either
+permanently available or shown at a fixed point in the mini-game cycle, so that
+players never have to remember how to orient themselves, how to act, or what
+they are being asked to do.}
+\label{tab:interface} \\
 \hline
 \textbf{Element} & \textbf{Appearance} & \textbf{Purpose} \\
 \hline
-Orientation aid &
-\imgph[2.6cm]{Screenshot: compass bar, and the arrow alternative from the
-settings menu} &
-Keeps the player oriented in the 3D environment. A compass bar is shown by
-default; an arrow pointing to the current objective can be selected instead
-from the settings menu. \\
+\endfirsthead
+\multicolumn{3}{l}{\small\itshape Table~\thetable\ (continued)} \\
 \hline
+\textbf{Element} & \textbf{Appearance} & \textbf{Purpose} \\
+\hline
+\endhead
+\hline
+\multicolumn{3}{r}{\small\itshape continued on the next page} \\
+\endfoot
+\hline
+\endlastfoot
+
+General gameplay &
+\imgph[2.8cm]{Screenshot: the 3D environment as seen between mini-games} &
+What the player sees for most of the session: the environment they move
+through between tasks. It carries the narrative that links the mini-games and
+is where the paintings used by the \textit{Paintings} task are encountered. \\
+\hline
+
+Orientation: compass &
+\imgph[2.8cm]{Screenshot: compass bar} &
+The default orientation aid. A compass bar keeps the player oriented in the 3D
+environment without interrupting movement. \\
+\hline
+
+Orientation: arrow &
+\imgph[2.8cm]{Screenshot: navigational arrow} &
+The alternative, selected from the settings menu. An arrow points directly at
+the current objective, which suits players who find a compass harder to read. \\
+\hline
+
 On-screen controls &
-\imgph[2.6cm]{Screenshot: movement keys and the \texttt{ESC} menu prompt} &
+\imgph[2.8cm]{Screenshot: movement keys and the \texttt{ESC} menu prompt} &
 Movement keys and the escape menu are permanently visible, so the control
 scheme never has to be recalled from the tutorial. \\
 \hline
+
+Object interaction &
+\imgph[2.8cm]{Screenshot: prompt shown when an object can be picked up, and the
+controls available while holding it} &
+Objects that can be picked up show a prompt when the player is close enough to
+take them, and the actions available while holding one are displayed alongside
+it. This keeps interaction discoverable without a separate tutorial, and the
+resulting actions are logged as items picked up, dropped, and thrown. \\
+\hline
+
 Current objective &
-\imgph[2.6cm]{Screenshot: objective text displayed on screen} &
+\imgph[2.8cm]{Screenshot: objective text displayed on screen} &
 The current objective is displayed as text at all times, which removes the
 memory load of tracking what the task is while performing it. \\
 \hline
+
 Mini-game introduction &
-\imgph[2.6cm]{Screenshot: introduction screen for one mini-game, for example
+\imgph[2.8cm]{Screenshot: introduction screen for one mini-game, for example
 \textit{Cards}} &
-Every mini-game opens with a screen explaining the task before the timer
-starts, so that no part of the measured performance reflects reading the
-instructions. \\
+The first of the three phases every mini-game follows. The task is explained
+before the timer starts, so no part of the measured performance reflects
+reading the instructions. \\
 \hline
-\end{tabular}
-\end{table}
+
+Mini-game results &
+\imgph[2.8cm]{Screenshot: results panel shown after a mini-game} &
+The third phase. Performance is summarised immediately after the task, which
+closes the loop for the player and makes the scoring visible rather than
+hidden. \\
+\hline
+
+\end{longtable}
+\endgroup
 
 
 \section{Mini-Games}
