@@ -737,43 +737,66 @@ The first is the trade-off between validity and adverse impact. Cognitive
 ability tests predict well, but they also produce mean score differences between
 demographic groups, which exposes employers to disparate impact and raises a
 fairness question that a validity coefficient does not answer
-\cite{sackett2001,roth2001}. Figure~\ref{fig:tradeoff} illustrates the
-tension.
+\cite{sackett2001}. Roth et al.\ \cite{roth2001} place the aggregate
+Black--White difference on measures of general mental ability at $d = 0.99$ in
+industrial samples, and their central point is that this single figure conceals
+as much as it reports. The difference falls to $0.72$ for jobs of moderate
+complexity, and applicant samples show consistently larger differences than
+incumbent samples, so an estimate drawn from current employees understates what
+a selection system would produce. Figure~\ref{fig:tradeoff} places the tension
+across methods.
 
 \begin{figure}[H]
     \centering
     \begin{tikzpicture}
         \begin{axis}[
-            xlabel={Operational validity ($r$), Schmidt and Hunter (1998)},
-            ylabel={Subgroup differences},
-            xmin=0.15, xmax=0.72,
-            ymin=0, ymax=1.05,
-            ytick={0.15,0.5,0.9},
-            yticklabels={smaller,intermediate,larger},
-            y tick label style={font=\small},
+            xlabel={Operational validity ($\rho$)},
+            ylabel={Black--White mean difference ($d$)},
+            xmin=0.15, xmax=0.56,
+            ymin=-0.16, ymax=0.92,
+            xtick={0.2,0.25,0.3,0.35,0.4,0.45},
+            ytick={0,0.2,0.4,0.6,0.8},
+            tick label style={font=\small},
             xlabel style={font=\small}, ylabel style={font=\small},
-            width=\textwidth, height=7cm,
-            xmajorgrids, grid style={gray!25}
+            width=\textwidth, height=7.6cm,
+            xmajorgrids, ymajorgrids, grid style={gray!22},
+            clip=false
         ]
-        % Pontos ilustrativos (conceituais) para o trade-off
-        \addplot+[only marks, mark=*, mark size=2.5pt] coordinates {
-            (0.51,0.90) % Cognitive ability tests
-            (0.54,0.40) % Work samples
-            (0.51,0.50) % Structured interviews
-            (0.37,0.30) % Assessment centers
-            (0.26,0.20) % Reference checks
-            (0.31,0.15) % Conscientiousness
+        \addplot+[only marks, mark=*, mark size=2.4pt,
+                  draw=blue!60!black, fill=blue!60!black] coordinates {
+            (0.31,0.79) % Cognitive ability tests
+            (0.33,0.67) % Work sample tests
+            (0.40,0.54) % Job knowledge tests
+            (0.29,0.52) % Assessment centres
+            (0.38,0.33) % Empirically keyed biodata
+            (0.42,0.23) % Structured interviews
+            (0.31,0.10) % Integrity tests
+            (0.19,-0.07) % Conscientiousness, overall
         };
 
-        \node at (axis cs:0.51,0.93) [anchor=west] {Cognitive};
-        \node at (axis cs:0.54,0.43) [anchor=west] {Work Samples};
-        \node at (axis cs:0.51,0.53) [anchor=west] {Structured Interview};
-        \node at (axis cs:0.37,0.33) [anchor=west] {Assessment Center};
-        \node at (axis cs:0.26,0.23) [anchor=west] {References};
-        \node at (axis cs:0.31,0.18) [anchor=west] {Conscientiousness};
+        \node[font=\small] at (axis cs:0.315,0.79) [anchor=west] {Cognitive ability};
+        \node[font=\small] at (axis cs:0.335,0.67) [anchor=west] {Work samples};
+        \node[font=\small] at (axis cs:0.405,0.54) [anchor=west] {Job knowledge};
+        \node[font=\small] at (axis cs:0.285,0.52) [anchor=east] {Assessment centres};
+        \node[font=\small] at (axis cs:0.385,0.33) [anchor=west] {Biodata};
+        \node[font=\small] at (axis cs:0.425,0.23) [anchor=west] {Structured interview};
+        \node[font=\small] at (axis cs:0.315,0.10) [anchor=west] {Integrity};
+        \node[font=\small] at (axis cs:0.195,-0.07) [anchor=west] {Conscientiousness};
+
+        \draw[gray!55, dashed] (axis cs:0.15,0) -- (axis cs:0.56,0);
         \end{axis}
     \end{tikzpicture}
-    \caption{Illustration of the predictive validity--adverse impact trade-off across selection methods Validity values on the horizontal axis are those of Table~1 of Schmidt and Hunter \cite{schmidt1998}. The vertical axis is qualitative: it orders the methods by the subgroup differences reported in \cite{sackett2001,roth2001} and carries no numerical scale.}
+    \caption{The validity--adverse impact trade-off across selection methods.
+    Both axes are taken from Table~3 of Sackett et al.\ \cite{sackett2022}: the
+    horizontal axis is their revised operational validity, and the vertical axis
+    is the Black--White standardised mean difference, drawn from
+    Dahlke and Sackett (2017) except for cognitive ability and job knowledge,
+    which come from Roth et al. The $d$ values for job knowledge, assessment
+    centres, biodata, and conscientiousness are from non-applicant or mixed
+    samples and are therefore likely to understate what applicant samples would
+    show \cite{roth2001}. Validity values differ from
+    Figure~\ref{fig:validity_methods}, which reports the historical
+    Schmidt and Hunter estimates rather than the revised ones.}
     \label{fig:tradeoff}
 \end{figure}
 
