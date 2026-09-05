@@ -2123,9 +2123,13 @@ hypotheses on one sample guarantees apparently notable coefficients by chance,
 so correction is not optional.
 
 The Holm--Bonferroni procedure \cite{holm1979} was applied within each family.
-It controls the familywise error rate, as the simple Bonferroni correction does,
-but is uniformly more powerful, so it rejects fewer true effects for the same
-protection against false ones. Controlling the false discovery rate instead,
+It is sequentially rejective: hypotheses are rejected one at a time, in order of
+their $p$ values, until no further rejection is possible. It holds the
+familywise error rate at the nominal level for any combination of true
+hypotheses, as the simple Bonferroni correction does, and is uniformly more
+powerful, since it rejects everything Bonferroni rejects and sometimes more. The
+practical consequence is that a real effect is less likely to be missed for the
+same protection against false positives. Controlling the false discovery rate instead,
 through the Benjamini--Hochberg procedure, would have been more permissive and is
 defensible for exploratory screening. The stricter criterion was chosen because
 most readers assume familywise control when they see a corrected $p$ value.
