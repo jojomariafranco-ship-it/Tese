@@ -2123,8 +2123,10 @@ hypotheses on one sample guarantees apparently notable coefficients by chance,
 so correction is not optional.
 
 The Holm--Bonferroni procedure \cite{holm1979} was applied within each family.
-It is sequentially rejective: hypotheses are rejected one at a time, in order of
-their $p$ values, until no further rejection is possible. It holds the
+It is sequentially rejective: with $n$ hypotheses in a family, the obtained
+levels are ordered and compared in turn against $\alpha/n$, $\alpha/(n-1)$, and
+so on down to $\alpha$, and the procedure stops at the first hypothesis that
+fails, leaving it and all those behind it accepted. It holds the
 familywise error rate at the nominal level for any combination of true
 hypotheses, as the simple Bonferroni correction does, and is uniformly more
 powerful, since it rejects everything Bonferroni rejects and sometimes more. The
@@ -2133,6 +2135,15 @@ same protection against false positives. Controlling the false discovery rate in
 through the Benjamini--Hochberg procedure, would have been more permissive and is
 defensible for exploratory screening. The stricter criterion was chosen because
 most readers assume familywise control when they see a corrected $p$ value.
+
+One limit of the procedure applies to how the results should be read. Holm
+\cite{holm1979} notes that a sequentially rejective test cannot be used to build
+smaller confidence sets than the classical Bonferroni test does, so the
+correction governs the decisions and not the intervals. Every interval reported
+in Section~\ref{sec:results} is therefore a nominal $95\%$ interval for its own
+coefficient. Intervals and corrected $p$ values are not on the same footing, and
+an interval that excludes zero is a statement about the precision of that
+estimate rather than a second significance test.
 
 \subsection{Reliability}
 
