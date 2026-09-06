@@ -977,45 +977,58 @@ implemented and in what context.
 
 Workplace training followed. Employees treat mandatory training as an
 obligation, and gamified modules improve completion and retention. Sailer et
-al.\ \cite{sailer2017} showed experimentally that specific elements, meaningful
-narrative and feedback among them, raise intrinsic motivation. Koivisto and
+al.\ \cite{sailer2017} ran a randomised controlled experiment in an online
+simulation and found that badges, leaderboards, and performance graphs raised
+satisfaction of the competence need and perceived task meaningfulness, while
+avatars, meaningful stories, and teammates raised experienced social
+relatedness. Their conclusion is that gamification is not effective in itself
+and that specific elements have specific psychological effects. Koivisto and
 Hamari \cite{koivisto2019} add that gamified workplace systems also increase
 social interaction and collaboration.
 
 The mechanism most often invoked is \ac{SDT}, which holds that intrinsic
 motivation depends on autonomy, competence, and relatedness \cite{ryan2000}.
-Badges and progress bars address competence; leaderboards and shared missions
-address relatedness. Figure~\ref{fig:gamification_sdt} sets out that chain from
-elements through psychological needs to outcomes.
+The experimental evidence does not treat the three alike.
+Figure~\ref{fig:gamification_sdt} reproduces what Sailer et al.\
+\cite{sailer2017} found: two groups of elements moved competence, task
+meaningfulness, and relatedness, but perceived decision freedom, the autonomy
+component, could not be affected at all. That negative result matters for what
+this dissertation builds, because it means adding elements does not buy every
+psychological outcome at once.
 
 \begin{figure}[ht]
     \centering
-    \resizebox{\textwidth}{!}{%
     \begin{tikzpicture}[
-        node distance=1.8cm,
-        box/.style={draw, rectangle, rounded corners, minimum width=4cm, minimum height=1cm, align=center, font=\small, fill=green!15}
+        box/.style={draw, rectangle, rounded corners, minimum width=4.6cm,
+                    minimum height=0.95cm, align=center, font=\small,
+                    fill=green!12},
+        got/.style={draw, rectangle, rounded corners, minimum width=4.0cm,
+                    minimum height=0.85cm, align=center, font=\small,
+                    fill=blue!12},
+        none/.style={draw, dashed, rectangle, rounded corners,
+                     minimum width=4.0cm, minimum height=0.85cm, align=center,
+                     font=\small, fill=gray!8}
     ]
-        % Gamification elements
-        \node[box] (elements) {Gamification Elements \\ (points, feedback, story, collaboration)};
+        \node[box] (g1) {Badges, leaderboards,\\ performance graphs};
+        \node[box, below=1.9cm of g1] (g2) {Avatars, meaningful stories,\\ teammates};
 
-        % Psychological needs
-        \node[box, right=2cm of elements, yshift=2.5cm] (competence) {Competence};
-        \node[box, right=2cm of elements] (autonomy) {Autonomy};
-        \node[box, right=2cm of elements, yshift=-2.5cm] (relatedness) {Relatedness};
+        \node[got, right=3.1cm of g1, yshift=0.85cm] (comp) {Competence};
+        \node[got, right=3.1cm of g1, yshift=-0.55cm] (mean) {Task meaningfulness};
+        \node[got, right=3.1cm of g2, yshift=0.45cm] (rel) {Social relatedness};
+        \node[none, right=3.1cm of g2, yshift=-0.95cm] (aut) {Decision freedom\\ (autonomy)};
 
-        % Outcomes
-        \node[box, right=2cm of autonomy, fill=blue!20] (outcomes) {Motivation, Engagement, \\ Persistence, Performance};
-
-        % Arrows
-        \draw[->, thick] (elements.east) -- (competence.west);
-        \draw[->, thick] (elements.east) -- (autonomy.west);
-        \draw[->, thick] (elements.east) -- (relatedness.west);
-
-        \draw[->, thick] (competence.east) -- (outcomes.west);
-        \draw[->, thick] (autonomy.east) -- (outcomes.west);
-        \draw[->, thick] (relatedness.east) -- (outcomes.west);
-    \end{tikzpicture}}
-    \caption{Relationship between gamification elements, psychological needs, and outcomes, adapted from \cite{sailer2017}.}
+        \draw[->, thick] (g1.east) -- (comp.west);
+        \draw[->, thick] (g1.east) -- (mean.west);
+        \draw[->, thick] (g2.east) -- (rel.west);
+        \draw[->, dashed, gray!70] (g2.east) -- (aut.west)
+              node[midway, below, font=\scriptsize, gray!60!black]
+              {not affected};
+    \end{tikzpicture}
+    \caption{What Sailer et al.\ \cite{sailer2017} found in a randomised
+    controlled experiment: two groups of game design elements each satisfied
+    different psychological needs, while perceived decision freedom, the
+    autonomy component, could not be affected as intended. The dashed link is
+    the effect the study looked for and did not find.}
     \label{fig:gamification_sdt}
 \end{figure}
 
