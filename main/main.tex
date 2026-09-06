@@ -352,6 +352,7 @@ task-by-task replacement for a conventional battery.
   \acro{SDT}{Self-Determination Theory}
   \acro{LM-GM}{Learning Mechanics - Game Mechanics}
   \acro{CHC}{Cattell--Horn--Carroll}
+  \acro{MDA}{Mechanics, Dynamics, Aesthetics}
 \end{acronym}
 
 \mainmatter
@@ -906,10 +907,14 @@ learning \cite{hamari2014,dominguez2013}. Robson et al.\ \cite{robson2015}
 organise them into mechanics, dynamics, and the emotions they are meant to
 produce. It took hold first in education and
 then spread into workplace training and recruitment, a progression shown in
-Figure~\ref{fig:gamification_contexts}. Figure~\ref{fig:gamification_hierarchy}
-separates the layers usually distinguished within it: surface patterns such as
-points and badges, the mechanics that use them, and the dynamics they are meant
-to produce.
+Figure~\ref{fig:gamification_contexts}.
+
+Deterding et al.\ \cite{deterding2011} sort game design elements differently,
+into five levels running from the concrete to the abstract, reproduced in
+Table~\ref{tab:deterding_levels}. The ordering matters for what follows. Points,
+badges, and leaderboards occupy the most concrete of the five levels, and most
+commercial practice goes no further, which is the shallowness
+Section~\ref{sec:gaps} returns to.
 
 \begin{figure}[H]
     \centering
@@ -934,25 +939,31 @@ to produce.
     \label{fig:gamification_contexts}
 \end{figure}
 
-\begin{figure}[ht]
-    \centering
-    \begin{tikzpicture}[
-        every node/.style={draw, rectangle, rounded corners, align=center, minimum width=5cm, minimum height=1cm, font=\small},
-        level/.style={fill=blue!20},
-        sublevel/.style={fill=blue!10}
-    ]
-
-    \node[sublevel] (patterns) {Game Interface Design Patterns \\ (points, badges, leaderboards)};
-    \node[level, above=of patterns] (mechanics) {Game Mechanics \\ (challenges, competition, feedback)};
-    \node[level, above=of mechanics] (dynamics) {Game Dynamics \\ (motivation, emotions, relationships)};
-
-    \draw[->, thick] (patterns.north) -- (mechanics.south);
-    \draw[->, thick] (mechanics.north) -- (dynamics.south);
-
-    \end{tikzpicture}
-    \caption{Hierarchy of gamification elements, adapted from \cite{deterding2011}.}
-    \label{fig:gamification_hierarchy}
-\end{figure}
+\begin{table}[ht]
+\centering
+\caption{The five levels of game design elements distinguished by Deterding
+et al.\ \cite{deterding2011}, ordered from concrete to abstract. Values as given
+in Table~1 of that paper.}
+\label{tab:deterding_levels}
+\small
+\begin{tabular}{|p{5.4cm}|p{8.0cm}|}
+\hline
+\textbf{Level} & \textbf{Examples} \\
+\hline
+Game interface design patterns & Badge, leaderboard, level \\
+\hline
+Game design patterns and mechanics & Time constraint, limited resources, turns \\
+\hline
+Game design principles and heuristics & Enduring play, clear goals, variety of
+game styles \\
+\hline
+Game models & \ac{MDA}; challenge, fantasy, curiosity; game design atoms \\
+\hline
+Game design methods & Playtesting, playcentric design, value conscious game
+design \\
+\hline
+\end{tabular}
+\end{table}
 
 In education, gamification answered low engagement and high dropout, especially
 online. Adding game elements to a curriculum raises motivation and engagement in
@@ -1113,7 +1124,10 @@ Typical Use & Education, marketing, workplace training & Education, awareness, p
 
 A second way to separate them is along two axes: gamefulness, meaning how far
 game elements are integrated, and fidelity, meaning how closely the experience
-mirrors reality. Gamification uses isolated elements in a non-game context
+mirrors reality. These are not the axes Deterding et al.\ \cite{deterding2011}
+use, since they separate the same concepts by whole against parts and gaming
+against playing. Fidelity is added here because it is what distinguishes
+simulations, which their scheme does not cover. Gamification uses isolated elements in a non-game context
 \cite{deterding2011}; serious games are complete games with explicit
 instructional goals \cite{alvarez2007}; simulations sit at high fidelity and
 sometimes overlap with serious games \cite{garris2002}.
@@ -1147,7 +1161,10 @@ Figure~\ref{fig:conceptual_positioning} places the three accordingly.
 
     \end{axis}
     \end{tikzpicture}
-    \caption{Conceptual positioning of gamification, serious games, and simulations along dimensions of gamefulness and fidelity, adapted from \cite{deterding2011,alvarez2007,michael2005,garris2002}.}
+    \caption{Conceptual positioning of gamification, serious games, and simulations
+    along dimensions of gamefulness and fidelity. The positions synthesise the
+    distinctions drawn in \cite{alvarez2007,michael2005,garris2002}; the axes are
+    not taken from any single source.}
     \label{fig:conceptual_positioning}
 \end{figure}
 
