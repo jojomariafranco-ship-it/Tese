@@ -155,7 +155,17 @@
 %
 %%% Norma 2.1 xii): bibliografia a um espaco, entrada pendente de 0.7 cm,
 %%% sem espacamento adicional entre referencias.
+% As listas de figuras e tabelas precisam de mais espaco para numeros de dois
+% digitos (4.10 e seguintes).
+\makeatletter
+\def\l@figure{\@tocline{0}{3pt plus2pt}{0pt}{2.2pc}{}}
+\let\l@table=\l@figure
+\makeatother
+
 \AtBeginBibliography{\singlespacing}
+\setcounter{biburlnumpenalty}{7000}
+\setcounter{biburlucpenalty}{8000}
+\setcounter{biburllcpenalty}{9000}
 \setlength{\bibhang}{0.7cm}
 \setlength{\bibitemsep}{0pt}
 %
@@ -543,7 +553,7 @@ these exams typically sit in a hiring pipeline.
 
 \begin{figure}[H]
     \centering
-    \begin{tikzpicture}[>=stealth, node distance=3.3cm]
+    \begin{tikzpicture}[>=stealth, node distance=3.2cm]
         \tikzstyle{box}=[rectangle, rounded corners, draw=black, fill=gray!10, text centered, minimum height=1cm, minimum width=3cm]
 
         \node[box] (app) {Applications};
@@ -1146,7 +1156,7 @@ are a synthesis of the sources reviewed in this section rather than of any one
 of them, since neither \cite{alvarez2007} nor \cite{koivisto2019} classifies
 these approaches by fidelity or duration.}
 \label{tab:comparison}
-\begin{tabular}{|p{3cm}|p{4cm}|p{4cm}|p{4cm}|}
+\begin{tabular}{|p{2.5cm}|p{3.85cm}|p{3.85cm}|p{3.85cm}|}
 \hline
 \textbf{Dimension} & \textbf{Gamification} & \textbf{Serious Games} & \textbf{Simulations} \\
 \hline
@@ -1312,8 +1322,16 @@ Addressing these requires a study that measures behaviour and self-report on the
 same participants and compares both against a conventional instrument. The
 chapters that follow describe such a study.
 
-\chapter{System Architecture}
+\chapter{System Design and Assessment Instruments}
 \label{chap:architecture}
+
+This chapter sets out what was built and why: how the system is put together,
+what each mini-game is meant to measure, and which instruments were chosen to
+measure alongside it. How it was built is the subject of
+Chapter~\ref{chap:implementation}.
+
+\section{Architecture and Data Flow}
+\label{sec:architecture}
 
 The system ties an interactive game to the data collection the analysis depends
 on. It produces two streams: performance data logged during gameplay, and
@@ -1346,7 +1364,6 @@ automatically into Google Sheets, and self-reported responses held in Google
 Forms. The separation is partly a constraint of the platforms and partly
 deliberate, since the point of the study is to compare what participants did
 against what they said about it.
-
 \begin{figure}[ht]
     \centering
     \begin{tikzpicture}[
@@ -1384,352 +1401,70 @@ against what they said about it.
     \label{fig:system_flow}
 \end{figure}
 
-The system contains ten activities, a tutorial and nine mini-games. The author
-implemented seven of them:
-
-\begin{itemize}
-    \item \textbf{Tutorial (not implemented by the author):} teaches the control
-          scheme and mechanics without any performance pressure.
-    \item \textbf{Cards:} short-term memory; participants reproduce a sequence of
-          cards.
-    \item \textbf{Computer Bugs:} visual discrimination; participants locate
-          target symbols among distractors.
-    \item \textbf{Prison:} problem-solving; players escape a cell by inferring a
-          code from the environment.
-    \item \textbf{Symbols:} spatial reasoning; participants identify mirrored
-          variants of a reference symbol.
-    \item \textbf{Letters:} inductive reasoning; participants complete
-          alphabetic sequences.
-    \item \textbf{Synonyms:} semantic reasoning. Written in Portuguese and
-          administered to a sample of native Portuguese speakers, so that word
-          knowledge is measured on equal terms.
-    \item \textbf{Paintings:} long-term memory; interleaved through the session
-          and concluded at the end.
-    \item \textbf{Beach (not implemented by the author):} an exploratory task
-          in an open environment.
-    \item \textbf{Maze (not implemented by the author):} a navigational task.
-\end{itemize}
-
-Every mini-game records its own metrics in real time and exports them to the
-spreadsheet. Table~\ref{tab:minigames_overview} lists the variables each one
-logs.
-
-\chapter{System Implementation and Assessment Instruments}
-\label{chap:implementation}
-
-\section{Development in Unity and Core Features}
-\label{sec:development}
-
-The system was built in Unity. The engine was chosen for its 3D support,
-integrated physics, and WebGL export, the last being a hard requirement: the
-game had to run in a browser so that it could be hosted on \textit{itch.io} and
-reached without installation. Prior familiarity with the engine and the
-availability of ready assets in the Unity Asset Store also shortened
-development.
-
-The game was written in C\# in Visual Studio, with Unity's built-in version
-control for collaboration. WebGL builds on \textit{itch.io} are capped at around
-300\,MB, which drove several decisions: texture resolutions were reduced, meshes
-optimised, and unused assets stripped from the build. Animations and character
-models came from \textit{Mixamo}; sound effects and music from royalty-free
-libraries such as \textit{Freesound} and \textit{Pixabay}.
-
-The project was organised into folders for scripts, models, textures, audio, and
-prefabs. Most mini-games occupy their own Unity scene, although a few share one
-where narrative continuity mattered more than separation.
-
-The interface was designed for orientation as much as immersion. A compass bar
-keeps players oriented, and the settings menu offers an arrow-based alternative
-for those who prefer it. The current objective is shown on screen as text, and
-the movement keys and escape menu are available alongside it. These elements
-appear whenever the player is controlling the character in the environment,
-including the mini-games that take place there; those presented as a panel
-replace them with their own interface. Objects that can be picked up announce
-themselves with a prompt, and the actions available while holding one are shown
-alongside it. Between mini-games the player moves freely
-through the 3D environment, which carries the narrative and holds the material
-the \textit{Paintings} task later draws on. Every mini-game follows the same
-three phases: an introduction explaining the task, the task itself, and a
-results panel summarising performance.
-
-Figures~\ref{fig:ui_general} to~\ref{fig:ui_results} show these elements as the player encounters them.
-
-All logged variables are stored as integers: counts of correct and incorrect
-attempts, level reached, and time in seconds. This keeps the exported data
-directly usable in external analysis tools without further conversion.
-
-\begin{figure}[H]
-\centering
-\includegraphics[width=0.86\textwidth]{ImagemAvgGameScreen.png}
-\caption[A typical gameplay screen]{A typical gameplay screen. The compass runs along the top, the objective panel sits on the left, and the control list stays in the bottom corner. This is what the player sees for most of the session when out of the minigames.}
-\label{fig:ui_general}
-\end{figure}
-\begin{figure}[H]
-\centering
-\includegraphics[width=0.92\textwidth]{ImagemCB.png}
-\caption[The compass bar]{The compass bar, the default orientation aid. \textbf{1.}~Objective marker with the distance to it. \textbf{2.}~Cardinal heading.}
-\label{fig:ui_compass}
-\end{figure}
-\begin{figure}[H]
-\centering
-\includegraphics[width=0.92\textwidth]{ImageNavigationalArrow.png}
-\caption[The navigational arrow]{The navigational arrow, offered as an alternative to the compass from the settings menu. \textbf{3.}~Arrow pointing at the current objective.}
-\label{fig:ui_arrow}
-\end{figure}
-\begin{figure}[H]
-\centering
-\includegraphics[width=0.36\textwidth]{ImageControllKeys.png}
-\caption[The on-screen control list]{The on-screen control list. \textbf{1.}~Pause menu, movement, jump, run, and focus, shown whenever the player is controlling the character so that the scheme never has to be recalled from the tutorial.}
-\label{fig:ui_controls}
-\end{figure}
-\begin{figure}[H]
-\centering
-\includegraphics[width=0.80\textwidth]{imagemControlosObjeto.png}
-\caption[Picking up and using an object]{Picking up and using an object. \textbf{1.}~An object that can be taken. \textbf{2.}~The actions available while holding it.}
-\label{fig:ui_object}
-\end{figure}
-\begin{figure}[H]
-\centering
-\includegraphics[width=0.52\textwidth]{ImageCurrentObjective.png}
-\caption[The objective panel]{The objective panel. \textbf{1.}~The current objective, shown while the player moves through the environment, which removes the memory load of tracking the task while performing it.}
-\label{fig:ui_objective}
-\end{figure}
-\begin{figure}[H]
-\centering
-\includegraphics[width=0.86\textwidth]{ImagemMiniGameTutorial.png}
-\caption[A mini-game introduction screen]{A mini-game introduction screen, the first of the three phases every mini-game follows. \textbf{1.}~The rules of the task. \textbf{2.}~A short looping video showing how the task plays out. \textbf{3.}~Button to begin. The timer starts only afterwards, so no measured performance reflects reading the instructions.}
-\label{fig:ui_intro}
-\end{figure}
-\begin{figure}[H]
-\centering
-\includegraphics[width=0.86\textwidth]{ImageAfterMissionResults.png}
-\caption[A mini-game results screen]{A mini-game results screen, the third phase. \textbf{1.}~Levels completed. \textbf{2.}~Correct and incorrect attempts. \textbf{3.}~Button to leave.}
-\label{fig:ui_results}
-\end{figure}
-
-
-
-\section{Mini-Games}
+\section{The Mini-Games and the Constructs They Target}
 \label{sec:minigames}
 
-Seven mini-games were implemented by the author. Each is adapted from an
-established cognitive task, reshaped to fit the game's narrative and the
-constraints of a WebGL build. They are described below and shown in the figures
-that follow, along with the tutorial and the two navigational activities, which
-were not implemented by the author but are part of the session participants
-completed.
+The system contains ten activities, a tutorial and nine mini-games, of which the
+author implemented seven. Those seven carry the cognitive comparison the rest of
+this dissertation rests on. The tutorial teaches the control scheme and mechanics
+without any performance pressure, and \textit{Beach}, an exploratory task in an
+open environment, and \textit{Maze}, a navigational task, frame the session
+around the measured activities. Neither was implemented by the author.
 
-\textit{Cards} tests short-term memory. A sequence of cards appears briefly and
-the player must reproduce it in order. Each correct attempt lengthens the
-sequence, so the task scales with the player. It runs for three minutes and logs
-total time, levels completed, final level, and correct and incorrect attempts.
+Each of the seven was adapted from an established cognitive task, reshaped to fit
+the game's narrative and the constraints of a WebGL build, and paired at the
+design stage with an exercise on the paper battery described in
+Section~\ref{sec:paper_battery}. That pairing is what makes the comparison
+possible, and it is set out construct by construct below. The constructs are
+named here in ordinary terms; Section~\ref{sec:paper_battery} places each one
+under the broad ability of the Cattell--Horn--Carroll framework it belongs to.
 
-\textit{Computer Bugs} tests visual discrimination and pattern recognition.
-Players locate a sequence of target symbols in a grid of distractors, the
-distractors being rotated or mirrored versions of the target. Difficulty rises
-to a cap, after which the goal is simply to find as many valid sequences as
-possible in the three minutes available. It logs total time, levels completed,
-final level, and correct, incorrect, and skipped attempts.
+\textit{Cards} targets short-term memory and order retention. A sequence of cards
+is shown briefly and must be reproduced in the order presented, each correct
+attempt lengthening the sequence so that the task scales with the player. Its
+paper counterpart is the short-term memory exercise, which shows a word list and
+asks for it back in order.
 
-\textit{Prison} is the only one of the seven without a time limit. The player starts
-shackled in a cell, must free themselves through a sequence of interactions, and
-must then work out the exit code by reading numbers distributed around the room
-and inferring their order from statues placed as clues. It logs time to free the
-shackles, attempts until success, and total escape time.
+\textit{Computer Bugs} targets visual discrimination and pattern recognition
+under time pressure. Players locate a sequence of target symbols in a grid of
+distractors that are rotated or mirrored versions of the target, which makes the
+task one of rapid visual search rather than reasoning. Its paper counterpart is
+the symbols exercise.
 
-\textit{Symbols} tests spatial reasoning. A reference symbol appears alongside
-six options; some are rotations of it, others are rotated and mirrored. The
-player identifies the mirrored variants within three minutes. It logs correct
-and incorrect identifications and the total processed.
+\textit{Symbols} targets spatial reasoning, and mental rotation in particular. A
+reference symbol appears alongside options that are rotations of it and options
+that are rotated and mirrored, and the player has to separate the two. Its paper
+counterpart is the mirrored-symbols exercise, which isolates the same component.
 
-\textit{Letters} tests inductive reasoning. A sequence such as \texttt{A, C, E}
-appears and the player selects the continuation. It runs three minutes and logs
-sequences solved and errors made.
+\textit{Letters} targets inductive reasoning. A sequence such as \texttt{A, C, E}
+appears and the player selects the continuation, a long-standing way of
+operationalising induction. Its paper counterpart is the letter-sequence
+exercise.
 
-\textit{Synonyms} tests semantic reasoning. A target word appears with four
-options, one of which is its synonym. It runs three minutes. This mini-game
-is written in Portuguese. Because vocabulary knowledge can only be compared
-fairly among people who share a first language, the mini-game was administered
-to a sample of native Portuguese speakers. It logs correct and incorrect answers
-and words attempted.
+\textit{Synonyms} targets verbal and semantic ability. A target word appears with
+four options, one of which is its synonym. Its paper counterpart is the synonyms
+exercise. Both are written in Portuguese and were administered to a sample of
+native Portuguese speakers, because vocabulary knowledge can only be compared
+fairly among people who share a first language.
 
-\textit{Paintings} tests long-term memory. Paintings are hung throughout the
-environment, and a panel at the first of them tells the player to pay attention
-and to look for the others across the castle. At the end of the session the
-player must identify the ones they have already seen. It is capped at three minutes
-and logs correct and incorrect identifications and paintings missed.
+\textit{Paintings} targets delayed recognition memory. Paintings are hung
+throughout the environment and a panel at the first of them tells the player to
+pay attention and to look for the others across the castle, so the material is
+encoded during ordinary play rather than in a dedicated study phase. At the end
+of the session the player identifies the ones already seen. Its paper
+counterpart is the long-term memory exercise.
 
-Table~\ref{tab:minigames_overview} summarises the skill each mini-game
-targets, its time limit, and the data it records.
-Figures~\ref{fig:mg_cards} to~\ref{fig:mg_maze} show each activity on screen,
-with the elements of each interface marked. The orientation aid, control list,
-and objective panel described in Section~\ref{sec:development} appear in the
-activities that take place in the environment and are not marked again.
+\textit{Prison} targets problem-solving, exploration, and deduction, and is the
+only one of the seven set without a time limit. The player starts shackled in a
+cell, frees themselves through a sequence of interactions, and then works out the
+exit code by reading numbers distributed around the room and inferring their
+order from statues placed as clues. It has no paper counterpart, since spatial
+exploration and environmental inference do not survive translation to paper, and
+it therefore takes no part in the convergence analysis.
 
-\begin{table}[H]
-\centering
-\caption{Overview of mini-games, skills assessed, and logged data.}
-\label{tab:minigames_overview}
-\begin{tabular}{|p{3cm}|p{4cm}|p{2cm}|p{6cm}|}
-\hline
-\textbf{Mini-Game} & \textbf{Skill Assessed} & \textbf{Time Limit} & \textbf{Logged Data} \\
-\hline
-Cards & Short-term memory, sequential recall & 3 min & Time, levels completed, final level, correct/incorrect attempts \\
-\hline
-Computer Bugs & Visual discrimination, pattern recognition & 3 min & Time, levels, final level, correct/incorrect/skipped attempts \\
-\hline
-Prison & Problem-solving, exploration, deduction & None & Time to free shackles, attempts until correct, total escape time \\
-\hline
-Symbols & Spatial reasoning, visual discrimination & 3 min & Correct/incorrect identifications, total processed symbols \\
-\hline
-Letters & Logical reasoning, sequence recognition & 3 min & Correct/incorrect answers, number of sequences attempted \\
-\hline
-Synonyms & Linguistic ability, semantic reasoning & 3 min & Correct/incorrect answers, number of words attempted \\
-\hline
-Paintings & Long-term memory, recognition & 3 min & Correct/incorrect identifications, missed paintings \\
-\hline
-\end{tabular}
-\end{table}
-
-
-\begin{figure}[H]
-\centering
-\includegraphics[width=0.86\textwidth]{image7.png}
-\caption[The \textit{Cards} mini-game]{The \textit{Cards} mini-game. \textbf{1.}~Card shown for memorisation. \textbf{2.}~Playing area where the sequence is rebuilt. \textbf{3.}~Cards available to the player. \textbf{4.}~Button to submit. \textbf{5.}~Time remaining.}
-\label{fig:mg_cards}
-\end{figure}
-\begin{figure}[H]
-\centering
-\includegraphics[width=0.86\textwidth]{ImageBugs.png}
-\caption[The \textit{Computer Bugs} mini-game]{The \textit{Computer Bugs} mini-game. \textbf{1.}~Target sequence to find. \textbf{2.}~The grid holding every element the player can inspect. \textbf{3.}~The correct sequence, the one the player should select. \textbf{4.}~The sequence currently under the mouse. \textbf{5.}~Time remaining. \textbf{6.}~Button to skip, recorded as a skipped attempt.}
-\label{fig:mg_bugs}
-\end{figure}
-\begin{figure}[H]
-\centering
-\includegraphics[width=0.86\textwidth]{imagem5.png}
-\caption[The \textit{Prison} mini-game]{The \textit{Prison} mini-game. \textbf{1a}, \textbf{1b} and \textbf{3} are among the clues the player must read to escape: the restraint itself, the table beside it, and the statues that give the order of the code. \textbf{2.}~An object the player can interact with. \textbf{4.}~Keypad where the code is entered.}
-\label{fig:mg_prison}
-\end{figure}
-\begin{figure}[H]
-\centering
-\includegraphics[width=0.80\textwidth]{image2.png}
-\caption[The \textit{Symbols} mini-game]{The \textit{Symbols} mini-game. \textbf{1.}~Reference symbol. \textbf{2.}~Six response options, some rotated and some mirrored. \textbf{3.}~Time remaining. \textbf{4.}~Button to confirm.}
-\label{fig:mg_symbols}
-\end{figure}
-\begin{figure}[H]
-\centering
-\includegraphics[width=0.80\textwidth]{image3.png}
-\caption[The \textit{Letters} mini-game]{The \textit{Letters} mini-game. \textbf{1.}~The sequence to be continued. \textbf{2.}~Time remaining. \textbf{3.}~Letters available to choose from.}
-\label{fig:mg_letters}
-\end{figure}
-\begin{figure}[H]
-\centering
-\includegraphics[width=0.80\textwidth]{image4.png}
-\caption[The \textit{Synonyms} mini-game]{The \textit{Synonyms} mini-game. \textbf{1.}~Target word. \textbf{2.}~Four response options. \textbf{3.}~Time remaining.}
-\label{fig:mg_synonyms}
-\end{figure}
-\begin{figure}[H]
-\centering
-\includegraphics[width=0.86\textwidth]{ImageQuadrosExemplo.png}
-\caption[A painting encountered while exploring]{A painting encountered while exploring, which is how the material for the \textit{Paintings} task is acquired. \textbf{1.}~A painting hung along the route. When the first one is reached, a panel tells the player to pay attention to the paintings and to look for them throughout the castle, so the task is announced in advance rather than sprung at the end.}
-\label{fig:mg_paint_enc}
-\end{figure}
-\begin{figure}[H]
-\centering
-\includegraphics[width=0.86\textwidth]{image1.png}
-\caption[The \textit{Paintings} recognition task]{The \textit{Paintings} recognition task, presented at the end of the session. \textbf{1.}~Description of the painting, with author and year. \textbf{2.}~The painting itself, which is also the button the player clicks to say they found it. \textbf{3.}~Time remaining. \textbf{4.}~Button to confirm.}
-\label{fig:mg_paint_rec}
-\end{figure}
-\begin{figure}[H]
-\centering
-\includegraphics[width=0.86\textwidth]{image8.png}
-\caption[The tutorial]{The tutorial, which was not implemented by the author. \textbf{1.}~Instruction panel introducing the controls. \textbf{2.}~The target the player is asked to reach.}
-\label{fig:mg_tutorial}
-\end{figure}
-\begin{figure}[H]
-\centering
-\includegraphics[width=0.86\textwidth]{Image9Aviao.png}
-\caption[The \textit{Beach} activity]{The \textit{Beach} activity, which was not implemented by the author. \textbf{1.}~An aircraft attacking the player. \textbf{2.}~Objects on the sand that the player is meant to interact with. \textbf{3.}~A flock of birds, also interactive and required to finish the activity.}
-\label{fig:mg_beach}
-\end{figure}
-\begin{figure}[H]
-\centering
-\includegraphics[width=0.86\textwidth]{image10.png}
-\caption[The \textit{Maze} activity]{The \textit{Maze} activity, which was not implemented by the author. \textbf{1.}~The opening in the hedge marking the route through the maze.}
-\label{fig:mg_maze}
-\end{figure}
-
-
-Together these activities cover memory, logical reasoning, visual recognition,
-problem-solving, and navigation, at a spread of difficulties intended to keep
-the set accessible without making it trivial. The seven implemented by the
-author carry the cognitive comparison that Chapter~\ref{chap:evaluation} rests
-on; the tutorial, \textit{Beach}, and \textit{Maze} frame the session around
-them. WebGL imposed real constraints on how much could be
-rendered and how large the build could be, but the optimisations described above
-kept the experience fluid in a browser, which is what made the comparison in
-Chapter~\ref{chap:evaluation} possible at all.
-
-\section{Technical Testing (Bugs and Quality of Life Improvements)}
-
-The system went through repeated rounds of testing before it was used with
-participants, in two forms. Internal playtesting during development caught
-critical bugs and checked build stability and performance in both the editor and
-the WebGL build. External usability sessions had players complete the full
-experience and then report, through a feedback questionnaire, which bugs they
-hit, how long the whole thing took, and which mini-games gave them trouble.
-
-Three categories of bug recurred:
-
-\begin{itemize}
-    \item \textbf{Performance.} The WebGL build slowed noticeably at first, from
-          high-resolution textures and unoptimised models. Reducing texture
-          resolution, compressing assets, and simplifying shaders resolved it.
-    \item \textbf{Interface and interaction.} Early builds had overlapping UI
-          elements, unclear objectives, and buttons that responded
-          inconsistently. Redesigning the interface and standardising input
-          handling across scenes fixed these.
-    \item \textbf{Gameplay logic.} Some mini-games had incorrect success
-          conditions or failed to register input, which was corrected by
-          refining the scripts and widening test coverage.
-\end{itemize}
-
-Player feedback also drove several usability changes: the compass bar and
-directional arrow for navigation, standardised key bindings and on-screen
-instructions, an \texttt{ESC} key that reliably opens the menu, and faster load
-and reset times.
-
-The size and performance limits described in Section~\ref{sec:development} were
-verified against the final build. Browser performance was compared against the
-editor, and although some loss of graphical quality was unavoidable, the game
-remained playable in Chrome, Firefox, and Edge.
-
-Two things came out of this process that were not anticipated. WebGL
-optimisation took considerably more effort than budgeted for. External testing
-also surfaced problems that internal testing had missed entirely, among them
-unclear instructions and frustration with pacing. That is an argument for
-running usability sessions before, not after, the version that collects the
-data.
-Figure~\ref{fig:minimal-testing-loop} shows the cycle that resulted.
-
-\begin{figure}[H]
-\centering
-\begin{tikzpicture}[node distance=2cm,>=latex,thick]
-
-% Nodes
-\node[draw, rounded corners, minimum width=3.5cm, minimum height=1cm, align=center, fill=blue!10] (build) {Game Build};
-\node[draw, rounded corners, right=of build, minimum width=3.5cm, minimum height=1cm, align=center, fill=yellow!15] (testing) {Testing \\ (Internal + User)};
-\node[draw, rounded corners, right=of testing, minimum width=3.5cm, minimum height=1cm, align=center, fill=green!10] (refine) {Refinements};
-
-% Arrows
-\draw[->] (build) -- (testing);
-\draw[->] (testing) -- (refine);
-\draw[->] (refine.south) .. controls +(0,-1.5) and +(0,-1.5) .. (build.south);
-
-\end{tikzpicture}
-\caption{Simplified testing and refinement cycle.}
-\label{fig:minimal-testing-loop}
-\end{figure}
+Together the ten activities cover memory, logical reasoning, visual recognition,
+problem-solving, and navigation, at a spread of difficulties intended to keep the
+set accessible without making it trivial.
 
 \section{The Paper-and-Pencil Comparison Condition}
 \label{sec:paper_battery}
@@ -2000,6 +1735,304 @@ descriptive divisions of the response range.
 \end{tikzpicture}
 \caption{Overview of questionnaires and their contribution to the evaluation.}
 \label{fig:questionnaires_overview}
+\end{figure}
+
+\chapter{System Implementation}
+\label{chap:implementation}
+
+This chapter turns the design set out in Chapter~\ref{chap:architecture} into a
+running artefact: the engine and the constraints it imposed, the interface built
+on top of it, how each mini-game behaves at run time and what it logs, and the
+testing the build went through before it reached participants.
+
+\section{Development in Unity and Core Features}
+\label{sec:development}
+
+The system was built in Unity. The engine was chosen for its 3D support,
+integrated physics, and WebGL export, the last being a hard requirement: the
+game had to run in a browser so that it could be hosted on \textit{itch.io} and
+reached without installation. Prior familiarity with the engine and the
+availability of ready assets in the Unity Asset Store also shortened
+development.
+
+The game was written in C\# in Visual Studio, with Unity's built-in version
+control for collaboration. WebGL builds on \textit{itch.io} are capped at around
+300\,MB, which drove several decisions: texture resolutions were reduced, meshes
+optimised, and unused assets stripped from the build. Animations and character
+models came from \textit{Mixamo}; sound effects and music from royalty-free
+libraries such as \textit{Freesound} and \textit{Pixabay}.
+
+The project was organised into folders for scripts, models, textures, audio, and
+prefabs. Most mini-games occupy their own Unity scene, although a few share one
+where narrative continuity mattered more than separation.
+
+The interface was designed for orientation as much as immersion. A compass bar
+keeps players oriented, and the settings menu offers an arrow-based alternative
+for those who prefer it. The current objective is shown on screen as text, and
+the movement keys and escape menu are available alongside it. These elements
+appear whenever the player is controlling the character in the environment,
+including the mini-games that take place there; those presented as a panel
+replace them with their own interface. Objects that can be picked up announce
+themselves with a prompt, and the actions available while holding one are shown
+alongside it. Between mini-games the player moves freely
+through the 3D environment, which carries the narrative and holds the material
+the \textit{Paintings} task later draws on. Every mini-game follows the same
+three phases: an introduction explaining the task, the task itself, and a
+results panel summarising performance.
+
+Figures~\ref{fig:ui_general} to~\ref{fig:ui_results} show these elements as the player encounters them.
+
+All logged variables are stored as integers: counts of correct and incorrect
+attempts, level reached, and time in seconds. This keeps the exported data
+directly usable in external analysis tools without further conversion.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.86\textwidth]{ImagemAvgGameScreen.png}
+\caption[A typical gameplay screen]{A typical gameplay screen. The compass runs along the top, the objective panel sits on the left, and the control list stays in the bottom corner. This is what the player sees for most of the session when out of the minigames.}
+\label{fig:ui_general}
+\end{figure}
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.92\textwidth]{ImagemCB.png}
+\caption[The compass bar]{The compass bar, the default orientation aid. \textbf{1.}~Objective marker with the distance to it. \textbf{2.}~Cardinal heading.}
+\label{fig:ui_compass}
+\end{figure}
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.92\textwidth]{ImageNavigationalArrow.png}
+\caption[The navigational arrow]{The navigational arrow, offered as an alternative to the compass from the settings menu. \textbf{3.}~Arrow pointing at the current objective.}
+\label{fig:ui_arrow}
+\end{figure}
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.36\textwidth]{ImageControllKeys.png}
+\caption[The on-screen control list]{The on-screen control list. \textbf{1.}~Pause menu, movement, jump, run, and focus, shown whenever the player is controlling the character so that the scheme never has to be recalled from the tutorial.}
+\label{fig:ui_controls}
+\end{figure}
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.80\textwidth]{imagemControlosObjeto.png}
+\caption[Picking up and using an object]{Picking up and using an object. \textbf{1.}~An object that can be taken. \textbf{2.}~The actions available while holding it.}
+\label{fig:ui_object}
+\end{figure}
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.52\textwidth]{ImageCurrentObjective.png}
+\caption[The objective panel]{The objective panel. \textbf{1.}~The current objective, shown while the player moves through the environment, which removes the memory load of tracking the task while performing it.}
+\label{fig:ui_objective}
+\end{figure}
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.86\textwidth]{ImagemMiniGameTutorial.png}
+\caption[A mini-game introduction screen]{A mini-game introduction screen, the first of the three phases every mini-game follows. \textbf{1.}~The rules of the task. \textbf{2.}~A short looping video showing how the task plays out. \textbf{3.}~Button to begin. The timer starts only afterwards, so no measured performance reflects reading the instructions.}
+\label{fig:ui_intro}
+\end{figure}
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.86\textwidth]{ImageAfterMissionResults.png}
+\caption[A mini-game results screen]{A mini-game results screen, the third phase. \textbf{1.}~Levels completed. \textbf{2.}~Correct and incorrect attempts. \textbf{3.}~Button to leave.}
+\label{fig:ui_results}
+\end{figure}
+
+
+
+\section{The Mini-Games as Built}
+
+This section records how each of the seven mini-games implemented by the author
+behaves at run time and what it writes to the log. The constructs they target,
+and the paper exercises they are paired with, are set out in
+Section~\ref{sec:minigames}.
+
+\textit{Cards} runs for three minutes and logs total time, levels completed,
+final level, and correct and incorrect attempts.
+
+\textit{Computer Bugs} raises difficulty to a cap, after which the goal is simply
+to find as many valid sequences as possible in the three minutes available. It
+logs total time, levels completed, final level, and correct, incorrect, and
+skipped attempts.
+
+\textit{Prison} is the only one of the seven without a time limit. It logs time
+to free the shackles, attempts until success, and total escape time.
+
+\textit{Symbols} presents a reference symbol with six options and runs for three
+minutes. It logs correct and incorrect identifications and the total processed.
+
+\textit{Letters} runs for three minutes and logs sequences solved and errors
+made.
+
+\textit{Synonyms} presents four options per target word, runs for three minutes,
+and logs correct and incorrect answers and words attempted.
+
+\textit{Paintings} is interleaved through the session and concluded at the end.
+The recognition phase is capped at three minutes, and it logs correct and
+incorrect identifications and paintings missed.
+
+Table~\ref{tab:minigames_overview} summarises the construct each mini-game
+targets, its time limit, and the data it records.
+Figures~\ref{fig:mg_cards} to~\ref{fig:mg_maze} show each activity on screen,
+with the elements of each interface marked. The orientation aid, control list,
+and objective panel described in Section~\ref{sec:development} appear in the
+activities that take place in the environment and are not marked again.
+
+\begin{table}[H]
+\centering
+\caption{Overview of mini-games, the constructs they target, and the data logged.}
+\label{tab:minigames_overview}
+\begin{tabular}{|p{2.6cm}|p{3.8cm}|p{1.7cm}|p{5.9cm}|}
+\hline
+\textbf{Mini-Game} & \textbf{Skill Assessed} & \textbf{Time Limit} & \textbf{Logged Data} \\
+\hline
+Cards & Short-term memory, order retention & 3 min & Time, levels completed, final level, correct/incorrect attempts \\
+\hline
+Computer Bugs & Visual discrimination, pattern recognition & 3 min & Time, levels, final level, correct/incorrect/skipped attempts \\
+\hline
+Prison & Problem-solving, exploration, deduction & None & Time to free shackles, attempts until correct, total escape time \\
+\hline
+Symbols & Spatial reasoning, mental rotation & 3 min & Correct/incorrect identifications, total processed symbols \\
+\hline
+Letters & Inductive reasoning, sequence recognition & 3 min & Correct/incorrect answers, number of sequences attempted \\
+\hline
+Synonyms & Verbal and semantic ability & 3 min & Correct/incorrect answers, number of words attempted \\
+\hline
+Paintings & Delayed recognition memory & 3 min & Correct/incorrect identifications, missed paintings \\
+\hline
+\end{tabular}
+\end{table}
+
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.86\textwidth]{image7.png}
+\caption[The \textit{Cards} mini-game]{The \textit{Cards} mini-game. \textbf{1.}~Card shown for memorisation. \textbf{2.}~Playing area where the sequence is rebuilt. \textbf{3.}~Cards available to the player. \textbf{4.}~Button to submit. \textbf{5.}~Time remaining.}
+\label{fig:mg_cards}
+\end{figure}
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.86\textwidth]{ImageBugs.png}
+\caption[The \textit{Computer Bugs} mini-game]{The \textit{Computer Bugs} mini-game. \textbf{1.}~Target sequence to find. \textbf{2.}~The grid holding every element the player can inspect. \textbf{3.}~The correct sequence, the one the player should select. \textbf{4.}~The sequence currently under the mouse. \textbf{5.}~Time remaining. \textbf{6.}~Button to skip, recorded as a skipped attempt.}
+\label{fig:mg_bugs}
+\end{figure}
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.86\textwidth]{imagem5.png}
+\caption[The \textit{Prison} mini-game]{The \textit{Prison} mini-game. \textbf{1a}, \textbf{1b} and \textbf{3} are among the clues the player must read to escape: the restraint itself, the table beside it, and the statues that give the order of the code. \textbf{2.}~An object the player can interact with. \textbf{4.}~Keypad where the code is entered.}
+\label{fig:mg_prison}
+\end{figure}
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.80\textwidth]{image2.png}
+\caption[The \textit{Symbols} mini-game]{The \textit{Symbols} mini-game. \textbf{1.}~Reference symbol. \textbf{2.}~Six response options, some rotated and some mirrored. \textbf{3.}~Time remaining. \textbf{4.}~Button to confirm.}
+\label{fig:mg_symbols}
+\end{figure}
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.80\textwidth]{image3.png}
+\caption[The \textit{Letters} mini-game]{The \textit{Letters} mini-game. \textbf{1.}~The sequence to be continued. \textbf{2.}~Time remaining. \textbf{3.}~Letters available to choose from.}
+\label{fig:mg_letters}
+\end{figure}
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.80\textwidth]{image4.png}
+\caption[The \textit{Synonyms} mini-game]{The \textit{Synonyms} mini-game. \textbf{1.}~Target word. \textbf{2.}~Four response options. \textbf{3.}~Time remaining.}
+\label{fig:mg_synonyms}
+\end{figure}
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.86\textwidth]{ImageQuadrosExemplo.png}
+\caption[A painting encountered while exploring]{A painting encountered while exploring, which is how the material for the \textit{Paintings} task is acquired. \textbf{1.}~A painting hung along the route. When the first one is reached, a panel tells the player to pay attention to the paintings and to look for them throughout the castle, so the task is announced in advance rather than sprung at the end.}
+\label{fig:mg_paint_enc}
+\end{figure}
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.86\textwidth]{image1.png}
+\caption[The \textit{Paintings} recognition task]{The \textit{Paintings} recognition task, presented at the end of the session. \textbf{1.}~Description of the painting, with author and year. \textbf{2.}~The painting itself, which is also the button the player clicks to say they found it. \textbf{3.}~Time remaining. \textbf{4.}~Button to confirm.}
+\label{fig:mg_paint_rec}
+\end{figure}
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.86\textwidth]{image8.png}
+\caption[The tutorial]{The tutorial, which was not implemented by the author. \textbf{1.}~Instruction panel introducing the controls. \textbf{2.}~The target the player is asked to reach.}
+\label{fig:mg_tutorial}
+\end{figure}
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.86\textwidth]{Image9Aviao.png}
+\caption[The \textit{Beach} activity]{The \textit{Beach} activity, which was not implemented by the author. \textbf{1.}~An aircraft attacking the player. \textbf{2.}~Objects on the sand that the player is meant to interact with. \textbf{3.}~A flock of birds, also interactive and required to finish the activity.}
+\label{fig:mg_beach}
+\end{figure}
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.86\textwidth]{image10.png}
+\caption[The \textit{Maze} activity]{The \textit{Maze} activity, which was not implemented by the author. \textbf{1.}~The opening in the hedge marking the route through the maze.}
+\label{fig:mg_maze}
+\end{figure}
+
+
+WebGL imposed real constraints on how much could be rendered and how large the
+build could be, but the optimisations described in Section~\ref{sec:development}
+kept the experience fluid in a browser, which is what made the comparison in
+Chapter~\ref{chap:evaluation} possible at all.
+
+\section{Technical Testing (Bugs and Quality of Life Improvements)}
+
+The system went through repeated rounds of testing before it was used with
+participants, in two forms. Internal playtesting during development caught
+critical bugs and checked build stability and performance in both the editor and
+the WebGL build. External usability sessions had players complete the full
+experience and then report, through a feedback questionnaire, which bugs they
+hit, how long the whole thing took, and which mini-games gave them trouble.
+
+Three categories of bug recurred:
+
+\begin{itemize}
+    \item \textbf{Performance.} The WebGL build slowed noticeably at first, from
+          high-resolution textures and unoptimised models. Reducing texture
+          resolution, compressing assets, and simplifying shaders resolved it.
+    \item \textbf{Interface and interaction.} Early builds had overlapping UI
+          elements, unclear objectives, and buttons that responded
+          inconsistently. Redesigning the interface and standardising input
+          handling across scenes fixed these.
+    \item \textbf{Gameplay logic.} Some mini-games had incorrect success
+          conditions or failed to register input, which was corrected by
+          refining the scripts and widening test coverage.
+\end{itemize}
+
+Player feedback also drove several usability changes: the compass bar and
+directional arrow for navigation, standardised key bindings and on-screen
+instructions, an \texttt{ESC} key that reliably opens the menu, and faster load
+and reset times.
+
+The size and performance limits described in Section~\ref{sec:development} were
+verified against the final build. Browser performance was compared against the
+editor, and although some loss of graphical quality was unavoidable, the game
+remained playable in Chrome, Firefox, and Edge.
+
+Two things came out of this process that were not anticipated. WebGL
+optimisation took considerably more effort than budgeted for. External testing
+also surfaced problems that internal testing had missed entirely, among them
+unclear instructions and frustration with pacing. That is an argument for
+running usability sessions before, not after, the version that collects the
+data.
+Figure~\ref{fig:minimal-testing-loop} shows the cycle that resulted.
+
+\begin{figure}[H]
+\centering
+\begin{tikzpicture}[node distance=2cm,>=latex,thick]
+
+% Nodes
+\node[draw, rounded corners, minimum width=3.5cm, minimum height=1cm, align=center, fill=blue!10] (build) {Game Build};
+\node[draw, rounded corners, right=of build, minimum width=3.5cm, minimum height=1cm, align=center, fill=yellow!15] (testing) {Testing \\ (Internal + User)};
+\node[draw, rounded corners, right=of testing, minimum width=3.5cm, minimum height=1cm, align=center, fill=green!10] (refine) {Refinements};
+
+% Arrows
+\draw[->] (build) -- (testing);
+\draw[->] (testing) -- (refine);
+\draw[->] (refine.south) .. controls +(0,-1.5) and +(0,-1.5) .. (build.south);
+
+\end{tikzpicture}
+\caption{Simplified testing and refinement cycle.}
+\label{fig:minimal-testing-loop}
 \end{figure}
 
 \chapter{Experimental Evaluation}
