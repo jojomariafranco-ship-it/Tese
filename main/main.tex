@@ -467,22 +467,28 @@ correlations, corrected for multiple testing.
 \section{Research Questions and Scope}
 \label{sec:scope}
 
-Five questions organise the work. The first two ask whether the two assessment
-modes measure the same thing, the third how they are received, and the last two
-whether individual differences explain performance in either of them.
+Five questions organise the work. The first is the one it was designed around;
+the next two ask whether the two assessment modes measure the same thing, the
+fourth how they are received, and the last whether familiarity with games
+confers an advantage.
 
 \begin{itemize}
-    \item \textbf{RQ1.} Taken as a whole, does a gamified battery rank people as
+    \item \textbf{RQ1.} Do personality factors predict performance on a
+          cognitive assessment, and do they predict it alike whether the
+          assessment is gamified or conventional?
+    \item \textbf{RQ2.} Taken as a whole, does a gamified battery rank people as
           a conventional paper battery does?
-    \item \textbf{RQ2.} Task by task, does each mini-game converge with the
+    \item \textbf{RQ3.} Task by task, does each mini-game converge with the
           paper exercise it was matched to?
-    \item \textbf{RQ3.} Is the gamified format better received than the paper
+    \item \textbf{RQ4.} Is the gamified format better received than the paper
           equivalent by the people who complete both?
-    \item \textbf{RQ4.} Do personality factors predict performance in either
-          mode?
     \item \textbf{RQ5.} Does familiarity with video games advantage participants
           in the gamified mode?
 \end{itemize}
+
+RQ1 returned a null, and Section~\ref{sec:personality_results} sets out why a
+sample of this size could not have resolved it in either direction. The evidence
+this dissertation carries comes from RQ2 to RQ5.
 
 The dissertation is about gamified assessment for recruitment and selection;
 gamification in education, marketing, and health appears only as background.
@@ -2775,6 +2781,17 @@ calibration: seventy tests at a nominal five per cent level would be expected to
 yield around three such hits by chance, and two were obtained, which is fewer
 than chance alone would produce.
 
+The sample also bounds what could have been found at all. With thirty cases an
+association must reach about $\rho = 0.36$ to clear an uncorrected five per cent
+threshold, and about $\rho = 0.59$ to survive Holm--Bonferroni correction across
+seventy tests. The associations the selection literature reports between
+personality and job performance are smaller than either figure: Barrick and
+Mount \cite{barrick1991} place conscientiousness at $0.22$, Schmidt and Hunter
+\cite{schmidt1998} at $0.31$, and the recalibration of Sackett et al.\
+\cite{sackett2022} at $0.19$. An effect of that size could not have been
+detected here whether or not it is present, so the null below constrains only
+associations large enough to be visible at this sample size.
+
 \begin{table}[H]
 \centering
 \caption{Spearman correlations between the five personality factors and selected
@@ -3096,7 +3113,10 @@ interval reported is correspondingly wide. The null results are the most
 affected: the interval around $\rho = -0.044$ for player type runs from $-0.40$
 to $0.32$, wide enough to accommodate a moderate association in either
 direction. What can be said is that no advantage was detectable, not that none
-exists.
+exists. The same holds for the personality results, and with more force: the
+detection thresholds computed in Section~\ref{sec:personality_results} sit above
+the effects that literature actually reports, so the study could not have found
+the association it was built to look for.
 
 The sample is also young and self-selected: twenty-three of thirty were aged
 18--25, and recruitment was by informal invitation. Both limit generalisation to
@@ -3272,13 +3292,21 @@ came out of that, what the work contributes, and what should be done next.
 
 \section{Main Findings}
 
-\textit{RQ1. The two modes agree at the level of the battery.} The composite score
+\textit{RQ1. Personality did not predict performance in either mode.} No
+personality factor correlated with any performance outcome, in the game or on
+paper, once the seventy tests were corrected, and fewer associations reached the
+uncorrected threshold than chance alone would produce. This is the question the
+study was built around, and the answer is a null that thirty participants could
+not have settled either way: the range this sample could detect begins above the
+effects the selection literature reports.
+
+\textit{RQ2. The two modes agree at the level of the battery.} The composite score
 across the six matched mini-games correlates with the composite paper score at
 $r = 0.748$. Someone who does well on the paper battery tends to do well on the
 game, and the ordering the two produce is substantially the same. This is the
-central result, and it is the one the study was designed to obtain.
+strongest positive result the study produced.
 
-\textit{RQ2. They do not agree task by task.} Only two of the six matched pairs
+\textit{RQ3. They do not agree task by task.} Only two of the six matched pairs
 survive correction for multiple testing, and the split between those that
 converge and those that do not is not random. Both surviving pairs are
 reasoning tasks; the two closest to zero are memory tasks. A reasoning problem
@@ -3287,19 +3315,12 @@ is not, because the encoding conditions differ once the participant is also
 learning to control a game. The aggregate result therefore rests on averaging
 rather than on task-level equivalence.
 
-\textit{RQ3. Participants preferred the gamified format, clearly.} The game scored
+\textit{RQ4. Participants preferred the gamified format, clearly.} The game scored
 $81.67$ on the \ac{SUS} against $75.08$ for the paper battery, a difference
 confirmed by a Wilcoxon signed-rank test ($z = -3.28$, $p = 0.001$) with an
 effect size of $r = 0.60$. Twenty-two of the thirty rated the game higher. This
 is the largest and most securely established effect in the study, and it is a
 result about experience, not about measurement.
-
-\textit{RQ4. Personality did not predict performance in either mode.} No
-personality factor correlated with any performance outcome, in the game or on
-paper, once the seventy tests were corrected. The strongest uncorrected
-association ran opposite to the direction the selection literature predicts, and
-fewer associations reached the uncorrected threshold than chance alone would
-produce.
 
 \textit{RQ5. Playing games did not help anyone score better.} Neither player
 type ($\rho = -0.044$) nor prior gaming experience ($\rho = 0.114$) predicted
@@ -3384,7 +3405,10 @@ Section~\ref{sec:analysis}, and they cannot address subgroup differences, which
 is the question on which cognitive testing is most often challenged
 \cite{sackett2001,roth2001}. A sample large enough for regression or factor
 analysis, and broad enough in age, education, and background, would let both
-questions be asked.
+questions be asked. It would also give RQ1 a fair test: detecting an association
+of $\rho = 0.25$, the size the personality literature reports, at conventional
+power needs around $125$ cases, and holding that against a corrected family of
+tests needs more still.
 
 \textit{Redesign the memory tasks.} The diagnosis in
 Section~\ref{sec:comparison_traditional} suggests a specific remedy: widen the
