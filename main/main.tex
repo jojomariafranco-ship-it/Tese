@@ -282,6 +282,12 @@ A avaliação gamificada é promovida no recrutamento como forma de tornar os
 testes de seleção menos monótonos e mais envolventes, mas a evidência de que
 mede o mesmo que os testes convencionais é escassa e, na maior parte, publicada pelas empresas que vendem os instrumentos.
 
+A pergunta em torno da qual este trabalho foi construído é se os fatores de
+personalidade predizem o desempenho numa avaliação cognitiva, e se o predizem de
+igual modo consoante a avaliação seja gamificada ou convencional. Responder-lhe
+exigiu as duas condições, e delas veio a segunda pergunta: se os dois modos
+medem sequer a mesma coisa.
+
 Esta dissertação constrói um sistema de avaliação gamificada e compara-o com um
 convencional. Foi desenvolvida em Unity uma aplicação WebGL com dez
 atividades, das quais sete minijogos foram implementados para este estudo, cada
@@ -289,6 +295,12 @@ um adaptado de uma tarefa cognitiva estabelecida, com registo automático do des
 dirigidos aos mesmos construtos, permitindo a comparação exercício a exercício. Trinta participantes realizaram as duas condições numa única sessão e
 responderam a um questionário sobre usabilidade, experiência de jogo,
 personalidade e hábitos de jogo.
+
+Nenhum fator de personalidade previu o desempenho em qualquer dos modos depois
+de corrigidos setenta testes. É um nulo que uma amostra de trinta não conseguia
+resolver: o limiar de deteção situa-se acima dos valores que a literatura de
+seleção reporta para personalidade e desempenho, pelo que o efeito procurado
+seria invisível existisse ele ou não.
 
 Os dois modos concordam ao nível da bateria: as pontuações compostas
 correlacionam-se em $r = 0{,}748$. Concordam menos tarefa a tarefa:
@@ -299,14 +311,15 @@ como mais usável do que a bateria em papel ($z = -3{,}28$; $p = 0{,}001$;
 $r = 0{,}60$), e nem o tipo de jogador nem a experiência prévia com jogos
 previram o desempenho.
 
-Os resultados sustentam a bateria gamificada como instrumento com validade
-concorrente ao nível do conjunto, mais bem recebido do que um teste escrito, e
-não como substituto tarefa a tarefa de uma bateria convencional.
+A questão da personalidade fica por responder e requer uma amostra várias vezes
+maior. O que os resultados sustentam é a bateria gamificada como instrumento com
+validade concorrente ao nível do conjunto, mais bem recebido do que um teste
+escrito, e não como substituto tarefa a tarefa de uma bateria convencional.
 
 \vspace{3ex}
 \textsc{Palavras-chave:} \textit{avaliação gamificada}; \textit{jogos sérios};
-\textit{seleção de pessoal}; \textit{testes cognitivos}; \textit{usabilidade};
-\textit{validade concorrente}.
+\textit{seleção de pessoal}; \textit{testes cognitivos}; \textit{personalidade};
+\textit{usabilidade}; \textit{validade concorrente}.
 \end{otherlanguage}
 
 \chapter*{Abstract}
@@ -315,6 +328,12 @@ Gamified assessment is promoted in recruitment as a way of making selection
 testing less tedious and more engaging, but the evidence that it measures what
 conventional tests measure is thin, and most of it is published by the companies
 selling the instruments.
+
+The question this work was built around is whether personality factors predict
+performance on a cognitive assessment, and whether they predict it alike
+depending on whether the assessment is gamified or conventional. Answering it
+required both conditions, and from them came the second question: whether the
+two modes measure the same thing at all.
 
 This dissertation builds a gamified assessment system and compares it against a
 conventional one. A WebGL application was developed in Unity containing ten
@@ -326,6 +345,12 @@ participants completed both conditions in a single session and then answered a
 questionnaire covering usability, player experience, personality, and gaming
 habits.
 
+No personality factor predicted performance in either mode once seventy tests
+were corrected. It is a null that thirty participants could not have settled:
+the detection threshold sits above the values the selection literature reports
+for personality and job performance, so the effect being looked for would have
+been invisible whether or not it is there.
+
 The two modes agree at the level of the battery: composite scores correlate at
 $r = 0.748$. They agree less at the level of the individual task, where only two
 of the six matched pairs survive correction for multiple testing, both of them
@@ -334,14 +359,15 @@ rated the gamified system more usable than the paper battery ($z = -3.28$,
 $p = 0.001$, $r = 0.60$), and neither player type nor prior gaming experience
 predicted performance.
 
-The results support a gamified battery as an instrument with concurrent validity
-at the level of the whole, better received than a written test, and not as a
-task-by-task replacement for a conventional battery.
+The personality question remains open and needs a sample several times larger.
+What the results do support is a gamified battery as an instrument with
+concurrent validity at the level of the whole, better received than a written
+test, and not as a task-by-task replacement for a conventional battery.
 
 \vspace{3ex}
 \textsc{Keywords:} \textit{gamified assessment}; \textit{serious games};
-\textit{personnel selection}; \textit{cognitive testing}; \textit{usability};
-\textit{concurrent validity}.
+\textit{personnel selection}; \textit{cognitive testing}; \textit{personality};
+\textit{usability}; \textit{concurrent validity}.
 
 \tableofcontents
 \listoffigures
@@ -401,9 +427,10 @@ separate question, and a less settled one. Landers and Sanchez
 suggests that game-based assessments can be engaging without sacrificing
 psychometric rigour, but they warn against overinterpreting it, because adding
 game concepts to an assessment does not by itself improve what the assessment
-measures. This dissertation addresses that gap
-directly: it builds a gamified assessment, administers a matched conventional
-test to the same people, and asks whether the two rank them the same way.
+measures. This dissertation addresses that gap directly: it builds a gamified
+assessment, administers a matched conventional test to the same people, and asks
+first whether personality predicts how well they do on either, and then whether
+the two rank them the same way.
 
 \section{Context}
 
@@ -2661,8 +2688,8 @@ intervals are wide.
 \subsection{Convergence Between the Two Assessment Modes}
 \label{sec:convergence}
 
-The central question of the evaluation is whether the mini-games and the paper
-exercises order participants in the same way. For each of the six matched pairs
+RQ2 and RQ3 ask whether the mini-games and the paper exercises order
+participants in the same way. For each of the six matched pairs
 described in Section~\ref{sec:paper_battery}, the paper score was correlated
 with the number of correct attempts recorded in the corresponding mini-game.
 
@@ -3238,7 +3265,7 @@ Sections~\ref{sec:comparison_traditional} to~\ref{sec:validation} & Met \\
 
 Three claims are supported by the data collected here. First, the mini-game
 battery taken as a whole orders participants much as the paper battery does
-($r = 0.748$), which is the central result of the study. Second, participants
+($r = 0.748$), which is the strongest positive result of the study. Second, participants
 find the gamified format more usable than the paper equivalent, by a margin
 that is large, statistically reliable, and consistent across four separate
 tests. Third, performance in the mini-games is not explained by how much the
@@ -3254,10 +3281,13 @@ sessions produced thirty complete gameplay records with no manual scoring step.
 
 \subsection{What the Evidence Does Not Support}
 
-Four claims are outside what this study can sustain, and the distinction
-matters more than the positive findings. No individual mini-game has been shown
-to substitute for the paper exercise it was matched to; four of the six pairs
-failed to separate from zero, and the two memory pairs failed completely.
+Five claims are outside what this study can sustain, and the distinction matters
+more than the positive findings. Nothing has been settled about personality and
+performance in either direction, because the associations that literature
+reports fall below what thirty cases can detect. No individual mini-game has
+been shown to substitute for the paper exercise it was matched to; four of the
+six pairs failed to separate from zero, and the two memory pairs failed
+completely.
 No predictive claim of any kind is available, because no job performance
 criterion was collected. Nothing has been established about subgroup
 differences, which is the question on which conventional cognitive testing is
@@ -3285,7 +3315,8 @@ Section~\ref{sec:future_work} sets out what such a study would involve.
 \chapter{Conclusions and Future Work}
 \label{chap:conclusions}
 
-This dissertation asked whether a gamified assessment measures anything a
+This dissertation set out to ask whether personality predicts performance on a
+cognitive assessment, and whether a gamified assessment measures anything a
 conventional test would. It built a system to find out, built a paper battery to
 compare it against, and put thirty people through both. This chapter states what
 came out of that, what the work contributes, and what should be done next.
