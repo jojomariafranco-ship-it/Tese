@@ -3477,6 +3477,19 @@ not be answered before that study is run.
 \printbibliography[title={References}]
 
 \appendix
+
+% Os apendices sao quase so tabelas e figuras seguidas. Com \flushbottom, que e
+% o que o amsbook usa, uma pagina que nao enche sozinha estica os espacos
+% elasticos ate encher, e o resultado sao vaos de varios centimetros entre o
+% texto e a tabela que ele anuncia. Nos apendices a folga vai toda para o fim
+% da pagina.
+\raggedbottom
+\setlength{\intextsep}{8pt plus 2pt minus 2pt}
+\setlength{\textfloatsep}{10pt plus 2pt minus 2pt}
+\setlength{\floatsep}{8pt plus 2pt minus 2pt}
+\setlength{\abovecaptionskip}{4pt}
+\setlength{\belowcaptionskip}{0pt}
+
 \chapter{Full Questionnaire Applied}
 \label{app:questionnaire}
 
@@ -4181,19 +4194,21 @@ Prior experience with computer games & Very low: 2  \textperiodcentered{}  Low: 
 Section~\ref{sec:minigames} states that each mini-game was paired at the design
 stage with an exercise on the paper battery. This appendix puts the two halves
 of each pair side by side so that the claim can be checked, and reproduces the
-paper battery in full so that it can be rebuilt.
+items of the paper battery so that it can be rebuilt.
 
-The battery was administered on paper and written in Portuguese, and it is
-reproduced here as the participants received it rather than translated, since a
+The battery was administered on paper and written in Portuguese. Its items are
+reproduced as the participants received them rather than translated, since a
 translation would no longer be the instrument that produced the scores. The
-framing around each exercise is in English; the materials are not.
+rules of each exercise are given here in English instead of reproducing the
+instruction sheets, which says the same thing in less space.
 
 One feature of the ordering is worth noting before the pairs, because it mirrors
 the game. The long-term memory exercise is not a single task: its word list is
 presented before anything else is attempted, and recall is asked for at the very
-end, so it brackets the whole battery. \textit{Paintings} does the same thing in
-the game, where the paintings are encountered during ordinary play and
-identified at the end of the session.
+end, so it brackets the whole battery. \textit{Paintings} does the same in the
+game, where the paintings are encountered during ordinary play and identified at
+the end of the session. In both, what separates encoding from recall is not a
+filled delay but the rest of the assessment.
 
 \begin{table}[H]
 \centering
@@ -4224,22 +4239,20 @@ Situational scenarios & (none) & Situational judgment & \ref{app:pair_situationa
 \section{Short-Term Memory and \textit{Cards}}
 \label{app:pair_stm}
 
-The paper exercise is a word-span task of ten levels. A list is shown, withdrawn,
-and reproduced in the order presented; a correct reproduction moves the
-participant to the next level. Two things grow together across the levels: the
-list lengthens from four words to seven, and the words themselves lengthen from
-one syllable to five or six, so the load rises faster than the count of items
-alone suggests.
+A word-span task of ten levels. A list is shown, withdrawn, and reproduced in
+the order presented; a correct reproduction moves the participant to the next
+level. Two things grow together across the levels: the list lengthens from four
+words to seven, and the words themselves lengthen from one syllable to five or
+six, so the load rises faster than the count of items alone suggests.
 
 \textit{Cards} works the same way, with a sequence of cards shown briefly and
-reproduced in order, each success lengthening the sequence. Figure~\ref{fig:mg_cards}
-shows it on screen.
+reproduced in order, each success lengthening the sequence.
+Figure~\ref{fig:mg_cards} shows it on screen. This exercise was held on a
+separate sheet from the rest of the battery.
 
 \begin{table}[H]
 \centering
-\caption{The ten levels of the short-term memory exercise, as administered. This
-exercise was held on a separate sheet and is the one item of the battery not
-contained in the booklet reproduced in the sections that follow.}
+\caption{The ten levels of the short-term memory exercise, as administered.}
 \label{tab:app_stm}
 \begin{tabular}{|c|c|p{10.4cm}|}
 \hline
@@ -4271,10 +4284,12 @@ contained in the booklet reproduced in the sections that follow.}
 \section{Symbol Battery and \textit{Computer Bugs}}
 \label{app:pair_symbolbattery}
 
-The paper exercise is a visual search under time pressure. A target sequence is
-given and every occurrence of it must be found in a dense field of distractors,
-across four levels: a single symbol, then a contiguous pair, then two different
-pairs to be marked separately. Three minutes cover all four levels.
+A visual search under time pressure, in four levels. At level one the target is
+a single symbol and every instance of it must be marked. At level two the target
+is a contiguous pair, and every occurrence of that pair in that order must be
+marked. Levels three and four give two different pairs, both to be found in the
+same field. Occurrences are marked by bracketing or circling the symbols, there
+may be one or several of each target, and three minutes cover all four levels.
 
 \textit{Computer Bugs} asks for the same search, with distractors that are
 rotated or mirrored versions of the target, which keeps the task one of rapid
@@ -4284,14 +4299,7 @@ Section~\ref{sec:why_pairs} discusses why.
 
 \begin{figure}[H]
 \centering
-\includegraphics[width=0.80\textwidth,page=3]{bateria/bateria_papel.pdf}
-\caption{Symbol battery: instructions and worked examples, as administered.}
-\label{fig:app_symbols_instr}
-\end{figure}
-
-\begin{figure}[H]
-\centering
-\includegraphics[width=0.86\textwidth,page=4]{bateria/bateria_papel.pdf}
+\includegraphics[width=16cm,height=0.78\textheight,keepaspectratio,page=4]{bateria/bateria_papel.pdf}
 \caption{Symbol battery: the four levels. The target sequence for each level is
 shown to the right of the field it must be found in.}
 \label{fig:app_symbols_items}
@@ -4300,10 +4308,11 @@ shown to the right of the field it must be found in.}
 \section{Mirrored Symbols and \textit{Symbols}}
 \label{app:pair_mirrored}
 
-The paper exercise isolates mental rotation from mirroring. A reference symbol
-appears with five candidates, some of them rotations of it and some rotated and
-mirrored, and only the mirrored ones are to be marked. A rotation on its own
-does not count, which is the distinction the task is built to test. There are
+This exercise isolates mental rotation from mirroring. A reference symbol
+appears on the left with five candidates on the right, some of them rotations of
+it and some rotated and mirrored. Only the mirrored ones are to be marked: a
+rotation on its own does not count, which is the distinction the task is built
+to test. An item may have none, one, or several correct answers. There are
 nineteen items and three minutes.
 
 \textit{Symbols} presents the same discrimination with six options rather than
@@ -4312,27 +4321,21 @@ strongest convergence in the study.
 
 \begin{figure}[H]
 \centering
-\includegraphics[width=0.80\textwidth,page=5]{bateria/bateria_papel.pdf}
-\caption{Mirrored symbols: instructions and worked example, as administered.}
-\label{fig:app_mirrored_instr}
-\end{figure}
-
-\begin{figure}[H]
-\centering
-\includegraphics[height=0.74\textheight,page=6]{bateria/bateria_papel.pdf}
-\caption{Mirrored symbols: the nineteen items, each with a reference symbol and
-five candidates.}
+\includegraphics[width=16cm,height=0.78\textheight,keepaspectratio,page=6]{bateria/bateria_papel.pdf}
+\caption{Mirrored symbols: the nineteen items, each with a reference symbol on
+the left and five candidates labelled A to E.}
 \label{fig:app_mirrored_items}
 \end{figure}
 
 \section{Letter Sequences and \textit{Letters}}
 \label{app:pair_letters}
 
-The paper exercise is a classic induction task: a sequence of letters follows a
-rule and the next letter must be supplied. The rules run from plain alphabetical
-order through regular skips to cycles and repetitions. K, W and Y are excluded
-throughout to keep the alphabet arithmetic simple. There are thirty sequences
-and three minutes.
+A classic induction task: a sequence of letters follows a rule and the next
+letter must be supplied. The rules run from plain alphabetical order through
+regular skips to cycles and repetitions. The letters K, W and Y are excluded
+from every sequence, which keeps the alphabet arithmetic simple and removes the
+ambiguity those positions would introduce. There are thirty sequences and three
+minutes, and participants complete as many as they can.
 
 \textit{Letters} presents the same task with the continuation selected rather
 than written. Figure~\ref{fig:mg_letters} shows it on screen. This is the second
@@ -4340,14 +4343,7 @@ of the two pairs that survived correction.
 
 \begin{figure}[H]
 \centering
-\includegraphics[width=0.80\textwidth,page=7]{bateria/bateria_papel.pdf}
-\caption{Letter sequences: instructions and worked example, as administered.}
-\label{fig:app_letters_instr}
-\end{figure}
-
-\begin{figure}[H]
-\centering
-\includegraphics[height=0.72\textheight,page=8]{bateria/bateria_papel.pdf}
+\includegraphics[width=16cm,height=0.78\textheight,keepaspectratio,page=8]{bateria/bateria_papel.pdf}
 \caption{Letter sequences: the thirty items.}
 \label{fig:app_letters_items}
 \end{figure}
@@ -4355,11 +4351,12 @@ of the two pairs that survived correction.
 \section{Synonyms and \textit{Synonyms}}
 \label{app:pair_synonyms}
 
-The paper exercise gives a target word and four options, one of which is its
-synonym, for fifty-one items in three minutes. The distractors are chosen so
-that at least one is an antonym rather than an unrelated word, which makes the
-task one of discriminating direction of meaning and not merely of recognising a
-familiar word.
+A target word with four options, one of which is its synonym, for fifty-one
+items in three minutes. The distractors are built so that at least one is an
+antonym rather than an unrelated word, which makes the task one of
+discriminating the direction of meaning and not merely of recognising a familiar
+word. Several targets appear twice across the set, once as the word to be
+matched and once as a distractor for its own opposite.
 
 \textit{Synonyms} presents the same format on screen.
 Figure~\ref{fig:mg_synonyms} shows it. Both are in Portuguese and both were
@@ -4368,14 +4365,7 @@ Section~\ref{sec:minigames}.
 
 \begin{figure}[H]
 \centering
-\includegraphics[width=0.80\textwidth,page=11]{bateria/bateria_papel.pdf}
-\caption{Synonyms: instructions and worked example, as administered.}
-\label{fig:app_synonyms_instr}
-\end{figure}
-
-\begin{figure}[H]
-\centering
-\includegraphics[height=0.74\textheight,page=12]{bateria/bateria_papel.pdf}
+\includegraphics[width=16cm,height=0.78\textheight,keepaspectratio,page=12]{bateria/bateria_papel.pdf}
 \caption{Synonyms: the fifty-one items with their four options each.}
 \label{fig:app_synonyms_items}
 \end{figure}
@@ -4383,38 +4373,30 @@ Section~\ref{sec:minigames}.
 \section{Long-Term Memory and \textit{Paintings}}
 \label{app:pair_ltm}
 
-This is the exercise that brackets the battery. Ten words are presented at the
-start, before any other exercise is attempted, with the participant told only
-that they may appear later in a text. Every other exercise then intervenes. At
-the end a short narrative is given, and the words from the original list that
-appear in it must be identified, in any order, within three minutes.
+Ten words are presented at the start, before any other exercise is attempted,
+with the participant told only that they may appear later in a text. Every other
+exercise then intervenes. At the end a short narrative is given, and the words
+from the original list that appear in it must be identified, in any order,
+within three minutes.
 
-The interference is the point: what sits between encoding and recall is not a
-filled delay but the rest of the battery, so recall competes with the material
-of five other tasks. \textit{Paintings} is built the same way, with the
-paintings encountered during ordinary play and identified at the end of the
-session. Figures~\ref{fig:mg_paint_enc} and~\ref{fig:mg_paint_rec} show the two
-phases on screen. This pair did not converge either.
+The interference is the point: what sits between encoding and recall is the rest
+of the battery, so recall competes with the material of five other tasks.
+\textit{Paintings} is built the same way, with the paintings encountered during
+ordinary play and identified at the end of the session.
+Figures~\ref{fig:mg_paint_enc} and~\ref{fig:mg_paint_rec} show the two phases on
+screen. This pair did not converge either.
 
 \begin{figure}[H]
 \centering
-\includegraphics[width=0.80\textwidth,page=2]{bateria/bateria_papel.pdf}
-\caption{Long-term memory, encoding phase: the ten words presented at the start
-of the battery.}
+\includegraphics[width=15cm,height=0.42\textheight,keepaspectratio,page=2]{bateria/bateria_papel.pdf}
+\caption{Long-term memory, encoding phase: the instruction and the ten words,
+presented before any other exercise.}
 \label{fig:app_ltm_words}
 \end{figure}
 
 \begin{figure}[H]
 \centering
-\includegraphics[width=0.80\textwidth,page=13]{bateria/bateria_papel.pdf}
-\caption{Long-term memory, recall phase: instructions and worked example, given
-after every other exercise had been completed.}
-\label{fig:app_ltm_instr}
-\end{figure}
-
-\begin{figure}[H]
-\centering
-\includegraphics[width=0.80\textwidth,page=14]{bateria/bateria_papel.pdf}
+\includegraphics[width=15cm,height=0.42\textheight,keepaspectratio,page=14]{bateria/bateria_papel.pdf}
 \caption{Long-term memory, recall phase: the narrative in which the words from
 the original list are embedded.}
 \label{fig:app_ltm_text}
@@ -4424,25 +4406,24 @@ the original list are embedded.}
 \label{app:pair_situational}
 
 Two written scenarios, each asking what the participant would do and why, with
-six minutes for both. It has no mini-game counterpart and was not scored, for
-the reason given in Section~\ref{sec:paper_battery}: scoring it would have
-required a validated rubric that this study did not have. It is reproduced here
-because it was administered, and because it took six of the minutes each
-participant spent on the battery.
+six minutes for both. Participants were told that there is no predetermined
+correct answer and that the clarity and coherence of the reasoning matter more
+than the solution reached.
+
+It has no mini-game counterpart and was not scored, for the reason given in
+Section~\ref{sec:paper_battery}: scoring it would have required a validated
+rubric this study did not have. It is reproduced here because it was
+administered, and because it took six of the minutes each participant spent on
+the battery.
 
 \begin{figure}[H]
 \centering
-\includegraphics[width=0.80\textwidth,page=9]{bateria/bateria_papel.pdf}
-\caption{Situational exercise: instructions, as administered.}
-\label{fig:app_situational_instr}
-\end{figure}
-
-\begin{figure}[H]
-\centering
-\includegraphics[width=0.80\textwidth,page=10]{bateria/bateria_papel.pdf}
-\caption{Situational exercise: the two scenarios.}
+\includegraphics[width=16cm,height=0.76\textheight,keepaspectratio,page=10]{bateria/bateria_papel.pdf}
+\caption{The two situational scenarios, with the guidance given for answering
+them.}
 \label{fig:app_situational_items}
 \end{figure}
+
 \chapter{Supplementary Data}
 
 \end{document}
