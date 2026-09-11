@@ -1,0 +1,208 @@
+  330 | (preambulo)                                    | 0.748                        | $r = 0.748$. They agree less at the level of the individual task, where only two
+  334 | (preambulo)                                    | 0.001,0.60                   | $p = 0.001$, $r = 0.60$), and neither player type nor prior gaming experience
+  613 | Traditional Methods > Personality, Integrity,  | 0.45,0.44                    | conscientiousness ($d = 0.45$) and emotional stability ($d = 0.44$); for some
+  619 | Traditional Methods > Personality, Integrity,  | 0.41                         | \cite{ones1993} put their operational validity at $0.41$ and, since integrity
+  621 | Traditional Methods > Personality, Integrity,  | 0.51,0.65                    | validity from $0.51$ to $0.65$.
+  670 | Traditional Methods > Situational Judgment, Ap | 0.62                         | ymin=0, ymax=0.62,
+  678 | Traditional Methods > Situational Judgment, Ap | 0.54,0.51,0.51               | (Work samples,0.54) (GMA,0.51) (Structured interview,0.51)
+  679 | Traditional Methods > Situational Judgment, Ap | 0.48,0.41,0.37               | (Job knowledge,0.48) (Integrity,0.41) (Assessment centres,0.37)
+  680 | Traditional Methods > Situational Judgment, Ap | 0.35,0.31,0.26               | (Biodata,0.35) (Conscientiousness,0.31) (References,0.26)};
+  692 | Traditional Methods > Situational Judgment, Ap | 0.54                         | two decades. Work samples lead at $0.54$, with \ac{GMA} and structured
+  693 | Traditional Methods > Situational Judgment, Ap | 0.51,0.51                    | interviews level at $0.51$. The $0.51$ figure for \ac{GMA} is the average for
+  695 | Traditional Methods > Situational Judgment, Ap | 0.58                         | sample; within that same 1998 analysis it rises to $0.58$ for professional and
+  696 | Traditional Methods > Situational Judgment, Ap | 0.23                         | managerial work and falls to $0.23$ for unskilled work \cite{schmidt1998}.
+  701 | Traditional Methods > Situational Judgment, Ap | 0.65,0.58                    | \ac{GMA} to $0.65$ and structured interviews to $0.58$. It lowered others,
+  703 | Traditional Methods > Situational Judgment, Ap | 0.54,0.33                    | the top, since work sample tests fall from $0.54$ to $0.33$ \cite{schmidt2016}. Sackett et al.\
+  709 | Traditional Methods > Situational Judgment, Ap | 0.08,0.21                    | $0.08$ to $0.21$, as Table~\ref{tab:validity_revised} shows.
+  713 | Traditional Methods > Situational Judgment, Ap | 0.49,0.37                    | validity of the top five predictors falls from $0.49$ to $0.37$
+  725 | Traditional Methods > Situational Judgment, Ap | 0.33                         | $0.33$ is one they take over from the 2016 update \cite{schmidt2016} rather
+  734 | Traditional Methods > Situational Judgment, Ap | 0.51,0.42,-0.09              | Structured interviews & 0.51 & 0.42 & $-0.09$ \\
+  736 | Traditional Methods > Situational Judgment, Ap | 0.48,0.40,-0.08              | Job knowledge tests & 0.48 & 0.40 & $-0.08$ \\
+  738 | Traditional Methods > Situational Judgment, Ap | 0.54,0.33,-0.21              | Work samples & 0.54 & 0.33 & $-0.21$ \\
+  740 | Traditional Methods > Situational Judgment, Ap | 0.51,0.31,-0.20              | General mental ability & 0.51 & 0.31 & $-0.20$ \\
+  742 | Traditional Methods > Situational Judgment, Ap | 0.41,0.31,-0.10              | Integrity tests & 0.41 & 0.31 & $-0.10$ \\
+  744 | Traditional Methods > Situational Judgment, Ap | 0.37,0.29,-0.08              | Assessment centres & 0.37 & 0.29 & $-0.08$ \\
+  746 | Traditional Methods > Situational Judgment, Ap | 0.31,0.19,-0.12              | Conscientiousness & 0.31 & 0.19 & $-0.12$ \\
+  748 | Traditional Methods > Situational Judgment, Ap | 0.38,0.19,-0.19              | Unstructured interviews & 0.38 & 0.19 & $-0.19$ \\
+  769 | Recruitment and Selection Exams > Limitations  | 0.99                         | Black--White difference on measures of general mental ability at $d = 0.99$ in
+  771 | Recruitment and Selection Exams > Limitations  | 0.72                         | as much as it reports. The difference falls to $0.72$ for jobs of moderate
+  775 | Recruitment and Selection Exams > Limitations  | 0.79                         | Figure~\ref{fig:tradeoff} is lower, at $0.79$, because Sackett et al.\ draw it
+  786 | Recruitment and Selection Exams > Limitations  | 0.15,0.56                    | xmin=0.15, xmax=0.56,
+  787 | Recruitment and Selection Exams > Limitations  | -0.16,0.92                   | ymin=-0.16, ymax=0.92,
+  788 | Recruitment and Selection Exams > Limitations  | 0.2,0.25,0.3,0.35,0.4,0.45   | xtick={0.2,0.25,0.3,0.35,0.4,0.45},
+  789 | Recruitment and Selection Exams > Limitations  | 0.2,0.4,0.6,0.8              | ytick={0,0.2,0.4,0.6,0.8},
+  798 | Recruitment and Selection Exams > Limitations  | 0.31,0.79                    | (0.31,0.79) % Cognitive ability tests
+  799 | Recruitment and Selection Exams > Limitations  | 0.33,0.67                    | (0.33,0.67) % Work sample tests
+  800 | Recruitment and Selection Exams > Limitations  | 0.40,0.54                    | (0.40,0.54) % Job knowledge tests
+  801 | Recruitment and Selection Exams > Limitations  | 0.29,0.52                    | (0.29,0.52) % Assessment centres
+  802 | Recruitment and Selection Exams > Limitations  | 0.38,0.33                    | (0.38,0.33) % Empirically keyed biodata
+  803 | Recruitment and Selection Exams > Limitations  | 0.42,0.23                    | (0.42,0.23) % Structured interviews
+  804 | Recruitment and Selection Exams > Limitations  | 0.31,0.10                    | (0.31,0.10) % Integrity tests
+  805 | Recruitment and Selection Exams > Limitations  | 0.19,-0.07                   | (0.19,-0.07) % Conscientiousness, overall
+  808 | Recruitment and Selection Exams > Limitations  | 0.315,0.79                   | \node[font=\small] at (axis cs:0.315,0.79) [anchor=west] {Cognitive ability};
+  809 | Recruitment and Selection Exams > Limitations  | 0.335,0.67                   | \node[font=\small] at (axis cs:0.335,0.67) [anchor=west] {Work samples};
+  810 | Recruitment and Selection Exams > Limitations  | 0.405,0.54                   | \node[font=\small] at (axis cs:0.405,0.54) [anchor=west] {Job knowledge};
+  811 | Recruitment and Selection Exams > Limitations  | 0.285,0.52                   | \node[font=\small] at (axis cs:0.285,0.52) [anchor=east] {Assessment centres};
+  812 | Recruitment and Selection Exams > Limitations  | 0.385,0.33                   | \node[font=\small] at (axis cs:0.385,0.33) [anchor=west] {Biodata};
+  813 | Recruitment and Selection Exams > Limitations  | 0.425,0.23                   | \node[font=\small] at (axis cs:0.425,0.23) [anchor=west] {Structured interview};
+  814 | Recruitment and Selection Exams > Limitations  | 0.315,0.10                   | \node[font=\small] at (axis cs:0.315,0.10) [anchor=west] {Integrity};
+  815 | Recruitment and Selection Exams > Limitations  | 0.195,-0.07                  | \node[font=\small] at (axis cs:0.195,-0.07) [anchor=west] {Conscientiousness};
+  817 | Recruitment and Selection Exams > Limitations  | 0.15,0.56                    | \draw[gray!55, dashed] (axis cs:0.15,0) -- (axis cs:0.56,0);
+ 1076 | Related Work > Gamification in Educational and | 46.7\%                       | Education and learning account for 46.7\% of them, health and exercise for
+ 1077 | Related Work > Gamification in Educational and | 14.5\%,9.1\%                 | 14.5\%, and crowdsourcing for 9.1\%; these three domains alone cover more than
+ 1079 | Related Work > Gamification in Educational and | 3.6\%,0.4                    | 3.6\%, and work for 0.4\%, a single study out of 276.
+ 1094 | Related Work > Gamification in Educational and | 46.7\%                       | 46.7/Education and learning (46.7\%),
+ 1095 | Related Work > Gamification in Educational and | 14.5\%                       | 14.5/Health and exercise (14.5\%),
+ 1096 | Related Work > Gamification in Educational and | 9.1\%                        | 9.1/Crowdsourcing (9.1\%),
+ 1097 | Related Work > Gamification in Educational and | 5.1\%                        | 5.1/Social behaviour and networking (5.1\%),
+ 1098 | Related Work > Gamification in Educational and | 4.0\%                        | 4.0/Software development and design (4.0\%),
+ 1099 | Related Work > Gamification in Educational and | 3.6\%                        | 3.6/Business and management (3.6\%),
+ 1100 | Related Work > Gamification in Educational and | 0.4,0.4                      | 0.4/Work (0.4\%),
+ 1101 | Related Work > Gamification in Educational and | 16.6\%                       | 16.6/Remaining domains (16.6\%)
+ 1106 | Related Work > Gamification in Educational and | 3.5\%                        | remaining domains, each below 3.5\%, include ecological behaviour,
+ 1213 | Related Work > Serious Games and Simulations   | 0.5,-0.05                    | xlabel style={at={(axis description cs:0.5,-0.05)},anchor=north},
+ 1214 | Related Work > Serious Games and Simulations   | -0.05,0.5                    | ylabel style={at={(axis description cs:-0.05,0.5)},anchor=south,rotate=90},
+ 1372 | System Design and Assessment Instruments > Arc | 0.25                         | datastore/.style={draw, cylinder, shape border rotate=90, aspect=0.25, minimum height=1cm, minimum width=1.8cm, align=center, font=\small, fill=green!
+ 1600 | The Paper-and-Pencil Comparison Condition > Ad | 0.91                         | Drasgow \cite{mead1993} report a corrected cross-mode correlation of $0.91$
+ 1601 | The Paper-and-Pencil Comparison Condition > Ad | 0.97                         | across 159 correlations, but speededness moderates it: $0.97$ for timed power
+ 1602 | The Paper-and-Pencil Comparison Condition > Ad | 0.72                         | tests against $0.72$ for speeded ones. Six of the seven mini-games impose a time
+ 1792 | System Implementation > Development in Unity a | 0.86                         | \includegraphics[width=0.86\textwidth]{ImagemAvgGameScreen.png}
+ 1798 | System Implementation > Development in Unity a | 0.92                         | \includegraphics[width=0.92\textwidth]{ImagemCB.png}
+ 1804 | System Implementation > Development in Unity a | 0.92                         | \includegraphics[width=0.92\textwidth]{ImageNavigationalArrow.png}
+ 1810 | System Implementation > Development in Unity a | 0.36                         | \includegraphics[width=0.36\textwidth]{ImageControllKeys.png}
+ 1816 | System Implementation > Development in Unity a | 0.80                         | \includegraphics[width=0.80\textwidth]{imagemControlosObjeto.png}
+ 1822 | System Implementation > Development in Unity a | 0.52                         | \includegraphics[width=0.52\textwidth]{ImageCurrentObjective.png}
+ 1828 | System Implementation > Development in Unity a | 0.86                         | \includegraphics[width=0.86\textwidth]{ImagemMiniGameTutorial.png}
+ 1834 | System Implementation > Development in Unity a | 0.86                         | \includegraphics[width=0.86\textwidth]{ImageAfterMissionResults.png}
+ 1907 | System Implementation > The Mini-Games as Buil | 0.86                         | \includegraphics[width=0.86\textwidth]{image7.png}
+ 1913 | System Implementation > The Mini-Games as Buil | 0.86                         | \includegraphics[width=0.86\textwidth]{ImageBugs.png}
+ 1919 | System Implementation > The Mini-Games as Buil | 0.86                         | \includegraphics[width=0.86\textwidth]{imagem5.png}
+ 1925 | System Implementation > The Mini-Games as Buil | 0.80                         | \includegraphics[width=0.80\textwidth]{image2.png}
+ 1931 | System Implementation > The Mini-Games as Buil | 0.80                         | \includegraphics[width=0.80\textwidth]{image3.png}
+ 1937 | System Implementation > The Mini-Games as Buil | 0.80                         | \includegraphics[width=0.80\textwidth]{image4.png}
+ 1943 | System Implementation > The Mini-Games as Buil | 0.86                         | \includegraphics[width=0.86\textwidth]{ImageQuadrosExemplo.png}
+ 1949 | System Implementation > The Mini-Games as Buil | 0.86                         | \includegraphics[width=0.86\textwidth]{image1.png}
+ 1955 | System Implementation > The Mini-Games as Buil | 0.86                         | \includegraphics[width=0.86\textwidth]{image8.png}
+ 1961 | System Implementation > The Mini-Games as Buil | 0.86                         | \includegraphics[width=0.86\textwidth]{Image9Aviao.png}
+ 1967 | System Implementation > The Mini-Games as Buil | 0.86                         | \includegraphics[width=0.86\textwidth]{image10.png}
+ 2270 | Analytical Methods > Correction for Multiple C | 95\%                         | in Section~\ref{sec:results} is therefore a nominal $95\%$ interval for its own
+ 2294 | Analytical Methods > Reliability               | 0.70                         | The familiar $0.70$ threshold is a convention rather than a rule. Lance et al.\
+ 2335 | Analytical Methods > Interpretive Stance       | 0.6                          | correlations settle earlier, but even a coefficient near $0.6$ needs roughly a
+ 2336 | Analytical Methods > Interpretive Stance       | 0.1                          | hundred cases before it stays inside a $\pm 0.1$ corridor with eighty per cent
+ 2390 | Results > Usability: The Two SUS Administratio | 0.001                        | that the advantage is not attributable to chance ($z = -3.28$, $p = 0.001$),
+ 2391 | Results > Usability: The Two SUS Administratio | 0.60                         | with an effect size of $r = 0.60$. The Hodges--Lehmann estimator places the
+ 2393 | Results > Usability: The Two SUS Administratio | 0.004                        | test agrees ($p = 0.004$). This is the largest and most clearly established
+ 2400 | Results > Usability: The Two SUS Administratio | 0.84                         | width=0.84\textwidth, height=6.2cm,
+ 2406 | Results > Usability: The Two SUS Administratio | 0.02,0.97                    | legend style={at={(0.02,0.97)}, anchor=north west, draw=none,
+ 2427 | Results > Player Experience                    | 0.6                          | both below 0.6 on the 0--4 scale. Competence, Immersion, Flow, and Challenge
+ 2439 | Results > Player Experience                    | 0.60                         | Positive affect & 3.15 & 0.60 & 1.80--4.00 \\
+ 2441 | Results > Player Experience                    | 0.63                         | Sensory and imaginative immersion & 2.56 & 0.63 & 1.50--4.00 \\
+ 2443 | Results > Player Experience                    | 0.76,0.20                    | Competence & 2.53 & 0.76 & 0.20--3.40 \\
+ 2445 | Results > Player Experience                    | 0.71                         | Flow & 2.48 & 0.71 & 1.20--4.00 \\
+ 2447 | Results > Player Experience                    | 0.62,0.60                    | Challenge & 2.32 & 0.62 & 0.60--3.20 \\
+ 2449 | Results > Player Experience                    | 0.60,0.68,0.00               | Tension/Annoyance & 0.60 & 0.68 & 0.00--2.33 \\
+ 2451 | Results > Player Experience                    | 0.56,0.59,0.00               | Negative affect & 0.56 & 0.59 & 0.00--2.25 \\
+ 2460 | Results > Player Experience                    | 0.84                         | width=0.84\textwidth, height=6.4cm,
+ 2469 | Results > Player Experience                    | 0.10                         | enlarge y limits=0.10,
+ 2472 | Results > Player Experience                    | 0.56,0.60                    | (0.56,Negative affect) (0.60,Tension/Annoyance) (2.32,Challenge)
+ 2485 | Results > Personality                          | 0.71,0.74                    | ($SD = 0.71$), Openness $M = 3.43$ ($SD = 0.74$), Conscientiousness $M = 3.28$
+ 2486 | Results > Personality                          | 0.86,1.00                    | ($SD = 0.86$), Neuroticism $M = 2.74$ ($SD = 1.00$), and Extraversion
+ 2495 | Results > Paper-and-Pencil Battery             | 81.4\%                       | sharply in difficulty. The symbols exercise was easiest, averaging 81.4\% of the
+ 2496 | Results > Paper-and-Pencil Battery             | 28.2\%                       | maximum. The letter sequences were hardest at 28.2\%, with no participant
+ 2498 | Results > Paper-and-Pencil Battery             | 54.1\%,37.6\%                | six percentages, averages 54.1\% ($SD = 6.7$) across a range of 37.6\% to
+ 2499 | Results > Paper-and-Pencil Battery             | 63.6\%                       | 63.6\%.
+ 2553 | Results > Mini-Game Performance                | 0.96                         | \multirow{3}{*}{Cards} & Levels completed & 3.80 & 0.96 \\
+ 2554 | Results > Mini-Game Performance                | 0.96                         | & Correct attempts & 4.80 & 0.96 \\
+ 2574 | Results > Mini-Game Performance                | 0.75                         | \multirow{3}{*}{Paintings} & Correct identifications & 3.30 & 0.75 \\
+ 2576 | Results > Mini-Game Performance                | 0.70,0.75                    | & Missed paintings & 0.70 & 0.75 \\
+ 2596 | Results > Internal Consistency of the Scales   | 95\%                         | \textbf{Scale} & \textbf{Items} & \textbf{$\alpha$} & \textbf{95\% CI} \\
+ 2598 | Results > Internal Consistency of the Scales   | 0.771,0.63,0.88              | SUS: paper battery & 10 & 0.771 & [0.63, 0.88] \\
+ 2600 | Results > Internal Consistency of the Scales   | 0.816,0.70,0.90              | SUS: gamified system & 10 & 0.816 & [0.70, 0.90] \\
+ 2602 | Results > Internal Consistency of the Scales   | 0.866,0.77,0.93              | GEQ: Competence & 5 & 0.866 & [0.77, 0.93] \\
+ 2604 | Results > Internal Consistency of the Scales   | 0.866,0.77,0.93              | GEQ: Positive affect & 5 & 0.866 & [0.77, 0.93] \\
+ 2606 | Results > Internal Consistency of the Scales   | 0.797,0.66,0.89              | GEQ: Sensory and imaginative immersion & 6 & 0.797 & [0.66, 0.89] \\
+ 2608 | Results > Internal Consistency of the Scales   | 0.743,0.53,0.87              | GEQ: Tension/Annoyance & 3 & 0.743 & [0.53, 0.87] \\
+ 2610 | Results > Internal Consistency of the Scales   | 0.727,0.53,0.86              | GEQ: Flow & 5 & 0.727 & [0.53, 0.86] \\
+ 2612 | Results > Internal Consistency of the Scales   | 0.589,0.30,0.78              | GEQ: Challenge & 5 & 0.589 & [0.30, 0.78] \\
+ 2614 | Results > Internal Consistency of the Scales   | 0.582,0.27,0.78              | GEQ: Negative affect & 4 & 0.582 & [0.27, 0.78] \\
+ 2616 | Results > Internal Consistency of the Scales   | 0.897,0.82,0.95              | Personality: Extraversion & 4 & 0.897 & [0.82, 0.95] \\
+ 2618 | Results > Internal Consistency of the Scales   | 0.721,0.51,0.85              | Personality: Neuroticism & 4 & 0.721 & [0.51, 0.85] \\
+ 2620 | Results > Internal Consistency of the Scales   | 0.632,0.36,0.81              | Personality: Openness & 4 & 0.632 & [0.36, 0.81] \\
+ 2622 | Results > Internal Consistency of the Scales   | 0.586,0.28,0.78              | Personality: Conscientiousness & 4 & 0.586 & [0.28, 0.78] \\
+ 2624 | Results > Internal Consistency of the Scales   | 0.584,0.27,0.78              | Personality: Agreeableness & 4 & 0.584 & [0.27, 0.78] \\
+ 2626 | Results > Internal Consistency of the Scales   | 0.879,0.79,0.94              | Casual--Hardcore Assortment Scale & 5 & 0.879 & [0.79, 0.94] \\
+ 2628 | Results > Internal Consistency of the Scales   | 0.441,0.09,0.70              | Mini-game comprehension (not validated) & 10 & 0.441 & [0.09, 0.70] \\
+ 2634 | Results > Internal Consistency of the Scales   | 0.70                         | \ac{GEQ} components reach or exceed the conventional $0.70$ threshold. Six
+ 2635 | Results > Internal Consistency of the Scales   | 0.589                        | scales fall below it: the \ac{GEQ} Challenge ($0.589$) and Negative affect
+ 2636 | Results > Internal Consistency of the Scales   | 0.582                        | ($0.582$) components, three of the five personality factors, which sit between
+ 2637 | Results > Internal Consistency of the Scales   | 0.584,0.632,0.441            | $0.584$ and $0.632$, and the mini-game comprehension index at $0.441$. All
+ 2658 | Results > Convergence Between the Two Assessme | 95\%                         | \textbf{Paper exercise} & \textbf{Mini-game} & \textbf{$r$} & \textbf{$\rho$} & \textbf{95\% CI ($\rho$)} & \textbf{$p_{\text{adj}}$} \\
+ 2660 | Results > Convergence Between the Two Assessme | 0.726,0.603,0.31,0.79,0.002  | Mirrored symbols & Symbols & 0.726 & 0.603 & [0.31, 0.79] & 0.002 \\
+ 2662 | Results > Convergence Between the Two Assessme | 0.546,0.527,0.21,0.75,0.014  | Letter sequences & Letters & 0.546 & 0.527 & [0.21, 0.75] & 0.014 \\
+ 2664 | Results > Convergence Between the Two Assessme | 0.199,0.321,0.04,0.61,0.335  | Synonyms & Synonyms & 0.199 & 0.321 & [$-$0.04, 0.61] & 0.335 \\
+ 2666 | Results > Convergence Between the Two Assessme | 0.423,0.195,0.18,0.52,0.909  | Symbols battery & Computer Bugs & 0.423 & 0.195 & [$-$0.18, 0.52] & 0.909 \\
+ 2668 | Results > Convergence Between the Two Assessme | 0.207,0.083,0.43,0.29        | Short-term memory & Cards & $-$0.207 & $-$0.083 & [$-$0.43, 0.29] & 1.000 \\
+ 2670 | Results > Convergence Between the Two Assessme | 0.025,0.026,0.34,0.38        | Long-term memory & Paintings & 0.025 & 0.026 & [$-$0.34, 0.38] & 1.000 \\
+ 2677 | Results > Convergence Between the Two Assessme | 0.603                        | correlate at $\rho = 0.603$, and the letter-sequence exercise and the
+ 2678 | Results > Convergence Between the Two Assessme | 0.527                        | \textit{Letters} mini-game at $\rho = 0.527$; by conventional benchmarks these
+ 2686 | Results > Convergence Between the Two Assessme | 0.748,95\%,0.53,0.87,0.592   | aggregates correlate at $r = 0.748$ (95\% CI $[0.53, 0.87]$) and $\rho = 0.592$
+ 2687 | Results > Convergence Between the Two Assessme | 95\%,0.29,0.78,0.001         | (95\% CI $[0.29, 0.78]$), both significant at $p < 0.001$. The battery as a whole
+ 2695 | Results > Convergence Between the Two Assessme | 0.74                         | width=0.74\textwidth, height=6.6cm,
+ 2739 | Results > Convergence Between the Two Assessme | 0.748                        | matched mini-games ($N = 30$, $r = 0.748$). The dashed line is the least-squares
+ 2776 | Results > Personality, Player Profile and Perf | 0.184,0.151,0.022,0.236,0.05 | Neuroticism & $-$0.184 & $-$0.151 & $-$0.022 & $-$0.236 & $-$0.053 & 0.315 \\
+ 2778 | Results > Personality, Player Profile and Perf | 0.228,0.245,0.170,0.063,0.00 | Extraversion & 0.228 & 0.245 & $-$0.170 & $-$0.063 & 0.007 & $-$0.129 \\
+ 2780 | Results > Personality, Player Profile and Perf | 0.039,0.076,0.152,0.161,0.03 | Agreeableness & 0.039 & 0.076 & $-$0.152 & $-$0.161 & 0.034 & 0.101 \\
+ 2782 | Results > Personality, Player Profile and Perf | 0.163,0.527,0.291,0.285,0.39 | Conscientiousness & $-$0.163 & $-$0.527$^{\dagger}$ & $-$0.291 & $-$0.285 & 0.392$^{\dagger}$ & $-$0.076 \\
+ 2784 | Results > Personality, Player Profile and Perf | 0.038,0.030,0.015,0.103,0.03 | Openness & 0.038 & $-$0.030 & $-$0.015 & 0.103 & 0.032 & $-$0.150 \\
+ 2791 | Results > Personality, Player Profile and Perf | -0.527,95\%,-0.75,-0.21,0.00 | ($\rho = -0.527$, 95\% CI $[-0.75, -0.21]$, uncorrected $p = 0.003$, adjusted
+ 2792 | Results > Personality, Player Profile and Perf | 0.132                        | $p = 0.132$). Two checks were run on it. It is not an artefact of more
+ 2794 | Results > Personality, Player Profile and Perf | 0.235,0.211                  | is small and non-significant ($\rho = 0.235$, $p = 0.211$), so the effect sits
+ 2797 | Results > Personality, Player Profile and Perf | 0.438,0.425                  | ($\rho = 0.438$) and \textit{Letters} ($\rho = 0.425$) when computed on errors.
+ 2799 | Results > Personality, Player Profile and Perf | 0.392,0.032                  | component of the \ac{GEQ} ($\rho = 0.392$, $p = 0.032$).
+ 2801 | Results > Personality, Player Profile and Perf | -0.044,0.818                 | Neither the Casual--Hardcore Assortment Scale ($\rho = -0.044$, $p = 0.818$) nor
+ 2802 | Results > Personality, Player Profile and Perf | 0.114,0.548                  | self-reported prior experience with video games ($\rho = 0.114$, $p = 0.548$)
+ 2804 | Results > Personality, Player Profile and Perf | -0.042,0.101                 | the paper battery ($\rho = -0.042$ and $\rho = 0.101$ respectively). Prior
+ 2806 | Results > Personality, Player Profile and Perf | 0.409,0.025                  | ($\rho = 0.409$, uncorrected $p = 0.025$).
+ 2813 | Results > Perceived Value of the Gamified Form | 0.42                         | reported understanding the mini-games well ($M = 4.48$, $SD = 0.42$ on a 1--5
+ 2815 | Results > Perceived Value of the Gamified Form | 0.67                         | gamified format over the paper equivalent ($M = 3.97$, $SD = 0.67$). These two
+ 2829 | Interpretation of Results > Why Two Pairs Conv | 0.603                        | symbols against \textit{Symbols} ($\rho = 0.603$) and letter sequences against
+ 2830 | Interpretation of Results > Why Two Pairs Conv | 0.527                        | \textit{Letters} ($\rho = 0.527$). The two that come closest to zero are both
+ 2831 | Interpretation of Results > Why Two Pairs Conv | -0.083                       | memory tasks: short-term memory against \textit{Cards} ($\rho = -0.083$) and
+ 2832 | Interpretation of Results > Why Two Pairs Conv | 0.026                        | long-term memory against \textit{Paintings} ($\rho = 0.026$). That split is too clean to ignore
+ 2843 | Interpretation of Results > Why Two Pairs Conv | 81.4\%                       | averaged 81.4\% of maximum and \textit{Computer Bugs} produced 13.40 correct
+ 2860 | Interpretation of Results > Why Two Pairs Conv | 0.97,0.72                    | administrations falls from $0.97$ for timed power tests to $0.72$ for speeded
+ 2868 | Interpretation of Results > The Aggregate Resu | 0.748                        | At the aggregate level the two modes agree: $r = 0.748$ between the composite
+ 2877 | Interpretation of Results > The Aggregate Resu | 0.93                         | \cite{quiroga2015} report a correlation of $0.93$ between the higher-order
+ 2880 | Interpretation of Results > The Aggregate Resu | 0.17,0.66                    | earlier work running from $0.17$ to $0.66$. Agreement rises steeply with
+ 2882 | Interpretation of Results > The Aggregate Resu | 0.603,0.527                  | surviving pairs here, at $0.603$ and $0.527$, sit at the top of that reported
+ 2883 | Interpretation of Results > The Aggregate Resu | 0.748                        | range, and the composite at $0.748$ sits above it.
+ 2888 | Interpretation of Results > Usability and the  | 0.001,0.60                   | more usable than the paper battery ($z = -3.28$, $p = 0.001$, $r = 0.60$).
+ 2904 | Interpretation of Results > Personality        | -0.527                       | mini-games ($\rho = -0.527$), runs opposite to the direction the selection
+ 2914 | Interpretation of Results > Player Profile     | -0.044                       | Neither player type ($\rho = -0.044$) nor prior gaming experience
+ 2915 | Interpretation of Results > Player Profile     | 0.114                        | ($\rho = 0.114$) predicted mini-game performance. This addresses a standing
+ 2920 | Interpretation of Results > Player Profile     | 0.409                        | Prior gaming experience did predict the usability rating ($\rho = 0.409$), which
+ 2939 | Comparison with Traditional Methods > Construc | 0.748                        | correlates with the composite paper score at $r = 0.748$, but only two of the
+ 2952 | Comparison with Traditional Methods > Construc | 0.54,0.51                    | at $0.54$ and general mental ability and structured interviews at $0.51$, and
+ 2953 | Comparison with Traditional Methods > Construc | 0.33                         | Sackett et al.\ \cite{sackett2022} revised those figures down to $0.33$,
+ 2954 | Comparison with Traditional Methods > Construc | 0.31,0.42                    | $0.31$ and $0.42$ respectively after re-examining the range-restriction
+ 2968 | Comparison with Traditional Methods > Candidat | 0.001,0.60                   | $z = -3.28$, $p = 0.001$, $r = 0.60$), and twenty-four of the thirty game
+ 3001 | Comparison with Traditional Methods > Fairness | -0.044                       | than ability. Neither player type ($\rho = -0.044$) nor self-reported prior
+ 3002 | Comparison with Traditional Methods > Fairness | 0.114                        | gaming experience ($\rho = 0.114$) predicted mini-game performance, while prior
+ 3003 | Comparison with Traditional Methods > Fairness | 0.409                        | experience did predict the usability rating ($\rho = 0.409$). Experienced
+ 3048 | Comparison with Traditional Methods > Cost, Sc | 0.748                        | level, not task by task & $r = 0.748$ composite; 2 of 6 pairs \\
+ 3053 | Comparison with Traditional Methods > Cost, Sc | 0.001,0.60                   | Candidate reaction & Lower & Higher & $z = -3.28$, $p = 0.001$, $r = 0.60$ \\
+ 3056 | Comparison with Traditional Methods > Cost, Sc | 0.114,0.409                  | $\rho = 0.114$ performance, $\rho = 0.409$ usability \\
+ 3081 | Limitations of the Study > Sample Size and Com | -0.044,-0.40                 | affected: the interval around $\rho = -0.044$ for player type runs from $-0.40$
+ 3082 | Limitations of the Study > Sample Size and Com | 0.32                         | to $0.32$, wide enough to accommodate a moderate association in either
+ 3108 | Limitations of the Study > Delivery Medium     | 0.97,0.72                    | falls from $0.97$ for timed power tests to $0.72$ for speeded ones
+ 3116 | Limitations of the Study > Measurement Quality | 0.727,0.866                  | Flow, Competence, and Positive affect, which reach $0.727$, $0.866$, and
+ 3117 | Limitations of the Study > Measurement Quality | 0.866,0.743                  | $0.866$; and Tension/Annoyance, the shortest at three items, reaches $0.743$.
+ 3121 | Limitations of the Study > Measurement Quality | 0.584                        | $0.584$
+ 3122 | Limitations of the Study > Measurement Quality | 0.632                        | and $0.632$, which is unsurprising for four-item factors administered in a
+ 3126 | Limitations of the Study > Measurement Quality | 0.441                        | this study and never validated, is weakest of all at $0.441$ and carries no
+ 3206 | Validation of the Proposed Approach > What the | 0.748                        | ($r = 0.748$), which is the central result of the study. Second, participants
+ 3262 | Conclusions and Future Work > Main Findings    | 0.748                        | $r = 0.748$. Someone who does well on the paper battery tends to do well on the
+ 3277 | Conclusions and Future Work > Main Findings    | 0.001                        | confirmed by a Wilcoxon signed-rank test ($z = -3.28$, $p = 0.001$) with an
+ 3278 | Conclusions and Future Work > Main Findings    | 0.60                         | effect size of $r = 0.60$. Twenty-two of the thirty rated the game higher. This
+ 3283 | Conclusions and Future Work > Main Findings    | -0.044,0.114                 | ($\rho = -0.044$) nor prior gaming experience ($\rho = 0.114$) predicted
+ 3285 | Conclusions and Future Work > Main Findings    | 0.409                        | ($\rho = 0.409$), which separates the two things cleanly: experienced players
