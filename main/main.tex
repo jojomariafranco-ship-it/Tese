@@ -460,19 +460,32 @@ theoretical grounding and located the gap. The gamified system was then designed
 and implemented in Unity, and refined through internal and external testing. A
 paper-and-pencil battery was built to mirror the constructs the mini-games
 assess. Finally, thirty participants completed both conditions in a single
-session, in that order, and then answered a questionnaire.
+session, in that order, and then answered a questionnaire. Performance metrics
+logged during gameplay and questionnaire responses were analysed with rank
+correlations, corrected for multiple testing.
 
-Two kinds of quantitative data resulted: performance metrics logged
-automatically during gameplay, and questionnaire responses. Both were analysed
-with rank correlations, corrected for multiple testing, to establish how the two
-assessment modes relate to each other and to the questionnaire measures.
+\section{Research Questions and Scope}
+\label{sec:scope}
 
-\section{Scope of the Work}
+Five questions organise the work. The first two ask whether the two assessment
+modes measure the same thing, the third how they are received, and the last two
+whether individual differences explain performance in either of them.
 
-This dissertation is about gamified assessment for recruitment and selection.
-Gamification applies to education, marketing, and health as well, but those
-domains appear here only as background.
+\begin{itemize}
+    \item \textbf{RQ1.} Taken as a whole, does a gamified battery rank people as
+          a conventional paper battery does?
+    \item \textbf{RQ2.} Task by task, does each mini-game converge with the
+          paper exercise it was matched to?
+    \item \textbf{RQ3.} Is the gamified format better received than the paper
+          equivalent by the people who complete both?
+    \item \textbf{RQ4.} Do personality factors predict performance in either
+          mode?
+    \item \textbf{RQ5.} Does familiarity with video games advantage participants
+          in the gamified mode?
+\end{itemize}
 
+The dissertation is about gamified assessment for recruitment and selection;
+gamification in education, marketing, and health appears only as background.
 Three things fall outside the scope. The study does not establish predictive
 validity against real hiring outcomes, which would require following candidates
 into employment. It does not compare game genres or mechanics against one
@@ -489,11 +502,11 @@ The remainder of this document is organised as follows:
     \item \textbf{Chapter 2} reviews recruitment and selection testing,
           gamification, serious games, and existing platforms, and identifies
           the gaps this work addresses.
-    \item \textbf{Chapter 3} describes the system architecture and the two data
-          pipelines that feed the analysis.
-    \item \textbf{Chapter 4} covers the implementation of the system in Unity
-          and the instruments used to assess it: the mini-games, the
-          paper-and-pencil battery, and the questionnaires.
+    \item \textbf{Chapter 3} sets out the design: the architecture, what each
+          mini-game measures and which paper exercise it is paired with, and the
+          questionnaires chosen to measure alongside them.
+    \item \textbf{Chapter 4} covers the implementation in Unity, how each
+          mini-game behaves at run time, and the testing the build went through.
     \item \textbf{Chapter 5} sets out the experimental design, the procedure and
           its ethical basis, and the results.
     \item \textbf{Chapter 6} interprets those results and states the limitations
@@ -3259,13 +3272,13 @@ came out of that, what the work contributes, and what should be done next.
 
 \section{Main Findings}
 
-\textit{The two modes agree at the level of the battery.} The composite score
+\textit{RQ1. The two modes agree at the level of the battery.} The composite score
 across the six matched mini-games correlates with the composite paper score at
 $r = 0.748$. Someone who does well on the paper battery tends to do well on the
 game, and the ordering the two produce is substantially the same. This is the
 central result, and it is the one the study was designed to obtain.
 
-\textit{They do not agree task by task.} Only two of the six matched pairs
+\textit{RQ2. They do not agree task by task.} Only two of the six matched pairs
 survive correction for multiple testing, and the split between those that
 converge and those that do not is not random. Both surviving pairs are
 reasoning tasks; the two closest to zero are memory tasks. A reasoning problem
@@ -3274,25 +3287,27 @@ is not, because the encoding conditions differ once the participant is also
 learning to control a game. The aggregate result therefore rests on averaging
 rather than on task-level equivalence.
 
-\textit{Participants preferred the gamified format, clearly.} The game scored
+\textit{RQ3. Participants preferred the gamified format, clearly.} The game scored
 $81.67$ on the \ac{SUS} against $75.08$ for the paper battery, a difference
 confirmed by a Wilcoxon signed-rank test ($z = -3.28$, $p = 0.001$) with an
 effect size of $r = 0.60$. Twenty-two of the thirty rated the game higher. This
 is the largest and most securely established effect in the study, and it is a
 result about experience, not about measurement.
 
-\textit{Playing games did not help anyone score better.} Neither player type
-($\rho = -0.044$) nor prior gaming experience ($\rho = 0.114$) predicted
+\textit{RQ4. Personality did not predict performance in either mode.} No
+personality factor correlated with any performance outcome, in the game or on
+paper, once the seventy tests were corrected. The strongest uncorrected
+association ran opposite to the direction the selection literature predicts, and
+fewer associations reached the uncorrected threshold than chance alone would
+produce.
+
+\textit{RQ5. Playing games did not help anyone score better.} Neither player
+type ($\rho = -0.044$) nor prior gaming experience ($\rho = 0.114$) predicted
 mini-game performance. Prior experience did predict the usability rating
 ($\rho = 0.409$), which separates the two things cleanly: experienced players
 found the interface easier, and that comfort did not become an advantage in the
 score. This addresses the most common objection to game-based assessment
 directly.
-
-\textit{Nothing else survived.} No personality factor and no player-type measure
-correlated with any performance outcome once the seventy tests were corrected.
-The strongest uncorrected association ran opposite to the direction the
-selection literature predicts and is most likely noise.
 
 Taken together, the study supports a narrow claim and refuses a broad one. A
 gamified battery of this kind can rank people much as a conventional battery
