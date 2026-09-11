@@ -142,6 +142,17 @@
 \makeatother
 %
 %%% Norma 2.2: legenda dos quadros justificada como o texto.
+%
+%%% Floats no topo ou no fundo da pagina, nunca encravados no meio de um
+%%% paragrafo. Os limites por omissao adiam de mais, o que afastaria a
+%%% figura do texto que a anuncia.
+\renewcommand{\topfraction}{0.85}
+\renewcommand{\bottomfraction}{0.70}
+\renewcommand{\textfraction}{0.12}
+\renewcommand{\floatpagefraction}{0.70}
+\setcounter{topnumber}{3}
+\setcounter{bottomnumber}{2}
+\setcounter{totalnumber}{4}
 \usepackage{caption}
 \captionsetup{margin=0pt,width=\textwidth}
 \captionsetup[table]{justification=justified,singlelinecheck=false}
@@ -597,7 +608,7 @@ can defend their decisions on documented evidence of reliability and validity
 \cite{schmidt1998,schmidt2016}. Figure~\ref{fig:selection_process} shows where
 these exams typically sit in a hiring pipeline.
 
-\begin{figure}[H]
+\begin{figure}[tbp]
     \centering
     \begin{tikzpicture}[>=stealth, node distance=3.2cm]
         \tikzstyle{box}=[rectangle, rounded corners, draw=black, fill=gray!10, text centered, minimum height=1cm, minimum width=3cm]
@@ -701,7 +712,7 @@ standardisation, scale, and predictive power; what they do not resolve is
 fairness, candidate experience, and security, and those are the pressures behind
 the alternatives reviewed later in this chapter.
 
-\begin{figure}[H]
+\begin{figure}[tbp]
     \centering
     \begin{tikzpicture}
         \begin{axis}[
@@ -763,7 +774,7 @@ validity advantage over the alternatives. Figure~\ref{fig:validity_methods} is
 therefore presented as the historical benchmark rather than as a current
 estimate, and the ranking it shows should be read as contested.
 
-\begin{table}[H]
+\begin{table}[tbp]
 \centering
 \caption{Operational validity before and after the recalibration of
 Sackett et al.\ \cite{sackett2022}, for the methods where both report a single
@@ -823,7 +834,7 @@ from a later estimate based on job-specific rather than population samples
 \cite{sackett2022}. Figure~\ref{fig:tradeoff} places the tension across
 methods.
 
-\begin{figure}[H]
+\begin{figure}[tbp]
     \centering
     \begin{tikzpicture}
         \begin{axis}[
@@ -917,7 +928,7 @@ reported alongside \cite{georgiou2019,owiwi2025}.
 Figure~\ref{fig:trad_vs_gamified} contrasts the two formats on the dimensions
 usually claimed for them.
 
-\begin{figure}[H]
+\begin{figure}[tbp]
     \centering
     \begin{tikzpicture}[
         node distance=1.2cm,
@@ -992,7 +1003,7 @@ badges, and leaderboards occupy the most concrete of the five levels, and most
 commercial practice goes no further, which is the shallowness
 Section~\ref{sec:gaps} returns to.
 
-\begin{figure}[H]
+\begin{figure}[tbp]
     \centering
     \begin{tikzpicture}[
         node distance=2.5cm,
@@ -1018,7 +1029,7 @@ Section~\ref{sec:gaps} returns to.
     \label{fig:gamification_contexts}
 \end{figure}
 
-\begin{table}[ht]
+\begin{table}[tbp]
 \centering
 \caption{The five levels of game design elements distinguished by Deterding
 et al.\ \cite{deterding2011}, ordered from concrete to abstract. Values as given
@@ -1075,7 +1086,7 @@ component, could not be affected at all. That negative result matters for what
 this dissertation builds, because it means adding elements does not buy every
 psychological outcome at once.
 
-\begin{figure}[ht]
+\begin{figure}[tbp]
     \centering
     \begin{tikzpicture}[
         box/.style={draw, rectangle, rounded corners, minimum width=4.6cm,
@@ -1127,7 +1138,7 @@ Figure~\ref{fig:gamification_distribution} shows the distribution. Recruitment
 and selection sits at the far margin of this literature, and that margin is the
 opening this dissertation works in.
 
-\begin{figure}[ht]
+\begin{figure}[tbp]
     \centering
     \begin{tikzpicture}
     \pie[
@@ -1193,7 +1204,7 @@ training simulations with gamified progress dashboards.
 Table~\ref{tab:comparison} compares the three approaches across purpose,
 fidelity, duration, and typical use.
 
-\begin{table}[ht]
+\begin{table}[tbp]
 \centering
 \caption{Comparison of gamification, serious games, and simulations. The
 distinction between gamification and serious games follows \cite{deterding2011},
@@ -1243,7 +1254,7 @@ Simulations are kept separate in this dissertation because fidelity is what
 distinguishes the training uses described above, and because that separation is
 what Figure~\ref{fig:conceptual_positioning} is for.
 
-\begin{figure}[H]
+\begin{figure}[tbp]
     \centering
     \begin{tikzpicture}
     \begin{axis}[
@@ -1411,7 +1422,7 @@ automatically into Google Sheets, and self-reported responses held in Google
 Forms. The separation is partly a constraint of the platforms and partly
 deliberate, since the point of the study is to compare what participants did
 against what they said about it.
-\begin{figure}[ht]
+\begin{figure}[tbp]
     \centering
     \begin{tikzpicture}[
         node distance=1.8cm,
@@ -1563,7 +1574,7 @@ reasoning \cite{simon1963}. The synonyms exercise targets verbal ability, and
 the long-term memory exercise asks participants to recognise material seen
 earlier in the session.
 
-\begin{table}[H]
+\begin{table}[tbp]
 \centering
 \caption{Correspondence between the paper-and-pencil exercises, the constructs
 targeted, the \ac{CHC} broad ability each falls under \cite{mcgrew2009}, and the
@@ -1762,7 +1773,7 @@ more hardcore profile. As with the personality inventory, no published
 cut-points exist, and the categories in Section~\ref{sec:results} are
 descriptive divisions of the response range.
 
-\begin{figure}[H]
+\begin{figure}[tbp]
 \centering
 \begin{tikzpicture}[node distance=1.2cm and 2.5cm, every node/.style={rectangle, draw, rounded corners=5pt, align=center, minimum width=3.8cm, minimum height=1.2cm}]
 
@@ -1834,49 +1845,49 @@ All logged variables are stored as integers: counts of correct and incorrect
 attempts, level reached, and time in seconds. This keeps the exported data
 directly usable in external analysis tools without further conversion.
 
-\begin{figure}[H]
+\begin{figure}[tbp]
 \centering
 \includegraphics[width=0.86\textwidth]{ImagemAvgGameScreen.png}
 \caption[A typical gameplay screen]{A typical gameplay screen. The compass runs along the top, the objective panel sits on the left, and the control list stays in the bottom corner. This is what the player sees for most of the session when out of the minigames.}
 \label{fig:ui_general}
 \end{figure}
-\begin{figure}[H]
+\begin{figure}[tbp]
 \centering
 \includegraphics[width=0.92\textwidth]{ImagemCB.png}
 \caption[The compass bar]{The compass bar, the default orientation aid. \textbf{1.}~Objective marker with the distance to it. \textbf{2.}~Cardinal heading.}
 \label{fig:ui_compass}
 \end{figure}
-\begin{figure}[H]
+\begin{figure}[tbp]
 \centering
 \includegraphics[width=0.92\textwidth]{ImageNavigationalArrow.png}
 \caption[The navigational arrow]{The navigational arrow, offered as an alternative to the compass from the settings menu. \textbf{3.}~Arrow pointing at the current objective.}
 \label{fig:ui_arrow}
 \end{figure}
-\begin{figure}[H]
+\begin{figure}[tbp]
 \centering
 \includegraphics[width=0.36\textwidth]{ImageControllKeys.png}
 \caption[The on-screen control list]{The on-screen control list. \textbf{1.}~Pause menu, movement, jump, run, and focus, shown whenever the player is controlling the character so that the scheme never has to be recalled from the tutorial.}
 \label{fig:ui_controls}
 \end{figure}
-\begin{figure}[H]
+\begin{figure}[tbp]
 \centering
 \includegraphics[width=0.80\textwidth]{imagemControlosObjeto.png}
 \caption[Picking up and using an object]{Picking up and using an object. \textbf{1.}~An object that can be taken. \textbf{2.}~The actions available while holding it.}
 \label{fig:ui_object}
 \end{figure}
-\begin{figure}[H]
+\begin{figure}[tbp]
 \centering
 \includegraphics[width=0.52\textwidth]{ImageCurrentObjective.png}
 \caption[The objective panel]{The objective panel. \textbf{1.}~The current objective, shown while the player moves through the environment, which removes the memory load of tracking the task while performing it.}
 \label{fig:ui_objective}
 \end{figure}
-\begin{figure}[H]
+\begin{figure}[tbp]
 \centering
 \includegraphics[width=0.86\textwidth]{ImagemMiniGameTutorial.png}
 \caption[A mini-game introduction screen]{A mini-game introduction screen, the first of the three phases every mini-game follows. \textbf{1.}~The rules of the task. \textbf{2.}~A short looping video showing how the task plays out. \textbf{3.}~Button to begin. The timer starts only afterwards, so no measured performance reflects reading the instructions.}
 \label{fig:ui_intro}
 \end{figure}
-\begin{figure}[H]
+\begin{figure}[tbp]
 \centering
 \includegraphics[width=0.86\textwidth]{ImageAfterMissionResults.png}
 \caption[A mini-game results screen]{A mini-game results screen, the third phase. \textbf{1.}~Levels completed. \textbf{2.}~Correct and incorrect attempts. \textbf{3.}~Button to leave.}
@@ -1923,7 +1934,7 @@ with the elements of each interface marked. The orientation aid, control list,
 and objective panel described in Section~\ref{sec:development} appear in the
 activities that take place in the environment and are not marked again.
 
-\begin{table}[H]
+\begin{table}[tbp]
 \centering
 \caption{Overview of mini-games, the constructs they target, and the data logged.}
 \label{tab:minigames_overview}
@@ -1949,67 +1960,67 @@ Paintings & Delayed recognition memory & 3 min & Correct/incorrect identificatio
 \end{table}
 
 
-\begin{figure}[H]
+\begin{figure}[tbp]
 \centering
 \includegraphics[width=0.86\textwidth]{image7.png}
 \caption[The \textit{Cards} mini-game]{The \textit{Cards} mini-game. \textbf{1.}~Card shown for memorisation. \textbf{2.}~Playing area where the sequence is rebuilt. \textbf{3.}~Cards available to the player. \textbf{4.}~Button to submit. \textbf{5.}~Time remaining.}
 \label{fig:mg_cards}
 \end{figure}
-\begin{figure}[H]
+\begin{figure}[tbp]
 \centering
 \includegraphics[width=0.86\textwidth]{ImageBugs.png}
 \caption[The \textit{Computer Bugs} mini-game]{The \textit{Computer Bugs} mini-game. \textbf{1.}~Target sequence to find. \textbf{2.}~The grid holding every element the player can inspect. \textbf{3.}~The correct sequence, the one the player should select. \textbf{4.}~The sequence currently under the mouse. \textbf{5.}~Time remaining. \textbf{6.}~Button to skip, recorded as a skipped attempt.}
 \label{fig:mg_bugs}
 \end{figure}
-\begin{figure}[H]
+\begin{figure}[tbp]
 \centering
 \includegraphics[width=0.86\textwidth]{imagem5.png}
 \caption[The \textit{Prison} mini-game]{The \textit{Prison} mini-game. \textbf{1a}, \textbf{1b} and \textbf{3} are among the clues the player must read to escape: the restraint itself, the table beside it, and the statues that give the order of the code. \textbf{2.}~An object the player can interact with. \textbf{4.}~Keypad where the code is entered.}
 \label{fig:mg_prison}
 \end{figure}
-\begin{figure}[H]
+\begin{figure}[tbp]
 \centering
 \includegraphics[width=0.80\textwidth]{image2.png}
 \caption[The \textit{Symbols} mini-game]{The \textit{Symbols} mini-game. \textbf{1.}~Reference symbol. \textbf{2.}~Six response options, some rotated and some mirrored. \textbf{3.}~Time remaining. \textbf{4.}~Button to confirm.}
 \label{fig:mg_symbols}
 \end{figure}
-\begin{figure}[H]
+\begin{figure}[tbp]
 \centering
 \includegraphics[width=0.80\textwidth]{image3.png}
 \caption[The \textit{Letters} mini-game]{The \textit{Letters} mini-game. \textbf{1.}~The sequence to be continued. \textbf{2.}~Time remaining. \textbf{3.}~Letters available to choose from.}
 \label{fig:mg_letters}
 \end{figure}
-\begin{figure}[H]
+\begin{figure}[tbp]
 \centering
 \includegraphics[width=0.80\textwidth]{image4.png}
 \caption[The \textit{Synonyms} mini-game]{The \textit{Synonyms} mini-game. \textbf{1.}~Target word. \textbf{2.}~Four response options. \textbf{3.}~Time remaining.}
 \label{fig:mg_synonyms}
 \end{figure}
-\begin{figure}[H]
+\begin{figure}[tbp]
 \centering
 \includegraphics[width=0.86\textwidth]{ImageQuadrosExemplo.png}
 \caption[A painting encountered while exploring]{A painting encountered while exploring, which is how the material for the \textit{Paintings} task is acquired. \textbf{1.}~A painting hung along the route. When the first one is reached, a panel tells the player to pay attention to the paintings and to look for them throughout the castle, so the task is announced in advance rather than sprung at the end.}
 \label{fig:mg_paint_enc}
 \end{figure}
-\begin{figure}[H]
+\begin{figure}[tbp]
 \centering
 \includegraphics[width=0.86\textwidth]{image1.png}
 \caption[The \textit{Paintings} recognition task]{The \textit{Paintings} recognition task, presented at the end of the session. \textbf{1.}~Description of the painting, with author and year. \textbf{2.}~The painting itself, which is also the button the player clicks to say they found it. \textbf{3.}~Time remaining. \textbf{4.}~Button to confirm.}
 \label{fig:mg_paint_rec}
 \end{figure}
-\begin{figure}[H]
+\begin{figure}[tbp]
 \centering
 \includegraphics[width=0.86\textwidth]{image8.png}
 \caption[The tutorial]{The tutorial, which was not implemented by the author. \textbf{1.}~Instruction panel introducing the controls. \textbf{2.}~The target the player is asked to reach.}
 \label{fig:mg_tutorial}
 \end{figure}
-\begin{figure}[H]
+\begin{figure}[tbp]
 \centering
 \includegraphics[width=0.86\textwidth]{Image9Aviao.png}
 \caption[The \textit{Beach} activity]{The \textit{Beach} activity, which was not implemented by the author. \textbf{1.}~An aircraft attacking the player. \textbf{2.}~Objects on the sand that the player is meant to interact with. \textbf{3.}~A flock of birds, also interactive and required to finish the activity.}
 \label{fig:mg_beach}
 \end{figure}
-\begin{figure}[H]
+\begin{figure}[tbp]
 \centering
 \includegraphics[width=0.86\textwidth]{image10.png}
 \caption[The \textit{Maze} activity]{The \textit{Maze} activity, which was not implemented by the author. \textbf{1.}~The opening in the hedge marking the route through the maze.}
@@ -2064,7 +2075,7 @@ running usability sessions before, not after, the version that collects the
 data.
 Figure~\ref{fig:minimal-testing-loop} shows the cycle that resulted.
 
-\begin{figure}[H]
+\begin{figure}[tbp]
 \centering
 \begin{tikzpicture}[node distance=2cm,>=latex,thick]
 
@@ -2441,7 +2452,7 @@ median difference at $6.25$ points in favour of the gamified system. The sign
 test agrees ($p = 0.004$). This is the largest and most clearly established
 effect in the study.
 
-\begin{figure}[H]
+\begin{figure}[tbp]
 \centering
 \begin{tikzpicture}
 \begin{axis}[
@@ -2476,7 +2487,7 @@ both below 0.6 on the 0--4 scale. Competence, Immersion, Flow, and Challenge
 cluster between 2.3 and 2.6. The pattern is one of engagement without
 frustration.
 
-\begin{table}[H]
+\begin{table}[tbp]
 \centering
 \caption{Game Experience Questionnaire, Core Module ($N = 30$, scale 0--4).}
 \label{tab:geq_results}
@@ -2501,7 +2512,7 @@ Negative affect & 0.56 & 0.59 & 0.00--2.25 \\
 \end{tabular}
 \end{table}
 
-\begin{figure}[H]
+\begin{figure}[tbp]
 \centering
 \begin{tikzpicture}
 \begin{axis}[
@@ -2546,7 +2557,7 @@ passing thirteen of the thirty items. The composite, the unweighted mean of the
 six percentages, averages 54.1\% ($SD = 6.7$) across a range of 37.6\% to
 63.6\%.
 
-\begin{table}[H]
+\begin{table}[tbp]
 \centering
 \caption{Paper-and-pencil battery results ($N = 30$).}
 \label{tab:paper_results}
@@ -2589,7 +2600,7 @@ symbols easiest and short-term memory among the hardest.
 \textit{Prison}, the only one of the seven without a time limit, took a mean of 108.4
 seconds ($SD = 45.2$), with 2.73 attempts on average to find the code.
 
-\begin{table}[H]
+\begin{table}[tbp]
 \centering
 \caption{Principal mini-game metrics ($N = 30$). Times in seconds.}
 \label{tab:game_results}
@@ -2633,7 +2644,7 @@ seconds ($SD = 45.2$), with 2.73 attempts on average to find the code.
 Table~\ref{tab:reliability} reports Cronbach's $\alpha$ for every scale used,
 computed as described in Section~\ref{sec:analysis}.
 
-\begin{table}[H]
+\begin{table}[tbp]
 \centering
 \caption{Internal consistency of the scales ($N = 30$). Confidence intervals
 follow Feldt's method.}
@@ -2694,7 +2705,7 @@ described in Section~\ref{sec:paper_battery}, the paper score was correlated
 with the number of correct attempts recorded in the corresponding mini-game.
 
 
-\begin{table}[H]
+\begin{table}[tbp]
 \centering
 \caption{Correlations between each paper exercise and the mini-game matched to
 it ($N = 30$). Adjusted $p$ values use the Holm--Bonferroni correction across the
@@ -2736,7 +2747,7 @@ aggregates correlate at $r = 0.748$ (95\% CI $[0.53, 0.87]$) and $\rho = 0.592$
 and the mini-games as a whole therefore rank participants similarly, even though
 four of the six individual pairs do not.
 
-\begin{figure}[H]
+\begin{figure}[tbp]
 \centering
 \begin{tikzpicture}
 \begin{axis}[
@@ -2819,7 +2830,7 @@ Mount \cite{barrick1991} place conscientiousness at $0.22$, Schmidt and Hunter
 detected here whether or not it is present, so the null below constrains only
 associations large enough to be visible at this sample size.
 
-\begin{table}[H]
+\begin{table}[tbp]
 \centering
 \caption{Spearman correlations between the five personality factors and selected
 outcomes ($N = 30$). Coefficients marked $^{\dagger}$ are significant before
@@ -3093,7 +3104,7 @@ present comparison. Meta-analytic work finds paper and computer administrations
 of cognitive measures broadly equivalent where content and conditions match
 \cite{mead1993,wang2008}, which bounds the problem without removing it.
 
-\begin{table}[H]
+\begin{table}[tbp]
 \centering
 \caption{The two assessment modes compared on the criteria used in
 Chapter~\ref{chap:related}, with the evidence available from this study.}
@@ -3225,7 +3236,7 @@ and none of the others.
 Table~\ref{tab:objectives_verdict} takes each objective from
 Section~\ref{sec:objectives} and states what was delivered against it.
 
-\begin{table}[H]
+\begin{table}[tbp]
 \centering
 \caption{Objectives from Section~\ref{sec:objectives} against what the study
 delivered.}
