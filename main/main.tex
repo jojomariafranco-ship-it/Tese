@@ -3955,13 +3955,98 @@ solution is the participant's to find.}
 \label{fig:app_sb_b}
 \end{figure}
 
-\clearpage
+\section{The Level Map}
+\label{app:map}
+
+The exercises were also laid out as a level before any of them was built.
+Figure~\ref{fig:app_map} is that layout, and it belongs to the same design phase
+as the storyboards: the challenges it numbers are the storyboarded ones, not the
+ones that shipped. The fourth is the matches and handcuffs exercise and the third
+is the nine-dot problem, both of which were later dropped.
+
+It records two mechanics that never reached the build at all. An enemy stands
+inside the castle, and losing to it sends the player to a dungeon until the
+second challenge is completed. Torches along the hall light as challenges are
+finished, and all of them must be lit before the final challenge unlocks.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=15cm,keepaspectratio,page=6]{jogo/versoes_antigas.pdf}
+\caption[Level map]{The level map, showing the intended route through the
+castle and the order of the challenges. This map was not produced by the
+author.}
+\label{fig:app_map}
+\end{figure}
+
+\section{Earlier Versions of the Mini-Games}
+\label{app:earlier}
+
+Five of the mini-games survive in an earlier build, captured before the
+interface reached the state shown in Chapter~\ref{chap:implementation}. What they
+show is mostly a change of presentation: three of the five were set on the pages
+of an open book, and were moved onto screens in the environment for reasons of
+usability and interface design rather than of content.
+
+Two of them are worth more than that, because the material itself changed.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=13.5cm,keepaspectratio,page=1]{jogo/versoes_antigas.pdf}
+\caption[An earlier \textit{Computer Bugs}]{An earlier \textit{Computer Bugs}.
+Two target items are named at the top and have to be found among the
+distractors below.}
+\label{fig:app_old_bugs}
+\end{figure}
+
+This version is closer to the paper exercise it was paired with than the one that
+shipped. Finding two named targets in a row of distractors is the form levels
+three and four of the symbol battery take, and
+Figure~\ref{fig:app_symbols_items} shows them. The build replaced the
+pictorial items with abstract symbols, which is the version that did not
+converge with its paper counterpart.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=13.5cm,keepaspectratio,page=5]{jogo/versoes_antigas.pdf}
+\caption[An earlier \textit{Letters}]{An earlier \textit{Letters}, with the
+sequence above and the answer slot below.}
+\label{fig:app_old_letters}
+\end{figure}
+
+The sequence on display, \texttt{A B C V X Z D E F V X Z G H I}, is item four of
+the paper battery's letter-sequence exercise, reproduced in
+Table~\ref{tab:app_letters}. The two instruments were drawing on the same pool
+at this stage.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=13.5cm,keepaspectratio,page=2]{jogo/versoes_antigas.pdf}
+\caption[An earlier \textit{Cards}]{An earlier \textit{Cards}. The characters
+are the ones the finished build uses.}
+\label{fig:app_old_cards}
+\end{figure}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=13.5cm,keepaspectratio,page=3]{jogo/versoes_antigas.pdf}
+\caption[An earlier \textit{Symbols}]{An earlier \textit{Symbols}, with the
+reference symbol and six candidates.}
+\label{fig:app_old_symbols}
+\end{figure}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=13.5cm,keepaspectratio,page=4]{jogo/versoes_antigas.pdf}
+\caption[An earlier \textit{Synonyms}]{An earlier \textit{Synonyms}, with the
+target word and four options.}
+\label{fig:app_old_synonyms}
+\end{figure}
 
 \section{From Storyboard to Build}
 \label{app:lineage}
 
-Five of the storyboarded exercises reached the build, in most cases with the
-mechanic intact and the material replaced. Six did not reach it at all, and two
+Seven of the storyboarded exercises reached the build, in most cases with the
+mechanic intact and the material replaced. Five did not reach it at all, and two
 mini-games in the final system have no storyboard at all.
 
 \begin{table}[H]
@@ -3992,7 +4077,7 @@ Exercício dos fósforos & --- & Dropped \\
 \hline
 Exercício de Maier & --- & Dropped \\
 \hline
-Pensamento divergente, átrio & --- & Dropped \\
+Pensamento divergente, átrio & \textit{Beach} & The aircraft, the birds and the object to be used on them all survive; the setting moves from the castle atrium to a beach \\
 \hline
 --- & \textit{Symbols} & Added after the storyboards \\
 \hline
