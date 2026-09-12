@@ -406,6 +406,8 @@ test, and not as a task-by-task replacement for a conventional battery.
   \acro{LM-GM}{Learning Mechanics - Game Mechanics}
   \acro{CHC}{Cattell--Horn--Carroll}
   \acro{MDA}{Mechanics, Dynamics, Aesthetics}
+  \acro{API}{Application Programming Interface}
+  \acro{UI}{User Interface}
 \end{acronym}
 
 \mainmatter
@@ -1411,8 +1413,8 @@ Participants then work through a linear sequence of mini-games covering
 cognitive, problem-solving, and memory tasks. \textit{Paintings} is the
 exception: it runs throughout the session and is completed at the end. Each
 mini-game writes its metrics to a shared Google Sheet through the Google Sheets
-API as soon as it finishes, so nothing depends on collecting data manually after
-the session.
+\ac{API} as soon as it finishes, so nothing depends on collecting data manually
+after the session.
 
 The questionnaire is implemented in Google Forms and does not touch the Unity
 environment. Its responses are stored separately and joined to the gameplay data
@@ -1754,8 +1756,8 @@ Personality may shape both how someone plays and how they perform, so a Big Five
 inventory was included. The items come from Goldberg's Big-Five Factor Markers
 \cite{goldberg1992,goldberg2006} in their original English wording. The
 twenty-item structure, four items per factor, follows the short-form approach of
-the IPIP-BFM-20 \cite{topolewska2014}, covering openness, conscientiousness,
-extraversion, agreeableness, and neuroticism.
+the Big Five Marker short form IPIP-BFM-20 \cite{topolewska2014}, covering
+openness, conscientiousness, extraversion, agreeableness, and neuroticism.
 
 A short form was chosen to limit fatigue. Eight of the twenty items are
 negatively keyed and reverse as $6 - x$ before averaging; each factor score is
@@ -2054,8 +2056,8 @@ Three categories of bug recurred:
     \item \textbf{Performance.} The WebGL build slowed noticeably at first, from
           high-resolution textures and unoptimised models. Reducing texture
           resolution, compressing assets, and simplifying shaders resolved it.
-    \item \textbf{Interface and interaction.} Early builds had overlapping UI
-          elements, unclear objectives, and buttons that responded
+    \item \textbf{Interface and interaction.} Early builds had overlapping
+          \ac{UI} elements, unclear objectives, and buttons that responded
           inconsistently. Redesigning the interface and standardising input
           handling across scenes fixed these.
     \item \textbf{Gameplay logic.} Some mini-games had incorrect success
@@ -2408,7 +2410,8 @@ evidence alone, established.
 
 This section reports what the three datasets show: the in-game performance
 logs, the paper battery, and the questionnaire. It establishes the observations;
-Chapter~\ref{chap:discussion} interprets them.
+Chapter~\ref{chap:discussion} interprets them. Means are written $M$ and
+standard deviations $SD$ throughout.
 
 The three datasets were cleaned and cross-checked before analysis, and records
 that were incomplete or irrelevant were discarded, leaving thirty complete
