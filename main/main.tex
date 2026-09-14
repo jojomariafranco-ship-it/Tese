@@ -1864,9 +1864,12 @@ replace them with their own interface. Objects that can be picked up announce
 themselves with a prompt, and the actions available while holding one are shown
 alongside it. Between mini-games the player moves freely
 through the 3D environment, which carries the narrative and holds the material
-the \textit{Paintings} task later draws on. Every mini-game follows the same
+the \textit{Paintings} task later draws on. Most mini-games follow the same
 three phases: an introduction explaining the task, the task itself, and a
-results panel summarising performance.
+results panel summarising performance. \textit{Prison} and \textit{Beach} have
+neither the introduction nor the panel, and deliberately so: both ask the player
+to work out for themselves what the situation demands, which an introduction
+would give away.
 
 Figures~\ref{fig:ui_general} to~\ref{fig:ui_results} show these elements as the player encounters them.
 
@@ -1926,36 +1929,25 @@ Appendix~\ref{app:game} lists what every session recorded.
 
 
 
+\clearpage
+
 \section{The Mini-Games as Built}
 
-This section records how each of the seven mini-games implemented by the author
-behaves at run time and what it writes to the log. The constructs they target,
-and the paper exercises they are paired with, are set out in
-Section~\ref{sec:minigames}.
+This section records what each of the seven mini-games implemented by the author
+writes to the log. What each one asks the player to do, and which construct it
+targets, is set out in Section~\ref{sec:minigames} and is not repeated here.
 
-\textit{Cards} runs for three minutes and logs total time, levels completed,
-final level, and correct and incorrect attempts.
-
-\textit{Computer Bugs} raises difficulty to a cap, after which the goal is simply
-to find as many valid sequences as possible in the three minutes available. It
-logs total time, levels completed, final level, and correct, incorrect, and
-skipped attempts.
-
-\textit{Prison} is the only one of the seven without a time limit. It logs time
-to free the shackles, attempts until success, and total escape time.
-
-\textit{Symbols} presents a reference symbol with six options and runs for three
-minutes. It logs correct and incorrect identifications and the total processed.
-
-\textit{Letters} runs for three minutes and logs sequences solved and errors
-made.
-
-\textit{Synonyms} presents four options per target word, runs for three minutes,
-and logs correct and incorrect answers and words attempted.
-
-\textit{Paintings} is interleaved through the session and concluded at the end.
-The recognition phase is capped at three minutes, and it logs correct and
-incorrect identifications and paintings missed.
+Six of the seven run to a three-minute cap; \textit{Prison} is the only one
+without a limit, and \textit{Paintings}, which is interleaved through the
+session, applies the cap to its closing recognition phase alone. Every mini-game
+records correct and incorrect attempts, and \textit{Symbols}, \textit{Letters}
+and \textit{Synonyms} record nothing else beyond the total they got through.
+\textit{Cards} and \textit{Computer Bugs} add the levels completed and the final
+level reached, and \textit{Computer Bugs} also counts the attempts skipped.
+\textit{Paintings} adds the paintings missed. \textit{Prison} is the exception
+throughout: having no levels and no fixed number of attempts, it records the
+time taken to free the shackles, the attempts needed before the exit code was
+right, and the total time to escape.
 
 Table~\ref{tab:minigames_overview} summarises the construct each mini-game
 targets, its time limit, and the data it records.
@@ -1964,7 +1956,7 @@ with the elements of each interface marked. The orientation aid, control list,
 and objective panel described in Section~\ref{sec:development} appear in the
 activities that take place in the environment and are not marked again.
 
-\begin{table}[tbp]
+\begin{table}[H]
 \centering
 \caption{Overview of mini-games, the constructs they target, and the data logged.}
 \label{tab:minigames_overview}
@@ -2105,7 +2097,7 @@ running usability sessions before, not after, the version that collects the
 data.
 Figure~\ref{fig:minimal-testing-loop} shows the cycle that resulted.
 
-\begin{figure}[tbp]
+\begin{figure}[H]
 \centering
 \begin{tikzpicture}[node distance=2cm,>=latex,thick]
 
