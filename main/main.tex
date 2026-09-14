@@ -407,6 +407,12 @@ test, and not as a task-by-task replacement for a conventional battery.
   \acro{MDA}{Mechanics, Dynamics, Aesthetics}
   \acro{API}{Application Programming Interface}
   \acro{UI}{User Interface}
+  \acro{Gf}{Fluid Reasoning}
+  \acro{Gc}{Comprehension-Knowledge}
+  \acro{Gsm}{Short-Term Memory}
+  \acro{Gv}{Visual Processing}
+  \acro{Glr}{Long-Term Storage and Retrieval}
+  \acro{Gs}{Cognitive Processing Speed}
 \end{acronym}
 
 \mainmatter
@@ -1491,60 +1497,58 @@ identifier.
 The system contains ten activities, a tutorial and nine mini-games, of which the
 author implemented seven. Those seven carry the cognitive comparison the rest of
 this dissertation rests on. The tutorial teaches the control scheme and mechanics
-without any performance pressure, and \textit{Beach}, an exploratory task in an
-open environment, and \textit{Maze}, a navigational task, frame the session
-around the measured activities. Neither was implemented by the author.
+without any performance pressure, and \textit{Beach}, which asks the player to
+read a situation and act on it, and \textit{Maze}, a navigational task, frame
+the session around the measured activities. Neither was implemented by the
+author.
 
 Each of the seven was adapted from an established cognitive task, reshaped to fit
 the game's narrative and the constraints of a WebGL build, and paired at the
 design stage with an exercise on the paper battery described in
 Section~\ref{sec:paper_battery}. That pairing is what makes the comparison
-possible, and it is set out construct by construct below. The constructs are
-named here in ordinary terms; Section~\ref{sec:paper_battery} places each one
-under the broad ability of the Cattell--Horn--Carroll framework it belongs to.
+possible, and Table~\ref{tab:paper_battery} sets it out exercise by exercise.
+What follows describes each mini-game on its own terms. The constructs are named
+here in ordinary language; Section~\ref{sec:paper_battery} places each one under
+the broad ability of the Cattell--Horn--Carroll framework it belongs to.
 
 \textit{Cards} targets short-term memory and order retention. A sequence of cards
 is shown briefly and must be reproduced in the order presented, each correct
-attempt lengthening the sequence so that the task scales with the player. Its
-paper counterpart is the short-term memory exercise, which shows a word list and
-asks for it back in order.
+attempt lengthening the sequence so that the task scales with the player.
 
 \textit{Computer Bugs} targets visual discrimination and pattern recognition
 under time pressure. Players locate a sequence of target symbols in a grid of
 distractors that are rotated or mirrored versions of the target, which makes the
-task one of rapid visual search rather than reasoning. Its paper counterpart is
-the symbols exercise.
+task one of rapid visual search rather than reasoning.
 
 \textit{Symbols} targets spatial reasoning, and mental rotation in particular. A
-reference symbol appears alongside options that are rotations of it and options
-that are rotated and mirrored, and the player has to separate the two. Its paper
-counterpart is the mirrored-symbols exercise, which isolates the same component.
+reference symbol appears alongside options, some of them rotations of it and
+some rotated and mirrored, and the player has to pick out the mirrored ones. A
+rotation on its own does not count, which is what isolates mirroring from
+rotation.
 
 \textit{Letters} targets inductive reasoning. A sequence such as \texttt{A, C, E}
 appears and the player selects the continuation, a long-standing way of
-operationalising induction. Its paper counterpart is the letter-sequence
-exercise.
+operationalising induction.
 
 \textit{Synonyms} targets verbal and semantic ability. A target word appears with
-four options, one of which is its synonym. Its paper counterpart is the synonyms
-exercise. Both are written in Portuguese and were administered to a sample of
-native Portuguese speakers, because vocabulary knowledge can only be compared
-fairly among people who share a first language.
+four options, one of which is its synonym. It is written in Portuguese and was
+administered to a sample of native Portuguese speakers, because vocabulary
+knowledge can only be compared fairly among people who share a first language.
 
 \textit{Paintings} targets delayed recognition memory. Paintings are hung
 throughout the environment and a panel at the first of them tells the player to
 pay attention and to look for the others across the castle, so the material is
 encoded during ordinary play rather than in a dedicated study phase. At the end
-of the session the player identifies the ones already seen. Its paper
-counterpart is the long-term memory exercise.
+of the session the player identifies the ones already seen.
 
 \textit{Prison} targets problem-solving, exploration, and deduction, and is the
 only one of the seven set without a time limit. The player starts shackled in a
 cell, frees themselves through a sequence of interactions, and then works out the
 exit code by reading numbers distributed around the room and inferring their
-order from statues placed as clues. It has no paper counterpart, since spatial
-exploration and environmental inference do not survive translation to paper, and
-it therefore takes no part in the convergence analysis.
+order from statues placed as clues. Together with \textit{Beach} it was paired
+with the situational exercise, which was not scored for the reason given in
+Section~\ref{sec:situational}; neither therefore takes part in the convergence
+analysis.
 
 Together the ten activities cover memory, logical reasoning, visual recognition,
 problem-solving, and navigation, at a spread of difficulties intended to keep the
@@ -1559,7 +1563,7 @@ instruments are the natural reference: they carry the accumulated evidence on
 criterion-related validity \cite{schmidt1998,sackett2022}, and they are the
 format candidates and recruiters actually recognise. A \ac{PP} battery was
 therefore built and given to every participant immediately before the gamified
-session, and Appendix~\ref{app:tasks} reproduces it pair by pair.
+session, and Appendix~\ref{app:tasks} reproduces it item by item.
 
 Two constraints shaped it. The comparison only means something if both modes aim
 at the same targets, so each exercise was written to address the construct
@@ -1589,10 +1593,11 @@ The battery has seven exercises. Six are scored and each maps to one mini-game.
 The seventh presents situational scenarios and was excluded from scoring, for
 reasons given below. Table~\ref{tab:paper_battery} sets out the correspondence.
 
-The short-term memory exercise shows a word list briefly and asks for it back in
-the exact order presented, following classical span tasks \cite{conway2005}. The
-symbols exercise asks participants to find target figures among rotated and
-mirrored distractors across four levels of difficulty, and the mirrored-symbols
+In the short-term memory exercise the examiner reads a word list aloud, once,
+and participants write it back in the exact order presented, following classical
+span tasks \cite{conway2005}. The symbols exercise asks participants to find
+target figures among distractors across four levels of difficulty, and the
+mirrored-symbols
 exercise isolates the mental rotation component the matching mini-game depends
 on \cite{shepard1971,vandenberg1978}. The letter-sequence exercise gives
 alphabetic series to continue, a long-standing way of operationalising inductive
@@ -1604,7 +1609,8 @@ earlier in the session.
 \centering
 \caption{Correspondence between the paper-and-pencil exercises, the constructs
 targeted, the \ac{CHC} broad ability each falls under \cite{mcgrew2009}, and the
-mini-games they mirror.}
+mini-games they mirror. Exercise 5 has a counterpart in the game but was not
+scored, so it carries no maximum and takes no part in the comparison.}
 \label{tab:paper_battery}
 \small
 \begin{tabular}{|p{0.4cm}|p{3.0cm}|p{3.5cm}|p{1.0cm}|p{0.9cm}|p{3.0cm}|}
@@ -1620,7 +1626,7 @@ mini-games they mirror.}
 \hline
 4 & Letter sequences & Inductive reasoning & Gf & 30 & Letters \\
 \hline
-5 & Situational scenarios & Situational judgment & - & - & (none) \\
+5 & Situational scenarios & Situational judgment & - & - & \textit{Beach}, \textit{Prison} (unscored) \\
 \hline
 6 & Synonyms & Verbal and semantic ability & Gc & 51 & Synonyms \\
 \hline
@@ -1629,10 +1635,10 @@ mini-games they mirror.}
 \end{tabular}
 \end{table}
 
-Three mini-games have no counterpart. \textit{Prison} depends on spatial
-exploration and environmental inference, which cannot survive translation to
-paper. \textit{Beach} and \textit{Maze} are navigational tasks not implemented
-by the author. The comparison therefore rests on the six matched pairs.
+One mini-game has no counterpart at all: \textit{Maze} is a navigational task,
+not implemented by the author, and nothing on paper addresses it. \textit{Beach}
+and \textit{Prison} do have one, the situational exercise, but it was not
+scored. The comparison therefore rests on the six matched pairs.
 
 \subsection{Scoring and Normalisation}
 
@@ -1650,9 +1656,10 @@ individual percentages are kept in the dataset, so the composite can be
 recomputed under different weightings if a later analysis calls for it.
 
 \subsection{The Unscored Situational Exercise}
+\label{sec:situational}
 
-Exercise~5 gave short workplace scenarios and asked participants how they would
-respond. It was included because \acp{SJT} are standard in contemporary
+Exercise~5 gave two short scenarios, each describing a situation to be read and
+acted on, and asked participants how they would respond. It was included because \acp{SJT} are standard in contemporary
 selection batteries and predict performance when properly keyed
 \cite{mcdaniel2007}, and because a purely cognitive battery captures none of the
 behavioural demands the gamified system makes.
@@ -1782,8 +1789,8 @@ negatively keyed and reverse as $6 - x$ before averaging; each factor score is
 the mean of its four items on a 1--5 scale.
 
 Three qualifications matter. The psychometric evidence published for the
-IPIP-BFM-20 concerns a Polish adaptation derived from the Polish IPIP-BFM-50, so
-it does not transfer to the English items used here. Twenty items are less
+IPIP-BFM-20 concerns an adaptation derived from the fifty-item marker set in
+another language, so it does not transfer to the English items used here. Twenty items are less
 reliable than the full fifty-item marker set. And personality scores of this
 kind are normally read against a normative sample, which was not available for
 this subset, so the bands reported in Section~\ref{sec:results} describe position
@@ -2936,8 +2943,8 @@ and admits at least three explanations, which the present data cannot separate.
 The first is task equivalence. A mental rotation problem is essentially the same
 problem on paper and on screen, and a letter sequence likewise. A memory task is
 not: \textit{Cards} presents material for a fixed exposure inside a game the
-participant is also learning to control, whereas the paper exercise presents a
-word list in silence. The encoding conditions differ enough that the two may
+participant is also learning to control, whereas on paper the list is read aloud
+once and written down in silence. The encoding conditions differ enough that the two may
 measure genuinely different things.
 
 The second is the ceiling and floor visible in the data. The symbols exercise
