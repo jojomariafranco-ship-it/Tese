@@ -194,6 +194,9 @@
 % \DeclareDelimFormat{finalnamedelim}{\addspace e\space}
 %%% PT: END
 %
+%%% Norma 2.1 ix): o numero de pagina a 1,25 cm do fim da pagina.
+\addtolength{\footskip}{0.63cm}
+
 \begin{document} %%%%%%%%%%%%%%%%%%%%% BEGIN %%%
 
 \sffamily
@@ -298,94 +301,73 @@ reported here, and the dissertation that reports it, received no funding.
 \chapter*{Resumo}
 \begin{otherlanguage}{portuguese}
 
-A avaliação gamificada é promovida no recrutamento como forma de tornar os
-testes de seleção menos monótonos e mais envolventes, mas a evidência de que
-mede o mesmo que os testes convencionais é escassa e, na maior parte, publicada pelas empresas que vendem os instrumentos.
+A avaliação gamificada promete tornar os testes de seleção menos monótonos, mas
+a evidência de que mede o mesmo que os convencionais é escassa e vem de quem os
+vende.
 
-Uma das perguntas é se os fatores de personalidade predizem o desempenho numa
-avaliação cognitiva, e se o predizem de igual modo consoante a avaliação seja
-gamificada ou convencional. Responder-lhe exige as duas condições, e delas vem a
-pergunta seguinte: se os dois modos medem sequer a mesma coisa.
+Pergunta-se aqui se os fatores de personalidade predizem o desempenho numa
+avaliação cognitiva, e se o fazem de igual modo numa gamificada e numa
+convencional. Responder exige as duas condições, e daí a segunda pergunta:
+medirão o mesmo?
 
-Esta dissertação constrói um sistema de avaliação gamificada e compara-o com um
-convencional. Foi desenvolvida em Unity uma aplicação WebGL com dez
-atividades, das quais sete minijogos foram implementados para este estudo, cada
-um adaptado de uma tarefa cognitiva estabelecida, com registo automático do desempenho. Foi construída uma bateria de papel e lápis com seis exercícios
-dirigidos aos mesmos construtos, permitindo a comparação exercício a exercício. Trinta participantes realizaram as duas condições numa única sessão e
-responderam a um questionário sobre usabilidade, experiência de jogo,
-personalidade e hábitos de jogo.
+Desenvolveu-se em Unity uma aplicação WebGL com dez atividades, sete delas
+minijogos implementados pelo autor e adaptados de tarefas cognitivas
+estabelecidas, e uma bateria em papel com seis exercícios sobre os mesmos
+construtos. Trinta participantes realizaram ambas numa sessão e responderam a
+um questionário sobre usabilidade, experiência de jogo, personalidade e hábitos
+de jogo.
 
-Nenhum fator de personalidade previu o desempenho em qualquer dos modos depois
-de corrigidos setenta testes. É um nulo que uma amostra de trinta não conseguia
-resolver: o limiar de deteção situa-se acima dos valores que a literatura de
-seleção reporta para personalidade e desempenho, pelo que o efeito procurado
-seria invisível existisse ele ou não.
+Nenhum fator de personalidade previu o desempenho em qualquer modo depois de
+corrigidos setenta testes, um nulo que trinta participantes não podiam resolver:
+o limiar de deteção fica acima do que a literatura reporta. Os modos
+concordam ao nível da bateria, com as compostas a correlacionarem-se em
+$r = 0{,}748$, e menos tarefa a tarefa: só dois dos seis pares resistem à
+correção, ambos de raciocínio. O gamificado foi tido como mais usável
+($z = -3{,}28$; $p = 0{,}001$; $r = 0{,}60$), e nem o tipo de jogador nem a
+experiência prévia previram o desempenho.
 
-Os dois modos concordam ao nível da bateria: as pontuações compostas
-correlacionam-se em $r = 0{,}748$. Concordam menos tarefa a tarefa:
-apenas dois dos seis pares emparelhados resistem à correção
-para testes múltiplos, ambos tarefas de raciocínio, enquanto os pares de memória
-não se distinguem de zero. Os participantes classificaram o sistema gamificado
-como mais usável do que a bateria em papel ($z = -3{,}28$; $p = 0{,}001$;
-$r = 0{,}60$), e nem o tipo de jogador nem a experiência prévia com jogos
-previram o desempenho.
-
-A questão da personalidade fica por responder e requer uma amostra várias vezes
-maior. O que os resultados sustentam é a bateria gamificada como instrumento com
-validade concorrente ao nível do conjunto, mais bem recebido do que um teste
-escrito, e não como substituto tarefa a tarefa de uma bateria convencional.
+A questão da personalidade fica por responder e exige amostra muito maior.
+Os resultados sustentam validade concorrente ao nível do conjunto e melhor
+aceitação, não um substituto tarefa a tarefa.
 
 \vspace{3ex}
-\textsc{Palavras-chave:} \textit{avaliação gamificada}; \textit{jogos sérios};
+\textsc{Palavras-chave:} \textit{avaliação gamificada};
 \textit{seleção de pessoal}; \textit{testes cognitivos}; \textit{personalidade};
 \textit{usabilidade}; \textit{validade concorrente}.
 \end{otherlanguage}
 
 \chapter*{Abstract}
 
-Gamified assessment is promoted in recruitment as a way of making selection
-testing less tedious and more engaging, but the evidence that it measures what
-conventional tests measure is thin, and most of it is published by the companies
-selling the instruments.
+Gamified assessment is promoted in recruitment to make selection
+testing less tedious, but the evidence that it measures what conventional tests
+measure is thin and comes from the firms selling the instruments.
 
-One of the questions asked here is whether personality factors predict
-performance on a cognitive assessment, and whether they predict it alike
-depending on whether the assessment is gamified or conventional. Answering it
-requires both conditions, and from them comes the next question: whether the two
-modes measure the same thing at all.
+This dissertation asks whether personality factors predict performance on a
+assessment, and whether they do so alike in a gamified and a conventional one.
+Answering that needs both conditions, and with them a second question: whether
+the two modes measure the same thing.
 
-This dissertation builds a gamified assessment system and compares it against a
-conventional one. A WebGL application was developed in Unity containing ten
-activities built for this study, seven of them mini-games implemented by the
-author, each adapted from an established cognitive task and logging performance
-automatically. A
-paper-and-pencil battery of six exercises was constructed to target the same
-constructs, so that the two modes could be compared exercise by exercise. Thirty
-participants completed both conditions in a single session and then answered a
-questionnaire covering usability, player experience, personality, and gaming
-habits.
+A WebGL application with ten activities was built in Unity, seven of them
+mini-games implemented by the author and adapted from established cognitive
+tasks, alongside a paper battery of six exercises on the same constructs. Thirty
+participants completed both in one session and answered a questionnaire on
+usability, player experience, personality and gaming habits.
 
 No personality factor predicted performance in either mode once seventy tests
-were corrected. It is a null that thirty participants could not have settled:
-the detection threshold sits above the values the selection literature reports
-for personality and job performance, so the effect being looked for would have
-been invisible whether or not it is there.
+were corrected, a null thirty participants could not settle: the detection
+threshold sits above what the literature reports. The modes agree at
+the level of the battery, composite scores correlating at $r = 0.748$, and less
+task by task: only two of six matched pairs survive correction, both reasoning
+tasks. The gamified system was rated more usable ($z = -3.28$, $p = 0.001$,
+$r = 0.60$), and neither player type nor gaming experience predicted
+performance.
 
-The two modes agree at the level of the battery: composite scores correlate at
-$r = 0.748$. They agree less at the level of the individual task, where only two
-of the six matched pairs survive correction for multiple testing, both of them
-reasoning tasks, while the memory pairs do not separate from zero. Participants
-rated the gamified system more usable than the paper battery ($z = -3.28$,
-$p = 0.001$, $r = 0.60$), and neither player type nor prior gaming experience
-predicted performance.
-
-The personality question remains open and needs a sample several times larger.
-What the results do support is a gamified battery as an instrument with
-concurrent validity at the level of the whole, better received than a written
-test, and not as a task-by-task replacement for a conventional battery.
+The personality question remains open and needs a far larger sample. The results
+support concurrent validity at the level of the whole and better reception, not
+a task-by-task replacement.
 
 \vspace{3ex}
-\textsc{Keywords:} \textit{gamified assessment}; \textit{serious games};
+\textsc{Keywords:} \textit{gamified assessment};
 \textit{personnel selection}; \textit{cognitive testing}; \textit{personality};
 \textit{usability}; \textit{concurrent validity}.
 
@@ -528,16 +510,16 @@ the fourth how they are received, and the last whether familiarity with games
 confers an advantage.
 
 \begin{itemize}
-    \item \textbf{RQ1.} Do personality factors predict performance on a
+    \item RQ1. Do personality factors predict performance on a
           cognitive assessment, and do they predict it alike whether the
           assessment is gamified or conventional?
-    \item \textbf{RQ2.} Taken as a whole, does a gamified battery rank people as
+    \item RQ2. Taken as a whole, does a gamified battery rank people as
           a conventional paper battery does?
-    \item \textbf{RQ3.} Task by task, does each mini-game converge with the
+    \item RQ3. Task by task, does each mini-game converge with the
           paper exercise it was matched to?
-    \item \textbf{RQ4.} Is the gamified format better received than the paper
+    \item RQ4. Is the gamified format better received than the paper
           equivalent by the people who complete both?
-    \item \textbf{RQ5.} Does familiarity with video games advantage participants
+    \item RQ5. Does familiarity with video games advantage participants
           in the gamified mode?
 \end{itemize}
 
@@ -556,19 +538,19 @@ published.
 The remainder of this document is organised as follows:
 
 \begin{itemize}
-    \item \textbf{Chapter 2} reviews recruitment and selection testing,
+    \item Chapter 2 reviews recruitment and selection testing,
           gamification, serious games, and existing platforms, and identifies
           the gaps this work addresses.
-    \item \textbf{Chapter 3} sets out the design: the architecture, what each
+    \item Chapter 3 sets out the design: the architecture, what each
           mini-game measures and which paper exercise it is paired with, and the
           questionnaires chosen to measure alongside them.
-    \item \textbf{Chapter 4} covers the implementation in Unity, how each
+    \item Chapter 4 covers the implementation in Unity, how each
           mini-game behaves at run time, and the testing the build went through.
-    \item \textbf{Chapter 5} sets out the experimental design, the procedure and
+    \item Chapter 5 sets out the experimental design, the procedure and
           its ethical basis, and the results.
-    \item \textbf{Chapter 6} interprets those results and states the limitations
+    \item Chapter 6 interprets those results and states the limitations
           of the study.
-    \item \textbf{Chapter 7} summarises the findings and the contribution, and
+    \item Chapter 7 summarises the findings and the contribution, and
           proposes further work.
 \end{itemize}
 
@@ -699,7 +681,7 @@ was built on.
 \subsubsection{Situational Judgment, Applicant Reactions, and Modern Considerations}
 
 \acp{SJT} put a job-relevant scenario to the candidate and ask which response
-shows sound judgment. They work on paper and predict performance and training
+shows sound judgement. They work on paper and predict performance and training
 outcomes when empirically keyed against job content \cite{mcdaniel2007}. Because
 the scenarios look like the job, candidates also tend to find them fairer than
 abstract reasoning items.
@@ -798,8 +780,8 @@ than derive anew, which is why the same value appears in both places.}
 \small
 \begin{tabular}{|l|c|c|c|}
 \hline
-\textbf{Method} & \textbf{\cite{schmidt1998}} & \textbf{\cite{sackett2022}} &
-\textbf{Change} \\
+Method & \cite{schmidt1998} & \cite{sackett2022} &
+Change \\
 \hline
 Structured interviews & 0.51 & 0.42 & $-0.09$ \\
 \hline
@@ -951,7 +933,7 @@ usually claimed for them.
     ]
 
     % Traditional side
-    \node[traditional] (t1) {Standardized, rigid structure};
+    \node[traditional] (t1) {Standardised, rigid structure};
     \node[traditional, below of=t1] (t2) {High test anxiety and stress};
     \node[traditional, below of=t2] (t3) {Focus on cognitive/technical skills};
     \node[traditional, below of=t3] (t4) {Low ecological validity};
@@ -960,7 +942,7 @@ usually claimed for them.
     % Gamified side
     \node[gamified, right=5cm of t1] (g1) {Engaging, interactive tasks};
     \node[gamified, below of=g1] (g2) {Reduced anxiety, immersive experience};
-    \node[gamified, below of=g2] (g3) {Assessment of soft skills and behavior};
+    \node[gamified, below of=g2] (g3) {Assessment of soft skills and behaviour};
     \node[gamified, below of=g3] (g4) {High ecological validity (job-like tasks)};
     \node[gamified, below of=g4] (g5) {Digital, scalable, cost-efficient};
 
@@ -1051,7 +1033,7 @@ in Table~1 of that paper.}
 \small
 \begin{tabular}{|p{5.4cm}|p{8.0cm}|}
 \hline
-\textbf{Level} & \textbf{Examples} \\
+Level & Examples \\
 \hline
 Game interface design patterns & Badge, leaderboard, level \\
 \hline
@@ -1228,7 +1210,7 @@ these approaches by fidelity or duration.}
 \label{tab:comparison}
 \begin{tabular}{|p{2.5cm}|p{3.85cm}|p{3.85cm}|p{3.85cm}|}
 \hline
-\textbf{Dimension} & \textbf{Gamification} & \textbf{Serious Games} & \textbf{Simulations} \\
+Dimension & Gamification & Serious Games & Simulations \\
 \hline
 Purpose & Enhance motivation and engagement in non-game contexts & Provide learning or training through a full game experience & Enable practice and decision-making in controlled environments \\
 \hline
@@ -1366,24 +1348,24 @@ tools and found them aimed at learning rather than measurement.
 Five gaps follow, and they define what this dissertation attempts:
 
 \begin{itemize}
-    \item \textbf{Shallow mechanics.} Much practice still rests on points,
+    \item Shallow mechanics. Much practice still rests on points,
           badges, and leaderboards, which move short-term engagement and do not
           sustain motivation \cite{hanus2015}.
 
-    \item \textbf{Unestablished measurement.} Gamified assessments are claimed
+    \item Unestablished measurement. Gamified assessments are claimed
           to measure cognitive and behavioural constructs, but little work
           correlates in-game performance against validated instruments
           measuring the same things \cite{koivisto2019,landers2022}.
 
-    \item \textbf{Split evaluation.} Studies examine either the experience or
+    \item Split evaluation. Studies examine either the experience or
           the performance outcome, rarely both, which prevents any conclusion
           about whether an engaging system also measures well
           \cite{dicheva2015}.
 
-    \item \textbf{Single-dimension analysis.} Few studies look at how system
+    \item Single-dimension analysis. Few studies look at how system
           design, player experience, personality, and player type interact.
 
-    \item \textbf{Behaviour against self-report.} Integrating what people do
+    \item Behaviour against self-report. Integrating what people do
           in-game with what they report afterwards remains difficult, and it is
           where the interesting disagreements would show up.
 \end{itemize}
@@ -1424,18 +1406,18 @@ exception: it runs throughout the session and is completed at the end. A
 debriefing screen closes the session; it is not interactive, and its purpose and
 ethical justification are also covered in Section~\ref{sec:user_testing}.
 
-\textbf{The game is the only record that builds itself.} Each mini-game writes
+The game is the only record that builds itself. Each mini-game writes
 its metrics to a shared Google Sheet through the Google Sheets \ac{API} as soon
 as it finishes, so the record grows across the session and nothing has to be
 gathered afterwards. Annex~\ref{app:game} lists what every session wrote.
 
-\textbf{The questionnaire is one submission, not a stream.} It is implemented in
+The questionnaire is one submission, not a stream. It is implemented in
 Google Forms, does not touch the Unity environment, and is answered once, after
 the gameplay. It covers usability, player experience, personality, player type,
 and a set of items written for this study, and
 Annex~\ref{app:questionnaire} reproduces it item by item.
 
-\textbf{The paper battery is not automatic at any point.} Answer sheets are
+The paper battery is not automatic at any point. Answer sheets are
 collected, marked by hand against the scoring rule set out in
 Section~\ref{sec:paper_battery}, and the resulting scores are then typed into a
 sheet of their own. This is the slowest of the three and the only one where a
@@ -1619,8 +1601,8 @@ scored, so it carries no maximum and takes no part in the comparison.}
 \small
 \begin{tabular}{|p{0.4cm}|p{3.0cm}|p{3.5cm}|p{1.0cm}|p{0.9cm}|p{3.0cm}|}
 \hline
-\textbf{\#} & \textbf{Exercise} & \textbf{Construct} & \textbf{CHC} &
-\textbf{Max.} & \textbf{Mini-game} \\
+\# & Exercise & Construct & CHC &
+Max. & Mini-game \\
 \hline
 1 & Short-term memory & Immediate recall, order retention & Gsm & 10 & Cards \\
 \hline
@@ -1886,37 +1868,37 @@ Figures~\ref{fig:ui_general} to~\ref{fig:ui_results} show these elements as the 
 \begin{figure}[tbp]
 \centering
 \includegraphics[width=0.92\textwidth]{ImagemCB.png}
-\caption[The compass bar]{The compass bar, the default orientation aid. \textbf{1.}~Objective marker with the distance to it. \textbf{2.}~Cardinal heading.}
+\caption[The compass bar]{The compass bar, the default orientation aid. 1.~Objective marker with the distance to it. 2.~Cardinal heading.}
 \label{fig:ui_compass}
 \end{figure}
 \begin{figure}[tbp]
 \centering
 \includegraphics[width=0.92\textwidth]{ImageNavigationalArrow.png}
-\caption[The navigational arrow]{The navigational arrow, offered as an alternative to the compass from the settings menu. \textbf{3.}~Arrow pointing at the current objective.}
+\caption[The navigational arrow]{The navigational arrow, offered as an alternative to the compass from the settings menu. 3.~Arrow pointing at the current objective.}
 \label{fig:ui_arrow}
 \end{figure}
 \begin{figure}[tbp]
 \centering
 \includegraphics[width=0.36\textwidth]{ImageControllKeys.png}
-\caption[The on-screen control list]{The on-screen control list. \textbf{1.}~Pause menu, movement, jump, run, and focus, shown whenever the player is controlling the character so that the scheme never has to be recalled from the tutorial.}
+\caption[The on-screen control list]{The on-screen control list. 1.~Pause menu, movement, jump, run, and focus, shown whenever the player is controlling the character so that the scheme never has to be recalled from the tutorial.}
 \label{fig:ui_controls}
 \end{figure}
 \begin{figure}[tbp]
 \centering
 \includegraphics[width=0.80\textwidth]{imagemControlosObjeto.png}
-\caption[Picking up and using an object]{Picking up and using an object. \textbf{1.}~An object that can be taken. \textbf{2.}~The actions available while holding it.}
+\caption[Picking up and using an object]{Picking up and using an object. 1.~An object that can be taken. 2.~The actions available while holding it.}
 \label{fig:ui_object}
 \end{figure}
 \begin{figure}[tbp]
 \centering
 \includegraphics[width=0.52\textwidth]{ImageCurrentObjective.png}
-\caption[The objective panel]{The objective panel. \textbf{1.}~The current objective, shown while the player moves through the environment, which removes the memory load of tracking the task while performing it.}
+\caption[The objective panel]{The objective panel. 1.~The current objective, shown while the player moves through the environment, which removes the memory load of tracking the task while performing it.}
 \label{fig:ui_objective}
 \end{figure}
 \begin{figure}[tbp]
 \centering
 \includegraphics[width=0.86\textwidth]{ImagemMiniGameTutorial.png}
-\caption[A mini-game introduction screen]{A mini-game introduction screen, the first of the three phases every mini-game follows. \textbf{1.}~The rules of the task. \textbf{2.}~A short looping video showing how the task plays out. \textbf{3.}~Button to begin. The timer starts only afterwards, so no measured performance reflects reading the instructions.}
+\caption[A mini-game introduction screen]{A mini-game introduction screen, the first of the three phases every mini-game follows. 1.~The rules of the task. 2.~A short looping video showing how the task plays out. 3.~Button to begin. The timer starts only afterwards, so no measured performance reflects reading the instructions.}
 \label{fig:ui_intro}
 \end{figure}
 \clearpage
@@ -1924,7 +1906,7 @@ Figures~\ref{fig:ui_general} to~\ref{fig:ui_results} show these elements as the 
 \begin{figure}[t]
 \centering
 \includegraphics[width=0.86\textwidth]{ImageAfterMissionResults.png}
-\caption[A mini-game results screen]{A mini-game results screen, the third phase. \textbf{1.}~Levels completed. \textbf{2.}~Correct and incorrect attempts. \textbf{3.}~Button to leave.}
+\caption[A mini-game results screen]{A mini-game results screen, the third phase. 1.~Levels completed. 2.~Correct and incorrect attempts. 3.~Button to leave.}
 \label{fig:ui_results}
 \end{figure}
 
@@ -1965,7 +1947,7 @@ activities that take place in the environment and are not marked again.
 \label{tab:minigames_overview}
 \begin{tabular}{|p{2.6cm}|p{3.8cm}|p{1.7cm}|p{5.9cm}|}
 \hline
-\textbf{Mini-Game} & \textbf{Skill Assessed} & \textbf{Time Limit} & \textbf{Logged Data} \\
+Mini-Game & Skill Assessed & Time Limit & Logged Data \\
 \hline
 Cards & Short-term memory, order retention & 3 min & Time, levels completed, final level, correct/incorrect attempts \\
 \hline
@@ -1988,55 +1970,55 @@ Paintings & Delayed recognition memory & 3 min & Correct/incorrect identificatio
 \begin{figure}[bp]
 \centering
 \includegraphics[width=0.86\textwidth]{image7.png}
-\caption[The \textit{Cards} mini-game]{The \textit{Cards} mini-game. \textbf{1.}~Card shown for memorisation. \textbf{2.}~Playing area where the sequence is rebuilt. \textbf{3.}~Cards available to the player. \textbf{4.}~Button to submit. \textbf{5.}~Time remaining.}
+\caption[The \textit{Cards} mini-game]{The \textit{Cards} mini-game. 1.~Card shown for memorisation. 2.~Playing area where the sequence is rebuilt. 3.~Cards available to the player. 4.~Button to submit. 5.~Time remaining.}
 \label{fig:mg_cards}
 \end{figure}
 \begin{figure}[tbp]
 \centering
 \includegraphics[width=0.86\textwidth]{ImageBugs.png}
-\caption[The \textit{Computer Bugs} mini-game]{The \textit{Computer Bugs} mini-game. \textbf{1.}~Target sequence to find. \textbf{2.}~The grid holding every element the player can inspect. \textbf{3.}~The correct sequence, the one the player should select. \textbf{4.}~The sequence currently under the mouse. \textbf{5.}~Time remaining. \textbf{6.}~Button to skip, recorded as a skipped attempt.}
+\caption[The \textit{Computer Bugs} mini-game]{The \textit{Computer Bugs} mini-game. 1.~Target sequence to find. 2.~The grid holding every element the player can inspect. 3.~The correct sequence, the one the player should select. 4.~The sequence currently under the mouse. 5.~Time remaining. 6.~Button to skip, recorded as a skipped attempt.}
 \label{fig:mg_bugs}
 \end{figure}
 \begin{figure}[tbp]
 \centering
 \includegraphics[width=0.86\textwidth]{imagem5.png}
-\caption[The \textit{Prison} mini-game]{The \textit{Prison} mini-game. \textbf{1a}, \textbf{1b} and \textbf{3} are among the clues the player must read to escape: the restraint itself, the table beside it, and the statues that give the order of the code. \textbf{2.}~An object the player can interact with. \textbf{4.}~Keypad where the code is entered.}
+\caption[The \textit{Prison} mini-game]{The \textit{Prison} mini-game. 1a, 1b and 3 are among the clues the player must read to escape: the restraint itself, the table beside it, and the statues that give the order of the code. 2.~An object the player can interact with. 4.~Keypad where the code is entered.}
 \label{fig:mg_prison}
 \end{figure}
 \begin{figure}[tbp]
 \centering
 \includegraphics[width=0.80\textwidth]{image2.png}
-\caption[The \textit{Symbols} mini-game]{The \textit{Symbols} mini-game. \textbf{1.}~Reference symbol. \textbf{2.}~Six response options, some rotated and some mirrored. \textbf{3.}~Time remaining. \textbf{4.}~Button to confirm.}
+\caption[The \textit{Symbols} mini-game]{The \textit{Symbols} mini-game. 1.~Reference symbol. 2.~Six response options, some rotated and some mirrored. 3.~Time remaining. 4.~Button to confirm.}
 \label{fig:mg_symbols}
 \end{figure}
 \begin{figure}[tbp]
 \centering
 \includegraphics[width=0.80\textwidth]{image3.png}
-\caption[The \textit{Letters} mini-game]{The \textit{Letters} mini-game. \textbf{1.}~The sequence to be continued. \textbf{2.}~Time remaining. \textbf{3.}~Letters available to choose from.}
+\caption[The \textit{Letters} mini-game]{The \textit{Letters} mini-game. 1.~The sequence to be continued. 2.~Time remaining. 3.~Letters available to choose from.}
 \label{fig:mg_letters}
 \end{figure}
 \begin{figure}[tbp]
 \centering
 \includegraphics[width=0.80\textwidth]{image4.png}
-\caption[The \textit{Synonyms} mini-game]{The \textit{Synonyms} mini-game. \textbf{1.}~Target word. \textbf{2.}~Four response options. \textbf{3.}~Time remaining.}
+\caption[The \textit{Synonyms} mini-game]{The \textit{Synonyms} mini-game. 1.~Target word. 2.~Four response options. 3.~Time remaining.}
 \label{fig:mg_synonyms}
 \end{figure}
 \begin{figure}[tbp]
 \centering
 \includegraphics[width=0.86\textwidth]{ImageQuadrosExemplo.png}
-\caption[A painting encountered while exploring]{A painting encountered while exploring, which is how the material for the \textit{Paintings} task is acquired. \textbf{1.}~A painting hung along the route. When the first one is reached, a panel tells the player to pay attention to the paintings and to look for them throughout the castle, so the task is announced in advance rather than sprung at the end.}
+\caption[A painting encountered while exploring]{A painting encountered while exploring, which is how the material for the \textit{Paintings} task is acquired. 1.~A painting hung along the route. When the first one is reached, a panel tells the player to pay attention to the paintings and to look for them throughout the castle, so the task is announced in advance rather than sprung at the end.}
 \label{fig:mg_paint_enc}
 \end{figure}
 \begin{figure}[tbp]
 \centering
 \includegraphics[width=0.86\textwidth]{image1.png}
-\caption[The \textit{Paintings} recognition task]{The \textit{Paintings} recognition task, presented at the end of the session. \textbf{1.}~Description of the painting, with author and year. \textbf{2.}~The painting itself, which is also the button the player clicks to say they found it. \textbf{3.}~Time remaining. \textbf{4.}~Button to confirm.}
+\caption[The \textit{Paintings} recognition task]{The \textit{Paintings} recognition task, presented at the end of the session. 1.~Description of the painting, with author and year. 2.~The painting itself, which is also the button the player clicks to say they found it. 3.~Time remaining. 4.~Button to confirm.}
 \label{fig:mg_paint_rec}
 \end{figure}
 \begin{figure}[tbp]
 \centering
 \includegraphics[width=0.86\textwidth]{image8.png}
-\caption[The tutorial]{The tutorial, which was not implemented by the author. \textbf{1.}~Instruction panel introducing the controls. \textbf{2.}~The target the player is asked to reach.}
+\caption[The tutorial]{The tutorial, which was not implemented by the author. 1.~Instruction panel introducing the controls. 2.~The target the player is asked to reach.}
 \label{fig:mg_tutorial}
 \end{figure}
 \clearpage
@@ -2044,13 +2026,13 @@ Paintings & Delayed recognition memory & 3 min & Correct/incorrect identificatio
 \begin{figure}[t]
 \centering
 \includegraphics[width=0.86\textwidth]{Image9Aviao.png}
-\caption[The \textit{Beach} activity]{The \textit{Beach} activity, which was not implemented by the author. \textbf{1.}~An aircraft attacking the player. \textbf{2.}~Objects on the sand that the player is meant to interact with. \textbf{3.}~A flock of birds, also interactive and required to finish the activity.}
+\caption[The \textit{Beach} activity]{The \textit{Beach} activity, which was not implemented by the author. 1.~An aircraft attacking the player. 2.~Objects on the sand that the player is meant to interact with. 3.~A flock of birds, also interactive and required to finish the activity.}
 \label{fig:mg_beach}
 \end{figure}
 \begin{figure}[t]
 \centering
 \includegraphics[width=0.86\textwidth]{image10.png}
-\caption[The \textit{Maze} activity]{The \textit{Maze} activity, which was not implemented by the author. \textbf{1.}~The opening in the hedge marking the route through the maze.}
+\caption[The \textit{Maze} activity]{The \textit{Maze} activity, which was not implemented by the author. 1.~The opening in the hedge marking the route through the maze.}
 \label{fig:mg_maze}
 \end{figure}
 
@@ -2072,14 +2054,14 @@ hit, how long the whole thing took, and which mini-games gave them trouble.
 Three categories of bug recurred:
 
 \begin{itemize}
-    \item \textbf{Performance.} The WebGL build slowed noticeably at first, from
+    \item Performance. The WebGL build slowed noticeably at first, from
           high-resolution textures and unoptimised models. Reducing texture
           resolution, compressing assets, and simplifying shaders resolved it.
-    \item \textbf{Interface and interaction.} Early builds had overlapping
+    \item Interface and interaction. Early builds had overlapping
           \ac{UI} elements, unclear objectives, and buttons that responded
           inconsistently. Redesigning the interface and standardising input
           handling across scenes fixed these.
-    \item \textbf{Gameplay logic.} Some mini-games had incorrect success
+    \item Gameplay logic. Some mini-games had incorrect success
           conditions or failed to register input, which was corrected by
           refining the scripts and widening test coverage.
 \end{itemize}
@@ -2220,19 +2202,19 @@ submission would recognise participants' time without compromising free consent.
 Four recommendations accompanied the opinion, all adopted:
 
 \begin{itemize}
-  \item \textbf{Separate recruitment records.} Invitations were sent by message
+  \item Separate recruitment records. Invitations were sent by message
         or e-mail, and contact details are themselves personal data that could
         support re-identification. Any record of contact was kept apart from the
         research data and deleted once recruitment no longer needed it.
-  \item \textbf{Store signed consent forms separately.} Consent was collected on
+  \item Store signed consent forms separately. Consent was collected on
         paper. The signed forms are held apart from the response data and
         securely, and will be destroyed at the end of the project, so no route
         runs from a signature to a set of answers.
-  \item \textbf{Be explicit about anonymity and recruitment.} The consent form
+  \item Be explicit about anonymity and recruitment. The consent form
         states that participation is anonymous, that any contact made during
         recruitment is not linked to the responses, and that contact records are
         deleted once no longer needed.
-  \item \textbf{Avoid hierarchical pressure.} Recruitment excluded students
+  \item Avoid hierarchical pressure. Recruitment excluded students
         taught by members of the supervisory team and staff in a relationship of
         hierarchical dependence on them.
 \end{itemize}
@@ -2546,7 +2528,7 @@ frustration.
 \label{tab:geq_results}
 \begin{tabular}{|l|c|c|c|}
 \hline
-\textbf{Component} & \textbf{Mean} & \textbf{SD} & \textbf{Range} \\
+Component & Mean & SD & Range \\
 \hline
 Positive affect & 3.15 & 0.60 & 1.80--4.00 \\
 \hline
@@ -2617,7 +2599,7 @@ six percentages, averages 54.1\% ($SD = 6.7$) across a range of 37.6\% to
 \label{tab:paper_results}
 \begin{tabular}{|l|c|c|c|c|c|}
 \hline
-\textbf{Exercise} & \textbf{Max.} & \textbf{Mean} & \textbf{SD} & \textbf{Range} & \textbf{\% of max.} \\
+Exercise & Max. & Mean & SD & Range & \% of max. \\
 \hline
 Symbols (total) & 21 & 17.10 & 2.93 & 9--21 & 81.4 \\
 \hline
@@ -2631,7 +2613,7 @@ Mirrored symbols & 19 & 7.07 & 3.07 & 0--15 & 37.2 \\
 \hline
 Letter sequences & 30 & 8.47 & 2.66 & 3--13 & 28.2 \\
 \hline
-\multicolumn{5}{|l|}{\textbf{Composite (mean of the six percentages)}} & \textbf{54.1} \\
+\multicolumn{5}{|l|}{Composite (mean of the six percentages)} & 54.1 \\
 \hline
 \end{tabular}
 \end{table}
@@ -2663,7 +2645,7 @@ seconds ($SD = 45.2$), with 2.73 attempts on average to find the code.
 \small
 \begin{tabular}{|l|c|c|c|}
 \hline
-\textbf{Mini-game} & \textbf{Metric} & \textbf{Mean} & \textbf{SD} \\
+Mini-game & Metric & Mean & SD \\
 \hline
 \multirow{3}{*}{Cards} & Levels completed & 3.80 & 0.96 \\
  & Correct attempts & 4.80 & 0.96 \\
@@ -2708,7 +2690,7 @@ follow Feldt's method.}
 \small
 \begin{tabular}{|l|c|c|c|}
 \hline
-\textbf{Scale} & \textbf{Items} & \textbf{$\alpha$} & \textbf{95\% CI} \\
+Scale & Items & $\alpha$ & 95\% CI \\
 \hline
 SUS: paper battery & 10 & 0.771 & [0.63, 0.88] \\
 \hline
@@ -2770,7 +2752,7 @@ six tests.}
 \small
 \begin{tabular}{|l|l|c|c|c|c|}
 \hline
-\textbf{Paper exercise} & \textbf{Mini-game} & \textbf{$r$} & \textbf{$\rho$} & \textbf{95\% CI ($\rho$)} & \textbf{$p_{\text{adj}}$} \\
+Paper exercise & Mini-game & $r$ & $\rho$ & 95\% CI ($\rho$) & $p_{\text{adj}}$ \\
 \hline
 Mirrored symbols & Symbols & 0.726 & 0.603 & [0.31, 0.79] & 0.002 \\
 \hline
@@ -2897,8 +2879,8 @@ of seventy tests.}
 \small
 \begin{tabular}{|l|c|c|c|c|c|c|}
 \hline
-\textbf{Factor} & \textbf{Game} & \textbf{Game} & \textbf{Paper} & \textbf{SUS} & \textbf{GEQ} & \textbf{GEQ} \\
- & \textbf{score} & \textbf{accuracy} & \textbf{composite} & \textbf{game} & \textbf{Flow} & \textbf{Tension} \\
+Factor & Game & Game & Paper & SUS & GEQ & GEQ \\
+ & score & accuracy & composite & game & Flow & Tension \\
 \hline
 Neuroticism & $-$0.184 & $-$0.151 & $-$0.022 & $-$0.236 & $-$0.053 & 0.315 \\
 \hline
@@ -3169,8 +3151,8 @@ Chapter~\ref{chap:related}, with the evidence available from this study.}
 \small
 \begin{tabular}{|p{2.7cm}|p{3.7cm}|p{3.7cm}|p{3.5cm}|}
 \hline
-\textbf{Criterion} & \textbf{Paper battery} & \textbf{Gamified battery} &
-\textbf{Evidence here} \\
+Criterion & Paper battery & Gamified battery &
+Evidence here \\
 \hline
 Construct agreement & Reference point for the comparison & Agrees at battery
 level, not task by task & $r = 0.748$ composite; 2 of 6 pairs \\
@@ -3302,7 +3284,7 @@ delivered.}
 \small
 \begin{tabular}{|p{5.6cm}|p{5.9cm}|p{2.2cm}|}
 \hline
-\textbf{Objective} & \textbf{Delivered} & \textbf{Status} \\
+Objective & Delivered & Status \\
 \hline
 Build a gamified assessment system in Unity & Ten activities, seven of them
 implemented by the author, delivered as a WebGL build tested in three browsers
@@ -3591,7 +3573,7 @@ this annex that reproduces each one.}
 \label{tab:app_pairs}
 \begin{tabular}{|p{4.3cm}|p{3.4cm}|p{3.2cm}|c|}
 \hline
-\textbf{Paper exercise} & \textbf{Mini-game} & \textbf{Construct} & \textbf{Section} \\
+Paper exercise & Mini-game & Construct & Section \\
 \hline
 Short-term memory & \textit{Cards} & Short-term memory, order retention & \ref{app:pair_stm} \\
 \hline
@@ -3629,7 +3611,7 @@ rest of the battery.
 \label{tab:app_stm}
 \begin{tabular}{|c|c|p{10.4cm}|}
 \hline
-\textbf{Level} & \textbf{Words} & \textbf{List} \\
+Level & Words & List \\
 \hline
 1 & 4 & sol \quad mar \quad pão \quad flor \\
 \hline
@@ -3672,7 +3654,7 @@ that survived correction.
 \label{tab:app_letters}
 \begin{tabular}{|c|l|c|l|}
 \hline
-\textbf{No.} & \textbf{Sequence} & \textbf{No.} & \textbf{Sequence} \\
+No. & Sequence & No. & Sequence \\
 \hline
 1 & \texttt{a a b c c d e e f g g} & 16 & \texttt{a b c n o d e f n o g h i n o} \\ \hline
 2 & \texttt{a x a z b x b z c x c z d x d} & 17 & \texttt{a b b b c d d d e f f f g h h} \\ \hline
@@ -3822,7 +3804,7 @@ because it was administered, and because it took six of the minutes each
 participant spent on the battery.
 
 \begin{quote}
-\textbf{Cenário 1.} \foreignlanguage{portuguese}{Estás num comboio em movimento
+Cenário 1. \foreignlanguage{portuguese}{Estás num comboio em movimento
 quando ouves um forte estrondo vindo da frente. O comboio abranda bruscamente e
 acaba por parar. As luzes falham durante alguns segundos e, quando regressam,
 percebes que algumas pessoas à tua volta estão nervosas e confusas. O
@@ -3830,7 +3812,7 @@ intercomunicador não funciona, mas consegues ver um botão vermelho de emergên
 junto à porta e uma saída de emergência sinalizada no final da carruagem.}
 \textit{\foreignlanguage{portuguese}{O que farias para lidar com a situação?}}
 
-\textbf{Cenário 2.} \foreignlanguage{portuguese}{Estás num museu a visitar uma
+Cenário 2. \foreignlanguage{portuguese}{Estás num museu a visitar uma
 exposição quando ouves um alarme disparar. As portas principais fecham-se
 automaticamente e uma voz anuncia que é apenas uma medida de segurança
 temporária. Observas várias pessoas em pânico a tentarem empurrar a porta, sem
@@ -3861,13 +3843,13 @@ attempted. The situational exercise has no column because it was not scored.
 and as a total; the four levels are worth 7, 2, 7 and 5 points.}
 \label{tab:app_paper_raw} \\
 \hline
- & \textbf{Short} & \multicolumn{5}{c|}{\textbf{Symbol battery}} & \textbf{Mirr.} & \textbf{Let.} & \textbf{Syn.} & \textbf{Long} \\
-\textbf{Part.} & \textbf{term} & \textbf{N1} & \textbf{N2} & \textbf{N3} & \textbf{N4} & \textbf{Tot.} & \textbf{sym.} & \textbf{seq.} & \textbf{} & \textbf{term} \\
-\textbf{Max} & \textbf{10} & \textbf{7} & \textbf{2} & \textbf{7} & \textbf{5} & \textbf{21} & \textbf{19} & \textbf{30} & \textbf{51} & \textbf{10} \\
+ & Short & \multicolumn{5}{c|}{Symbol battery} & Mirr. & Let. & Syn. & Long \\
+Part. & term & N1 & N2 & N3 & N4 & Tot. & sym. & seq. &  & term \\
+Max & 10 & 7 & 2 & 7 & 5 & 21 & 19 & 30 & 51 & 10 \\
 \hline
 \endfirsthead
 \hline
-\textbf{Part.} & \textbf{Short} & \textbf{N1} & \textbf{N2} & \textbf{N3} & \textbf{N4} & \textbf{Tot.} & \textbf{Mirr.} & \textbf{Let.} & \textbf{Syn.} & \textbf{Long} \\
+Part. & Short & N1 & N2 & N3 & N4 & Tot. & Mirr. & Let. & Syn. & Long \\
 \hline
 \endhead
 P01 & 5 & 7 & 2 & 5 & 4 & 18 & 5 & 12 & 34 & 8 \\
@@ -3901,7 +3883,7 @@ P28 & 4 & 5 & 2 & 2 & 0 & 9 & 2 & 4 & 30 & 6 \\
 P29 & 5 & 7 & 2 & 4 & 0 & 13 & 6 & 5 & 21 & 5 \\
 P30 & 4 & 7 & 1 & 4 & 0 & 12 & 3 & 4 & 30 & 8 \\
 \hline
-\textbf{Mean} & \textbf{4.5} & \textbf{6.8} & \textbf{2.0} & \textbf{5.5} & \textbf{2.8} & \textbf{17.1} & \textbf{7.1} & \textbf{8.5} & \textbf{28.4} & \textbf{7.8} \\
+Mean & 4.5 & 6.8 & 2.0 & 5.5 & 2.8 & 17.1 & 7.1 & 8.5 & 28.4 & 7.8 \\
 \hline
 \end{longtable}
 
@@ -3915,12 +3897,12 @@ exercises have ten each, so a raw total would be dominated by vocabulary.
 composite used in the convergence analysis of Section~\ref{sec:convergence}.}
 \label{tab:app_paper_pct} \\
 \hline
-\textbf{Part.} & \textbf{Short} & \textbf{Symbols} & \textbf{Mirrored} & \textbf{Letters} & \textbf{Synon.} & \textbf{Long} & \textbf{Composite} \\
- & \textbf{term} & & & & & \textbf{term} & \\
+Part. & Short & Symbols & Mirrored & Letters & Synon. & Long & Composite \\
+ & term & & & & & term & \\
 \hline
 \endfirsthead
 \hline
-\textbf{Part.} & \textbf{Short} & \textbf{Symbols} & \textbf{Mirrored} & \textbf{Letters} & \textbf{Synon.} & \textbf{Long} & \textbf{Composite} \\
+Part. & Short & Symbols & Mirrored & Letters & Synon. & Long & Composite \\
 \hline
 \endhead
 P01 & 50.0 & 85.7 & 26.3 & 40.0 & 66.7 & 80.0 & 58.1 \\
@@ -3954,7 +3936,7 @@ P28 & 40.0 & 42.9 & 10.5 & 13.3 & 58.8 & 60.0 & 37.6 \\
 P29 & 50.0 & 61.9 & 31.6 & 16.7 & 41.2 & 50.0 & 41.9 \\
 P30 & 40.0 & 57.1 & 15.8 & 13.3 & 58.8 & 80.0 & 44.2 \\
 \hline
-\textbf{Mean} & \textbf{44.7} & \textbf{81.4} & \textbf{37.2} & \textbf{28.2} & \textbf{55.7} & \textbf{77.7} & \textbf{54.1} \\
+Mean & 44.7 & 81.4 & 37.2 & 28.2 & 55.7 & 77.7 & 54.1 \\
 \hline
 \end{longtable}
 
@@ -4108,7 +4090,7 @@ mini-games in the final system have no storyboard at all.
 \label{tab:app_lineage}
 \begin{tabular}{|p{5.0cm}|p{3.0cm}|p{6.4cm}|}
 \hline
-\textbf{Storyboarded as} & \textbf{Became} & \textbf{What changed} \\
+Storyboarded as & Became & What changed \\
 \hline
 Exercício do código & \textit{Computer Bugs} & Mechanic and name survive; symbols replace the encrypted code \\
 \hline
@@ -4175,13 +4157,13 @@ omitted here for that reason.
 advance through levels. Both run to the three-minute cap.}
 \label{tab:app_game_levels} \\
 \hline
- & \multicolumn{4}{c|}{\textit{\textbf{Cards}}} & \multicolumn{5}{c|}{\textit{\textbf{Computer Bugs}}} \\
-\textbf{Part.} & \textbf{Lv.} & \textbf{Final} & \textbf{Corr.} & \textbf{Wrong} & \textbf{Lv.} & \textbf{Final} & \textbf{Corr.} & \textbf{Wrong} & \textbf{Skip.} \\
+ & \multicolumn{4}{c|}{\textit{Cards}} & \multicolumn{5}{c|}{\textit{Computer Bugs}} \\
+Part. & Lv. & Final & Corr. & Wrong & Lv. & Final & Corr. & Wrong & Skip. \\
 \hline
 \endfirsthead
 \hline
- & \multicolumn{4}{c|}{\textit{\textbf{Cards}}} & \multicolumn{5}{c|}{\textit{\textbf{Computer Bugs}}} \\
-\textbf{Part.} & \textbf{Lv.} & \textbf{Final} & \textbf{Corr.} & \textbf{Wrong} & \textbf{Lv.} & \textbf{Final} & \textbf{Corr.} & \textbf{Wrong} & \textbf{Skip.} \\
+ & \multicolumn{4}{c|}{\textit{Cards}} & \multicolumn{5}{c|}{\textit{Computer Bugs}} \\
+Part. & Lv. & Final & Corr. & Wrong & Lv. & Final & Corr. & Wrong & Skip. \\
 \hline
 \endhead
 P01 & 5 & 6 & 6 & 14 & 13 & 14 & 15 & 1 & 1 \\
@@ -4215,7 +4197,7 @@ P28 & 3 & 4 & 4 & 9 & 8 & 9 & 10 & 2 & 0 \\
 P29 & 2 & 3 & 3 & 10 & 8 & 9 & 10 & 2 & 0 \\
 P30 & 4 & 5 & 5 & 4 & 7 & 8 & 9 & 1 & 0 \\
 \hline
-\textbf{Mean} & \textbf{3.8} & \textbf{4.8} & \textbf{4.8} & \textbf{9.9} & \textbf{11.4} & \textbf{12.4} & \textbf{13.4} & \textbf{1.8} & \textbf{0.1} \\
+Mean & 3.8 & 4.8 & 4.8 & 9.9 & 11.4 & 12.4 & 13.4 & 1.8 & 0.1 \\
 \hline
 \end{longtable}
 
@@ -4226,13 +4208,13 @@ the only one of the three that participants sometimes finished before the cap,
 so its time is given.}
 \label{tab:app_game_three} \\
 \hline
- & \multicolumn{2}{c|}{\textit{\textbf{Symbols}}} & \multicolumn{2}{c|}{\textit{\textbf{Letters}}} & \multicolumn{3}{c|}{\textit{\textbf{Synonyms}}} \\
-\textbf{Part.} & \textbf{Corr.} & \textbf{Wrong} & \textbf{Corr.} & \textbf{Wrong} & \textbf{Corr.} & \textbf{Wrong} & \textbf{Time} \\
+ & \multicolumn{2}{c|}{\textit{Symbols}} & \multicolumn{2}{c|}{\textit{Letters}} & \multicolumn{3}{c|}{\textit{Synonyms}} \\
+Part. & Corr. & Wrong & Corr. & Wrong & Corr. & Wrong & Time \\
 \hline
 \endfirsthead
 \hline
- & \multicolumn{2}{c|}{\textit{\textbf{Symbols}}} & \multicolumn{2}{c|}{\textit{\textbf{Letters}}} & \multicolumn{3}{c|}{\textit{\textbf{Synonyms}}} \\
-\textbf{Part.} & \textbf{Corr.} & \textbf{Wrong} & \textbf{Corr.} & \textbf{Wrong} & \textbf{Corr.} & \textbf{Wrong} & \textbf{Time} \\
+ & \multicolumn{2}{c|}{\textit{Symbols}} & \multicolumn{2}{c|}{\textit{Letters}} & \multicolumn{3}{c|}{\textit{Synonyms}} \\
+Part. & Corr. & Wrong & Corr. & Wrong & Corr. & Wrong & Time \\
 \hline
 \endhead
 P01 & 4 & 3 & 17 & 1 & 40 & 10 & 130.6 \\
@@ -4266,7 +4248,7 @@ P28 & 1 & 19 & 3 & 14 & 13 & 16 & 180.0 \\
 P29 & 7 & 1 & 6 & 3 & 11 & 8 & 180.0 \\
 P30 & 1 & 5 & 7 & 2 & 15 & 10 & 180.0 \\
 \hline
-\textbf{Mean} & \textbf{7.7} & \textbf{3.8} & \textbf{9.6} & \textbf{2.1} & \textbf{31.2} & \textbf{10.8} & \textbf{172.3} \\
+Mean & 7.7 & 3.8 & 9.6 & 2.1 & 31.2 & 10.8 & 172.3 \\
 \hline
 \end{longtable}
 
@@ -4277,13 +4259,13 @@ session and \textit{Prison} has no time limit at all, so both are reported with
 their times. All times are in seconds.}
 \label{tab:app_game_rest} \\
 \hline
- & \multicolumn{4}{c|}{\textit{\textbf{Paintings}}} & \multicolumn{3}{c|}{\textit{\textbf{Prison}}} \\
-\textbf{Part.} & \textbf{Corr.} & \textbf{Wrong} & \textbf{Missed} & \textbf{Time} & \textbf{Att.} & \textbf{Shackles} & \textbf{Total} \\
+ & \multicolumn{4}{c|}{\textit{Paintings}} & \multicolumn{3}{c|}{\textit{Prison}} \\
+Part. & Corr. & Wrong & Missed & Time & Att. & Shackles & Total \\
 \hline
 \endfirsthead
 \hline
- & \multicolumn{4}{c|}{\textit{\textbf{Paintings}}} & \multicolumn{3}{c|}{\textit{\textbf{Prison}}} \\
-\textbf{Part.} & \textbf{Corr.} & \textbf{Wrong} & \textbf{Missed} & \textbf{Time} & \textbf{Att.} & \textbf{Shackles} & \textbf{Total} \\
+ & \multicolumn{4}{c|}{\textit{Paintings}} & \multicolumn{3}{c|}{\textit{Prison}} \\
+Part. & Corr. & Wrong & Missed & Time & Att. & Shackles & Total \\
 \hline
 \endhead
 P01 & 3 & 2 & 1 & 18.6 & 7 & 1.0 & 51.3 \\
@@ -4317,7 +4299,7 @@ P28 & 4 & 0 & 0 & 36.9 & 7 & 9.0 & 151.8 \\
 P29 & 2 & 4 & 2 & 89.0 & 18 & 2.0 & 93.3 \\
 P30 & 4 & 0 & 0 & 40.8 & 32 & 4.0 & 195.4 \\
 \hline
-\textbf{Mean} & \textbf{3.3} & \textbf{1.4} & \textbf{0.7} & \textbf{45.3} & \textbf{27.0} & \textbf{2.7} & \textbf{108.4} \\
+Mean & 3.3 & 1.4 & 0.7 & 45.3 & 27.0 & 2.7 & 108.4 \\
 \hline
 \end{longtable}
 
@@ -4352,7 +4334,7 @@ exactly as shown in the form.}
 \label{tab:app_structure}
 \begin{tabular}{|p{3.3cm}|c|p{9.3cm}|}
 \hline
-\textbf{Part} & \textbf{Items} & \textbf{Response scale} \\
+Part & Items & Response scale \\
 \hline
 Basic Information & 4 & Categorical and free text \\
 \hline
@@ -4382,7 +4364,7 @@ labels were not in English.}
 \label{tab:app_basic}
 \begin{tabular}{|c|p{4.6cm}|p{8.4cm}|}
 \hline
-\textbf{No.} & \textbf{Question} & \textbf{Options} \\
+No. & Question & Options \\
 \hline
 1 & Gender & Male; Female; Other; Prefer to not say \\
 \hline
@@ -4408,11 +4390,11 @@ Table~\ref{tab:app_geq}.
 with the component each one belongs to.}
 \label{tab:app_geq} \\
 \hline
-\textbf{No.} & \textbf{Item} & \textbf{Component} \\
+No. & Item & Component \\
 \hline
 \endfirsthead
 \hline
-\textbf{No.} & \textbf{Item} & \textbf{Component} \\
+No. & Item & Component \\
 \hline
 \endhead
 1 & I felt content & Positive affect \\ \hline
@@ -4465,7 +4447,7 @@ battery and once to the game.}
 \label{tab:app_sus}
 \begin{tabular}{|c|p{10.3cm}|p{2.6cm}|}
 \hline
-\textbf{No.} & \textbf{Item} & \textbf{Direction} \\
+No. & Item & Direction \\
 \hline
 1 & I think that I would like to use this system frequently. & Positive \\
 \hline
@@ -4502,11 +4484,11 @@ reverse-keyed. They were split across two matrix questions of ten items each.
 whether it is reverse-keyed.}
 \label{tab:app_ipip} \\
 \hline
-\textbf{No.} & \textbf{Item} & \textbf{Dimension} & \textbf{Keying} \\
+No. & Item & Dimension & Keying \\
 \hline
 \endfirsthead
 \hline
-\textbf{No.} & \textbf{Item} & \textbf{Dimension} & \textbf{Keying} \\
+No. & Item & Dimension & Keying \\
 \hline
 \endhead
 1 & Have frequent mood swings & Neuroticism & Direct \\ \hline
@@ -4545,7 +4527,7 @@ a profile closer to the hardcore end of the scale.}
 \label{tab:app_player}
 \begin{tabular}{|c|p{13.0cm}|}
 \hline
-\textbf{No.} & \textbf{Item} \\
+No. & Item \\
 \hline
 1 & Over the last year, I consider that I have invested large sums of money in devices, gadgets, or other purchases dedicated to video games. \\
 \hline
@@ -4575,11 +4557,11 @@ answering about an activity they could identify rather than about a name.
 contributes to.}
 \label{tab:app_overall} \\
 \hline
-\textbf{No.} & \textbf{Item} & \textbf{Index} \\
+No. & Item & Index \\
 \hline
 \endfirsthead
 \hline
-\textbf{No.} & \textbf{Item} & \textbf{Index} \\
+No. & Item & Index \\
 \hline
 \endhead
 1 & I would rather take the assessment in this game format than on paper. & Preference \\ \hline
@@ -4603,7 +4585,7 @@ contributes to.}
 \section{Scoring}
 \label{app:scoring}
 
-\textbf{System Usability Scale.} Responses run from 0 to 4 rather than the 1 to
+System Usability Scale. Responses run from 0 to 4 rather than the 1 to
 5 of the original form, so the contribution of an odd-numbered item is the
 response itself and that of an even-numbered item is four minus the response.
 The ten contributions are summed and multiplied by 2.5, giving a score between 0
@@ -4611,16 +4593,16 @@ and 100. The interpretive bands used in Chapter~\ref{chap:evaluation} are those
 of Bangor et al.\ \cite{bangor2009}, and the reference mean of 68 is from Lewis
 \cite{lewis2018}.
 
-\textbf{Game Experience Questionnaire.} Each component is the mean of its items
+Game Experience Questionnaire. Each component is the mean of its items
 on the 0 to 4 scale. Positive affect draws on items 1, 4, 6, 14 and 20;
 competence on 2, 10, 15, 17 and 21; immersion on 3, 12, 18, 19, 27 and 30; flow
 on 5, 13, 25, 28 and 31; negative affect on 7, 8, 9 and 16; tension on 22, 24
 and 29; and challenge on 11, 23, 26, 32 and 33.
 
-\textbf{Personality.} Each dimension is the mean of its four items on the 1 to 5
+Personality. Each dimension is the mean of its four items on the 1 to 5
 scale, with reverse-keyed items entering as six minus the response.
 
-\textbf{Player type and overall experience.} Each index is the mean of its items
+Player type and overall experience. Each index is the mean of its items
 on the 1 to 5 scale, with item 4 of the closing part entering as six minus the
 response.
 
@@ -4652,11 +4634,11 @@ battery and the game. The difference is the game score minus the paper score, so
 a positive value means the game was rated the more usable of the two.}
 \label{tab:app_sus_scores} \\
 \hline
-\textbf{Participant} & \textbf{Paper} & \textbf{Game} & \textbf{Difference} \\
+Participant & Paper & Game & Difference \\
 \hline
 \endfirsthead
 \hline
-\textbf{Participant} & \textbf{Paper} & \textbf{Game} & \textbf{Difference} \\
+Participant & Paper & Game & Difference \\
 \hline
 \endhead
 P01 & 60.0 & 65.0 & 5.0 \\
@@ -4690,7 +4672,7 @@ P28 & 67.5 & 65.0 & -2.5 \\
 P29 & 67.5 & 67.5 & 0.0 \\
 P30 & 67.5 & 75.0 & 7.5 \\
 \hline
-\textbf{Mean} & \textbf{75.08} & \textbf{81.67} & \textbf{6.58} \\
+Mean & 75.08 & 81.67 & 6.58 \\
 \hline
 \end{longtable}
 
@@ -4700,11 +4682,11 @@ items on the 0--4 range. On tension and negative affect a high value is an
 unfavourable result.}
 \label{tab:app_geq_scores} \\
 \hline
-\textbf{Part.} & \textbf{Comp.} & \textbf{Imm.} & \textbf{Flow} & \textbf{Tens.} & \textbf{Chal.} & \textbf{Neg.} & \textbf{Pos.} \\
+Part. & Comp. & Imm. & Flow & Tens. & Chal. & Neg. & Pos. \\
 \hline
 \endfirsthead
 \hline
-\textbf{Part.} & \textbf{Comp.} & \textbf{Imm.} & \textbf{Flow} & \textbf{Tens.} & \textbf{Chal.} & \textbf{Neg.} & \textbf{Pos.} \\
+Part. & Comp. & Imm. & Flow & Tens. & Chal. & Neg. & Pos. \\
 \hline
 \endhead
 P01 & 1.40 & 2.17 & 2.60 & 1.33 & 2.20 & 1.25 & 3.20 \\
@@ -4738,7 +4720,7 @@ P28 & 2.40 & 2.83 & 2.40 & 0.00 & 2.60 & 1.50 & 3.20 \\
 P29 & 3.00 & 2.67 & 1.80 & 0.00 & 1.80 & 0.00 & 3.20 \\
 P30 & 2.40 & 3.00 & 1.60 & 0.00 & 1.60 & 1.00 & 4.00 \\
 \hline
-\textbf{Mean} & \textbf{2.53} & \textbf{2.56} & \textbf{2.48} & \textbf{0.60} & \textbf{2.32} & \textbf{0.56} & \textbf{3.15} \\
+Mean & 2.53 & 2.56 & 2.48 & 0.60 & 2.32 & 0.56 & 3.15 \\
 \hline
 \end{longtable}
 
@@ -4750,11 +4732,11 @@ gamified format, comprehension of the activities, and self-rated prior
 experience with computer games.}
 \label{tab:app_other_scores} \\
 \hline
-\textbf{Part.} & \textbf{Neu.} & \textbf{Ext.} & \textbf{Agr.} & \textbf{Con.} & \textbf{Ope.} & \textbf{Player} & \textbf{Pref.} & \textbf{Compr.} & \textbf{Prior} \\
+Part. & Neu. & Ext. & Agr. & Con. & Ope. & Player & Pref. & Compr. & Prior \\
 \hline
 \endfirsthead
 \hline
-\textbf{Part.} & \textbf{Neu.} & \textbf{Ext.} & \textbf{Agr.} & \textbf{Con.} & \textbf{Ope.} & \textbf{Player} & \textbf{Pref.} & \textbf{Compr.} & \textbf{Prior} \\
+Part. & Neu. & Ext. & Agr. & Con. & Ope. & Player & Pref. & Compr. & Prior \\
 \hline
 \endhead
 P01 & 4.00 & 2.50 & 2.50 & 3.50 & 2.00 & 1.20 & 3.80 & 4.00 & 1.00 \\
@@ -4788,7 +4770,7 @@ P28 & 3.50 & 2.50 & 3.00 & 4.25 & 4.00 & 2.40 & 3.40 & 4.60 & 4.00 \\
 P29 & 2.75 & 3.00 & 3.50 & 4.00 & 3.25 & 3.60 & 3.20 & 4.50 & 3.00 \\
 P30 & 3.00 & 3.00 & 3.50 & 3.00 & 3.00 & 4.00 & 3.00 & 4.20 & 3.00 \\
 \hline
-\textbf{Mean} & \textbf{2.74} & \textbf{2.69} & \textbf{3.44} & \textbf{3.28} & \textbf{3.43} & \textbf{2.69} & \textbf{3.97} & \textbf{4.48} & \textbf{3.83} \\
+Mean & 2.74 & 2.69 & 3.44 & 3.28 & 3.43 & 2.69 & 3.97 & 4.48 & 3.83 \\
 \hline
 \end{longtable}
 
@@ -4809,11 +4791,11 @@ rather than quality.
 of the two formats each participant rated higher.}
 \label{tab:app_int_sus} \\
 \hline
-\textbf{Part.} & \textbf{Paper} & \textbf{Acceptability} & \textbf{Game} & \textbf{Acceptability} & \textbf{Preferred} \\
+Part. & Paper & Acceptability & Game & Acceptability & Preferred \\
 \hline
 \endfirsthead
 \hline
-\textbf{Part.} & \textbf{Paper} & \textbf{Acceptability} & \textbf{Game} & \textbf{Acceptability} & \textbf{Preferred} \\
+Part. & Paper & Acceptability & Game & Acceptability & Preferred \\
 \hline
 \endhead
 P01 & OK & Marginal & OK & Marginal & Game \\
@@ -4854,11 +4836,11 @@ P30 & OK & Marginal & Good & Acceptable & Game \\
 \caption{Game Experience Questionnaire components as interpretive bands.}
 \label{tab:app_int_geq} \\
 \hline
-\textbf{Part.} & \textbf{Comp.} & \textbf{Imm.} & \textbf{Flow} & \textbf{Tens.} & \textbf{Chal.} & \textbf{Neg.} & \textbf{Pos.} \\
+Part. & Comp. & Imm. & Flow & Tens. & Chal. & Neg. & Pos. \\
 \hline
 \endfirsthead
 \hline
-\textbf{Part.} & \textbf{Comp.} & \textbf{Imm.} & \textbf{Flow} & \textbf{Tens.} & \textbf{Chal.} & \textbf{Neg.} & \textbf{Pos.} \\
+Part. & Comp. & Imm. & Flow & Tens. & Chal. & Neg. & Pos. \\
 \hline
 \endhead
 P01 & Low & Moderate & High & Low & Moderate & Low & Very high \\
@@ -4900,11 +4882,11 @@ P30 & High & High & Moderate & Very low & Moderate & Low & Very high \\
 on the 1 to 5 scale and not standing relative to any population.}
 \label{tab:app_int_ipip} \\
 \hline
-\textbf{Part.} & \textbf{Neurot.} & \textbf{Extrav.} & \textbf{Agreeab.} & \textbf{Consci.} & \textbf{Openness} \\
+Part. & Neurot. & Extrav. & Agreeab. & Consci. & Openness \\
 \hline
 \endfirsthead
 \hline
-\textbf{Part.} & \textbf{Neurot.} & \textbf{Extrav.} & \textbf{Agreeab.} & \textbf{Consci.} & \textbf{Openness} \\
+Part. & Neurot. & Extrav. & Agreeab. & Consci. & Openness \\
 \hline
 \endhead
 P01 & High & Low & Low & High & Low \\
@@ -4944,11 +4926,11 @@ P30 & Moderate & Moderate & High & Moderate & Moderate \\
 \caption{Player type and the three indicators of the closing part.}
 \label{tab:app_int_fim} \\
 \hline
-\textbf{Part.} & \textbf{Player type} & \textbf{Preference} & \textbf{Comprehension} & \textbf{Prior exp.} \\
+Part. & Player type & Preference & Comprehension & Prior exp. \\
 \hline
 \endfirsthead
 \hline
-\textbf{Part.} & \textbf{Player type} & \textbf{Preference} & \textbf{Comprehension} & \textbf{Prior exp.} \\
+Part. & Player type & Preference & Comprehension & Prior exp. \\
 \hline
 \endhead
 P01 & Very casual & High & High & Very low \\
@@ -4989,11 +4971,11 @@ P30 & Frequent & Moderate & Very high & Moderate \\
 scale. Categories with no cases are omitted.}
 \label{tab:app_int_dist} \\
 \hline
-\textbf{Scale} & \textbf{Distribution (n = 30)} \\
+Scale & Distribution (n = 30) \\
 \hline
 \endfirsthead
 \hline
-\textbf{Scale} & \textbf{Distribution (n = 30)} \\
+Scale & Distribution (n = 30) \\
 \hline
 \endhead
 SUS, paper battery & Poor: 1  \textperiodcentered{}  OK: 11  \textperiodcentered{}  Good: 11  \textperiodcentered{}  Excellent: 7 \\ \hline
@@ -5048,7 +5030,7 @@ second deviation from the approved protocol.
 
 \begin{quote}\small\sloppy
 \foreignlanguage{portuguese}{%
-\textbf{CONSENTIMENTO INFORMADO}
+CONSENTIMENTO INFORMADO
 
 \medskip
 O presente estudo (Serious Games and Gamification of Recruitment and Selection
@@ -5114,7 +5096,7 @@ participants the results once they exist.
 
 \begin{quote}\small\sloppy
 \foreignlanguage{portuguese}{%
-\textbf{Debriefing}
+Debriefing
 
 \medskip
 Muito obrigado pela tua participação neste estudo!
@@ -5153,7 +5135,7 @@ adicionais.
 \end{quote}
 
 \begin{quote}\small\sloppy
-\textbf{Debriefing}
+Debriefing
 
 \medskip
 Thank you very much for participating in this study!
