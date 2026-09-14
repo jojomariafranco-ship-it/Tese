@@ -129,6 +129,9 @@
 \usepackage[varg]{newtxmath}
 \renewcommand*\oldstylenums[1]{{\fontfamily{Montserrat-TOsF}\selectfont #1}}
 %
+%%% Norma 2.4 do Iscte: os anexos sao Annex A, Annex B, ...
+\renewcommand{\appendixname}{Annex}
+\addto\captionsenglish{\renewcommand{\appendixname}{Annex}}
 \numberwithin{table}{chapter}
 \numberwithin{figure}{chapter}
 %
@@ -1424,20 +1427,20 @@ ethical justification are also covered in Section~\ref{sec:user_testing}.
 \textbf{The game is the only record that builds itself.} Each mini-game writes
 its metrics to a shared Google Sheet through the Google Sheets \ac{API} as soon
 as it finishes, so the record grows across the session and nothing has to be
-gathered afterwards. Appendix~\ref{app:game} lists what every session wrote.
+gathered afterwards. Annex~\ref{app:game} lists what every session wrote.
 
 \textbf{The questionnaire is one submission, not a stream.} It is implemented in
 Google Forms, does not touch the Unity environment, and is answered once, after
 the gameplay. It covers usability, player experience, personality, player type,
 and a set of items written for this study, and
-Appendix~\ref{app:questionnaire} reproduces it item by item.
+Annex~\ref{app:questionnaire} reproduces it item by item.
 
 \textbf{The paper battery is not automatic at any point.} Answer sheets are
 collected, marked by hand against the scoring rule set out in
 Section~\ref{sec:paper_battery}, and the resulting scores are then typed into a
 sheet of their own. This is the slowest of the three and the only one where a
 transcription error is possible, which is why the scores were entered once and
-checked against the sheets a second time. Appendix~\ref{app:tasks} reproduces
+checked against the sheets a second time. Annex~\ref{app:tasks} reproduces
 the battery and the scores it produced.
 
 None of the three is analysed in the state it arrives in. Each is cleaned and
@@ -1564,7 +1567,7 @@ instruments are the natural reference: they carry the accumulated evidence on
 criterion-related validity \cite{schmidt1998,sackett2022}, and they are the
 format candidates and recruiters actually recognise. A \ac{PP} battery was
 therefore built and given to every participant immediately before the gamified
-session, and Appendix~\ref{app:tasks} reproduces it item by item.
+session, and Annex~\ref{app:tasks} reproduces it item by item.
 
 Two constraints shaped it. The comparison only means something if both modes aim
 at the same targets, so each exercise was written to address the construct
@@ -1732,7 +1735,7 @@ Gameplay data records what participants did. The questionnaire records how they
 experienced it, and who they are. Four instruments cover usability, player
 experience, personality, and gaming habits.
 Figure~\ref{fig:questionnaires_overview} shows how they combine, and
-Appendix~\ref{app:questionnaire} reproduces every item as administered.
+Annex~\ref{app:questionnaire} reproduces every item as administered.
 
 \subsection{System Usability Scale}
 
@@ -1946,7 +1949,7 @@ right, and the total time to escape.
 Every one of those variables is stored as an integer, whether it counts attempts,
 levels, or seconds. That keeps the exported data usable without any further
 conversion, which is what allowed the thirty sessions to reach the analysis with
-no manual scoring step at all. Appendix~\ref{app:game} lists what every session
+no manual scoring step at all. Annex~\ref{app:game} lists what every session
 recorded.
 
 Table~\ref{tab:minigames_overview} summarises the construct each mini-game
@@ -2194,7 +2197,7 @@ time limit applied beyond the ones stated in each exercise.
 
 A debriefing followed the questionnaire, explaining the study's objectives,
 confirming how the data would be used, and closing the session. It and the
-consent form are reproduced in Appendix~\ref{app:ethics}.
+consent form are reproduced in Annex~\ref{app:ethics}.
 
 \subsection{Ethical Approval}
 \label{sec:ethics_approval}
@@ -2315,12 +2318,12 @@ between volume and precision matters.
 Spearman's $\rho$ is the primary coefficient. Pearson's $r$ measures how closely
 $n$ paired observations $(x_i, y_i)$ follow a straight line, and Spearman's
 $\rho$ is the same quantity computed on the ranks instead of the values:
-\begin{equation*}
+\begin{equation}
 r = \frac{\sum_{i}(x_i-\bar{x})(y_i-\bar{y})}
          {\sqrt{\sum_{i}(x_i-\bar{x})^{2}\sum_{i}(y_i-\bar{y})^{2}}},
 \qquad
 \rho = 1 - \frac{6\sum_{i} d_i^{2}}{n(n^{2}-1)},
-\end{equation*}
+\end{equation}
 where $d_i$ is the gap between participant $i$'s two ranks. The closed form for
 $\rho$ holds when no ranks tie; where they do, $\rho$ is $r$ computed on the
 ranks. Both run from $-1$ to $+1$, zero meaning no association.
@@ -2378,9 +2381,9 @@ Internal consistency is estimated with Cronbach's $\alpha$ \cite{cronbach1951},
 which expresses the proportion of total score variance attributable to what the
 items share. For a scale of $k$ items with individual variances $s_i^{2}$ and
 total score variance $s_t^{2}$,
-\begin{equation*}
+\begin{equation}
 \alpha = \frac{k}{k-1}\left(1 - \frac{\sum_{i=1}^{k} s_i^{2}}{s_t^{2}}\right),
-\end{equation*}
+\end{equation}
 so $\alpha$ approaches one as the items covary and falls towards zero as they
 behave independently. Two reasons drove the choice. It can be computed from a single
 administration, which matters because participants answered the questionnaire
@@ -2456,7 +2459,7 @@ standard deviations $SD$ throughout.
 The three datasets were cleaned and cross-checked before analysis, and records
 that were incomplete or irrelevant were discarded, leaving thirty complete
 cases. Every questionnaire score reported below is listed participant by
-participant in Appendix~\ref{app:scores}.
+participant in Annex~\ref{app:scores}.
 
 \subsection{Sample}
 \label{sec:sample}
@@ -3560,11 +3563,11 @@ not be answered before that study is run.
 \label{app:tasks}
 
 Section~\ref{sec:minigames} states that each mini-game was paired at the design
-stage with an exercise on the paper battery. This appendix reproduces the
+stage with an exercise on the paper battery. This annex reproduces the
 battery so that it can be rebuilt, and names beside each exercise the mini-game
 it was written against, so that the pairing can be checked. The mini-games
 themselves are shown in Chapter~\ref{chap:implementation} and their logged data
-in Appendix~\ref{app:game}.
+in Annex~\ref{app:game}.
 
 The battery was administered on paper and written in Portuguese. Its items are
 reproduced as the participants received them rather than translated, since a
@@ -3584,7 +3587,7 @@ filled delay but the rest of the assessment.
 \begin{table}[H]
 \centering
 \caption{The six scored pairs and the unscored exercise, with the section of
-this appendix that reproduces each one.}
+this annex that reproduces each one.}
 \label{tab:app_pairs}
 \begin{tabular}{|p{4.3cm}|p{3.4cm}|p{3.2cm}|c|}
 \hline
@@ -3845,7 +3848,7 @@ corretamente nesta situação?}}
 The scores every participant obtained on each exercise, so that the descriptive
 statistics in Section~\ref{sec:results} can be checked against the values they
 were computed from. Participants carry the same numbering as in
-Appendix~\ref{app:questionnaire}: P01 to P30, in the order their sessions took
+Annex~\ref{app:questionnaire}: P01 to P30, in the order their sessions took
 place.
 
 An item counts as correct only when it is entirely correct. On the short-term
@@ -3959,7 +3962,7 @@ P30 & 40.0 & 57.1 & 15.8 & 13.3 & 58.8 & 80.0 & 44.2 \\
 \label{app:game}
 
 The build itself is shown in Chapter~\ref{chap:implementation}, which reproduces
-each activity on screen. This appendix holds what did not fit there: the design
+each activity on screen. This annex holds what did not fit there: the design
 work that preceded the build, and the data every session wrote to the log.
 
 \section{Storyboards}
@@ -4161,7 +4164,7 @@ scoring step. Six of the seven mini-games run to a three-minute cap, which is wh
 their total time sits at 180 seconds almost without exception; time is therefore
 reported only where it varies, which is in \textit{Synonyms}, \textit{Paintings}
 and \textit{Prison}. Participants carry the same numbering as in
-Appendices~\ref{app:tasks} and~\ref{app:questionnaire}.
+Annexes~\ref{app:tasks} and~\ref{app:questionnaire}.
 
 The tutorial, \textit{Beach} and \textit{Maze} were logged as well. They were not
 implemented by the author, they take no part in any analysis, and they are
@@ -4321,7 +4324,7 @@ P30 & 4 & 0 & 0 & 40.8 & 32 & 4.0 & 195.4 \\
 \chapter{Full Questionnaire Applied}
 \label{app:questionnaire}
 
-This appendix reproduces the instrument in full, as it was administered. It is
+This annex reproduces the instrument in full, as it was administered. It is
 included so that the reliability coefficients reported in
 Section~\ref{sec:results_reliability} can be read against the items that
 produced them, and so that the battery can be reassembled by anyone wishing to
@@ -5021,7 +5024,7 @@ Prior experience with computer games & Very low: 2  \textperiodcentered{}  Low: 
 \chapter{Ethics Documentation}
 \label{app:ethics}
 
-This appendix holds the documents the study was run under, as the participants
+This annex holds the documents the study was run under, as the participants
 received them.
 
 Section~\ref{sec:user_testing} describes the approval the study obtained from
