@@ -1394,71 +1394,93 @@ Chapter~\ref{chap:implementation}.
 \label{sec:architecture}
 
 The system ties an interactive game to the data collection the analysis depends
-on. It produces two streams: performance data logged during gameplay, and
-questionnaire responses collected afterwards. Figure~\ref{fig:system_flow} shows
-the components and how they connect.
+on. A session leaves three records behind, and they differ in how they are
+produced rather than only in what they contain: one is written while the
+participant plays, one arrives as a single submission at the end, and one is
+marked by hand on paper. Figure~\ref{fig:system_flow} shows the components and
+how they connect.
 
 A session opens with the study rules, the objectives, and the informed consent
 form, whose contents and ethical basis are covered in
-Section~\ref{sec:user_testing}. A short tutorial follows so that participants
-learn the controls before anything is measured, which keeps early
-unfamiliarity out of the performance data.
+Section~\ref{sec:user_testing}. The \ac{PP} battery is administered next, on
+paper and under supervision, before the participant sees the game at all. A
+short break follows, and then a short tutorial, so that participants learn the
+controls before anything is measured and early unfamiliarity stays out of the
+performance data.
 
 Participants then work through a linear sequence of mini-games covering
 cognitive, problem-solving, and memory tasks. \textit{Paintings} is the
-exception: it runs throughout the session and is completed at the end. Each
-mini-game writes its metrics to a shared Google Sheet through the Google Sheets
-\ac{API} as soon as it finishes, so nothing depends on collecting data manually
-after the session.
+exception: it runs throughout the session and is completed at the end. A
+debriefing screen closes the session; it is not interactive, and its purpose and
+ethical justification are also covered in Section~\ref{sec:user_testing}.
 
-The questionnaire is implemented in Google Forms and does not touch the Unity
-environment. Its responses are stored separately and joined to the gameplay data
-by the date and time the participant records, so that neither stream holds a
-personal identifier. It covers usability, player experience,
-personality, player type, and a set of items written for this study.
+\textbf{The game is the only record that builds itself.} Each mini-game writes
+its metrics to a shared Google Sheet through the Google Sheets \ac{API} as soon
+as it finishes, so the record grows across the session and nothing has to be
+gathered afterwards. Appendix~\ref{app:game} lists what every session wrote.
 
-A debriefing screen closes the session. It is not interactive; its purpose and
-ethical justification are covered in Section~\ref{sec:user_testing}.
+\textbf{The questionnaire is one submission, not a stream.} It is implemented in
+Google Forms, does not touch the Unity environment, and is answered once, after
+the gameplay. It covers usability, player experience, personality, player type,
+and a set of items written for this study.
 
-The architecture is therefore two parallel pipelines: behavioural metrics logged
-automatically into Google Sheets, and self-reported responses held in Google
-Forms. The separation is partly a constraint of the platforms and partly
-deliberate, since the point of the study is to compare what participants did
-against what they said about it.
+\textbf{The paper battery is not automatic at any point.} Answer sheets are
+collected, marked by hand against the scoring rule set out in
+Section~\ref{sec:paper_battery}, and the resulting scores are then typed into a
+sheet of their own. This is the slowest of the three and the only one where a
+transcription error is possible, which is why the scores were entered once and
+checked against the sheets a second time.
+
+None of the three is analysed in the state it arrives in. All three are cleaned
+and cross-checked first, as Section~\ref{sec:results} describes, and the
+analysis runs on a settled version of each rather than on the live sheet. The
+three are joined by the date and time the participant records, so that none of
+them has to hold a name, an e-mail address, or any other personal identifier.
+
 \begin{figure}[tbp]
     \centering
     \begin{tikzpicture}[
-        node distance=1.8cm,
-        box/.style={draw, rectangle, rounded corners, minimum width=3.8cm, minimum height=1cm, align=center, font=\small, fill=blue!10},
-        datastore/.style={draw, cylinder, shape border rotate=90, aspect=0.25, minimum height=1cm, minimum width=1.8cm, align=center, font=\small, fill=green!20}
+        node distance=1.15cm,
+        box/.style={draw, rectangle, rounded corners, minimum width=3.5cm, minimum height=0.8cm, align=center, font=\small, fill=blue!10},
+        store/.style={draw, cylinder, shape border rotate=90, aspect=0.25, minimum height=0.8cm, minimum width=1.9cm, align=center, font=\scriptsize, fill=green!20},
+        final/.style={draw, cylinder, shape border rotate=90, aspect=0.25, minimum height=0.9cm, minimum width=2.1cm, align=center, font=\scriptsize, fill=orange!25},
+        rot/.style={font=\scriptsize, midway, above, sloped}
     ]
 
-    % Main flow
-    \node[box] (intro) {Introduction \\ \footnotesize (Rules \& Consent)};
-    \node[box, below=of intro] (tutorial) {Tutorial};
+    \node[box] (consent) {Introduction \\ \footnotesize (Rules \& Consent)};
+    \node[box, below=of consent] (paper) {Paper-and-Pencil Battery};
+    \node[box, below=of paper] (tutorial) {Tutorial};
     \node[box, below=of tutorial] (games) {Linear Sequence of Mini-Games};
     \node[box, below=of games] (paintings) {Paintings (interleaved)};
-    \node[box, below=of paintings] (questionnaire) {Final Questionnaire};
-    \node[box, below=of questionnaire] (debriefing) {Debriefing};
+    \node[box, below=of paintings] (quest) {Final Questionnaire};
+    \node[box, below=of quest] (debrief) {Debriefing};
 
-    % Data export from games
-    \node[datastore, right=5cm of games] (dataGames) {Google Sheets \\ (Performance Logs)};
-    \draw[->, thick, dashed] (tutorial.east) -- (dataGames.west);
-    \draw[->, thick, dashed] (games.east) -- (dataGames.west);
-    \draw[->, thick, dashed] (paintings.east) -- (dataGames.west);
+    \node[store, right=3.1cm of paper]  (spaper) {Google Sheet \\ Paper scores};
+    \node[store, right=3.1cm of games]  (sgame)  {Google Sheet \\ Performance logs};
+    \node[store, right=3.1cm of quest]  (sform)  {Google Forms \\ Survey responses};
+    \node[final, right=2.2cm of sgame]  (clean)  {Cleaned \\ datasets};
 
-    % Questionnaire goes to Google Forms
-    \node[datastore, right=5cm of questionnaire] (dataQuest) {Google Forms \\ (Survey Responses)};
-    \draw[->, thick, dashed] (questionnaire.east) -- (dataQuest.west);
+    \draw[->, thick, dashed] (paper.east) -- node[rot] {by hand} (spaper.west);
+    \draw[->, thick, dashed] (tutorial.east) -- (sgame.west);
+    \draw[->, thick, dashed] (games.east) -- node[rot] {live} (sgame.west);
+    \draw[->, thick, dashed] (paintings.east) -- (sgame.west);
+    \draw[->, thick, dashed] (quest.east) -- node[rot] {at the end} (sform.west);
 
-    % Main arrows
-    \draw[->, thick] (intro) -- (tutorial);
+    \draw[->, thick, gray!70] (spaper.east) -- (clean.west);
+    \draw[->, thick, gray!70] (sgame.east) -- (clean.west);
+    \draw[->, thick, gray!70] (sform.east) -- (clean.west);
+
+    \draw[->, thick] (consent) -- (paper);
+    \draw[->, thick] (paper) -- (tutorial);
     \draw[->, thick] (tutorial) -- (games);
     \draw[->, thick] (games) -- (paintings);
-    \draw[->, thick] (paintings) -- (questionnaire);
-    \draw[->, thick] (questionnaire) -- (debriefing);
+    \draw[->, thick] (paintings) -- (quest);
+    \draw[->, thick] (quest) -- (debrief);
     \end{tikzpicture}
-    \caption{Flow of the system architecture, highlighting continuous data export from mini-games to Google Sheets, and survey responses stored directly in Google Forms.}
+    \caption{The session and the three records it leaves. Only the mini-games
+    write as they are played; the questionnaire arrives in one submission and
+    the paper battery is marked and entered by hand. The analysis runs on the
+    cleaned version of each, not on the live sheets.}
     \label{fig:system_flow}
 \end{figure}
 
