@@ -1873,11 +1873,6 @@ would give away.
 
 Figures~\ref{fig:ui_general} to~\ref{fig:ui_results} show these elements as the player encounters them.
 
-All logged variables are stored as integers: counts of correct and incorrect
-attempts, level reached, and time in seconds. This keeps the exported data
-directly usable without further conversion, and
-Appendix~\ref{app:game} lists what every session recorded.
-
 \begin{figure}[tbp]
 \centering
 \includegraphics[width=0.86\textwidth]{ImagemAvgGameScreen.png}
@@ -1948,6 +1943,12 @@ level reached, and \textit{Computer Bugs} also counts the attempts skipped.
 throughout: having no levels and no fixed number of attempts, it records the
 time taken to free the shackles, the attempts needed before the exit code was
 right, and the total time to escape.
+
+Every one of those variables is stored as an integer, whether it counts attempts,
+levels, or seconds. That keeps the exported data usable without any further
+conversion, which is what allowed the thirty sessions to reach the analysis with
+no manual scoring step at all. Appendix~\ref{app:game} lists what every session
+recorded.
 
 Table~\ref{tab:minigames_overview} summarises the construct each mini-game
 targets, its time limit, and the data it records.
