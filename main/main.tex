@@ -1531,9 +1531,9 @@ appears and the player selects the continuation, a long-standing way of
 operationalising induction.
 
 \textit{Synonyms} targets verbal and semantic ability. A target word appears with
-four options, one of which is its synonym. It is written in Portuguese and was
-administered to a sample of native Portuguese speakers, because vocabulary
-knowledge can only be compared fairly among people who share a first language.
+four options, one of which is its synonym. It is written in Portuguese, and the
+sample turned out to be entirely native Portuguese speakers, which is what keeps
+the comparison fair: word knowledge only compares fairly within a first language.
 
 \textit{Paintings} targets delayed recognition memory. Paintings are hung
 throughout the environment and a panel at the first of them tells the player to
@@ -2152,12 +2152,11 @@ complete sessions were obtained. Two inclusion criteria applied. Participants
 had to be between 18 and 35 years old, the lower bound ensuring everyone could
 consent without parental involvement. They also had to read and respond to the
 game and the questionnaire in English unaided, since both were administered in
-English, and proficiency was confirmed before each session. All participants
-were native Portuguese speakers. This was a deliberate condition rather than an
-incidental one: \textit{Synonyms} is a vocabulary task written in Portuguese,
-and a vocabulary task measures word knowledge fairly only when everyone taking
-it shares the same first language. Nothing was required regarding academic
-background or prior experience with games.
+English, and proficiency was confirmed before each session. All thirty
+participants turned out to be native Portuguese speakers, which matters for
+\textit{Synonyms}: a vocabulary task written in Portuguese compares word
+knowledge fairly only among people who share a first language. Nothing was
+required regarding academic background or prior experience with games.
 
 Recruitment was voluntary, through informal invitations issued in person or
 digitally by one of the two researchers on the project. The purpose of the
@@ -2302,22 +2301,34 @@ or that were incomplete, were discarded before analysis. Thirty complete cases
 remained.
 
 Choosing which gameplay variable represents performance required a decision.
-Completion time is unusable for \textit{Cards}, \textit{Computer Bugs}, and
-\textit{Letters}, because every participant reached the three-minute cap in all
-three, leaving the variable constant. The number of correct attempts was
-therefore adopted as the primary performance metric throughout. Accuracy,
+Completion time is unusable for most of the mini-games, because participants ran
+to the three-minute cap and the variable is constant or nearly so. The number of
+correct attempts was therefore adopted as the primary performance metric
+throughout. Accuracy,
 defined as correct attempts over total attempts, is used where the distinction
 between volume and precision matters.
 
 \subsection{Correlation Coefficients}
 
-Spearman's $\rho$ is the primary coefficient. Most of the performance variables
-are bounded counts with visible floor or ceiling effects, and several
-questionnaire scales are ordinal, so rank correlation is the safer choice: it
-assumes neither linearity nor normality. Pearson's $r$ is reported alongside it
-for comparison, since it remains the coefficient most readers will expect and
-any large discrepancy between the two is itself informative about the shape of
-the data.
+Spearman's $\rho$ is the primary coefficient. Pearson's $r$ measures how closely
+$n$ paired observations $(x_i, y_i)$ follow a straight line, and Spearman's
+$\rho$ is the same quantity computed on the ranks instead of the values:
+\begin{equation*}
+r = \frac{\sum_{i}(x_i-\bar{x})(y_i-\bar{y})}
+         {\sqrt{\sum_{i}(x_i-\bar{x})^{2}\sum_{i}(y_i-\bar{y})^{2}}},
+\qquad
+\rho = 1 - \frac{6\sum_{i} d_i^{2}}{n(n^{2}-1)},
+\end{equation*}
+where $d_i$ is the gap between participant $i$'s two ranks. The closed form for
+$\rho$ holds when no ranks tie; where they do, $\rho$ is $r$ computed on the
+ranks. Both run from $-1$ to $+1$, zero meaning no association.
+
+Rank correlation is the safer primary choice here. Most of the performance
+variables are bounded counts with visible floor or ceiling effects, and several
+questionnaire scales are ordinal, so $\rho$ assumes neither linearity nor
+normality. Pearson's $r$ is reported alongside it, since it remains the
+coefficient most readers will expect and any large discrepancy between the two
+is itself informative about the shape of the data.
 
 Kendall's $\tau$ was considered and not used. It handles ties better than
 Spearman and is less sensitive to outliers in small samples, which are real
@@ -2363,7 +2374,13 @@ estimate rather than a second significance test.
 
 Internal consistency is estimated with Cronbach's $\alpha$ \cite{cronbach1951},
 which expresses the proportion of total score variance attributable to what the
-items share. Two reasons drove the choice. It can be computed from a single
+items share. For a scale of $k$ items with individual variances $s_i^{2}$ and
+total score variance $s_t^{2}$,
+\begin{equation*}
+\alpha = \frac{k}{k-1}\left(1 - \frac{\sum_{i=1}^{k} s_i^{2}}{s_t^{2}}\right),
+\end{equation*}
+so $\alpha$ approaches one as the items covary and falls towards zero as they
+behave independently. Two reasons drove the choice. It can be computed from a single
 administration, which matters because participants answered the questionnaire
 once and no test--retest estimate exists. And it is the coefficient most
 commonly reported for these instruments, so the values can be placed against
@@ -2482,11 +2499,11 @@ median difference at $6.25$ points in favour of the gamified system. The sign
 test agrees ($p = 0.004$). This is the largest and most clearly established
 effect in the study.
 
-\begin{figure}[tbp]
+\begin{figure}[H]
 \centering
 \begin{tikzpicture}
 \begin{axis}[
-    width=0.84\textwidth, height=6.2cm,
+    width=0.84\textwidth, height=5.0cm,
     ybar, bar width=10pt,
     symbolic x coords={{[50,60)},{[60,70)},{[70,80)},{[80,90)},{[90,100]}},
     xtick=data,
@@ -2517,8 +2534,9 @@ both below 0.6 on the 0--4 scale. Competence, Immersion, Flow, and Challenge
 cluster between 2.3 and 2.6. The pattern is one of engagement without
 frustration.
 
-\begin{table}[tbp]
+\begin{table}[H]
 \centering
+\small
 \caption{Game Experience Questionnaire, Core Module ($N = 30$, scale 0--4).}
 \label{tab:geq_results}
 \begin{tabular}{|l|c|c|c|}
@@ -2542,11 +2560,11 @@ Negative affect & 0.56 & 0.59 & 0.00--2.25 \\
 \end{tabular}
 \end{table}
 
-\begin{figure}[tbp]
+\begin{figure}[H]
 \centering
 \begin{tikzpicture}
 \begin{axis}[
-    width=0.84\textwidth, height=6.4cm,
+    width=0.84\textwidth, height=5.2cm,
     xbar, bar width=11pt,
     symbolic y coords={Negative affect,Tension/Annoyance,Challenge,Flow,
                        Competence,Immersion,Positive affect},
@@ -2587,8 +2605,9 @@ passing thirteen of the thirty items. The composite, the unweighted mean of the
 six percentages, averages 54.1\% ($SD = 6.7$) across a range of 37.6\% to
 63.6\%.
 
-\begin{table}[tbp]
+\begin{table}[H]
 \centering
+\small
 \caption{Paper-and-pencil battery results ($N = 30$).}
 \label{tab:paper_results}
 \begin{tabular}{|l|c|c|c|c|c|}
@@ -2617,9 +2636,11 @@ Letter sequences & 30 & 8.47 & 2.66 & 3--13 & 28.2 \\
 Table~\ref{tab:game_results} reports the main metrics for the seven mini-games
 implemented by the author. Three points stand out.
 
-The time limits bound. In \textit{Cards}, \textit{Computer Bugs}, and
-\textit{Letters} every participant reached the three-minute cap, so completion
-time says nothing for those tasks and only accuracy counts carry information.
+The time limits bound. Every participant reached the three-minute cap in
+\textit{Cards}, \textit{Computer Bugs} and \textit{Letters}, and all but one did
+so in \textit{Symbols}; in \textit{Synonyms} twenty-two of the thirty did. For
+those tasks completion time is constant or censored at the limit, so only the
+accuracy counts carry information.
 
 Difficulty varies as widely as in the paper battery, and in the same direction.
 \textit{Computer Bugs} produced far more correct than incorrect attempts
@@ -2630,7 +2651,7 @@ symbols easiest and short-term memory among the hardest.
 \textit{Prison}, the only one of the seven without a time limit, took a mean of 108.4
 seconds ($SD = 45.2$), with 2.73 attempts on average to find the code.
 
-\begin{table}[tbp]
+\begin{table}[H]
 \centering
 \caption{Principal mini-game metrics ($N = 30$). Times in seconds.}
 \label{tab:game_results}
@@ -2674,7 +2695,7 @@ seconds ($SD = 45.2$), with 2.73 attempts on average to find the code.
 Table~\ref{tab:reliability} reports Cronbach's $\alpha$ for every scale used,
 computed as described in Section~\ref{sec:analysis}.
 
-\begin{table}[tbp]
+\begin{table}[H]
 \centering
 \caption{Internal consistency of the scales ($N = 30$). Confidence intervals
 follow Feldt's method.}
@@ -2735,7 +2756,7 @@ described in Section~\ref{sec:paper_battery}, the paper score was correlated
 with the number of correct attempts recorded in the corresponding mini-game.
 
 
-\begin{table}[tbp]
+\begin{table}[H]
 \centering
 \caption{Correlations between each paper exercise and the mini-game matched to
 it ($N = 30$). Adjusted $p$ values use the Holm--Bonferroni correction across the
@@ -2777,11 +2798,11 @@ aggregates correlate at $r = 0.748$ (95\% CI $[0.53, 0.87]$) and $\rho = 0.592$
 and the mini-games as a whole therefore rank participants similarly, even though
 four of the six individual pairs do not.
 
-\begin{figure}[tbp]
+\begin{figure}[H]
 \centering
 \begin{tikzpicture}
 \begin{axis}[
-    width=0.74\textwidth, height=6.6cm,
+    width=0.74\textwidth, height=5.4cm,
     xlabel={Composite paper score (\% of maximum)},
     ylabel={Correct attempts, six mini-games},
     xmin=35, xmax=66, ymin=30, ymax=100,
@@ -2861,7 +2882,7 @@ Mount \cite{barrick1991} place conscientiousness at $0.22$, Schmidt and Hunter
 detected here whether or not it is present, so the null below constrains only
 associations large enough to be visible at this sample size.
 
-\begin{table}[tbp]
+\begin{table}[H]
 \centering
 \caption{Spearman correlations between the five personality factors and selected
 outcomes ($N = 30$). Coefficients marked $^{\dagger}$ are significant before
