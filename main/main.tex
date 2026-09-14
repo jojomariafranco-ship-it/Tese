@@ -1422,65 +1422,66 @@ gathered afterwards. Appendix~\ref{app:game} lists what every session wrote.
 \textbf{The questionnaire is one submission, not a stream.} It is implemented in
 Google Forms, does not touch the Unity environment, and is answered once, after
 the gameplay. It covers usability, player experience, personality, player type,
-and a set of items written for this study.
+and a set of items written for this study, and
+Appendix~\ref{app:questionnaire} reproduces it item by item.
 
 \textbf{The paper battery is not automatic at any point.} Answer sheets are
 collected, marked by hand against the scoring rule set out in
 Section~\ref{sec:paper_battery}, and the resulting scores are then typed into a
 sheet of their own. This is the slowest of the three and the only one where a
 transcription error is possible, which is why the scores were entered once and
-checked against the sheets a second time.
+checked against the sheets a second time. Appendix~\ref{app:tasks} reproduces
+the battery and the scores it produced.
 
-None of the three is analysed in the state it arrives in. All three are cleaned
-and cross-checked first, as Section~\ref{sec:results} describes, and the
-analysis runs on a settled version of each rather than on the live sheet. The
-three are joined by the date and time the participant records, so that none of
-them has to hold a name, an e-mail address, or any other personal identifier.
+None of the three is analysed in the state it arrives in. Each is cleaned and
+cross-checked on its own, as Section~\ref{sec:results} describes, and each ends
+as a separate settled file: the three are never merged into one. The analysis
+reads all three and joins them by the date and time the participant records, so
+that none of them has to hold a name, an e-mail address, or any other personal
+identifier.
 
 \begin{figure}[tbp]
     \centering
+    \vspace{2mm}
     \begin{tikzpicture}[
-        node distance=1.15cm,
+        node distance=1.25cm,
         box/.style={draw, rectangle, rounded corners, minimum width=3.5cm, minimum height=0.8cm, align=center, font=\small, fill=blue!10},
         store/.style={draw, cylinder, shape border rotate=90, aspect=0.25, minimum height=0.8cm, minimum width=1.9cm, align=center, font=\scriptsize, fill=green!20},
-        final/.style={draw, cylinder, shape border rotate=90, aspect=0.25, minimum height=0.9cm, minimum width=2.1cm, align=center, font=\scriptsize, fill=orange!25},
+        final/.style={draw, cylinder, shape border rotate=90, aspect=0.25, minimum height=0.8cm, minimum width=1.9cm, align=center, font=\scriptsize, fill=orange!25},
         rot/.style={font=\scriptsize, midway, above, sloped}
     ]
 
     \node[box] (consent) {Introduction \\ \footnotesize (Rules \& Consent)};
     \node[box, below=of consent] (paper) {Paper-and-Pencil Battery};
-    \node[box, below=of paper] (tutorial) {Tutorial};
-    \node[box, below=of tutorial] (games) {Linear Sequence of Mini-Games};
-    \node[box, below=of games] (paintings) {Paintings (interleaved)};
-    \node[box, below=of paintings] (quest) {Final Questionnaire};
+    \node[box, below=of paper, minimum height=1.1cm] (game) {Game Session \\ \footnotesize Tutorial, mini-games, \textit{Paintings}};
+    \node[box, below=of game] (quest) {Final Questionnaire};
     \node[box, below=of quest] (debrief) {Debriefing};
 
-    \node[store, right=3.1cm of paper]  (spaper) {Google Sheet \\ Paper scores};
-    \node[store, right=3.1cm of games]  (sgame)  {Google Sheet \\ Performance logs};
-    \node[store, right=3.1cm of quest]  (sform)  {Google Forms \\ Survey responses};
-    \node[final, right=2.2cm of sgame]  (clean)  {Cleaned \\ datasets};
+    \node[store, right=3.1cm of paper] (spaper) {Google Sheet \\ Paper scores};
+    \node[store, right=3.1cm of game]  (sgame)  {Google Sheet \\ Performance logs};
+    \node[store, right=3.1cm of quest] (sform)  {Google Forms \\ Survey responses};
+
+    \node[final, right=2.1cm of spaper] (cpaper) {Cleaned \\ paper file};
+    \node[final, right=2.1cm of sgame]  (cgame)  {Cleaned \\ game file};
+    \node[final, right=2.1cm of sform]  (cform)  {Cleaned \\ survey file};
 
     \draw[->, thick, dashed] (paper.east) -- node[rot] {by hand} (spaper.west);
-    \draw[->, thick, dashed] (tutorial.east) -- (sgame.west);
-    \draw[->, thick, dashed] (games.east) -- node[rot] {live} (sgame.west);
-    \draw[->, thick, dashed] (paintings.east) -- (sgame.west);
+    \draw[->, thick, dashed] (game.east)  -- node[rot] {live} (sgame.west);
     \draw[->, thick, dashed] (quest.east) -- node[rot] {at the end} (sform.west);
 
-    \draw[->, thick, gray!70] (spaper.east) -- (clean.west);
-    \draw[->, thick, gray!70] (sgame.east) -- (clean.west);
-    \draw[->, thick, gray!70] (sform.east) -- (clean.west);
+    \draw[->, thick, gray!70] (spaper.east) -- (cpaper.west);
+    \draw[->, thick, gray!70] (sgame.east)  -- (cgame.west);
+    \draw[->, thick, gray!70] (sform.east)  -- (cform.west);
 
     \draw[->, thick] (consent) -- (paper);
-    \draw[->, thick] (paper) -- (tutorial);
-    \draw[->, thick] (tutorial) -- (games);
-    \draw[->, thick] (games) -- (paintings);
-    \draw[->, thick] (paintings) -- (quest);
+    \draw[->, thick] (paper) -- (game);
+    \draw[->, thick] (game) -- (quest);
     \draw[->, thick] (quest) -- (debrief);
     \end{tikzpicture}
-    \caption{The session and the three records it leaves. Only the mini-games
-    write as they are played; the questionnaire arrives in one submission and
-    the paper battery is marked and entered by hand. The analysis runs on the
-    cleaned version of each, not on the live sheets.}
+    \caption{The session and the three records it leaves. Only the game writes
+    as it is played; the questionnaire arrives in one submission and the paper
+    battery is marked and entered by hand. Each record is cleaned on its own and
+    stays a separate file.}
     \label{fig:system_flow}
 \end{figure}
 
