@@ -20,3 +20,4 @@ Thumbs.db
 
 # Projeto Unity (3,5 GB): fica fora do git
 Assets/
+ProjectSettings/
