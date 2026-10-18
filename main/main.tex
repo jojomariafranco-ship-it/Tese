@@ -32,6 +32,13 @@
   \fbox{\parbox[c][#1][c]{\dimexpr\linewidth-2\fboxsep-2\fboxrule}{\centering\footnotesize\itshape #2}}}
 %
 \usetikzlibrary{shapes.geometric, positioning}
+\usepackage{array}
+\newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}
+\usepackage{pgf-umlcd}
+\usepackage{pgf-umlsd}
+\renewcommand{\umldrawcolor}{black}
+\renewcommand{\umlfillcolor}{white}
+\renewcommand{\umltextcolor}{black}
 
 \usepackage{venndiagram}
 \pgfplotsset{compat=1.18}
@@ -416,6 +423,9 @@ a task-by-task replacement.
   \acro{MDA}{Mechanics, Dynamics, Aesthetics}
   \acro{API}{Application Programming Interface}
   \acro{UI}{User Interface}
+  \acro{JSON}{JavaScript Object Notation}
+  \acro{HTTP}{Hypertext Transfer Protocol}
+  \acro{URP}{Universal Render Pipeline}
   \acro{Gf}{Fluid Reasoning}
   \acro{Gc}{Comprehension-Knowledge}
   \acro{Gsm}{Short-Term Memory}
@@ -1429,10 +1439,11 @@ exception: it runs throughout the session and is completed at the end. A
 debriefing screen closes the session; it is not interactive, and its purpose and
 ethical justification are also covered in Section~\ref{sec:user_testing}.
 
-The game is the only record that builds itself. Each mini-game writes
-its metrics to a shared Google Sheet through the Google Sheets \ac{API} as soon
-as it finishes, so the record grows across the session and nothing has to be
-gathered afterwards. Annex~\ref{app:game} lists what every session wrote.
+The game is the only record that builds itself. Each mini-game sends
+its metrics, as soon as it finishes, to a small web service that appends them to
+a shared Google Sheet, so the record grows across the session and nothing has to
+be gathered afterwards. Section~\ref{sec:data_logging} describes the path in
+detail. Annex~\ref{app:game} lists what every session wrote.
 
 The questionnaire is one submission, not a stream. It is implemented in
 Google Forms, does not touch the Unity environment, and is answered once, after
@@ -1837,10 +1848,77 @@ descriptive divisions of the response range.
 \chapter{System Implementation}
 \label{chap:implementation}
 
-This chapter turns the design set out in Chapter~\ref{chap:architecture} into a
-running artefact: the engine and the constraints it imposed, the interface built
-on top of it, how each mini-game behaves at run time and what it logs, and the
-testing the build went through before it reached participants.
+This chapter documents how the system was built, in enough detail for it to be
+rebuilt. It starts from the requirements the study placed on the software
+(Section~\ref{sec:requirements}) and the engine, tools and interface chosen to
+meet them (Section~\ref{sec:development}). Section~\ref{sec:software_architecture}
+then sets out the software architecture: the scenes and the services that
+outlive them, the class structure, the life cycle every timed mini-game follows,
+and the path a measurement takes from the game to the spreadsheet.
+Section~\ref{sec:minigames_built} specifies each mini-game's content, rules and
+parameters, and Section~\ref{sec:testing} the testing the build went through
+before it reached participants.
+
+The system was developed by the author together with a colleague on the same
+research project. The seven mini-games are the author's; the tutorial,
+\textit{Beach} and \textit{Maze} are the colleague's; and the framework they
+share, including the base class every timed mini-game derives from, was written
+by both. Table~\ref{tab:classes} records the authorship of each part of the code.
+
+\section{Requirements}
+\label{sec:requirements}
+
+The requirements follow from the study design of Chapter~\ref{chap:architecture}
+and from the conditions under which the sessions were run.
+Table~\ref{tab:requirements} lists them, each with the reason it exists. The
+functional requirements state what the system does; the non-functional ones
+state the conditions it does it under.
+
+\begin{table}[H]
+\centering
+\small
+\caption{Requirements of the gamified system and the reason for each.}
+\label{tab:requirements}
+\begin{tabular}{|L{1.1cm}|L{8.0cm}|L{5.4cm}|}
+\hline
+ID & Requirement & Reason \\
+\hline
+\multicolumn{3}{|l|}{\textit{Functional}} \\
+\hline
+FR1 & Every participant plays the same activities in the same order, in one session. & Scores must be comparable across participants. \\
+\hline
+FR2 & An activity starts only when the player chooses to begin it, and a timed mini-game starts its clock only once its instructions have been dismissed. & Reading time is not performance. \\
+\hline
+FR3 & A timed mini-game ends after 180\,s, or earlier if it runs out of items. & Parity with the timed paper exercises (Section~\ref{sec:paper_battery}). \\
+\hline
+FR4 & Each timed mini-game opens with an instruction panel and closes with a results panel. & The player must know the task before it is measured. \\
+\hline
+FR5 & Each activity sends its own record once, when it ends, without operator intervention. & No manual scoring step (Section~\ref{sec:architecture}). \\
+\hline
+FR6 & The records of one session can be joined without any personal identifier. & Ethics approval (Section~\ref{sec:user_testing}). \\
+\hline
+FR7 & Item content and its order are drawn at random for every session. & No two sessions present the same items in the same order. \\
+\hline
+FR8 & The current objective, the way to it, and the controls are always available, and the game can be paused at any time. & Usability feedback (Section~\ref{sec:testing}). \\
+\hline
+FR9 & The paintings hung along the route are remembered across scene changes and offered back at the end among unseen ones. & Delayed recognition (Section~\ref{sec:minigames}). \\
+\hline
+\multicolumn{3}{|l|}{\textit{Non-functional}} \\
+\hline
+NFR1 & The game runs in a desktop browser, through WebGL, with nothing to install. & Hosting on \textit{itch.io}. \\
+\hline
+NFR2 & The build fits within the size limit of the host. & Hosting on \textit{itch.io}. \\
+\hline
+NFR3 & The game stays playable in Chrome, Firefox and Edge on ordinary hardware. & Delivery in the browser (NFR1). \\
+\hline
+NFR4 & State that a measurement depends on survives every scene change. & A record must not be lost or split between scenes. \\
+\hline
+NFR5 & Item banks can be changed without changing code. & Maintenance and replication. \\
+\hline
+NFR6 & The interface is in English; \textit{Synonyms} is in Portuguese. & The sample's first language (Section~\ref{sec:minigames}). \\
+\hline
+\end{tabular}
+\end{table}
 
 \section{Development in Unity and Core Features}
 \label{sec:development}
@@ -1859,9 +1937,46 @@ optimised, and unused assets stripped from the build. Animations and character
 models came from \textit{Mixamo}; sound effects and music from royalty-free
 libraries such as \textit{Freesound} and \textit{Pixabay}.
 
-The project was organised into folders for scripts, models, textures, audio, and
-prefabs. Most mini-games occupy their own Unity scene, although a few share one
-where narrative continuity mattered more than separation.
+The project uses Unity~6 (version 6000.0.37f1) with the \ac{URP}. All game
+logic is written as C\# components (\texttt{MonoBehaviour} subclasses) attached
+to objects in the scenes; item banks are stored as data assets
+(\texttt{ScriptableObject} instances and image folders loaded at run time from
+\texttt{Resources}), so that content can change without code changing
+(NFR5). Records are serialised with Json.NET, on-screen text uses TextMesh~Pro,
+and cutscenes use Timeline. Two parts come from third-party assets: player
+movement, from a first-person controller package, and the keypad used in
+\textit{Prison}, an asset the author extended with the puzzle logic
+described in Section~\ref{sec:minigames_built}.
+
+The build contains six scenes, listed in Table~\ref{tab:scenes} in build order.
+Most mini-games occupy their own scene, although some share one where narrative
+continuity mattered more than separation: \textit{Prison} follows
+\textit{Computer Bugs} in the same scene, and \textit{Symbols}, \textit{Letters}
+and \textit{Synonyms} lie along a single corridor.
+
+\begin{table}[H]
+\centering
+\small
+\caption{The six scenes of the build, in build order.}
+\label{tab:scenes}
+\begin{tabular}{|L{0.5cm}|L{3.9cm}|L{10.1cm}|}
+\hline
+\# & Scene & Contents \\
+\hline
+1 & \texttt{TutorialScene} & Tutorial and timed obstacle course; the session identifier is created here. \\
+\hline
+2 & \texttt{MainScene} & \textit{Beach}, \textit{Maze}, the castle and its doors; the first painting. \\
+\hline
+3 & \texttt{MiniJogoCartas} & \textit{Cards}; the second painting. \\
+\hline
+4 & \texttt{MiniJogoBugs} & \textit{Computer Bugs}, the capture cutscene, and \textit{Prison}; the third painting. \\
+\hline
+5 & \texttt{MiniJogosRaciocinio} & \textit{Symbols}, \textit{Letters} and \textit{Synonyms} along one corridor; the fourth painting. \\
+\hline
+6 & \texttt{Quadros} & The \textit{Paintings} recognition phase and the end of the game. \\
+\hline
+\end{tabular}
+\end{table}
 
 The interface was designed for orientation as much as immersion. A compass bar
 keeps players oriented, and the settings menu offers an arrow-based alternative
@@ -1933,11 +2048,395 @@ Figures~\ref{fig:ui_general} to~\ref{fig:ui_results} show these elements as the 
 \label{fig:ui_results}
 \end{figure}
 
-\section{The Mini-Games as Built}
+\section{Software Architecture}
+\label{sec:software_architecture}
 
-This section records what each of the seven mini-games implemented by the author
-writes to the log. What each one asks the player to do, and which construct it
-targets, is set out in Section~\ref{sec:minigames} and is not repeated here.
+\subsection{Scenes and Persistent Services}
+
+Unity destroys every object in a scene when the next one loads. Anything that
+has to outlive a scene change (NFR4) is therefore held by an object marked to
+survive it, and each such object is a singleton: a single instance, reached
+through a static reference, that destroys any duplicate created when a scene
+holding another copy loads again. Four services work this way.
+\texttt{GameDataSender} sends records to the web service;
+\texttt{QuadrosManager} remembers which painting hangs on which frame;
+\texttt{SceneTransitionManager} keeps the player's position and progress in
+\texttt{MainScene} while a mini-game scene is open; and \texttt{DoorManager}
+keeps count of the castle doors already used. The session identifier needs no
+object at all: it lives in a static property, which Unity does not reset between
+scenes. Everything else belongs to one scene and is rebuilt each time that scene
+loads. Figure~\ref{fig:runtime_architecture} shows the arrangement.
+
+\begin{figure}[H]
+\centering
+\begin{tikzpicture}[
+    font=\footnotesize,
+    scene/.style={draw, rounded corners, minimum width=3.6cm, minimum height=0.62cm, fill=blue!8},
+    svc/.style={draw, minimum width=3.9cm, minimum height=0.62cm, fill=orange!15},
+    ext/.style={draw, cylinder, shape border rotate=90, aspect=0.22, minimum width=2.5cm, minimum height=0.9cm, align=center, fill=green!15},
+    grp/.style={draw, dashed, rounded corners, inner sep=0.25cm}
+]
+\node[scene] (s1) {\texttt{TutorialScene}};
+\node[scene, below=0.18cm of s1] (s2) {\texttt{MainScene}};
+\node[scene, below=0.18cm of s2] (s3) {\texttt{MiniJogoCartas}};
+\node[scene, below=0.18cm of s3] (s4) {\texttt{MiniJogoBugs}};
+\node[scene, below=0.18cm of s4] (s5) {\texttt{MiniJogosRaciocinio}};
+\node[scene, below=0.18cm of s5] (s6) {\texttt{Quadros}};
+\node[grp, fit=(s1)(s6), label={[font=\footnotesize\itshape]above:Scenes (one loaded at a time)}] (scenes) {};
+
+\node[svc, right=1.6cm of s2, yshift=0.35cm] (gds) {\texttt{GameDataSender}};
+\node[svc, below=0.18cm of gds] (qm) {\texttt{QuadrosManager}};
+\node[svc, below=0.18cm of qm] (stm) {\texttt{SceneTransitionManager}};
+\node[svc, below=0.18cm of stm] (dm) {\texttt{DoorManager}};
+\node[svc, below=0.18cm of dm, fill=yellow!20] (pid) {\texttt{PlayerID} (static)};
+\node[grp, fit=(gds)(pid), label={[font=\footnotesize\itshape]above:Persistent across scenes}] (svcs) {};
+
+\node[ext, right=2.3cm of gds] (api) {Metrics\\web service};
+\node[ext, below=1.0cm of api] (sheet) {Google\\Sheet};
+
+\draw[->, thick] (scenes.east |- svcs.west) -- node[above, font=\scriptsize]{use} (svcs.west);
+\draw[->, thick] (svcs.east |- gds.east) -- node[above, font=\scriptsize]{\acs{HTTP} \texttt{POST}} node[below, font=\scriptsize]{\acs{JSON}} (api.west);
+\draw[->, thick] (api) -- node[right, font=\scriptsize]{append row} (sheet);
+\end{tikzpicture}
+\caption{Run-time architecture. One scene is loaded at a time; the services on
+the right survive every scene change, and only \texttt{GameDataSender} talks to
+anything outside the game.}
+\label{fig:runtime_architecture}
+\end{figure}
+
+\subsection{Class Structure}
+
+The six timed mini-games share most of their behaviour, and the code is
+organised around that fact. An abstract class, \texttt{MiniGame}, holds
+everything they have in common: showing the interaction prompt when the player
+comes within range, locking the player and freeing the cursor, the instruction
+and results panels, the clock and its display, and switching the navigation aids
+and control list off during the task and back on after it. Each mini-game is a
+subclass that supplies only what is specific to it, through four methods the
+base class calls at fixed points: \texttt{InitializeMiniGame},
+\texttt{OnMiniGameStart}, \texttt{OnMiniGameUpdate} and
+\texttt{OnMiniGameEnd}. This is the Template Method pattern: the base class fixes
+the order of the steps and the subclasses fill them in. A subclass may also
+override \texttt{CloseGameOverPanel} to say what happens after the results, which
+is how \textit{Cards} points the compass to the next door and the three reasoning
+mini-games raise the next wall of the corridor.
+Figure~\ref{fig:class_diagram} shows the hierarchy and the classes it depends on.
+
+\begin{figure}[H]
+\centering
+\begin{tikzpicture}[font=\scriptsize]
+\begin{abstractclass}[text width=6.4cm]{MiniGame}{0,0}
+\attribute{+ finalTimer : float = 180}
+\attribute{+ interactionDistance : float}
+\attribute{\# elapsedTime : float}
+\attribute{+ tutorialPanel, gameOverPanel : GameObject}
+\operation{+ StartMiniGame() : void}
+\operation{+ EndMiniGame() : void}
+\operation{+ LockPlayer() / UnlockPlayer() : void}
+\operation{+ CloseGameOverPanel() : void \{virtual\}}
+\operation[0]{\# InitializeMiniGame() : void}
+\operation[0]{\# OnMiniGameStart() : void}
+\operation[0]{\# OnMiniGameUpdate() : void}
+\operation[0]{\# OnMiniGameEnd() : void}
+\end{abstractclass}
+
+\begin{class}[text width=3.5cm]{GameDataSender}{6.1,0.6}
+\attribute{+ Instance \{static\}}
+\operation{+ SendGameData(type, id, time, data)}
+\end{class}
+\begin{class}[text width=3.5cm]{GameData}{6.1,-1.95}
+\attribute{+ sessionId : string}
+\attribute{+ gameType : string}
+\attribute{+ totalTimeSpent : string}
+\attribute{+ otherData : dictionary}
+\end{class}
+\begin{class}[text width=3.5cm]{PlayerIDGenerator}{6.1,-4.55}
+\attribute{+ PlayerID : string \{static\}}
+\end{class}
+
+\tikzset{hud/.style={draw, fill=white, minimum width=2.7cm, minimum height=0.55cm, font=\scriptsize\bfseries}}
+\node[hud] (hud1) at (-5.9,-0.6) {CompassBar};
+\node[hud] (hud2) at (-5.9,-1.4) {arrow\_waypoints};
+\node[hud] (hud3) at (-5.9,-2.2) {UsagesController};
+\node[hud] (hud4) at (-5.9,-3.0) {Pause};
+
+\begin{class}[text width=2.4cm, font=\fontsize{7}{8}\selectfont]{CardMiniGame}{-6.375,-6.6}
+\inherit{MiniGame}
+\end{class}
+\begin{class}[text width=2.4cm, font=\fontsize{7}{8}\selectfont]{BugsMiniGame}{-3.825,-6.6}
+\inherit{MiniGame}
+\end{class}
+\begin{class}[text width=2.4cm, font=\fontsize{7}{8}\selectfont]{ImagensMiniGame}{-1.275,-6.6}
+\inherit{MiniGame}
+\end{class}
+\begin{class}[text width=2.4cm, font=\fontsize{7}{8}\selectfont]{SequenciaMiniGame}{1.275,-6.6}
+\inherit{MiniGame}
+\end{class}
+\begin{class}[text width=2.4cm, font=\fontsize{7}{8}\selectfont]{SinonimosMiniGame}{3.825,-6.6}
+\inherit{MiniGame}
+\end{class}
+\begin{class}[text width=2.4cm, font=\fontsize{7}{8}\selectfont]{QuadrosMiniGame}{6.375,-6.6}
+\inherit{MiniGame}
+\end{class}
+
+\node[font=\scriptsize\itshape, below=0.05cm of CardMiniGame.south] {Cards};
+\node[font=\scriptsize\itshape, below=0.05cm of BugsMiniGame.south] {Computer Bugs};
+\node[font=\scriptsize\itshape, below=0.05cm of ImagensMiniGame.south] {Symbols};
+\node[font=\scriptsize\itshape, below=0.05cm of SequenciaMiniGame.south] {Letters};
+\node[font=\scriptsize\itshape, below=0.05cm of SinonimosMiniGame.south] {Synonyms};
+\node[font=\scriptsize\itshape, below=0.05cm of QuadrosMiniGame.south] {Paintings};
+
+\draw[umlcd style, ->] (MiniGame.west |- hud1.east) -- node[above]{toggles} (hud1.east);
+\draw[umlcd style, ->] (MiniGame.west |- hud2.east) -- (hud2.east);
+\draw[umlcd style, ->] (MiniGame.west |- hud3.east) -- (hud3.east);
+\draw[umlcd style, ->] (MiniGame.west |- hud4.east) -- (hud4.east);
+\draw[umlcd style dashed line, ->] (MiniGame.east |- GameDataSender.west) -- node[above, pos=0.4]{sends} (GameDataSender.west);
+\draw[umlcd style dashed line, ->] (GameDataSender.south) -- node[right]{creates} (GameData.north);
+\draw[umlcd style dashed line, ->] (MiniGame.east |- PlayerIDGenerator.west) -- node[above, pos=0.4]{reads id} (PlayerIDGenerator.west);
+\end{tikzpicture}
+\caption{Class diagram of the timed mini-games. The six subclasses implement the
+four abstract hooks of \texttt{MiniGame} (in italics); the base class drives the
+navigation aids, and each subclass sends its own record through
+\texttt{GameDataSender}. All classes shown are Unity components.}
+\label{fig:class_diagram}
+\end{figure}
+
+\textit{Prison} is the one mini-game of the author's that is not a subclass of
+\texttt{MiniGame}, and deliberately so. It has no instruction panel, no results
+panel and no time limit, which are three of the four things the base class
+exists to provide, so it is assembled instead from three small components: a
+keypad that generates and checks the exit code and sends the record
+(\texttt{Keypad}), the burning of the rope that ties the player's hands
+(\texttt{BurnRope}), and a trigger in the cell that starts the clock
+(\texttt{TimerStartTrigger}).
+
+The colleague's activities use a parallel structure for objects the player can
+handle. A base class, \texttt{InteractableScript}, gives every interactive object
+up to three actions, each with its own on-screen prompt; doors, chairs, the
+beach ball, the parasol, the ice box and the rocks are subclasses that override
+the actions they support. The object the player is looking at is chosen among
+those within reach as the one whose direction from the camera makes the smallest
+angle with the line of sight, provided the cosine of that angle exceeds 0.98,
+roughly eleven degrees.
+
+Table~\ref{tab:classes} lists the main classes of the build by area, with what
+each is responsible for and who wrote it.
+
+\begin{table}[H]
+\centering
+\footnotesize
+\caption{Main classes of the build, their responsibility, and their author.
+A: the author. C: the colleague. A+C: both. T: third-party asset.}
+\label{tab:classes}
+\begin{tabular}{|L{5.0cm}|L{8.0cm}|L{1.3cm}|}
+\hline
+Classes & Responsibility & Author \\
+\hline
+\multicolumn{3}{|l|}{\textit{Framework}} \\
+\hline
+\texttt{MiniGame} & Abstract base of the six timed mini-games & A+C \\
+\hline
+\texttt{InteractableScript}, \texttt{PickupObjects} & Interaction framework of the tutorial and \texttt{MainScene} & A+C \\
+\hline
+\texttt{DoorManager}, \texttt{SoundManager}, \texttt{ShowInstructions}, \texttt{HintSystem} & Castle doors, audio, instruction panels, hints & A+C \\
+\hline
+\texttt{GameDataSender}, \texttt{GameData}, \texttt{PlayerIDGenerator} & Session identifier; serialising and sending records & C \\
+\hline
+\texttt{SceneTransitionManager}, \texttt{GameTimer} & Scene loading and player state; global clock & C \\
+\hline
+\texttt{CompassBar}, \texttt{arrow\_waypoints}, \texttt{UsagesController}, \texttt{Pause}, \texttt{SettingsMenu}, \texttt{ScreenFader} & Navigation aids, control list, pause and settings menus, fades & A \\
+\hline
+\texttt{PickUpScript}, \texttt{PlayerFootsteps}, \texttt{HighlightOnProximity} & Handling objects, footsteps and highlights in the mini-game scenes & A \\
+\hline
+\texttt{FirstPersonController} & Player movement & T \\
+\hline
+\multicolumn{3}{|l|}{\textit{Mini-games}} \\
+\hline
+\texttt{CardMiniGame}, \texttt{CardSpawner}, \texttt{DropZone}, \texttt{Draggable} & \textit{Cards}; drag and drop adapted from Unity tutorial material & A \\
+\hline
+\texttt{BugsMiniGame}, \texttt{AddButtons}, \texttt{AddSequence} & \textit{Computer Bugs} and the capture cutscene & A \\
+\hline
+\texttt{Keypad}, \texttt{BurnRope}, \texttt{TimerStartTrigger} & \textit{Prison}; \texttt{Keypad} extends a third-party asset & A, T \\
+\hline
+\texttt{ImagensMiniGame} & \textit{Symbols} & A \\
+\hline
+\texttt{SequenciaMiniGame}, \texttt{SequenciaDataSO} & \textit{Letters} and its item bank & A \\
+\hline
+\texttt{SinonimosMiniGame}, \texttt{SinonimoData} & \textit{Synonyms} and its item bank & A \\
+\hline
+\texttt{QuadrosMiniGame}, \texttt{QuadrosManager}, \texttt{Quadro}, \texttt{Pintura}, \texttt{CastlePaintings} & \textit{Paintings}: assignment, inspection and recognition & A \\
+\hline
+\multicolumn{3}{|l|}{\textit{Colleague's activities}} \\
+\hline
+\texttt{TutorialManager}, \texttt{DialogSystem}, \texttt{TutorialTestMetrics}, \texttt{Watch} & Tutorial, its obstacle course, and the watch used in \textit{Maze} & C \\
+\hline
+\texttt{BeachMetrics}, \texttt{BeachHints}, \texttt{BirdManager}, \texttt{PlanePath}, \texttt{PlaneShooting}, \texttt{Cutscene} & \textit{Beach} & C \\
+\hline
+\texttt{Maze}, \texttt{MazePathFinder}, \texttt{MazeDebugger} & \textit{Maze} & C \\
+\hline
+\end{tabular}
+\end{table}
+
+\subsection{The Mini-Game Life Cycle}
+
+Every timed mini-game goes through the same five states, which
+Figure~\ref{fig:minigame_states} shows. While the player is out of range the
+mini-game waits. Thirty seconds after the scene opens a quiet background sound
+starts, and if the player has still not engaged, the particle effects around
+the mini-game grow, to draw the player towards it. Within range, an on-screen prompt invites the player to press
+\texttt{E}. Doing so locks the player in place, frees the cursor, hides the
+navigation aids, and opens the instruction panel. The clock does not run while
+the panel is open (FR2), and starts only when the player presses the start
+button on it. The task then runs until the clock reaches the limit of 180\,s or
+the mini-game runs out of items, whichever comes first (FR3). At that point the
+mini-game sends its record and shows the results panel; closing the panel frees
+the player and restores the navigation aids. A flag set when the player first
+presses \texttt{E} keeps the mini-game from being played a second time.
+
+\begin{figure}[H]
+\centering
+\begin{tikzpicture}[
+    font=\footnotesize, >=latex, thick,
+    st/.style={draw, rounded corners=6pt, minimum width=2.25cm, minimum height=0.9cm, align=center, fill=blue!8},
+    lbl/.style={font=\scriptsize, align=center}
+]
+\node[circle, fill=black, inner sep=2.5pt] (ini) {};
+\node[st, right=0.55cm of ini] (wait) {Waiting};
+\node[st, right=1.75cm of wait] (intro) {Introduction};
+\node[st, right=1.75cm of intro] (run) {Running};
+\node[st, below=1.55cm of run] (res) {Results};
+\node[st, left=2.3cm of res] (done) {Finished};
+\node[circle, draw, inner sep=2.5pt, left=0.55cm of done] (fin) {};
+\node[circle, fill=black, inner sep=1.5pt] at (fin) {};
+
+\draw[->] (ini) -- (wait);
+\draw[->] (wait) -- node[lbl, above]{\texttt{E} within\\range} node[lbl, below]{lock player} (intro);
+\draw[->] (intro) -- node[lbl, above]{start\\button} node[lbl, below]{start clock} (run);
+\draw[->] (run) -- node[lbl, right]{$t \geq 180$\,s\\or no items left\\/ send record} (res);
+\draw[->] (res) -- node[lbl, above]{close panel} node[lbl, below]{unlock player} (done);
+\draw[->] (done) -- (fin);
+\draw[->] (wait.north) .. controls +(0.35,0.9) and +(-0.35,0.9) .. node[lbl, above]{30\,s idle / effects grow} (wait.north east);
+\draw[->] (run.north) .. controls +(0.35,0.9) and +(-0.35,0.9) .. node[lbl, above]{answer / feedback 0.5\,s} (run.north east);
+\end{tikzpicture}
+\caption{State diagram of a timed mini-game, as implemented by \texttt{MiniGame}.}
+\label{fig:minigame_states}
+\end{figure}
+
+Figure~\ref{fig:minigame_sequence} follows the same life cycle as a sequence of
+calls, from the player's first key press to the row that appears in the
+spreadsheet.
+
+\begin{figure}[H]
+\centering
+\scriptsize
+\begin{sequencediagram}
+\newthread[white]{p}{Player}
+\newinst[0.9]{mg}{:MiniGame subclass}
+\newinst[1.1]{gds}{:GameDataSender}
+\newinst[0.9]{ws}{Web service}
+\newinst[0.5]{gs}{Google Sheet}
+
+\begin{call}{p}{press E}{mg}{instruction panel}
+\begin{callself}{mg}{LockPlayer()}{}
+\end{callself}
+\end{call}
+\begin{call}{p}{start button}{mg}{task panel}
+\begin{callself}{mg}{OnMiniGameStart()}{}
+\end{callself}
+\end{call}
+\begin{sdblock}{loop}{until $t \geq 180$\,s or no items left}
+\begin{call}{p}{answer}{mg}{feedback}
+\end{call}
+\end{sdblock}
+\begin{callself}{mg}{EndMiniGame()}{}
+\end{callself}
+\begin{call}{mg}{SendGameData(\dots)}{gds}{}
+\mess{gds}{POST /metrics}{ws}
+\end{call}
+\mess{ws}{append row}{gs}
+\mess{mg}{results panel}{p}
+\begin{call}{p}{close}{mg}{}
+\begin{callself}{mg}{UnlockPlayer()}{}
+\end{callself}
+\end{call}
+\end{sequencediagram}
+\caption{Sequence diagram of one timed mini-game, from the first key press to
+the record reaching the spreadsheet. The request is asynchronous: the game does
+not wait for the reply before showing the results.}
+\label{fig:minigame_sequence}
+\end{figure}
+
+\subsection{Data Logging}
+\label{sec:data_logging}
+
+Each activity sends one record, once, when it ends (FR5). The record is a
+\ac{JSON} object with four fields: the session identifier, the activity's name,
+the time spent in seconds, and a dictionary holding whatever that activity
+measures. A record from \textit{Cards}, for example, reads:
+
+\begin{verbatim}
+{"sessionId": "user18092025152115957", "gameType": "Cards",
+ "totalTimeSpent": "180.00",
+ "otherData": {"Levels Completed": 5, "Final Level": 6,
+               "Correct Attempts": 6, "Wrong Attempts": 11}}
+\end{verbatim}
+
+The session identifier is created once, when the tutorial loads, as the word
+\texttt{user} followed by the date and time to the second and a random
+three-digit suffix. It carries no personal information, which satisfies FR6,
+and because it contains the date and time it can be matched to the questionnaire
+and the paper sheets by the time each was completed, as
+Section~\ref{sec:architecture} describes. The suffix separates two sessions that
+might start in the same second.
+
+\texttt{GameDataSender} sends the record as an \ac{HTTP} \texttt{POST} to a small
+web service written by the colleague, which appends it as a row of the shared sheet. The request runs in a coroutine, so play continues while it is
+in flight. A request that fails is reported in the browser console and not
+retried, and there is no local copy to fall back on, because a WebGL build
+cannot write files to the player's disk. An earlier version of
+\texttt{MiniGame} wrote each record to a local file instead, which is why the
+class still declares two methods, \texttt{GetMetrics} and
+\texttt{GetMetricHeaders}, that the WebGL version no longer uses. Sessions with a missing
+or incomplete record were discarded during data preparation, as
+Section~\ref{sec:results} describes. Table~\ref{tab:records} lists the fields each activity sends.
+
+\begin{table}[H]
+\centering
+\footnotesize
+\caption{Records sent by each activity. Every record also carries the session
+identifier and the time spent.}
+\label{tab:records}
+\begin{tabular}{|L{2.3cm}|L{3.7cm}|L{8.6cm}|}
+\hline
+Activity & Sent by & Fields in \texttt{otherData} \\
+\hline
+Tutorial & \texttt{TutorialTestMetrics} & Idle time, walking time, running time \\
+\hline
+\textit{Beach} & \texttt{BeachMetrics} & Objective completed, time spent, idle time, distance travelled, items picked up, thrown and dropped, other interactions \\
+\hline
+\textit{Maze} & \texttt{Maze} & Time on the ideal path, watch uses, time in the watch, idle time, time reading instructions \\
+\hline
+\textit{Cards} & \texttt{CardMiniGame} & Levels completed, final level, correct attempts, wrong attempts \\
+\hline
+\textit{Computer Bugs} & \texttt{BugsMiniGame} & Levels completed, final level, correct attempts, wrong attempts, attempts skipped \\
+\hline
+\textit{Prison} & \texttt{Keypad} & Exit code, attempts until correct, time until free of the shackles \\
+\hline
+\textit{Symbols}, \textit{Letters}, \textit{Synonyms} & their subclasses & Correct attempts, wrong attempts \\
+\hline
+\textit{Paintings} & \texttt{QuadrosMiniGame} & Correct attempts, wrong attempts, missed paintings \\
+\hline
+\end{tabular}
+\end{table}
+
+\section{The Mini-Games as Built}
+\label{sec:minigames_built}
+
+This section specifies each of the seven mini-games implemented by the author:
+the content it draws on, how a trial is generated and scored, how difficulty
+changes, when it ends, and what it writes to the log. What each one asks the
+player to do, and which construct it targets, is set out in
+Section~\ref{sec:minigames} and is not repeated here.
 
 Six of the seven run to a three-minute cap; \textit{Prison} is the only one
 without a limit, and \textit{Paintings}, which is interleaved through the
@@ -1951,10 +2450,9 @@ throughout: having no levels and no fixed number of attempts, it records the
 time taken to free the shackles, the attempts needed before the exit code was
 right, and the total time to escape.
 
-Every one of those variables is stored as an integer, whether it counts attempts,
-levels, or seconds. That keeps the exported data usable without any further
-conversion, which is what allowed the thirty sessions to reach the analysis with
-no manual scoring step at all. Annex~\ref{app:game} lists what every session
+Counts are stored as integers and times as seconds, so the exported data are
+usable without any further conversion, which is what allowed the thirty sessions
+to reach the analysis with no manual scoring step at all. Annex~\ref{app:game} lists what every session
 recorded.
 
 Table~\ref{tab:minigames_overview} summarises the construct each mini-game
@@ -1988,6 +2486,161 @@ Paintings & Delayed recognition memory & 3 min & Correct/incorrect identificatio
 \hline
 \end{tabular}
 \end{table}
+
+Table~\ref{tab:minigame_parameters} sets out the parameters of the six timed
+mini-games, and the subsections that follow describe each one in turn. All the
+values given are those configured in the build the participants played.
+
+\begin{table}[H]
+\centering
+\footnotesize
+\caption{Parameters of the six timed mini-games.}
+\label{tab:minigame_parameters}
+\begin{tabular}{|L{1.7cm}|L{2.6cm}|L{4.6cm}|L{3.2cm}|L{2.0cm}|}
+\hline
+Mini-game & Item bank & One trial & Difficulty & Ends at \\
+\hline
+\textit{Cards} & 10 Chinese characters & Memorise a sequence for 5\,s, then rebuild it from all 10 & One card more after each correct sequence & 180\,s \\
+\hline
+\textit{Computer Bugs} & 8 orientations of one glyph & Find the one copy of a target sequence in a row of buttons & Longer target, more buttons (Equation~\ref{eq:bugs_levels}) & 180\,s \\
+\hline
+\textit{Symbols} & 20 symbols & Select every mirrored copy among six rotated ones & Constant & 180\,s or 20 trials \\
+\hline
+\textit{Letters} & 30 sequences & Choose the next letter among nine & Constant & 180\,s or 30 trials \\
+\hline
+\textit{Synonyms} & 50 words & Choose the synonym among four & Constant & 180\,s or 50 trials \\
+\hline
+\textit{Paintings} & 16 paintings, 4 hung & Select every painting seen among all 16 & Constant & 180\,s or confirmation \\
+\hline
+\end{tabular}
+\end{table}
+
+\subsection{\textit{Cards}}
+
+The item bank holds ten images of Chinese characters. A trial
+draws a sequence of distinct characters at random and shows it for five seconds,
+after which it disappears. All ten characters are shown below the playing area,
+and the player drags them into it in the order they appeared, then submits. The
+submission is correct only if it has the right number of cards and every card is
+in its place. The first trial has one card, and each correct submission adds
+another; an incorrect one keeps the length and draws a new sequence. A coloured
+panel gives the verdict for half a second before the next trial.
+
+\subsection{\textit{Computer Bugs}}
+
+The glyph is a square with a stem, in eight orientations: four along the axes
+and four on the diagonals. A trial shows a target sequence of $L$ glyphs and a
+row of $N$ buttons, wrapped on screen as a grid, and asks for the first button
+of the one place where the target appears. Hovering highlights the $L$ buttons
+that would be chosen. A trial is generated in four steps:
+
+\begin{enumerate}
+    \item draw each of the $L$ target glyphs at random from the eight;
+    \item draw an offset $s$ uniformly from $\{0, \dots, N-L\}$ and place the
+          target on buttons $s$ to $s+L-1$;
+    \item fill every other button with a random glyph, redrawing it, up to
+          twenty times, whenever it would complete a second copy of the target
+          ending on that button;
+    \item make the button just after the target differ from the target's first
+          glyph.
+\end{enumerate}
+
+\noindent The redrawing makes a second copy of the target unlikely rather than
+impossible. Only a click on button $s$ counts
+as correct. A skip button moves on to a new trial and counts as both a wrong
+attempt and a skipped one. After $k$ correct trials the next trial has
+
+\begin{equation}
+\label{eq:bugs_levels}
+L(k) =
+\begin{cases}
+1, & k < 4,\\
+2, & 4 \leq k < 7,\\
+3, & 7 \leq k < 10,\\
+4, & k \geq 10,
+\end{cases}
+\qquad
+N(k) =
+\begin{cases}
+10, & k \leq 1,\\
+10 + 5(k-1), & 2 \leq k < 4,\\
+25 + 5(k-4), & 4 \leq k < 7,\\
+40 + 10(k-7), & 7 \leq k < 10,\\
+\min\bigl(90,\ 70 + 10(k-10)\bigr), & k \geq 10,
+\end{cases}
+\end{equation}
+
+\noindent so the target grows by one glyph every three levels and the row grows
+from ten buttons to a ceiling of ninety. An incorrect trial keeps $k$ and draws
+a new row.
+
+\subsection{\textit{Prison}}
+
+\textit{Prison} begins at the end of \textit{Computer Bugs}: a soldier appears
+in a cutscene, the screen fades to black, and the player wakes in a cell with
+the hands tied. The clock starts when the player crosses a trigger placed in
+the cell. To free the hands the player must find what will burn through the
+rope and use it, pressing \texttt{E} within two metres; the rope burns for a few seconds and the hands come free. The
+time at which the player pressed \texttt{E} is recorded as the time to free the
+shackles.
+
+The exit code is generated when the scene loads. Four statues, a lion, a knight,
+a bear and a gargoyle, have their positions along the room shuffled, and each
+is given a different digit drawn at random from zero to nine. Four panels each show
+one statue and, faintly, its digit. The code is the four
+digits read in the order in which the statues stand. The keypad accepts four
+digits and a confirmation; a wrong code shows \textit{Denied} and clears the
+display, and the right one shows \textit{Granted}, sends the record and, after
+a second and a half, returns the player to the castle. The record holds the
+code itself, the number of attempts including the correct one, the time to free
+the shackles, and the total time from the start of the clock.
+
+\subsection{\textit{Symbols}}
+
+The twenty symbols are shuffled at the start, and each is used for one trial.
+The symbol appears upright on the left; on the right are six copies of it, each
+rotated by a different multiple of 30\textdegree{} between 30\textdegree{} and
+330\textdegree{}, and each mirrored with probability one half. The player
+selects every mirrored copy, and the trial is correct only if the selection is
+exactly the set of mirrored copies. In the rare trial where none is mirrored,
+one time in sixty-four, the correct answer is to confirm with nothing selected.
+
+\subsection{\textit{Letters}}
+
+Each of the thirty items is a letter sequence and the letter that continues it,
+stored as a data asset so that items can be changed without touching the code.
+The items are shuffled at the start. The sequence appears with a blinking cursor
+where the next letter goes, and nine letter buttons below it offer the correct
+letter and eight others drawn at random without repetition, in random order. The
+chosen letter is shown in place for one second before the verdict, so that the
+player sees the completed sequence.
+
+\subsection{\textit{Synonyms}}
+
+Each of the fifty items is a Portuguese word, four options, and the correct one.
+Items and options are both shuffled. One click answers the item and the next
+appears at once. Fifty items was enough for most participants but not all:
+eight of the thirty answered every item before the three minutes were up.
+
+\subsection{\textit{Paintings}}
+
+The bank holds sixteen paintings, each with a title, a short description, a
+painter and a year. At the start of the session \texttt{QuadrosManager} shuffles
+them once. Whenever a scene loads, each frame in it asks the manager for its
+painting, and the manager hands out the next one not yet used, or the same one
+again if the frame has asked before, so a painting stays on its frame however
+many times the scene is visited. Four frames hang along the route, one in each
+of the second to fifth scenes of Table~\ref{tab:scenes}, so every participant
+sees four paintings. Looking at a frame from within two metres and pressing
+\texttt{E} opens a panel with the painting's details and holds the player still
+while it is open.
+
+The recognition phase shows all sixteen paintings as buttons, with a counter of
+how many are selected out of four. The confirmation button appears once at least
+four are selected. A selected painting that was hung counts as correct; a hung
+painting left unselected counts as missed. A wrong attempt is either a
+selected painting that was not hung or a hung painting that was missed, so every
+missed painting is counted twice: once as missed and once as wrong.
 
 
 \begin{figure}[bp]
@@ -2066,6 +2719,7 @@ Chapter~\ref{chap:evaluation} possible at all.
 
 
 \section{Technical Testing (Bugs and Quality of Life Improvements)}
+\label{sec:testing}
 
 The system went through repeated rounds of testing before it was used with
 participants, in two forms. Internal playtesting during development caught
