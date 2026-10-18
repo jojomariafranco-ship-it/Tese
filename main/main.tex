@@ -32,6 +32,7 @@
   \fbox{\parbox[c][#1][c]{\dimexpr\linewidth-2\fboxsep-2\fboxrule}{\centering\footnotesize\itshape #2}}}
 %
 \usetikzlibrary{shapes.geometric, positioning}
+\usepackage{placeins}
 \usepackage{array}
 \newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}
 \usepackage{pgf-umlcd}
@@ -1870,12 +1871,6 @@ by both. Table~\ref{tab:classes} records the authorship of each part of the code
 \section{Requirements}
 \label{sec:requirements}
 
-The requirements follow from the study design of Chapter~\ref{chap:architecture}
-and from the conditions under which the sessions were run.
-Table~\ref{tab:requirements} lists them, each with the reason it exists. The
-functional requirements state what the system does; the non-functional ones
-state the conditions it does it under.
-
 \begin{table}[H]
 \centering
 \small
@@ -1921,6 +1916,14 @@ NFR6 & The interface is in English; \textit{Synonyms} is in Portuguese. & The sa
 \hline
 \end{tabular}
 \end{table}
+
+The requirements follow from the study design of Chapter~\ref{chap:architecture}
+and from the conditions under which the sessions were run.
+Table~\ref{tab:requirements} lists them, each with the reason it exists. The
+functional requirements state what the system does; the non-functional ones
+state the conditions it does it under.
+
+\FloatBarrier
 
 \section{Development in Unity and Core Features}
 \label{sec:development}
@@ -2005,50 +2008,60 @@ Figures~\ref{fig:ui_general} to~\ref{fig:ui_results} show these elements as the 
 \caption[A typical gameplay screen]{A typical gameplay screen. The compass runs along the top, the objective panel sits on the left, and the control list stays in the bottom corner. This is what the player sees for most of the session when out of the minigames.}
 \label{fig:ui_general}
 \end{figure}
+
 \begin{figure}[tbp]
 \centering
 \includegraphics[width=0.92\textwidth]{ImagemCB.png}
 \caption[The compass bar]{The compass bar, the default orientation aid. 1.~Objective marker with the distance to it. 2.~Cardinal heading.}
 \label{fig:ui_compass}
 \end{figure}
+
 \begin{figure}[tbp]
 \centering
 \includegraphics[width=0.92\textwidth]{ImageNavigationalArrow.png}
 \caption[The navigational arrow]{The navigational arrow, offered as an alternative to the compass from the settings menu. 3.~Arrow pointing at the current objective.}
 \label{fig:ui_arrow}
 \end{figure}
+
 \begin{figure}[tbp]
 \centering
 \includegraphics[width=0.36\textwidth]{ImageControllKeys.png}
 \caption[The on-screen control list]{The on-screen control list. 1.~Pause menu, movement, jump, run, and focus, shown whenever the player is controlling the character so that the scheme never has to be recalled from the tutorial.}
 \label{fig:ui_controls}
 \end{figure}
+
 \begin{figure}[tbp]
 \centering
 \includegraphics[width=0.80\textwidth]{imagemControlosObjeto.png}
 \caption[Picking up and using an object]{Picking up and using an object. 1.~An object that can be taken. 2.~The actions available while holding it.}
 \label{fig:ui_object}
 \end{figure}
+
 \begin{figure}[tbp]
 \centering
 \includegraphics[width=0.52\textwidth]{ImageCurrentObjective.png}
 \caption[The objective panel]{The objective panel. 1.~The current objective, shown while the player moves through the environment, which removes the memory load of tracking the task while performing it.}
 \label{fig:ui_objective}
 \end{figure}
+
 \begin{figure}[tbp]
+\begin{minipage}[t]{0.485\textwidth}
 \centering
-\includegraphics[width=0.86\textwidth]{ImagemMiniGameTutorial.png}
+\captionsetup{width=\linewidth}
+\includegraphics[width=\linewidth,height=4.6cm,keepaspectratio]{ImagemMiniGameTutorial.png}
 \caption[A mini-game introduction screen]{A mini-game introduction screen, the first of the three phases every mini-game follows. 1.~The rules of the task. 2.~A short looping video showing how the task plays out. 3.~Button to begin. The timer starts only afterwards, so no measured performance reflects reading the instructions.}
 \label{fig:ui_intro}
-\end{figure}
-\clearpage
-
-\begin{figure}[t]
+\end{minipage}\hfill
+\begin{minipage}[t]{0.485\textwidth}
 \centering
-\includegraphics[width=0.86\textwidth]{ImageAfterMissionResults.png}
+\captionsetup{width=\linewidth}
+\includegraphics[width=\linewidth,height=4.6cm,keepaspectratio]{ImageAfterMissionResults.png}
 \caption[A mini-game results screen]{A mini-game results screen, the third phase. 1.~Levels completed. 2.~Correct and incorrect attempts. 3.~Button to leave.}
 \label{fig:ui_results}
+\end{minipage}
 \end{figure}
+
+\FloatBarrier
 
 \section{Game Design}
 \label{sec:game_design}
@@ -2151,89 +2164,85 @@ Scene numbers are those of Table~\ref{tab:scenes}.}
 
 \subsection{Level Maps}
 
-Figures~\ref{fig:maps_outdoor} and~\ref{fig:maps_castle} show every level from
-above, as laid out in the editor. Where a scene holds more than one activity,
-the activities sit in different parts of the same map.
-
-\begin{figure}[H]
+\begin{figure}[tbp]
 \centering
-\begin{minipage}[t]{0.485\textwidth}
+\begin{minipage}[t]{0.32\textwidth}
 \centering
-\includegraphics[width=\linewidth]{ImagensSceneseQuartos/Tutorial.png}\\[0.5ex]
+\includegraphics[width=\linewidth,height=2.55cm,keepaspectratio]{ImagensSceneseQuartos/Tutorial.png}\\[0.3ex]
 \footnotesize (a) Training camp
 \end{minipage}\hfill
-\begin{minipage}[t]{0.485\textwidth}
+\begin{minipage}[t]{0.32\textwidth}
 \centering
-\includegraphics[width=\linewidth]{ImagensSceneseQuartos/TutorialCorrida.png}\\[0.5ex]
+\includegraphics[width=\linewidth,height=2.55cm,keepaspectratio]{ImagensSceneseQuartos/TutorialCorrida.png}\\[0.3ex]
 \footnotesize (b) Obstacle course
-\end{minipage}
-
-\vspace{1.2ex}
-\begin{minipage}[t]{0.485\textwidth}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.32\textwidth}
 \centering
-\includegraphics[width=\linewidth]{ImagensSceneseQuartos/Beach.png}\\[0.5ex]
+\includegraphics[width=\linewidth,height=2.55cm,keepaspectratio]{ImagensSceneseQuartos/Beach.png}\\[0.3ex]
 \footnotesize (c) Beach
-\end{minipage}\hfill
-\begin{minipage}[t]{0.485\textwidth}
+\end{minipage}
+
+\vspace{1ex}
+\begin{minipage}[t]{0.32\textwidth}
 \centering
-\includegraphics[width=\linewidth]{ImagensSceneseQuartos/Maze.png}\\[0.5ex]
+\includegraphics[width=\linewidth,height=2.55cm,keepaspectratio]{ImagensSceneseQuartos/Maze.png}\\[0.3ex]
 \footnotesize (d) Maze
+\end{minipage}\hfill
+\begin{minipage}[t]{0.32\textwidth}
+\centering
+\includegraphics[width=\linewidth,height=2.55cm,keepaspectratio]{ImagensSceneseQuartos/Castle.png}\\[0.3ex]
+\footnotesize (e) Castle
+\end{minipage}\hfill
+\begin{minipage}[t]{0.32\textwidth}
+\centering
+\includegraphics[width=\linewidth,height=2.55cm,keepaspectratio]{ImagensSceneseQuartos/Cartas.png}\\[0.3ex]
+\footnotesize (f) \textit{Cards}
 \end{minipage}
-\caption{The outdoor levels. (a) The training camp where the tutorial takes
-place, with tents, a jeep and sandbag trenches. (b) The obstacle course that
-closes the tutorial, a winding track bounded by sandbags and blocked by tyres,
-crates and vehicles. (c) The beach, with the objects the player can handle and,
-on the right, the flock of birds that brings the aircraft down. (d) The hedge
-maze, whose exit leads to the castle. None of the four was built by the author.}
-\label{fig:maps_outdoor}
+
+\vspace{1ex}
+\begin{minipage}[t]{0.32\textwidth}
+\centering
+\includegraphics[width=\linewidth,height=2.55cm,keepaspectratio]{ImagensSceneseQuartos/Bugs.png}\\[0.3ex]
+\footnotesize (g) \textit{Computer Bugs}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.32\textwidth}
+\centering
+\includegraphics[width=\linewidth,height=2.55cm,keepaspectratio]{ImagensSceneseQuartos/Prisao.png}\\[0.3ex]
+\footnotesize (h) \textit{Prison}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.32\textwidth}
+\centering
+\includegraphics[width=\linewidth,height=2.55cm,keepaspectratio]{ImagensSceneseQuartos/CorredorRaciocinio.png}\\[0.3ex]
+\footnotesize (i) Reasoning corridor
+\end{minipage}
+
+\vspace{1ex}
+\begin{minipage}[t]{0.32\textwidth}
+\centering
+\includegraphics[width=\linewidth,height=2.55cm,keepaspectratio]{ImagensSceneseQuartos/Quadros.png}\\[0.3ex]
+\footnotesize (j) \textit{Paintings}
+\end{minipage}
+\caption{The levels seen from above. Outdoors, none of them built by the author:
+(a) the training camp where the tutorial takes place, with tents, a jeep and
+sandbag trenches; (b) the obstacle course that closes the tutorial, a winding
+track blocked by tyres, crates and vehicles; (c) the beach, with the objects the
+player can handle and, on the right, the flock of birds that brings the aircraft
+down; (d) the hedge maze, whose exit leads to the castle. The castle and its
+rooms: (e) the castle with the roof removed, its corridors, hall and doors;
+(f) the cellar of \textit{Cards}, with the second painting on the right-hand
+wall; (g) the room of \textit{Computer Bugs}, with the computer at the back;
+(h) the cell of \textit{Prison}, with the statue clues on the walls and the
+barred door with the keypad; (i) the corridor of \textit{Symbols},
+\textit{Letters} and \textit{Synonyms}, closed by the three walls that rise one
+by one; (j) the final room, where the paintings are recognised.}
+\label{fig:maps}
 \end{figure}
 
-\begin{figure}[H]
-\centering
-\begin{minipage}[t]{0.485\textwidth}
-\centering
-\includegraphics[width=\linewidth]{ImagensSceneseQuartos/Castle.png}\\[0.5ex]
-\footnotesize (a) Castle
-\end{minipage}\hfill
-\begin{minipage}[t]{0.485\textwidth}
-\centering
-\includegraphics[width=\linewidth]{ImagensSceneseQuartos/Cartas.png}\\[0.5ex]
-\footnotesize (b) \textit{Cards}
-\end{minipage}
+Figure~\ref{fig:maps} shows every level from above, as laid out in the
+editor. Where a scene holds more than one activity, the activities sit in
+different parts of the same map.
 
-\vspace{1.2ex}
-\begin{minipage}[t]{0.485\textwidth}
-\centering
-\includegraphics[width=\linewidth]{ImagensSceneseQuartos/Bugs.png}\\[0.5ex]
-\footnotesize (c) \textit{Computer Bugs}
-\end{minipage}\hfill
-\begin{minipage}[t]{0.485\textwidth}
-\centering
-\includegraphics[width=\linewidth]{ImagensSceneseQuartos/Prisao.png}\\[0.5ex]
-\footnotesize (d) \textit{Prison}
-\end{minipage}
-
-\vspace{1.2ex}
-\begin{minipage}[t]{0.485\textwidth}
-\centering
-\includegraphics[width=\linewidth]{ImagensSceneseQuartos/CorredorRaciocinio.png}\\[0.5ex]
-\footnotesize (e) Reasoning corridor
-\end{minipage}\hfill
-\begin{minipage}[t]{0.485\textwidth}
-\centering
-\includegraphics[width=\linewidth]{ImagensSceneseQuartos/Quadros.png}\\[0.5ex]
-\footnotesize (f) \textit{Paintings}
-\end{minipage}
-\caption{The castle and its rooms. (a) The castle seen from above with the roof
-removed: the corridors, the hall, and the doors to the mini-game rooms. (b) The
-cellar of \textit{Cards}, with the second painting on the right-hand wall. (c)
-The room of \textit{Computer Bugs}, with the computer at the back. (d) The cell
-of \textit{Prison}: the statue clues on the walls and the barred door with the
-keypad. (e) The corridor of \textit{Symbols}, \textit{Letters} and
-\textit{Synonyms}, closed by the three walls that rise one by one. (f) The final
-room, where the paintings are recognised.}
-\label{fig:maps_castle}
-\end{figure}
+\FloatBarrier
 
 \section{Software Architecture}
 \label{sec:software_architecture}
@@ -2308,6 +2317,15 @@ override \texttt{CloseGameOverPanel} to say what happens after the results, whic
 is how \textit{Cards} points the compass to the next door and the three reasoning
 mini-games raise the next wall of the corridor.
 Figure~\ref{fig:class_diagram} shows the hierarchy and the classes it depends on.
+
+\textit{Prison} is the one mini-game of the author's that is not a subclass of
+\texttt{MiniGame}, and deliberately so. It has no instruction panel, no results
+panel and no time limit, which are three of the four things the base class
+exists to provide, so it is assembled instead from three small components: a
+keypad that generates and checks the exit code and sends the record
+(\texttt{Keypad}), the burning of the rope that ties the player's hands
+(\texttt{BurnRope}), and a trigger in the cell that starts the clock
+(\texttt{TimerStartTrigger}).
 
 \begin{figure}[H]
 \centering
@@ -2388,15 +2406,6 @@ navigation aids, and each subclass sends its own record through
 \label{fig:class_diagram}
 \end{figure}
 
-\textit{Prison} is the one mini-game of the author's that is not a subclass of
-\texttt{MiniGame}, and deliberately so. It has no instruction panel, no results
-panel and no time limit, which are three of the four things the base class
-exists to provide, so it is assembled instead from three small components: a
-keypad that generates and checks the exit code and sends the record
-(\texttt{Keypad}), the burning of the rope that ties the player's hands
-(\texttt{BurnRope}), and a trigger in the cell that starts the clock
-(\texttt{TimerStartTrigger}).
-
 The colleague's activities use a parallel structure for objects the player can
 handle. A base class, \texttt{InteractableScript}, gives every interactive object
 up to three actions, each with its own on-screen prompt; doors, chairs, the
@@ -2406,16 +2415,13 @@ those within reach as the one whose direction from the camera makes the smallest
 angle with the line of sight, provided the cosine of that angle exceeds 0.98,
 roughly eleven degrees.
 
-Table~\ref{tab:classes} lists the main classes of the build by area, with what
-each is responsible for and who wrote it.
-
 \begin{table}[H]
 \centering
-\footnotesize
+\scriptsize
 \caption{Main classes of the build, their responsibility, and their author.
 A: the author. C: the colleague. A+C: both. T: third-party asset.}
 \label{tab:classes}
-\begin{tabular}{|L{5.0cm}|L{8.0cm}|L{1.3cm}|}
+\begin{tabular}{|L{7.4cm}|L{6.0cm}|L{1.1cm}|}
 \hline
 Classes & Responsibility & Author \\
 \hline
@@ -2463,6 +2469,9 @@ Classes & Responsibility & Author \\
 \hline
 \end{tabular}
 \end{table}
+
+Table~\ref{tab:classes} lists the main classes of the build by area, with what
+each is responsible for and who wrote it.
 
 \subsection{The Mini-Game Life Cycle}
 
@@ -2517,6 +2526,7 @@ spreadsheet.
 \centering
 \scriptsize
 \begin{sequencediagram}
+\def\unitfactor{0.44}
 \newthread[white]{p}{Player}
 \newinst[0.9]{mg}{:MiniGame subclass}
 \newinst[1.1]{gds}{:GameDataSender}
@@ -2615,6 +2625,8 @@ Tutorial & \texttt{TutorialTestMetrics} & Idle time, walking time, running time 
 \hline
 \end{tabular}
 \end{table}
+
+\FloatBarrier
 
 \section{The Mini-Games as Built}
 \label{sec:minigames_built}
@@ -2828,7 +2840,6 @@ four are selected. A selected painting that was hung counts as correct; a hung
 painting left unselected counts as missed. A wrong attempt is either a
 selected painting that was not hung or a hung painting that was missed.
 
-
 \begin{figure}[H]
 \begin{minipage}[t]{0.485\textwidth}
 \centering
@@ -2845,7 +2856,8 @@ selected painting that was not hung or a hung painting that was missed.
 \label{fig:mg_bugs}
 \end{minipage}
 \end{figure}
-\begin{figure}[H]
+
+\begin{figure}[tbp]
 \begin{minipage}[t]{0.485\textwidth}
 \centering
 \captionsetup{width=\linewidth}
@@ -2861,6 +2873,7 @@ selected painting that was not hung or a hung painting that was missed.
 \label{fig:mg_symbols}
 \end{minipage}
 \end{figure}
+
 \begin{figure}[H]
 \begin{minipage}[t]{0.485\textwidth}
 \centering
@@ -2877,6 +2890,7 @@ selected painting that was not hung or a hung painting that was missed.
 \label{fig:mg_synonyms}
 \end{minipage}
 \end{figure}
+
 \begin{figure}[H]
 \begin{minipage}[t]{0.485\textwidth}
 \centering
@@ -2893,6 +2907,7 @@ selected painting that was not hung or a hung painting that was missed.
 \label{fig:mg_paint_rec}
 \end{minipage}
 \end{figure}
+
 \begin{figure}[H]
 \begin{minipage}[t]{0.485\textwidth}
 \centering
@@ -2909,6 +2924,7 @@ selected painting that was not hung or a hung painting that was missed.
 \label{fig:mg_beach}
 \end{minipage}
 \end{figure}
+
 \begin{figure}[H]
 \centering
 \begin{minipage}[t]{0.485\textwidth}
@@ -2925,6 +2941,7 @@ build could be, but the optimisations described in Section~\ref{sec:development}
 kept the experience fluid in a browser, which is what made the comparison in
 Chapter~\ref{chap:evaluation} possible at all.
 
+\FloatBarrier
 
 \section{Technical Testing (Bugs and Quality of Life Improvements)}
 \label{sec:testing}
@@ -2987,6 +3004,8 @@ Figure~\ref{fig:minimal-testing-loop} shows the cycle that resulted.
 \caption{Simplified testing and refinement cycle.}
 \label{fig:minimal-testing-loop}
 \end{figure}
+
+\FloatBarrier
 
 \chapter{Experimental Evaluation}
 \label{chap:evaluation}
