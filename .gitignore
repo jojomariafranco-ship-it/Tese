@@ -17,3 +17,6 @@
 Thumbs.db
 .DS_Store
 ~$*
+
+# Projeto Unity (3,5 GB): fica fora do git
+Assets/
