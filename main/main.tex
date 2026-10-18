@@ -1851,8 +1851,10 @@ descriptive divisions of the response range.
 This chapter documents how the system was built, in enough detail for it to be
 rebuilt. It starts from the requirements the study placed on the software
 (Section~\ref{sec:requirements}) and the engine, tools and interface chosen to
-meet them (Section~\ref{sec:development}). Section~\ref{sec:software_architecture}
-then sets out the software architecture: the scenes and the services that
+meet them (Section~\ref{sec:development}).
+Section~\ref{sec:game_design} describes the game itself: its narrative, its
+character, and the levels the player moves through.
+Section~\ref{sec:software_architecture} then sets out the software architecture: the scenes and the services that
 outlive them, the class structure, the life cycle every timed mini-game follows,
 and the path a measurement takes from the game to the spreadsheet.
 Section~\ref{sec:minigames_built} specifies each mini-game's content, rules and
@@ -2046,6 +2048,191 @@ Figures~\ref{fig:ui_general} to~\ref{fig:ui_results} show these elements as the 
 \includegraphics[width=0.86\textwidth]{ImageAfterMissionResults.png}
 \caption[A mini-game results screen]{A mini-game results screen, the third phase. 1.~Levels completed. 2.~Correct and incorrect attempts. 3.~Button to leave.}
 \label{fig:ui_results}
+\end{figure}
+
+\section{Game Design}
+\label{sec:game_design}
+
+\subsection{Narrative and Character}
+
+The player is a special agent, an adventurer in the mould of Indiana Jones or of
+Nathan Drake in the \textit{Uncharted} series, who gets out of trouble by
+thinking rather than by force and turns to violence only as a last resort. The
+session is framed as that agent's mission. The game addresses the player as
+\textit{Agent} throughout, and its closing screen sends them on to ``the next
+part of the Assessment'', so the fiction and the evaluation are the same thing
+seen from two sides.
+
+The mission runs as follows. The agent starts in a training camp, where the
+tutorial teaches the controls and ends in a timed obstacle course. Next comes a
+beach, where an aircraft patrols the shore and opens fire. The agent carries no
+weapon, and the way out is to throw an object into a flock of birds, which take
+flight into the aircraft's path and bring it down. A hedge maze leads from the
+beach to a castle, the hub of the rest of the mission. At its entrance a
+briefing warns that paintings of interest hang around the castle and should be
+memorised, which is how \textit{Paintings} is announced. The castle's doors then
+lead in turn to a cellar where a set of cards holds knowledge to be uncovered
+(\textit{Cards}); to a room with a computer enigma to decode (\textit{Computer
+Bugs}), after which a soldier captures the agent, who wakes tied up in a cell
+and has to escape (\textit{Prison}); and to a corridor closed by three walls,
+each of which rises once a reasoning task is solved (\textit{Symbols},
+\textit{Letters} and \textit{Synonyms}). The last door opens on a room where the
+agent picks out the paintings seen along the way, and the mission ends there.
+
+The cast is deliberately small. The agent is the only character the player
+controls, and is seen only as a pair of hands in first person. The opposition is
+impersonal: the aircraft on the beach, whose pilot is never seen, and the soldier
+who makes the capture in a cutscene. No character speaks to the agent;
+instructions arrive through panels and on-screen messages. What the narrative is
+for is to turn a list of tests into one journey, in which every mini-game is an
+obstacle the agent meets on the way rather than a test the participant is set.
+
+\subsection{Level Structure}
+
+The levels form a hub with spokes, which Figure~\ref{fig:level_flow} shows. The
+tutorial has a scene of its own. The beach, the maze and the castle are one
+continuous scene, so that the agent walks from one to the next without a
+loading screen. From the castle, four doors lead to the four mini-game scenes,
+and the first three of them return the agent to the castle, at the point where
+they left it, when their tasks are done.
+
+The order of the rooms is fixed, but the player does not see that it is. The
+$n$-th door the player opens, whichever it is, loads the $n$-th room of a list
+held by \texttt{DoorManager}, and a door once used cannot be opened again. The
+player therefore has the experience of choosing a door, while every participant
+meets the mini-games in the same order (FR1). One painting hangs in the castle
+and one in each of the next three rooms, so the four are seen at intervals
+spread across the whole session.
+
+\begin{figure}[H]
+\centering
+\begin{tikzpicture}[
+    font=\footnotesize, >=latex, thick,
+    lv/.style={draw, rounded corners, minimum width=2.7cm, minimum height=0.95cm, align=center, fill=blue!8},
+    room/.style={draw, rounded corners, minimum width=4.0cm, minimum height=0.95cm, align=center, fill=orange!12},
+    pt/.style={font=\scriptsize\itshape, text=black!70},
+    grp/.style={draw, dashed, rounded corners, inner sep=0.22cm}
+]
+\node[lv] (tut) at (0,-1.0) {Training camp\\ \scriptsize tutorial, obstacle course};
+\node[lv] (beach) at (0,-3.4) {Beach};
+\node[lv] (maze) at (0,-5.5) {Maze};
+\node[lv, minimum width=2.2cm, minimum height=5.9cm] (castle) at (3.9,-5.0) {Castle\\(hub)\\[1ex] \scriptsize\itshape painting 1};
+
+\node[room] (cards) at (8.7,-2.45) {\textit{Cards}\\ \scriptsize\itshape painting 2};
+\node[room] (bugs) at (8.7,-3.95) {\textit{Computer Bugs}, \textit{Prison}\\ \scriptsize\itshape painting 3};
+\node[room] (corr) at (8.7,-5.75) {Corridor: \textit{Symbols},\\ \textit{Letters}, \textit{Synonyms}\\ \scriptsize\itshape painting 4};
+\node[room] (paint) at (8.7,-7.5) {\textit{Paintings}};
+\node[circle, draw, inner sep=2.5pt, right=0.5cm of paint] (fin) {};
+\node[circle, fill=black, inner sep=1.5pt] at (fin) {};
+
+\node[grp, fit=(beach)(maze)(castle), label={[font=\scriptsize\itshape]below:scene 2}] (s2) {};
+\node[pt, above=0.02cm of tut] {scene 1};
+\node[pt, above=0.02cm of cards] {scene 3};
+\node[pt, above=0.02cm of bugs] {scene 4};
+\node[pt, above=0.02cm of corr] {scene 5};
+\node[pt, above=0.02cm of paint] {scene 6};
+
+\draw[->] (tut) -- (beach);
+\draw[->] (beach) -- (maze);
+\draw[->] (maze.east) -- (castle.west |- maze.east);
+
+\foreach \r/\n in {cards/1, bugs/2, corr/3} {
+    \draw[->] ([yshift=0.17cm]castle.east |- \r.west) -- node[above, font=\scriptsize]{door \n} ([yshift=0.17cm]\r.west);
+    \draw[->, dashed] ([yshift=-0.17cm]\r.west) -- node[below, font=\scriptsize]{back} ([yshift=-0.17cm]castle.east |- \r.west);
+}
+\draw[->] (castle.east |- paint.west) -- node[above, font=\scriptsize]{door 4} (paint.west);
+\draw[->] (paint) -- (fin);
+\end{tikzpicture}
+\caption{Level structure. The castle is the hub: the $n$-th door opened leads to
+the $n$-th room, and every room but the last returns the player to the castle.
+Scene numbers are those of Table~\ref{tab:scenes}.}
+\label{fig:level_flow}
+\end{figure}
+
+\subsection{Level Maps}
+
+Figures~\ref{fig:maps_outdoor} and~\ref{fig:maps_castle} show every level from
+above, as laid out in the editor. Where a scene holds more than one activity,
+the activities sit in different parts of the same map.
+
+\begin{figure}[H]
+\centering
+\begin{minipage}[t]{0.485\textwidth}
+\centering
+\includegraphics[width=\linewidth]{ImagensSceneseQuartos/Tutorial.png}\\[0.5ex]
+\footnotesize (a) Training camp
+\end{minipage}\hfill
+\begin{minipage}[t]{0.485\textwidth}
+\centering
+\includegraphics[width=\linewidth]{ImagensSceneseQuartos/TutorialCorrida.png}\\[0.5ex]
+\footnotesize (b) Obstacle course
+\end{minipage}
+
+\vspace{1.2ex}
+\begin{minipage}[t]{0.485\textwidth}
+\centering
+\includegraphics[width=\linewidth]{ImagensSceneseQuartos/Beach.png}\\[0.5ex]
+\footnotesize (c) Beach
+\end{minipage}\hfill
+\begin{minipage}[t]{0.485\textwidth}
+\centering
+\includegraphics[width=\linewidth]{ImagensSceneseQuartos/Maze.png}\\[0.5ex]
+\footnotesize (d) Maze
+\end{minipage}
+\caption{The outdoor levels. (a) The training camp where the tutorial takes
+place, with tents, a jeep and sandbag trenches. (b) The obstacle course that
+closes the tutorial, a winding track bounded by sandbags and blocked by tyres,
+crates and vehicles. (c) The beach, with the objects the player can handle and,
+on the right, the flock of birds that brings the aircraft down. (d) The hedge
+maze, whose exit leads to the castle. None of the four was built by the author.}
+\label{fig:maps_outdoor}
+\end{figure}
+
+\begin{figure}[H]
+\centering
+\begin{minipage}[t]{0.485\textwidth}
+\centering
+\includegraphics[width=\linewidth]{ImagensSceneseQuartos/Castle.png}\\[0.5ex]
+\footnotesize (a) Castle
+\end{minipage}\hfill
+\begin{minipage}[t]{0.485\textwidth}
+\centering
+\includegraphics[width=\linewidth]{ImagensSceneseQuartos/Cartas.png}\\[0.5ex]
+\footnotesize (b) \textit{Cards}
+\end{minipage}
+
+\vspace{1.2ex}
+\begin{minipage}[t]{0.485\textwidth}
+\centering
+\includegraphics[width=\linewidth]{ImagensSceneseQuartos/Bugs.png}\\[0.5ex]
+\footnotesize (c) \textit{Computer Bugs}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.485\textwidth}
+\centering
+\includegraphics[width=\linewidth]{ImagensSceneseQuartos/Prisao.png}\\[0.5ex]
+\footnotesize (d) \textit{Prison}
+\end{minipage}
+
+\vspace{1.2ex}
+\begin{minipage}[t]{0.485\textwidth}
+\centering
+\includegraphics[width=\linewidth]{ImagensSceneseQuartos/CorredorRaciocinio.png}\\[0.5ex]
+\footnotesize (e) Reasoning corridor
+\end{minipage}\hfill
+\begin{minipage}[t]{0.485\textwidth}
+\centering
+\includegraphics[width=\linewidth]{ImagensSceneseQuartos/Quadros.png}\\[0.5ex]
+\footnotesize (f) \textit{Paintings}
+\end{minipage}
+\caption{The castle and its rooms. (a) The castle seen from above with the roof
+removed: the corridors, the hall, and the doors to the mini-game rooms. (b) The
+cellar of \textit{Cards}, with the second painting on the right-hand wall. (c)
+The room of \textit{Computer Bugs}, with the computer at the back. (d) The cell
+of \textit{Prison}: the statue clues on the walls and the barred door with the
+keypad. (e) The corridor of \textit{Symbols}, \textit{Letters} and
+\textit{Synonyms}, closed by the three walls that rise one by one. (f) The final
+room, where the paintings are recognised.}
+\label{fig:maps_castle}
 \end{figure}
 
 \section{Software Architecture}
