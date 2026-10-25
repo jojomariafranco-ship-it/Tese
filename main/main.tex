@@ -487,6 +487,11 @@ literature find education heavily represented and workplace applications
 comparatively thin, with recruitment and selection thinner still
 \cite{koivisto2019}. This dissertation sits in that under-studied corner.
 
+The work was carried out within a research project at Iscte, funded by
+BRU-ISCTE, and the system it evaluates was designed by the project team as a
+whole rather than by its two developers alone.
+Section~\ref{sec:design_process} describes the team and how it worked.
+
 \section{Objectives}
 \label{sec:objectives}
 
@@ -592,8 +597,11 @@ sets out its design: the architecture and data flow, the game's narrative and
 levels, and the mini-games, each adapted from an established cognitive task and
 paired with an exercise on a paper battery built to target the same construct,
 which is what allows the two modes to be compared. Chapter~\ref{chap:implementation}
-describes the implementation in Unity. This activity went through more than one
-cycle. The game was storyboarded before any code was written, and the build
+describes the implementation in Unity. The activity was carried out by the whole
+project team: every part of the system was decided in weekly team meetings
+before it was built, as Section~\ref{sec:design_process} describes. It also
+went through more than one cycle. The developers storyboarded the game before
+any code was written, and the build
 moved away from the storyboards as it progressed; an earlier build of the
 mini-games was then reworked, mainly in its interface, after internal and
 external playtesting, before the version used in the study was fixed.
@@ -660,7 +668,8 @@ The remainder of this document is organised as follows:
     \item Chapter 2 reviews recruitment and selection testing,
           gamification, serious games, and existing platforms, and identifies
           the gaps this work addresses;
-    \item Chapter 3 sets out the design: the architecture, the game's
+    \item Chapter 3 sets out the design: the team process it came from, the
+          architecture, the game's
           narrative and levels, what each mini-game measures and which paper
           exercise it is paired with, and the questionnaires chosen to measure
           alongside them;
@@ -1477,10 +1486,47 @@ chapters that follow describe such a study.
 \chapter{System Design and Assessment Instruments}
 \label{chap:architecture}
 
-This chapter sets out what was built and why: how the system is put together,
-the game the mini-games are set in, what each mini-game is meant to measure, and
+This chapter sets out what was built and why: who designed it and how, how the
+system is put together, the game the mini-games are set in, what each mini-game is meant to measure, and
 which instruments were chosen to measure alongside it. How it was built is the subject of
 Chapter~\ref{chap:implementation}.
+
+\section{Design Process}
+\label{sec:design_process}
+
+The system was designed by a team, and every part of it was thought through
+before it was built. The team had six members: the two developers of the game,
+the author and Daniel Vaz; the two supervisors of this dissertation, Pedro
+Santana and Pedro Mariano; Aristides Ferreira, a professor of human resources
+who led the project; and Tomás Alves, a researcher.
+
+The design was worked out in weekly meetings of the whole team, which ran the
+same way each time. The developers first presented what they had built since
+the previous meeting, showing the progress of the game and raising the
+questions it had left open. The team then discussed the next objectives and the
+direction of the project. The meeting closed by agreeing on the progress the
+developers were expected to bring to the next one. The development itself took
+place between meetings.
+
+Each member brought a different kind of knowledge. The project lead, the member
+with most experience of human resources and of this kind of test, set which
+assessments the game should include, and therefore which mini-games it would
+have. The supervisors and the researcher proposed how each assessment could be
+implemented in a game, and the developers built it, so that the result came
+back to the next meeting to be judged. The meetings were also where knowledge
+was shared, both so that every member understood the project and its direction
+in the same way and to gather ideas for implementing the assessments: members
+brought examples of games, paper reasoning tests and methods of validation,
+among other material.
+
+Besides implementing the game, the developers gave the team a common picture of
+it before it existed. They drew storyboards and wrote out the story of the
+narrative, so that every member could see what the others took the project to
+be; Annex~\ref{app:storyboards} reproduces the storyboards. What the rest of
+this chapter and the next describe came out of that process: the narrative and
+levels of Section~\ref{sec:game_design}, the choice of mini-games and of the
+constructs they target in Section~\ref{sec:minigames}, and the requirements of
+Section~\ref{sec:requirements}.
 
 \section{Architecture and Data Flow}
 \label{sec:architecture}
@@ -1581,6 +1627,11 @@ identifier.
 \section{Game Design}
 \label{sec:game_design}
 
+The narrative and the levels were proposed by the developers, through the
+storyboards, and settled in the team meetings of
+Section~\ref{sec:design_process}, where the project lead, a professor of human
+resources, set the assessments the journey had to hold.
+
 \subsection{Narrative and Character}
 
 The player is a special agent, an adventurer in the mould of Indiana Jones or of
@@ -1592,11 +1643,13 @@ part of the Assessment'', so the fiction and the evaluation are the same thing
 seen from two sides.
 
 The mission runs as follows. The agent starts in a training camp, where the
-tutorial teaches the controls and ends in a timed obstacle course. Next comes a
+tutorial teaches the controls and ends in a timed obstacle course
+(Figure~\ref{fig:mg_tutorial}). Next comes a
 beach, where an aircraft patrols the shore and opens fire. The agent carries no
 weapon, and the way out is to throw an object into a flock of birds, which take
-flight into the aircraft's path and bring it down. A hedge maze leads from the
-beach to a castle, the hub of the rest of the mission. At its entrance a
+flight into the aircraft's path and bring it down
+(Figure~\ref{fig:mg_beach}). A hedge maze (Figure~\ref{fig:mg_maze}) leads from
+the beach to a castle, the hub of the rest of the mission. At its entrance a
 briefing warns that paintings of interest hang around the castle and should be
 memorised, which is how \textit{Paintings} is announced. The castle's doors then
 lead in turn to a cellar where a set of cards holds knowledge to be uncovered
@@ -1606,6 +1659,31 @@ and has to escape (\textit{Prison}); and to a corridor closed by three walls,
 each of which rises once a reasoning task is solved (\textit{Symbols},
 \textit{Letters} and \textit{Synonyms}). The last door opens on a room where the
 agent picks out the paintings seen along the way, and the mission ends there.
+
+\begin{figure}[H]
+\centering
+\begin{minipage}[t]{0.32\textwidth}
+\centering
+\captionsetup{width=\linewidth,font=small}
+\includegraphics[width=\linewidth]{image8.png}
+\caption[The tutorial]{The tutorial, which was not implemented by the author. (1)~Instruction panel introducing the controls. (2)~The target the player is asked to reach.}
+\label{fig:mg_tutorial}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.32\textwidth}
+\centering
+\captionsetup{width=\linewidth,font=small}
+\includegraphics[width=\linewidth]{Image9Aviao.png}
+\caption[The \textit{Beach} activity]{The \textit{Beach} activity, which was not implemented by the author. (1)~An aircraft attacking the player. (2)~Objects on the sand that the player is meant to interact with. (3)~A flock of birds, also interactive and required to finish the activity.}
+\label{fig:mg_beach}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.32\textwidth}
+\centering
+\captionsetup{width=\linewidth,font=small}
+\includegraphics[width=\linewidth]{image10.png}
+\caption[The \textit{Maze} activity]{The \textit{Maze} activity, which was not implemented by the author. (1)~The opening in the hedge marking the route through the maze.}
+\label{fig:mg_maze}
+\end{minipage}
+\end{figure}
 
 The cast is deliberately small. The agent is the only character the player
 controls, and is seen only as a pair of hands in first person. The opposition is
@@ -1789,6 +1867,9 @@ read a situation and act on it, and \textit{Maze}, a navigational task, frame
 the session around the measured activities. Neither was implemented by the
 author.
 
+Which assessments the game should hold was set by the project lead, a professor
+of human resources, and how each could be carried into a game was worked out
+with the supervisors and the researcher (Section~\ref{sec:design_process}).
 Each of the seven was adapted from an established cognitive task, reshaped to fit
 the game's narrative and the constraints of a WebGL build, and paired at the
 design stage with an exercise on the paper battery described in
@@ -2129,8 +2210,9 @@ and the path a measurement takes from the game to the spreadsheet.
 Section~\ref{sec:minigames_built} specifies each mini-game's content, rules and
 parameters.
 
-The system was developed by the author together with a colleague on the same
-research project. The seven mini-games were implemented by the author, the
+The system was built by the two developers of the team described in
+Section~\ref{sec:design_process}, the author and a colleague, Daniel Vaz. The
+seven mini-games were implemented by the author, the
 tutorial, \textit{Beach} and \textit{Maze} by the colleague, and the framework
 they share, including the base class every timed mini-game derives from, by
 both.
@@ -2138,8 +2220,18 @@ both.
 \section{Requirements}
 \label{sec:requirements}
 
-The requirements follow from the study design of Chapter~\ref{chap:architecture}
-and from the conditions under which the sessions were run.
+The requirements were defined in the weekly meetings of the project team
+described in Section~\ref{sec:design_process}. They were not fixed in one
+specification at the start: each was set before the part of the system it
+concerns was built, as the meetings fixed the objectives for the following
+week. Most of the functional requirements follow from the study design of
+Chapter~\ref{chap:architecture}, which the whole team worked out: the project
+lead set what each assessment had to measure, and the supervisors and the
+researcher how a game could measure it under the same conditions as the paper
+battery. As the build progressed, the questions the developers brought to each
+meeting refined them, and FR8 was added after playtesting. The non-functional
+requirements follow from the conditions under which the sessions were run, in a
+browser through \textit{itch.io}.
 Table~\ref{tab:requirements} lists them, each with the reason it exists. The
 functional requirements state what the system does; the non-functional ones
 state the conditions it does it under.
@@ -2743,10 +2835,12 @@ to reach the analysis with no manual scoring step at all. Annex~\ref{app:game} l
 recorded.
 
 The construct each mini-game targets is in Table~\ref{tab:paper_battery}, and
-the fields each one records in Table~\ref{tab:records}. Figures~\ref{fig:mg_cards} to~\ref{fig:mg_maze} show each activity on screen,
-with the elements of each interface marked. The orientation aid, control list,
-and objective panel described in Section~\ref{sec:development} appear in the
-activities that take place in the environment and are not marked again.
+the fields each one records in Table~\ref{tab:records}. Each subsection closes
+with its mini-game as the player sees it, with the elements of the interface
+marked; the tutorial, \textit{Beach} and \textit{Maze} are shown in
+Section~\ref{sec:game_design}. The orientation aid, control list, and objective
+panel described in Section~\ref{sec:development} appear in the activities that
+take place in the environment and are not marked again.
 
 Table~\ref{tab:minigame_parameters} sets out the parameters of the six timed
 mini-games, and the subsections that follow describe each one in turn. All the
@@ -2787,18 +2881,32 @@ Mini-game & Item bank & One trial & Difficulty & Ends at \\
 
 The item bank holds 10 images of Chinese characters. A trial
 draws a sequence of distinct characters at random and shows it for five seconds,
-after which it disappears. All 10 characters are shown below the playing area,
-and the player drags them into it in the order they appeared, then submits. The
+after which it disappears. All 10 characters are shown below the playing area
+(Figure~\ref{fig:mg_cards}), and the player drags them into it in the order they appeared, then submits. The
 submission is correct only if it has the right number of cards and every card is
 in its place. The first trial has one card, and each correct submission adds
 another; an incorrect one keeps the length and draws a new sequence. A coloured
 panel gives the verdict for half a second before the next trial.
 
+\begin{figure}[H]
+\centering
+\begin{minipage}[c]{0.53\textwidth}
+\centering
+\includegraphics[width=\linewidth]{image7.png}
+\end{minipage}\hfill
+\begin{minipage}[c]{0.44\textwidth}
+\captionsetup{width=\linewidth,justification=raggedright,singlelinecheck=false,font=small}
+\caption[The \textit{Cards} mini-game]{The \textit{Cards} mini-game. (1)~Card shown for memorisation. (2)~Playing area where the sequence is rebuilt. (3)~Cards available to the player. (4)~Button to submit. (5)~Time remaining.}
+\label{fig:mg_cards}
+\end{minipage}
+\end{figure}
+
 \subsection{\textit{Computer Bugs}}
 
 The glyph is a square with a stem, in eight orientations: four along the axes
 and four on the diagonals. A trial shows a target sequence of $L$ glyphs and a
-row of $N$ buttons, wrapped on screen as a grid, and asks for the first button
+row of $N$ buttons, wrapped on screen as a grid (Figure~\ref{fig:mg_bugs}), and
+asks for the first button
 of the one place where the target appears. Hovering highlights the $L$ buttons
 that would be chosen. A trial is generated in four steps:
 
@@ -2842,6 +2950,19 @@ N(k) =
 from 10 buttons to a ceiling of 90. An incorrect trial keeps $k$ and draws
 a new row.
 
+\begin{figure}[H]
+\centering
+\begin{minipage}[c]{0.53\textwidth}
+\centering
+\includegraphics[width=\linewidth]{ImageBugs.png}
+\end{minipage}\hfill
+\begin{minipage}[c]{0.44\textwidth}
+\captionsetup{width=\linewidth,justification=raggedright,singlelinecheck=false,font=small}
+\caption[The \textit{Computer Bugs} mini-game]{The \textit{Computer Bugs} mini-game. (1)~Target sequence to find. (2)~The grid holding every element the player can inspect. (3)~The correct sequence, the one the player should select. (4)~The sequence currently under the mouse. (5)~Time remaining. (6)~Button to skip, recorded as a skipped attempt.}
+\label{fig:mg_bugs}
+\end{minipage}
+\end{figure}
+
 \subsection{\textit{Prison}}
 
 \textit{Prison} begins at the end of \textit{Computer Bugs}: a soldier appears
@@ -2855,7 +2976,8 @@ shackles.
 The exit code is generated when the scene loads. Four statues, a lion, a knight,
 a bear and a gargoyle, have their positions along the room shuffled, and each
 is given a different digit drawn at random from zero to nine. Four panels each show
-one statue and, faintly, its digit. The code is the four
+one statue and, faintly, its digit (Figure~\ref{fig:mg_prison}). The code is the
+four
 digits read in the order in which the statues stand. The keypad accepts four
 digits and a confirmation; a wrong code shows \textit{Denied} and clears the
 display, and the right one shows \textit{Granted}, sends the record and, after
@@ -2863,15 +2985,42 @@ a second and a half, returns the player to the castle. The record holds the
 code itself, the number of attempts including the correct one, the time to free
 the shackles, and the total time from the start of the clock.
 
+\begin{figure}[H]
+\centering
+\begin{minipage}[c]{0.53\textwidth}
+\centering
+\includegraphics[width=\linewidth]{imagem5.png}
+\end{minipage}\hfill
+\begin{minipage}[c]{0.44\textwidth}
+\captionsetup{width=\linewidth,justification=raggedright,singlelinecheck=false,font=small}
+\caption[The \textit{Prison} mini-game]{The \textit{Prison} mini-game. (1a), (1b) and (3) are among the clues the player must read to escape: the restraint itself, the table beside it, and the statues that give the order of the code. (2)~An object the player can interact with. (4)~Keypad where the code is entered.}
+\label{fig:mg_prison}
+\end{minipage}
+\end{figure}
+
 \subsection{\textit{Symbols}}
 
 The 20 symbols are shuffled at the start, and each is used for one trial.
-The symbol appears upright on the left; on the right are six copies of it, each
+The symbol appears upright on the left (Figure~\ref{fig:mg_symbols}); on the
+right are six copies of it, each
 rotated by a different multiple of 30\textdegree{} between 30\textdegree{} and
 330\textdegree{}, and each mirrored with probability one half. The player
 selects every mirrored copy, and the trial is correct only if the selection is
 exactly the set of mirrored copies. In the rare trial where none is mirrored,
 one time in 64, the correct answer is to confirm with nothing selected.
+
+\begin{figure}[H]
+\centering
+\begin{minipage}[c]{0.53\textwidth}
+\centering
+\includegraphics[width=\linewidth]{image2.png}
+\end{minipage}\hfill
+\begin{minipage}[c]{0.44\textwidth}
+\captionsetup{width=\linewidth,justification=raggedright,singlelinecheck=false,font=small}
+\caption[The \textit{Symbols} mini-game]{The \textit{Symbols} mini-game. (1)~Reference symbol. (2)~Six response options, some rotated and some mirrored. (3)~Time remaining. (4)~Button to confirm.}
+\label{fig:mg_symbols}
+\end{minipage}
+\end{figure}
 
 \subsection{\textit{Letters}}
 
@@ -2879,16 +3028,44 @@ Each of the 30 items is a letter sequence and the letter that continues it,
 stored as a data asset so that items can be changed without touching the code.
 The items are shuffled at the start. The sequence appears with a blinking cursor
 where the next letter goes, and nine letter buttons below it offer the correct
-letter and eight others drawn at random without repetition, in random order. The
+letter and eight others drawn at random without repetition, in random order
+(Figure~\ref{fig:mg_letters}). The
 chosen letter is shown in place for one second before the verdict, so that the
 player sees the completed sequence.
 
+\begin{figure}[H]
+\centering
+\begin{minipage}[c]{0.53\textwidth}
+\centering
+\includegraphics[width=\linewidth]{image3.png}
+\end{minipage}\hfill
+\begin{minipage}[c]{0.44\textwidth}
+\captionsetup{width=\linewidth,justification=raggedright,singlelinecheck=false,font=small}
+\caption[The \textit{Letters} mini-game]{The \textit{Letters} mini-game. (1)~The sequence to be continued. (2)~Time remaining. (3)~Letters available to choose from.}
+\label{fig:mg_letters}
+\end{minipage}
+\end{figure}
+
 \subsection{\textit{Synonyms}}
 
-Each of the 50 items is a Portuguese word, four options, and the correct one.
+Each of the 50 items is a Portuguese word, four options, and the correct one
+(Figure~\ref{fig:mg_synonyms}).
 Items and options are both shuffled. One click answers the item and the next
 appears at once. Fifty items was enough for most participants but not all:
 eight of the 30 answered every item before the three minutes were up.
+
+\begin{figure}[H]
+\centering
+\begin{minipage}[c]{0.53\textwidth}
+\centering
+\includegraphics[width=\linewidth]{image4.png}
+\end{minipage}\hfill
+\begin{minipage}[c]{0.44\textwidth}
+\captionsetup{width=\linewidth,justification=raggedright,singlelinecheck=false,font=small}
+\caption[The \textit{Synonyms} mini-game]{The \textit{Synonyms} mini-game. (1)~Target word. (2)~Four response options. (3)~Time remaining.}
+\label{fig:mg_synonyms}
+\end{minipage}
+\end{figure}
 
 \subsection{\textit{Paintings}}
 
@@ -2901,64 +3078,14 @@ many times the scene is visited. Four frames hang along the route, one in each
 of the second to fifth scenes of Table~\ref{tab:scenes}, so every participant
 sees four paintings. Looking at a frame from within two metres and pressing
 \texttt{E} opens a panel with the painting's details and holds the player still
-while it is open.
+while it is open (Figure~\ref{fig:mg_paint_enc}).
 
-The recognition phase shows all 16 paintings as buttons, with a counter of
+The recognition phase shows all 16 paintings as buttons
+(Figure~\ref{fig:mg_paint_rec}), with a counter of
 how many are selected out of four. The confirmation button appears once at least
 four are selected. A selected painting that was hung counts as correct; a hung
 painting left unselected counts as missed. A wrong attempt is either a
 selected painting that was not hung or a hung painting that was missed.
-
-\begin{figure}[H]
-\begin{minipage}[t]{0.485\textwidth}
-\centering
-\captionsetup{width=\linewidth}
-\includegraphics[width=\linewidth,height=4.6cm,keepaspectratio]{image7.png}
-\caption[The \textit{Cards} mini-game]{The \textit{Cards} mini-game. (1)~Card shown for memorisation. (2)~Playing area where the sequence is rebuilt. (3)~Cards available to the player. (4)~Button to submit. (5)~Time remaining.}
-\label{fig:mg_cards}
-\end{minipage}\hfill
-\begin{minipage}[t]{0.485\textwidth}
-\centering
-\captionsetup{width=\linewidth}
-\includegraphics[width=\linewidth,height=4.6cm,keepaspectratio]{ImageBugs.png}
-\caption[The \textit{Computer Bugs} mini-game]{The \textit{Computer Bugs} mini-game. (1)~Target sequence to find. (2)~The grid holding every element the player can inspect. (3)~The correct sequence, the one the player should select. (4)~The sequence currently under the mouse. (5)~Time remaining. (6)~Button to skip, recorded as a skipped attempt.}
-\label{fig:mg_bugs}
-\end{minipage}
-\end{figure}
-
-\begin{figure}[tbp]
-\begin{minipage}[t]{0.485\textwidth}
-\centering
-\captionsetup{width=\linewidth}
-\includegraphics[width=\linewidth,height=4.6cm,keepaspectratio]{imagem5.png}
-\caption[The \textit{Prison} mini-game]{The \textit{Prison} mini-game. (1a), (1b) and (3) are among the clues the player must read to escape: the restraint itself, the table beside it, and the statues that give the order of the code. (2)~An object the player can interact with. (4)~Keypad where the code is entered.}
-\label{fig:mg_prison}
-\end{minipage}\hfill
-\begin{minipage}[t]{0.485\textwidth}
-\centering
-\captionsetup{width=\linewidth}
-\includegraphics[width=\linewidth,height=4.6cm,keepaspectratio]{image2.png}
-\caption[The \textit{Symbols} mini-game]{The \textit{Symbols} mini-game. (1)~Reference symbol. (2)~Six response options, some rotated and some mirrored. (3)~Time remaining. (4)~Button to confirm.}
-\label{fig:mg_symbols}
-\end{minipage}
-\end{figure}
-
-\begin{figure}[H]
-\begin{minipage}[t]{0.485\textwidth}
-\centering
-\captionsetup{width=\linewidth}
-\includegraphics[width=\linewidth,height=4.6cm,keepaspectratio]{image3.png}
-\caption[The \textit{Letters} mini-game]{The \textit{Letters} mini-game. (1)~The sequence to be continued. (2)~Time remaining. (3)~Letters available to choose from.}
-\label{fig:mg_letters}
-\end{minipage}\hfill
-\begin{minipage}[t]{0.485\textwidth}
-\centering
-\captionsetup{width=\linewidth}
-\includegraphics[width=\linewidth,height=4.6cm,keepaspectratio]{image4.png}
-\caption[The \textit{Synonyms} mini-game]{The \textit{Synonyms} mini-game. (1)~Target word. (2)~Four response options. (3)~Time remaining.}
-\label{fig:mg_synonyms}
-\end{minipage}
-\end{figure}
 
 \begin{figure}[H]
 \begin{minipage}[t]{0.485\textwidth}
@@ -2974,34 +3101,6 @@ selected painting that was not hung or a hung painting that was missed.
 \includegraphics[width=\linewidth,height=4.6cm,keepaspectratio]{image1.png}
 \caption[The \textit{Paintings} recognition task]{The \textit{Paintings} recognition task, presented at the end of the session. (1)~Description of the painting, with author and year. (2)~The painting itself, which is also the button the player clicks to say they found it. (3)~Time remaining. (4)~Button to confirm.}
 \label{fig:mg_paint_rec}
-\end{minipage}
-\end{figure}
-
-\begin{figure}[H]
-\begin{minipage}[t]{0.485\textwidth}
-\centering
-\captionsetup{width=\linewidth}
-\includegraphics[width=\linewidth,height=4.6cm,keepaspectratio]{image8.png}
-\caption[The tutorial]{The tutorial, which was not implemented by the author. (1)~Instruction panel introducing the controls. (2)~The target the player is asked to reach.}
-\label{fig:mg_tutorial}
-\end{minipage}\hfill
-\begin{minipage}[t]{0.485\textwidth}
-\centering
-\captionsetup{width=\linewidth}
-\includegraphics[width=\linewidth,height=4.6cm,keepaspectratio]{Image9Aviao.png}
-\caption[The \textit{Beach} activity]{The \textit{Beach} activity, which was not implemented by the author. (1)~An aircraft attacking the player. (2)~Objects on the sand that the player is meant to interact with. (3)~A flock of birds, also interactive and required to finish the activity.}
-\label{fig:mg_beach}
-\end{minipage}
-\end{figure}
-
-\begin{figure}[H]
-\centering
-\begin{minipage}[t]{0.485\textwidth}
-\centering
-\captionsetup{width=\linewidth}
-\includegraphics[width=\linewidth,height=4.6cm,keepaspectratio]{image10.png}
-\caption[The \textit{Maze} activity]{The \textit{Maze} activity, which was not implemented by the author. (1)~The opening in the hedge marking the route through the maze.}
-\label{fig:mg_maze}
 \end{minipage}
 \end{figure}
 
@@ -3053,8 +3152,12 @@ covers recruitment, consent, the conditions under which sessions ran, and the
 ethical basis for all of it.
 
 Two inclusion criteria applied. Participants
-had to be between 18 and 35 years old, the lower bound ensuring everyone could
-consent without parental involvement. They also had to read and respond to the
+had to be between 18 and 35 years old. The lower bound ensured that everyone
+could consent without parental involvement. The upper bound was a decision of
+the project team (Section~\ref{sec:design_process}). It restricted the sample
+to young adults, the candidates at whom gamified assessments are mostly aimed in
+early-career recruitment, and whom the team judged the most likely to take up
+this new form of assessment. They also had to read and respond to the
 game and the questionnaire in English unaided, since both were administered in
 English, and proficiency was confirmed before each session. All 30
 participants turned out to be native Portuguese speakers, which matters for
@@ -3116,7 +3219,10 @@ The analysis had to work with 30 participants, several bounded count
 variables, and a large number of possible comparisons. Those three facts drove
 every choice described below. This section states what was chosen and what was
 rejected, before any result is reported, so that the reader can judge the
-choices independently of what they produced.
+choices independently of what they produced. With 30 participants the analysis
+is exploratory: a result that survives correction marks an association worth
+following up in a larger sample, and Section~\ref{sec:study_limitations}
+discusses what the sample size allows.
 
 \subsection{Data Preparation}
 
@@ -3153,7 +3259,13 @@ ranks. Both run from $-1$ to $+1$, zero meaning no association.
 Rank correlation is the safer primary choice here. Most of the performance
 variables are bounded counts with visible floor or ceiling effects, and several
 questionnaire scales are ordinal, so $\rho$ assumes neither linearity nor
-normality. Pearson's $r$ is reported alongside it, since it remains the
+normality. A normality test bears this out. The Shapiro--Wilk test
+\cite{shapiro1965} asks whether a sample is consistent with a normal
+distribution, and a $p$ value below $0.05$ rejects that it is. Applied to the
+12 scores that make up the six paper--game pairs, it rejects normality for seven
+of them ($W$ between $0.774$ and $0.930$), including both scores of the
+short-term memory, synonyms and long-term memory pairs. Pearson's $r$ is
+reported alongside $\rho$, since it remains the
 coefficient most readers will expect and any large discrepancy between the two
 is itself informative about the shape of the data.
 
@@ -3198,7 +3310,7 @@ are answered by correlation coefficients, and when many of them are tested at
 once the standard remedy is a correction across the family, which is what the
 Holm--Bonferroni procedure provides.
 
-One limit of the procedure applies to how the results should be read. Holm
+One property of the procedure governs how the results are read. Holm
 \cite{holm1979} notes that a sequentially rejective test cannot be used to build
 smaller confidence sets than the classical Bonferroni test does, so the
 correction governs the decisions and not the intervals. Every interval reported
@@ -3230,7 +3342,8 @@ once and no test--retest estimate exists. And it is the coefficient most
 commonly reported for these instruments, so the values can be placed against
 those published elsewhere \cite{tavakol2011}.
 
-Its limitations are equally clear. Coefficient $\alpha$ assumes the items of a
+It also has known weaknesses, which set how it is used here. Coefficient
+$\alpha$ assumes the items of a
 scale are essentially tau-equivalent, and underestimates reliability where that
 fails. McDonald's $\omega$ and other model-based coefficients are preferable
 where the data support estimating them \cite{mcneish2018,dunn2014}, but they
@@ -3252,9 +3365,13 @@ spanning several constructs. Confidence intervals follow Feldt's method.
 The two \ac{SUS} administrations produce paired measurements on the same
 participants, so the comparison is within-subject. The Wilcoxon signed-rank test
 is used, with the sign test reported alongside it as a distribution-free check.
-A paired $t$-test was rejected because it assumes the differences are normally
-distributed, which cannot be established with confidence at this sample size.
-The Hodges--Lehmann estimator gives the accompanying location estimate, and the
+A paired $t$-test assumes that the differences between the two scores are
+normally distributed. The Shapiro--Wilk test does not reject that assumption for
+the 30 differences ($W = 0.966$, $p = 0.425$), but with 30 cases it has little
+power to detect a departure from normality, so not rejecting it does not
+establish it. The Wilcoxon test, which does not depend on the assumption, was
+therefore kept as the primary test, and the paired $t$-test is reported as a
+check on it. The Hodges--Lehmann estimator gives the accompanying location estimate, and the
 effect size is reported as $r = z/\sqrt{N}$.
 
 \subsection{Analyses Not Performed}
@@ -3272,20 +3389,6 @@ a latent ability factor, which would be the natural way to test whether the
 seven tasks measure a common construct. That analysis requires a sample several
 times larger and is identified in Chapter~\ref{chap:conclusions} as the obvious
 next step.
-
-\subsection{Interpretive Stance}
-
-One constraint applies to everything reported in Section~\ref{sec:results}. At
-$N = 30$, a correlation coefficient is an unstable estimate. Schönbrodt and
-Perugini \cite{schonbrodt2013} simulated how a sample correlation settles as
-cases accumulate, and report that for effect sizes typical of this literature
-the estimate stops drifting only as the sample approaches $250$. Larger true
-correlations settle earlier, but even a coefficient near $0.6$ needs roughly a
-hundred cases before it stays inside a $\pm 0.1$ corridor with 80 per cent
-confidence. The strongest pair reported below was obtained from 30. Every interval reported is
-correspondingly wide, and the analysis is framed as exploratory throughout. A
-result that survives correction here is worth following up; it is not, on this
-evidence alone, established.
 
 \section{Results}
 \label{sec:results}
@@ -3322,7 +3425,8 @@ A Wilcoxon signed-rank test on the 28 non-zero differences confirms
 that the advantage is not attributable to chance ($z = -3.28$, $p = 0.001$),
 with an effect size of $r = 0.60$. The Hodges--Lehmann estimator places the
 median difference at $6.25$ points in favour of the gamified system. The sign
-test agrees ($p = 0.004$). This is the largest and most clearly established
+test agrees ($p = 0.004$), and so does the paired $t$-test ($t(29) = 3.59$,
+$p = 0.001$). This is the largest and most clearly established
 effect in the study.
 
 \begin{figure}[H]
@@ -3707,18 +3811,8 @@ that correction.} Two reached significance at the uncorrected level, and are
 reported below as observations worth following up rather than as findings. For
 calibration: 70 tests at a nominal five per cent level would be expected to
 yield around three such hits by chance, and two were obtained, which is fewer
-than chance alone would produce.
-
-The sample also bounds what could have been found at all. With 30 cases an
-association must reach about $\rho = 0.36$ to clear an uncorrected five per cent
-threshold, and about $\rho = 0.59$ to survive Holm--Bonferroni correction across
-70 tests. The associations the selection literature reports between
-personality and job performance are smaller than either figure: Barrick and
-Mount \cite{barrick1991} place conscientiousness at $0.22$, Schmidt and Hunter
-\cite{schmidt1998} at $0.31$, and the recalibration of Sackett et al.\
-\cite{sackett2022} at $0.19$. An effect of that size could not have been
-detected here whether or not it is present, so the null below constrains only
-associations large enough to be visible at this sample size.
+than chance alone would produce. Section~\ref{sec:study_limitations} sets out
+how large an association this sample could have detected.
 
 \begin{table}[H]
 \centering
@@ -3768,14 +3862,12 @@ gaming experience did relate to the usability rating given to the system
 \subsection{Perceived Value of the Gamified Format}
 
 The final block of the questionnaire consisted of items written for this study
-rather than drawn from a published instrument, and its results are therefore
-reported separately and interpreted with corresponding caution. Participants
+rather than drawn from a published instrument, so its results are reported
+apart from those of the validated scales. Participants
 reported understanding the mini-games well ($M = 4.48$, $SD = 0.42$ on a 1--5
 scale, with no participant below 3.5) and expressed a clear preference for the
-gamified format over the paper equivalent ($M = 3.97$, $SD = 0.67$). These two
-indicators are consistent with the \ac{SUS} comparison reported above, but they
-are not validated measures and are treated throughout as supporting rather than
-primary evidence.
+gamified format over the paper equivalent ($M = 3.97$, $SD = 0.67$). Both
+agree with the \ac{SUS} comparison reported above.
 
 
 \chapter{Discussion and Validation}
@@ -4039,20 +4131,39 @@ Treated as a limitation \\
 
 \subsection{Sample Size and Composition}
 
-Thirty participants is the binding constraint on everything above. Correlations
-do not stabilise at this sample size \cite{schonbrodt2013}, and every confidence
-interval reported is correspondingly wide. The null results are the most
-affected: the interval around $\rho = -0.044$ for player type runs from $-0.40$
-to $0.32$, wide enough to accommodate a moderate association in either
-direction. What can be said is that no advantage was detectable, not that none
-exists. The same holds for the personality results, and with more force: the
-detection thresholds computed in Section~\ref{sec:personality_results} sit above
-the effects that literature actually reports, so an association of the expected
-size could not have been found whether or not it is there.
+Thirty participants is the binding constraint on everything above. At this
+sample size a correlation coefficient is an unstable estimate. Schönbrodt and
+Perugini \cite{schonbrodt2013} simulated how a sample correlation settles as
+cases accumulate, and report that for effect sizes typical of this literature
+the estimate stops drifting only as the sample approaches $250$. Larger true
+correlations settle earlier, but even a coefficient near $0.6$ needs roughly a
+hundred cases before it stays inside a $\pm 0.1$ corridor with 80 per cent
+confidence, and the strongest pair reported here was obtained from 30. Every
+confidence interval reported is correspondingly wide, which is why a result
+that survives correction here is a lead to follow up rather than an established
+finding.
 
-The sample is also young and self-selected: 23 of 30 were aged
-18--25, and recruitment was by informal invitation. Both limit generalisation to
-a working population.
+The null results are the most affected: the interval around $\rho = -0.044$ for
+player type runs from $-0.40$ to $0.32$, wide enough to accommodate a moderate
+association in either direction. What can be said is that no advantage was
+detectable, not that none exists. The same holds for the personality results,
+and with more force. With 30 cases an association must reach about
+$\rho = 0.36$ to clear an uncorrected five per cent threshold, and about
+$\rho = 0.59$ to survive Holm--Bonferroni correction across 70 tests. The
+associations the selection literature reports between personality and job
+performance are smaller than either figure: Barrick and Mount
+\cite{barrick1991} place conscientiousness at $0.22$, Schmidt and Hunter
+\cite{schmidt1998} at $0.31$, and the recalibration of Sackett et al.\
+\cite{sackett2022} at $0.19$. An association of that size could not have been
+found here whether or not it is there, so the personality results constrain
+only associations large enough to be visible at this sample size.
+
+The sample is young by design, since the inclusion criteria aimed the study at
+young adults (Section~\ref{sec:user_testing}), and within that range 23 of the
+30 were aged 18--25. It is also self-selected, recruited by informal
+invitation. The results therefore describe the young candidates the system is
+first meant for, and extending them to a working population at large would need
+a broader sample.
 
 \subsection{Fixed Order of Conditions}
 
@@ -4094,7 +4205,10 @@ second language, and reinforces the caution stated in
 Section~\ref{sec:questionnaires} that these scores are broad indicators rather
 than precise trait estimates. The mini-game comprehension index, written for
 this study and never validated, is weakest of all at $0.441$ and carries no
-weight in any conclusion.
+weight in any conclusion. The preference item in the same block is not
+validated either, so the preference for the gamified format reported in
+Section~\ref{sec:results} is read as support for the \ac{SUS} comparison rather
+than as evidence in its own right.
 
 No reliability estimate is reported for the mini-games themselves. Landers and
 Sanchez \cite{landers2022} note that internal consistency is often the wrong
@@ -4784,8 +4898,8 @@ Mean & 44.7 & 81.4 & 37.2 & 28.2 & 55.7 & 77.7 & 54.1 \\
 \chapter{The Gamified System}
 \label{app:game}
 
-The build itself is shown in Chapter~\ref{chap:implementation}, which reproduces
-each activity on screen. This annex holds what did not fit there: the design
+The build itself is shown on screen in Chapters~\ref{chap:architecture}
+and~\ref{chap:implementation}. This annex holds what did not fit there: the design
 work that preceded the build, the data every session wrote to the log, the
 elements of the interface one by one, and the names the identifiers of the text
 carry in the Unity project.
@@ -4793,7 +4907,9 @@ carry in the Unity project.
 \section{Storyboards}
 \label{app:storyboards}
 
-The system was storyboarded before any code was written. What the storyboards
+The developers storyboarded the system before any code was written, to give
+the whole team a common picture of the game (Section~\ref{sec:design_process}).
+What the storyboards
 describe is a different game from the one that was built, and the distance
 between the two is worth recording: it is the part of the work that leaves no
 trace in the artefact.
