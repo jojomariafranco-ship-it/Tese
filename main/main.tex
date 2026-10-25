@@ -443,7 +443,8 @@ They also have well-documented weaknesses. Candidates find them stressful and
 impersonal, and those reactions affect whether an applicant accepts an offer or
 recommends the employer to others \cite{hausknecht2004}. Cognitive tests, among
 the most predictive instruments available, produce subgroup mean differences
-large enough to raise adverse impact concerns \cite{sackett2001}. And a
+large enough to cause adverse impact, the selection of members of one
+demographic group at a markedly lower rate than another \cite{sackett2001}. And a
 multiple-choice format measures what a candidate knows far better than how a
 candidate behaves, which leaves teamwork, adaptability, and communication
 largely outside its reach.
@@ -518,6 +519,8 @@ testing in professional settings. Specifically, it sets out to:
 
 The work therefore delivers two things: a working system, and evidence about
 whether that kind of system measures anything a conventional test would.
+Chapters~\ref{chap:architecture} and~\ref{chap:implementation} present the
+first, and Chapters~\ref{chap:evaluation} and~\ref{chap:discussion} the second.
 
 \section{Methodology}
 \label{sec:methodology}
@@ -785,8 +788,10 @@ digitally, but the traditional versions were scored by trained raters against
 standard rubrics \cite{lievens2012}. Assessment centres apply the same logic
 across a battery of exercises, and a meta-analysis of their dimension ratings
 puts the criterion-related validity of problem solving at $0.39$ and of
-communication at $0.33$ \cite{arthur2003}. A validity coefficient of this kind is
-the correlation between scores on the method and later job performance. A
+communication at $0.33$ \cite{arthur2003}. Both methods capture applied skill
+that cognitive tests alone miss. Each of those two figures is a validity
+coefficient: the correlation between scores on the method and later job
+performance. A
 correlation measures how closely two sets of scores rise and fall together: it
 runs from $-1$ to $+1$, with zero meaning no association, and
 Section~\ref{sec:analysis} gives the formula used in this study. The observed
@@ -795,8 +800,7 @@ one: measurement error, the unreliability of the performance ratings it is
 computed against, and range restriction, the narrower spread of scores among
 the people who were hired than among all those who applied. For a useful
 predictor the result lies between $0$ (no relation) and $1$ (perfect
-prediction); it is the scale every validity figure in this chapter uses. Both capture applied skill that
-cognitive tests alone miss.
+prediction); it is the scale every validity figure in this chapter uses.
 
 \subsubsection{Personality, Integrity, and Biographical Measures}
 
@@ -804,7 +808,8 @@ Big Five personality inventories are widely used on paper. Conscientiousness
 predicts job performance consistently; the other four factors behave more
 situationally \cite{barrick1991,salgado1997}. Personality measures add
 incremental validity over cognitive tests for teamwork, safety behaviour, and
-counterproductive conduct. Candidates do distort their answers under high
+counterproductive conduct: they predict those outcomes beyond what cognitive
+tests already predict. Candidates do distort their answers under high
 stakes. Birkeland et al.\ \cite{birkeland2006} compared applicants with
 non-applicants, people answering the same inventory with nothing at stake, such
 as current employees or research volunteers, across 33 studies. Applicants
@@ -860,6 +865,15 @@ standardisation, scale, and predictive power; what they do not resolve is
 fairness, candidate experience, and security, and those are the pressures behind
 the alternatives reviewed later in this chapter.
 
+Figure~\ref{fig:validity_methods} reproduces the estimates from Table~1 of
+Schmidt and Hunter \cite{schmidt1998}, the reference point the field used for
+two decades. The values are validity coefficients on the scale defined above.
+Work samples lead at $0.54$, with \ac{GMA} and structured interviews level at
+$0.51$. The $0.51$ figure for \ac{GMA} is the average for
+medium-complexity jobs, which cover more than 60 per cent of positions in the
+sample; within that same 1998 analysis it rises to $0.58$ for professional and
+managerial work and falls to $0.23$ for unskilled work \cite{schmidt1998}.
+
 \begin{figure}[H]
     \centering
     \begin{tikzpicture}
@@ -892,15 +906,6 @@ the alternatives reviewed later in this chapter.
     \label{fig:validity_methods}
 \end{figure}
 
-Figure~\ref{fig:validity_methods} reproduces the estimates from Table~1 of
-Schmidt and Hunter \cite{schmidt1998}, the reference point the field used for
-two decades. The values are validity coefficients on the scale defined above.
-Work samples lead at $0.54$, with \ac{GMA} and structured interviews level at
-$0.51$. The $0.51$ figure for \ac{GMA} is the average for
-medium-complexity jobs, which cover more than 60 per cent of positions in the
-sample; within that same 1998 analysis it rises to $0.58$ for professional and
-managerial work and falls to $0.23$ for unskilled work \cite{schmidt1998}.
-
 These numbers have since been revised in both directions, and the sequence
 matters. An unpublished update circulated in 2016 recalculated the estimates
 with a correction for indirect range restriction, which raised most of them:
@@ -923,7 +928,7 @@ validity advantage over the alternatives. Figure~\ref{fig:validity_methods} is
 therefore presented as the historical benchmark rather than as a current
 estimate, and the ranking it shows should be read as contested.
 
-\begin{table}[H]
+\begin{table}[tbp]
 \centering
 \caption{Operational validity before and after the recalibration of
 Sackett et al.\ \cite{sackett2022}, for the methods where both report a single
@@ -963,7 +968,7 @@ Unstructured interviews & 0.38 & 0.19 & $-0.19$ \\
 Traditional selection exams carry four problems that matter for this
 dissertation. The first is the trade-off between validity and adverse impact. Cognitive
 ability tests predict well, but they also produce mean score differences between
-demographic groups, which exposes employers to disparate impact and raises a
+demographic groups, which exposes employers to claims of adverse impact and raises a
 fairness question that a validity coefficient does not answer
 \cite{sackett2001}. The gap is not a sign of predictive bias. The same review
 notes that an extensive body of work shows these tests generally do not
@@ -1630,7 +1635,9 @@ identifier.
 The narrative and the levels were proposed by the developers, through the
 storyboards, and settled in the team meetings of
 Section~\ref{sec:design_process}, where the project lead, a professor of human
-resources, set the assessments the journey had to hold.
+resources, set the assessments the journey had to hold. The subsections that
+follow describe the story the player is placed in, how its levels connect, and
+what each level looks like.
 
 \subsection{Narrative and Character}
 
@@ -2116,7 +2123,7 @@ within-subject comparison of how the two assessment modes were perceived. The
 items follow the original wording, which alternates: odd-numbered items are
 positive statements about the system and even-numbered items negative ones.
 Responses were stored on a 0--4 range, so odd-numbered items score directly and
-even-numbered items reverse as $4 - x$, which makes a higher contribution mean
+even-numbered items reverse as four minus the response, which makes a higher contribution mean
 better usability on every item; the sum is then multiplied by 2.5.
 
 Two published reference points support interpretation. Bangor et al.\
@@ -2296,11 +2303,16 @@ availability of ready assets in the Unity Asset Store also shortened
 development.
 
 The game was written in C\# in Visual Studio, with Unity's built-in version
-control for collaboration. WebGL builds on \textit{itch.io} are capped at around
-300\,MB, which drove several decisions: texture resolutions were reduced, meshes
-optimised, and unused assets stripped from the build. Animations and character
-models came from \textit{Mixamo}; sound effects and music from royalty-free
-libraries such as \textit{Freesound} and \textit{Pixabay}.
+control for collaboration. Animations and character models came from
+\textit{Mixamo}; sound effects and music from royalty-free libraries such as
+\textit{Freesound} and \textit{Pixabay}. WebGL builds on \textit{itch.io} are
+capped at around 300\,MB, which drove several decisions: texture resolutions
+were reduced, meshes optimised, and unused assets stripped from the build. These
+limits were verified against the final build, whose performance in the browser
+was compared with that in the editor. Some loss of graphical quality was
+unavoidable, but the game remained playable in Chrome, Firefox and Edge (NFR3),
+which is what made the comparison in Chapter~\ref{chap:evaluation} possible in a
+browser at all.
 
 The project uses Unity~6 (version 6000.0.37f1) with the \ac{URP}. Code
 identifiers are given in English throughout this dissertation; where the Unity
@@ -2382,7 +2394,7 @@ situation demands, which an introduction would give away.
 \begin{figure}[tbp]
 \centering
 \includegraphics[width=0.86\textwidth]{ImagemAvgGameScreen.png}
-\caption[A typical gameplay screen]{A typical gameplay screen. The compass runs along the top, the objective panel sits on the left, and the control list stays in the bottom corner. This is what the player sees for most of the session when out of the minigames.}
+\caption[A typical gameplay screen]{A typical gameplay screen. The compass runs along the top, the objective panel sits on the left, and the control list stays in the bottom corner. This is what the player sees for most of the session when outside the mini-games.}
 \label{fig:ui_general}
 \end{figure}
 
@@ -2483,7 +2495,7 @@ is how \textit{Cards} points the compass to the next door and the three reasonin
 mini-games raise the next wall of the corridor.
 Figure~\ref{fig:class_diagram} shows the hierarchy and the classes it depends on.
 
-\textit{Prison} is the one mini-game of the author's that is not a subclass of
+\textit{Prison} is the only mini-game implemented by the author that is not a subclass of
 \texttt{MiniGame}, and deliberately so. It has no instruction panel, no results
 panel and no time limit, which are three of the four things the base class
 exists to provide, so it is assembled instead from three small components: a
@@ -2571,7 +2583,7 @@ navigation aids, and each subclass sends its own record through
 \label{fig:class_diagram}
 \end{figure}
 
-The colleague's activities use a parallel structure for objects the player can
+The activities implemented by the colleague use a parallel structure for objects the player can
 handle. A base class, \texttt{InteractableScript}, gives every interactive object
 up to three actions, each with its own on-screen prompt; doors, chairs, the
 beach ball, the parasol, the ice box and the rocks are subclasses that override
@@ -2626,7 +2638,7 @@ Classes & Responsibility & Author \\
 \hline
 \texttt{PaintingsMiniGame}, \texttt{PaintingsManager}, \texttt{PaintingFrame}, \texttt{Painting}, \texttt{CastlePaintings} & \textit{Paintings}: assignment, inspection and recognition & A \\
 \hline
-\multicolumn{3}{|l|}{\textit{Colleague's activities}} \\
+\multicolumn{3}{|l|}{\textit{Activities implemented by the colleague}} \\
 \hline
 \texttt{TutorialManager}, \texttt{DialogSystem}, \texttt{TutorialTestMetrics}, \texttt{Watch} & Tutorial, its obstacle course, and the watch used in \textit{Maze} & C \\
 \hline
@@ -2672,7 +2684,7 @@ presses \texttt{E} keeps the mini-game from being played a second time.
 \draw[->] (ini) -- (wait);
 \draw[->] (wait) -- node[lbl, above]{\texttt{E} pressed\\{[in range]}} node[lbl, below]{/ lock player} (intro);
 \draw[->] (intro) -- node[lbl, above]{start\\pressed} node[lbl, below]{/ start clock} (run);
-\draw[->] (run) -- node[lbl, right]{{[$t \geq 180$\,s or}\\no items left{]}\\/ send record} (res);
+\draw[->] (run) -- node[lbl, right]{{[180\,s elapsed or}\\no items left{]}\\/ send record} (res);
 \draw[->] (res) -- node[lbl, above]{close pressed} node[lbl, below]{/ unlock player} (done);
 \draw[->] (done) -- (fin);
 \draw[->] (wait.north) .. controls +(0.35,0.9) and +(-0.35,0.9) .. node[lbl, above]{{[30\,s idle]} / grow effects} (wait.north east);
@@ -2716,7 +2728,7 @@ results panel is shown in the meantime, and closing it unlocks the player.
 \begin{callself}{mg}{OnMiniGameStart()}{}
 \end{callself}
 \end{call}
-\begin{sdblock}{loop}{until $t \geq 180$\,s or no items left}
+\begin{sdblock}{loop}{until 180\,s elapsed or no items left}
 \begin{call}{p}{answer}{mg}{feedback}
 \end{call}
 \end{sdblock}
@@ -2905,15 +2917,14 @@ panel gives the verdict for half a second before the next trial.
 
 The glyph is a square with a stem, in eight orientations: four along the axes
 and four on the diagonals. A trial shows a target sequence of $L$ glyphs and a
-row of $N$ buttons, wrapped on screen as a grid (Figure~\ref{fig:mg_bugs}), and
-asks for the first button
-of the one place where the target appears. Hovering highlights the $L$ buttons
+row of $B$ buttons, wrapped on screen as a grid (Figure~\ref{fig:mg_bugs}),
+and asks for the first button of the one place where the target appears. Hovering highlights the $L$ buttons
 that would be chosen. A trial is generated in four steps:
 
 \begin{enumerate}
     \item draw each of the $L$ target glyphs at random from the eight;
-    \item draw an offset $s$ uniformly from $\{0, \dots, N-L\}$ and place the
-          target on buttons $s$ to $s+L-1$;
+    \item draw a position $j$ uniformly from $\{0, \dots, B-L\}$ and place the
+          target on buttons $j$ to $j+L-1$;
     \item fill every other button with a random glyph, redrawing it, up to
           20 times, whenever it would complete a second copy of the target
           ending on that button;
@@ -2922,32 +2933,32 @@ that would be chosen. A trial is generated in four steps:
 \end{enumerate}
 
 \noindent The redrawing makes a second copy of the target unlikely rather than
-impossible. Only a click on button $s$ counts
+impossible. Only a click on button $j$ counts
 as correct. A skip button moves on to a new trial and counts as both a wrong
-attempt and a skipped one. After $k$ correct trials the next trial has
+attempt and a skipped one. After $c$ correct trials the next trial has
 
 \begin{equation}
 \label{eq:bugs_levels}
-L(k) =
+L(c) =
 \begin{cases}
-1, & k < 4,\\
-2, & 4 \leq k < 7,\\
-3, & 7 \leq k < 10,\\
-4, & k \geq 10,
+1, & c < 4,\\
+2, & 4 \leq c < 7,\\
+3, & 7 \leq c < 10,\\
+4, & c \geq 10,
 \end{cases}
 \qquad
-N(k) =
+B(c) =
 \begin{cases}
-10, & k \leq 1,\\
-10 + 5(k-1), & 2 \leq k < 4,\\
-25 + 5(k-4), & 4 \leq k < 7,\\
-40 + 10(k-7), & 7 \leq k < 10,\\
-\min\bigl(90,\ 70 + 10(k-10)\bigr), & k \geq 10,
+10, & c \leq 1,\\
+10 + 5(c-1), & 2 \leq c < 4,\\
+25 + 5(c-4), & 4 \leq c < 7,\\
+40 + 10(c-7), & 7 \leq c < 10,\\
+\min\bigl(90,\ 70 + 10(c-10)\bigr), & c \geq 10,
 \end{cases}
 \end{equation}
 
 \noindent so the target grows by one glyph every three levels and the row grows
-from 10 buttons to a ceiling of 90. An incorrect trial keeps $k$ and draws
+from 10 buttons to a ceiling of 90. An incorrect trial keeps $c$ and draws
 a new row.
 
 \begin{figure}[H]
@@ -3104,10 +3115,6 @@ selected painting that was not hung or a hung painting that was missed.
 \end{minipage}
 \end{figure}
 
-WebGL imposed real constraints on how much could be rendered and how large the
-build could be, but the optimisations described in Section~\ref{sec:development}
-kept the experience fluid in a browser, which is what made the comparison in
-Chapter~\ref{chap:evaluation} possible at all.
 
 \FloatBarrier
 
@@ -3200,7 +3207,7 @@ point without consequence.
 
 Sessions ran in a quiet room with only the participant and one examiner present,
 and the same room and supervision covered both conditions. The \ac{PP} battery
-came first, sat on paper at a desk; participants wrote the date, the start time,
+came first, taken on paper at a desk; participants wrote the date, the start time,
 and their answers, and nothing else. The game then ran in a browser on a laptop
 through \textit{itch.io}, matching the intended distribution medium, and the same
 machine was used throughout so that device performance could not vary between
@@ -3250,9 +3257,9 @@ $\rho$ is the same quantity computed on the ranks instead of the values:
 r = \frac{\sum_{i}(x_i-\bar{x})(y_i-\bar{y})}
          {\sqrt{\sum_{i}(x_i-\bar{x})^{2}\sum_{i}(y_i-\bar{y})^{2}}},
 \qquad
-\rho = 1 - \frac{6\sum_{i} d_i^{2}}{n(n^{2}-1)},
+\rho = 1 - \frac{6\sum_{i} D_i^{2}}{n(n^{2}-1)},
 \end{equation}
-where $d_i$ is the gap between participant $i$'s two ranks. The closed form for
+where $D_i$ is the gap between participant $i$'s two ranks. The closed form for
 $\rho$ holds when no ranks tie; where they do, $\rho$ is $r$ computed on the
 ranks. Both run from $-1$ to $+1$, zero meaning no association.
 
@@ -3274,7 +3281,8 @@ Spearman and is less sensitive to outliers in small samples, which are real
 advantages here, but its values are not directly comparable to the correlations
 reported in the literature this work is measured against.
 
-Confidence intervals for correlations use the Fisher $z$ transformation.
+Confidence intervals for correlations use Fisher's transformation of the
+coefficient, which makes its sampling distribution approximately normal.
 Bootstrapping would make fewer distributional assumptions, but with 30
 observations the resampling gains little and the intervals would remain wide for
 the same underlying reason.
@@ -3290,10 +3298,10 @@ three or four would do so by chance alone. Correction for that is therefore not
 optional.
 
 The Holm--Bonferroni procedure \cite{holm1979} was applied within each family.
-It is sequentially rejective: with $n$ hypotheses in a family, the obtained
-levels are ordered and compared in turn against $\alpha/n$, $\alpha/(n-1)$, and
-so on down to $\alpha$, and the procedure stops at the first hypothesis that
-fails, leaving it and all those behind it accepted. It holds the
+It is sequentially rejective: with $m$ hypotheses in a family, the $p$ values
+are ordered from smallest to largest and compared in turn against $0.05/m$,
+$0.05/(m-1)$, and so on down to $0.05$, and the procedure stops at the first
+hypothesis that fails, leaving it and all those behind it accepted. It holds the
 familywise error rate at the nominal level for any combination of true
 hypotheses, as the simple Bonferroni correction does, and is uniformly more
 powerful, since it rejects everything Bonferroni rejects and sometimes more. The
@@ -3372,7 +3380,8 @@ power to detect a departure from normality, so not rejecting it does not
 establish it. The Wilcoxon test, which does not depend on the assumption, was
 therefore kept as the primary test, and the paired $t$-test is reported as a
 check on it. The Hodges--Lehmann estimator gives the accompanying location estimate, and the
-effect size is reported as $r = z/\sqrt{N}$.
+effect size is reported as $r = z/\sqrt{N}$, which is read on the same scale
+as a correlation coefficient.
 
 \subsection{Analyses Not Performed}
 
@@ -3695,7 +3704,7 @@ RQ2 and RQ3 ask whether the mini-games and the paper exercises order
 participants in the same way. For each of the six matched pairs
 described in Section~\ref{sec:paper_battery}, the paper score was correlated
 with the number of correct attempts recorded in the corresponding mini-game.
-
+Table~\ref{tab:correlations} reports the six pairs.
 
 \begin{table}[H]
 \centering
@@ -3723,8 +3732,8 @@ Long-term memory & Paintings & 0.025 & 0.026 & [$-$0.34, 0.38] & 1.000 \\
 \end{tabular}
 \end{table}
 
-Table~\ref{tab:correlations} reports the six pairs. Two show a correlation that
-survives correction for multiple testing. The mirrored-symbols exercise and the \textit{Symbols} mini-game
+Two of them show a correlation that survives correction for multiple
+testing. The mirrored-symbols exercise and the \textit{Symbols} mini-game
 correlate at $\rho = 0.603$, and the letter-sequence exercise and the
 \textit{Letters} mini-game at $\rho = 0.527$; by conventional benchmarks these
 are large and moderate-to-large associations respectively \cite{cohen1988}. The
@@ -4226,7 +4235,10 @@ the exercise as readily as the mini-game.
 \section{Validation of the Proposed Approach}
 \label{sec:validation}
 
-Validity is not a property an instrument either has or lacks. It is a judgement
+The approach this dissertation proposes is to assess, through a battery of
+mini-games played in a single game session, the cognitive abilities a
+conventional selection battery measures on paper. Validating it means judging
+what the evidence collected here supports about that use. Validity is not a property an instrument either has or lacks. It is a judgement
 about a particular interpretation of scores, supported by evidence accumulated
 from several sources: the content of the tasks, the response processes they
 provoke, the internal structure of the scales, the relations of the scores to
@@ -4289,12 +4301,13 @@ Three claims are supported by the data collected here. First, the mini-game
 battery taken as a whole orders participants much as the paper battery does
 ($r = 0.748$), which is the strongest positive result of the study. Second, participants
 find the gamified format more usable than the paper equivalent, by a margin
-that is large, statistically reliable, and consistent across four separate
-tests. Third, performance in the mini-games is not explained by how much the
+that is large, statistically reliable, and consistent across the three tests
+applied to it: the Wilcoxon signed-rank test, the sign test and the paired
+$t$-test. Third, performance in the mini-games is not explained by how much the
 participant plays games, which removes the most obvious alternative reading of
 the first claim.
 
-Two further observations support the approach without carrying the weight of
+Two further observations support the gamified battery without carrying the weight of
 findings. The scales borrowed from published instruments behaved as expected,
 with the SUS and most GEQ subscales reaching acceptable internal consistency,
 which indicates that participants were responding to the questionnaires
@@ -4413,7 +4426,7 @@ were not the ones who scored highest on it. Reporting engagement and performance
 together is what makes that dissociation visible.
 
 A fifth contribution is negative and deliberate. The null results are reported
-in full, the four pairs that failed are analysed rather than omitted, the
+in full, the four pairs that failed are analysed rather than omitted, and the
 subscales that fell below conventional reliability thresholds are named. A literature in which gamified assessment is
 mostly promoted by the people selling it benefits from studies that report what
 did not work.
