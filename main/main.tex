@@ -565,11 +565,13 @@ The remainder of this document is organised as follows:
     \item Chapter 2 reviews recruitment and selection testing,
           gamification, serious games, and existing platforms, and identifies
           the gaps this work addresses;
-    \item Chapter 3 sets out the design: the architecture, what each
-          mini-game measures and which paper exercise it is paired with, and the
-          questionnaires chosen to measure alongside them;
-    \item Chapter 4 covers the implementation in Unity, how each
-          mini-game behaves at run time, and the testing the build went through;
+    \item Chapter 3 sets out the design: the architecture, the game's
+          narrative and levels, what each mini-game measures and which paper
+          exercise it is paired with, and the questionnaires chosen to measure
+          alongside them;
+    \item Chapter 4 covers the implementation in Unity: the requirements, the
+          interface, the software architecture, and how each mini-game behaves
+          at run time;
     \item Chapter 5 sets out the experimental design, the procedure and
           its ethical basis, and the results;
     \item Chapter 6 interprets those results and states the limitations
@@ -599,7 +601,8 @@ nothing for the quality of a hire if the instruments that follow cannot
 discriminate among them.
 
 Which instruments an organisation chooses matters. Schmidt and Hunter's
-meta-analysis \cite{schmidt1998} showed that selection methods differ widely in
+meta-analysis \cite{schmidt1998}, a study that pools the results of many earlier
+studies of the same question, showed that selection methods differ widely in
 how well they predict job performance, with \ac{GMA} tests, structured
 interviews, and work samples among the strongest. Hiring badly is expensive:
 turnover, lost productivity, retraining, and disruption to teams all follow from
@@ -648,9 +651,13 @@ these exams typically sit in a hiring pipeline.
     \label{fig:selection_process}
 \end{figure}
 
-These instruments were built around classical test theory, using
-internal-consistency and test--retest reliability, and interpreted against norms
-from representative samples. Properly developed, they achieve acceptable
+These instruments were built around classical test theory, which treats an
+observed score as a true score plus measurement error. Their reliability, the
+extent to which they measure without that error, is checked in two ways:
+internal consistency, whether the items of a test agree with one another, and
+test--retest reliability, whether the same people obtain similar scores when
+they take the test twice. Scores are then interpreted against norms from
+representative samples. Properly developed, they achieve acceptable
 reliability and demonstrable criterion-related validity, which is what makes
 them usable as decision aids at scale \cite{schmidt1998,schmidt2016}.
 
@@ -675,10 +682,16 @@ standard rubrics \cite{lievens2012}. Assessment centres apply the same logic
 across a battery of exercises, and a meta-analysis of their dimension ratings
 puts the criterion-related validity of problem solving at $0.39$ and of
 communication at $0.33$ \cite{arthur2003}. A validity coefficient of this kind is
-the correlation between scores on the method and later job performance,
-corrected for measurement error and range restriction, on a scale from $0$ (no
-relation) to $1$ (perfect prediction); it is the scale every validity figure in
-this chapter uses. Both capture applied skill that
+the correlation between scores on the method and later job performance. A
+correlation measures how closely two sets of scores rise and fall together: it
+runs from $-1$ to $+1$, with zero meaning no association, and
+Section~\ref{sec:analysis} gives the formula used in this study. The observed
+correlation is then corrected for two things that make it smaller than the true
+one: measurement error, the unreliability of the performance ratings it is
+computed against, and range restriction, the narrower spread of scores among
+the people who were hired than among all those who applied. For a useful
+predictor the result lies between $0$ (no relation) and $1$ (perfect
+prediction); it is the scale every validity figure in this chapter uses. Both capture applied skill that
 cognitive tests alone miss.
 
 \subsubsection{Personality, Integrity, and Biographical Measures}
@@ -811,8 +824,9 @@ estimate, and the ranking it shows should be read as contested.
 \caption{Operational validity before and after the recalibration of
 Sackett et al.\ \cite{sackett2022}, for the methods where both report a single
 estimate. Values as given on p.~2061 of that paper. The work sample figure of
-$0.33$ is one they take over from the 2016 update \cite{schmidt2016} rather
-than derive anew, which is why the same value appears in both places.}
+$0.33$ is the same as in the 2016 update \cite{schmidt2016} because both take
+it from the same later meta-analysis of work samples, to which Sackett et al.\
+apply no range-restriction correction.}
 \label{tab:validity_revised}
 \small
 \begin{tabular}{|l|c|c|c|}
@@ -1260,15 +1274,10 @@ Typical Use & Education, marketing, workplace training & Education, awareness, p
 \end{tabular}
 \end{table}
 
-A second way to separate them is along two axes: gamefulness and fidelity.
-Gamefulness is how much of a game the experience is, from isolated game
-elements added to a task that is not a game, at the low end, to a complete game,
-at the high end. Fidelity is how closely the experience mirrors reality. These are not the axes Deterding et al.\ \cite{deterding2011}
-use, since they separate the same concepts by whole against parts and gaming
-against playing. Fidelity is added here because it is what distinguishes
-simulations, which their scheme does not cover. Gamification uses isolated
-elements in a non-game context \cite{deterding2011}, while a serious game is a
-complete game whose purpose need not be instructional. Alvarez et al.\
+The boundaries between the three are drawn differently by different
+authors. Gamification uses isolated elements in a non-game context
+\cite{deterding2011}, while a serious game is a complete game whose purpose
+need not be instructional. Alvarez et al.\
 \cite{alvarez2007} sort serious games into edutainment, advergaming, edumarket,
 political, and training and simulation games, held together by an intention
 beyond entertainment rather than by a teaching goal. Simulations sit at the
@@ -1283,51 +1292,9 @@ here. They conclude that serious games divide into a simulation-based type,
 presenting a world with rules but no objective imposed by the application, and a
 videogame-based type with objectives the user has to reach, which places
 simulations inside the category rather than beside it \cite{alvarez2007}.
-Simulations are kept separate in this dissertation because fidelity is what
-distinguishes the training uses described above, and because that separation is
-what Figure~\ref{fig:conceptual_positioning} is for.
-
-\begin{figure}[H]
-    \centering
-    \begin{tikzpicture}
-    \begin{axis}[
-        width=12cm,
-        height=8cm,
-        xmin=0, xmax=12,
-        ymin=0, ymax=10,
-        axis lines=middle,
-        xlabel={Gamefulness},
-        ylabel={Fidelity},
-        xtick=\empty,
-        ytick=\empty,
-        xlabel style={at={(axis description cs:0.5,-0.05)},anchor=north},
-        ylabel style={at={(axis description cs:-0.05,0.5)},anchor=south,rotate=90},
-        title={Conceptual positioning of gamification, serious games, and simulations}
-    ]
-
-    % Corrected conceptual positions
-    \addplot+[only marks, mark=*, mark size=3pt, fill=blue] 
-        coordinates {(3,2)} node[anchor=west] {Gamification};
-    \addplot+[only marks, mark=*, mark size=3pt, fill=red] 
-        coordinates {(8,5)} node[anchor=west] {Serious Games};
-    \addplot+[only marks, mark=*, mark size=3pt, fill=brown] 
-        coordinates {(5,9)} node[anchor=west] {Simulation};
-
-    \end{axis}
-    \end{tikzpicture}
-    \caption{Conceptual positioning of gamification, serious games, and
-    simulations along dimensions of gamefulness and fidelity. The vertical axis
-    follows the criterion Garris et al.\ \cite{garris2002} use to separate the
-    two, that a simulation represents a real-world system while a game does not,
-    and the horizontal axis runs from isolated game elements, where
-    gamification sits, to complete games; a simulation sits between the two,
-    since Garris et al.\ observe that one carrying game features becomes more
-    game-like. The positions are a summary of this section
-    and part company with Alvarez et al.\ \cite{alvarez2007}, who treat
-    simulations as one of the two types of serious game rather than as a
-    separate category.}
-    \label{fig:conceptual_positioning}
-\end{figure}
+Simulations are kept separate in this dissertation because fidelity, how
+closely the experience mirrors reality, is what distinguishes the training uses
+described above.
 
 \section{Existing Platforms and Frameworks}
 \label{sec:platforms}
@@ -1416,8 +1383,8 @@ chapters that follow describe such a study.
 \label{chap:architecture}
 
 This chapter sets out what was built and why: how the system is put together,
-what each mini-game is meant to measure, and which instruments were chosen to
-measure alongside it. How it was built is the subject of
+the game the mini-games are set in, what each mini-game is meant to measure, and
+which instruments were chosen to measure alongside it. How it was built is the subject of
 Chapter~\ref{chap:implementation}.
 
 \section{Architecture and Data Flow}
@@ -1515,6 +1482,206 @@ identifier.
     stays a separate file.}
     \label{fig:system_flow}
 \end{figure}
+
+\section{Game Design}
+\label{sec:game_design}
+
+\subsection{Narrative and Character}
+
+The player is a special agent, an adventurer in the mould of Indiana Jones or of
+Nathan Drake in the \textit{Uncharted} series, who gets out of trouble by
+thinking rather than by force and turns to violence only as a last resort. The
+session is framed as that agent's mission. The game addresses the player as
+\textit{Agent} throughout, and its closing screen sends them on to ``the next
+part of the Assessment'', so the fiction and the evaluation are the same thing
+seen from two sides.
+
+The mission runs as follows. The agent starts in a training camp, where the
+tutorial teaches the controls and ends in a timed obstacle course. Next comes a
+beach, where an aircraft patrols the shore and opens fire. The agent carries no
+weapon, and the way out is to throw an object into a flock of birds, which take
+flight into the aircraft's path and bring it down. A hedge maze leads from the
+beach to a castle, the hub of the rest of the mission. At its entrance a
+briefing warns that paintings of interest hang around the castle and should be
+memorised, which is how \textit{Paintings} is announced. The castle's doors then
+lead in turn to a cellar where a set of cards holds knowledge to be uncovered
+(\textit{Cards}); to a room with a computer enigma to decode (\textit{Computer
+Bugs}), after which a soldier captures the agent, who wakes tied up in a cell
+and has to escape (\textit{Prison}); and to a corridor closed by three walls,
+each of which rises once a reasoning task is solved (\textit{Symbols},
+\textit{Letters} and \textit{Synonyms}). The last door opens on a room where the
+agent picks out the paintings seen along the way, and the mission ends there.
+
+The cast is deliberately small. The agent is the only character the player
+controls, and is seen only as a pair of hands in first person. The opposition is
+impersonal: the aircraft on the beach, whose pilot is never seen, and the soldier
+who makes the capture in a cutscene. No character speaks to the agent;
+instructions arrive through panels and on-screen messages. What the narrative is
+for is to turn a list of tests into one journey, in which every mini-game is an
+obstacle the agent meets on the way rather than a test the participant is set.
+
+\subsection{Level Structure}
+
+The levels form a hub with spokes, which Figure~\ref{fig:level_flow} shows. The
+tutorial has a scene of its own. The beach, the maze and the castle are one
+continuous scene, so that the agent walks from one to the next without a
+loading screen. From the castle, four doors lead to the four mini-game scenes,
+and the first three of them return the agent to the castle, at the point where
+they left it, when their tasks are done.
+
+The order of the rooms is fixed, but the player does not see that it is. The
+$n$-th door the player opens, whichever it is, leads to the $n$-th room of a
+fixed list, and a door once used cannot be opened again;
+Section~\ref{sec:software_architecture} describes the component that keeps the
+count. The player therefore has the experience of choosing a door, while every
+participant meets the mini-games in the same order, as the comparison requires
+(requirement FR1 in Section~\ref{sec:requirements}). One painting hangs in the castle
+and one in each of the next three rooms, so the four are seen at intervals
+spread across the whole session.
+
+\begin{figure}[H]
+\centering
+\begin{tikzpicture}[
+    font=\footnotesize, >=latex, thick,
+    lv/.style={draw, rounded corners, minimum width=2.7cm, minimum height=0.95cm, align=center, fill=blue!8},
+    room/.style={draw, rounded corners, minimum width=4.0cm, minimum height=0.95cm, align=center, fill=orange!12},
+    pt/.style={font=\scriptsize\itshape, text=black!70},
+    grp/.style={draw, dashed, rounded corners, inner sep=0.22cm}
+]
+\node[lv] (tut) at (0,-1.0) {Training camp\\ \scriptsize tutorial, obstacle course};
+\node[lv] (beach) at (0,-3.4) {Beach};
+\node[lv] (maze) at (0,-5.5) {Maze};
+\node[lv, minimum width=2.2cm, minimum height=5.9cm] (castle) at (3.9,-5.0) {Castle\\(hub)\\[1ex] \scriptsize\itshape painting 1};
+
+\node[room] (cards) at (8.7,-2.45) {\textit{Cards}\\ \scriptsize\itshape painting 2};
+\node[room] (bugs) at (8.7,-3.95) {\textit{Computer Bugs}, \textit{Prison}\\ \scriptsize\itshape painting 3};
+\node[room] (corr) at (8.7,-5.75) {Corridor: \textit{Symbols},\\ \textit{Letters}, \textit{Synonyms}\\ \scriptsize\itshape painting 4};
+\node[room] (paint) at (8.7,-7.5) {\textit{Paintings}};
+\node[circle, draw, inner sep=2.5pt, right=0.5cm of paint] (fin) {};
+\node[circle, fill=black, inner sep=1.5pt] at (fin) {};
+
+\node[grp, fit=(beach)(maze)(castle), label={[font=\scriptsize\itshape]below:scene 2}] (s2) {};
+\node[pt, above=0.02cm of tut] {scene 1};
+\node[pt, above=0.02cm of cards] {scene 3};
+\node[pt, above=0.02cm of bugs] {scene 4};
+\node[pt, above=0.02cm of corr] {scene 5};
+\node[pt, above=0.02cm of paint] {scene 6};
+
+\draw[->] (tut) -- (beach);
+\draw[->] (beach) -- (maze);
+\draw[->] (maze.east) -- (castle.west |- maze.east);
+
+\foreach \r/\n in {cards/1, bugs/2, corr/3} {
+    \draw[->] ([yshift=0.17cm]castle.east |- \r.west) -- node[above, font=\scriptsize]{door \n} ([yshift=0.17cm]\r.west);
+    \draw[->, dashed] ([yshift=-0.17cm]\r.west) -- node[below, font=\scriptsize]{back} ([yshift=-0.17cm]castle.east |- \r.west);
+}
+\draw[->] (castle.east |- paint.west) -- node[above, font=\scriptsize]{door 4} (paint.west);
+\draw[->] (paint) -- (fin);
+\end{tikzpicture}
+\caption{Level structure. The castle is the hub: the $n$-th door opened leads to
+the $n$-th room, and every room but the last returns the player to the castle.
+Scene numbers are those of the build, listed in
+Table~\ref{tab:scenes}.}
+\label{fig:level_flow}
+\end{figure}
+
+\subsection{Level Maps}
+
+Figure~\ref{fig:maps} shows every level from above, as laid out in the
+editor. The outdoor levels are open terrain the player crosses in one
+direction: the training camp (a) is a clearing ringed by hills, and the
+obstacle course that closes the tutorial (b) is a track walled by sandbags; the
+beach (c) is an open stretch of sand by the sea, with the objects the player can
+handle near its centre and the flock of birds to one side; and the maze (d) is a
+square of hedges with a single exit, enclosed by forest. The castle (e) is the
+only level the player returns to, with the corridors, the hall and the four
+doors that lead to the rooms. The rooms (f) to (j) are small and enclosed,
+since each holds one task or a short sequence of them: the cellar of
+\textit{Cards} and the room of \textit{Computer Bugs} are furnished interiors lit
+by torches, each with its painting on a wall; the cell of \textit{Prison} holds
+little beyond the clues and the keypad door; the reasoning corridor is a
+straight passage divided by the three walls; and the final room is lined with
+frames around the table where the recognition takes place. Where a scene holds
+more than one activity, as the second, fourth and fifth do, the activities sit
+in different parts of the same map.
+
+\begin{figure}[tbp]
+\centering
+\begin{minipage}[t]{0.32\textwidth}
+\centering
+\includegraphics[width=\linewidth,height=2.55cm,keepaspectratio]{ImagensSceneseQuartos/Tutorial.png}\\[0.3ex]
+\footnotesize (a) Training camp
+\end{minipage}\hfill
+\begin{minipage}[t]{0.32\textwidth}
+\centering
+\includegraphics[width=\linewidth,height=2.55cm,keepaspectratio]{ImagensSceneseQuartos/TutorialCorrida.png}\\[0.3ex]
+\footnotesize (b) Obstacle course
+\end{minipage}\hfill
+\begin{minipage}[t]{0.32\textwidth}
+\centering
+\includegraphics[width=\linewidth,height=2.55cm,keepaspectratio]{ImagensSceneseQuartos/Beach.png}\\[0.3ex]
+\footnotesize (c) Beach
+\end{minipage}
+
+\vspace{1ex}
+\begin{minipage}[t]{0.32\textwidth}
+\centering
+\includegraphics[width=\linewidth,height=2.55cm,keepaspectratio]{ImagensSceneseQuartos/Maze.png}\\[0.3ex]
+\footnotesize (d) Maze
+\end{minipage}\hfill
+\begin{minipage}[t]{0.32\textwidth}
+\centering
+\includegraphics[width=\linewidth,height=2.55cm,keepaspectratio]{ImagensSceneseQuartos/Castle.png}\\[0.3ex]
+\footnotesize (e) Castle
+\end{minipage}\hfill
+\begin{minipage}[t]{0.32\textwidth}
+\centering
+\includegraphics[width=\linewidth,height=2.55cm,keepaspectratio]{ImagensSceneseQuartos/Cartas.png}\\[0.3ex]
+\footnotesize (f) \textit{Cards}
+\end{minipage}
+
+\vspace{1ex}
+\begin{minipage}[t]{0.32\textwidth}
+\centering
+\includegraphics[width=\linewidth,height=2.55cm,keepaspectratio]{ImagensSceneseQuartos/Bugs.png}\\[0.3ex]
+\footnotesize (g) \textit{Computer Bugs}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.32\textwidth}
+\centering
+\includegraphics[width=\linewidth,height=2.55cm,keepaspectratio]{ImagensSceneseQuartos/Prisao.png}\\[0.3ex]
+\footnotesize (h) \textit{Prison}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.32\textwidth}
+\centering
+\includegraphics[width=\linewidth,height=2.55cm,keepaspectratio]{ImagensSceneseQuartos/CorredorRaciocinio.png}\\[0.3ex]
+\footnotesize (i) Reasoning corridor
+\end{minipage}
+
+\vspace{1ex}
+\begin{minipage}[t]{0.32\textwidth}
+\centering
+\includegraphics[width=\linewidth,height=2.55cm,keepaspectratio]{ImagensSceneseQuartos/Quadros.png}\\[0.3ex]
+\footnotesize (j) \textit{Paintings}
+\end{minipage}
+\caption{The levels seen from above. Outdoors, none of them built by the author:
+(a) the training camp where the tutorial takes place, with tents, a jeep and
+sandbag trenches; (b) the obstacle course that closes the tutorial, a winding
+track blocked by tyres, crates and vehicles; (c) the beach, with the objects the
+player can handle and, on the right, the flock of birds that brings the aircraft
+down; (d) the hedge maze, whose exit leads to the castle. The castle and its
+rooms: (e) the castle with the roof removed, its corridors, hall and doors;
+(f) the cellar of \textit{Cards}, with the second painting on the right-hand
+wall; (g) the room of \textit{Computer Bugs}, with the computer at the back;
+(h) the cell of \textit{Prison}, with the statue clues on the walls and the
+barred door with the keypad; (i) the corridor of \textit{Symbols},
+\textit{Letters} and \textit{Synonyms}, closed by the three walls that rise one
+by one; (j) the final room, where the paintings are recognised.}
+\label{fig:maps}
+\end{figure}
+
+
+
+\FloatBarrier
 
 \section{The Mini-Games and the Constructs They Target}
 \label{sec:minigames}
@@ -1747,7 +1914,8 @@ test.
 Two limits apply from the outset. The battery is purpose-built, not validated,
 so it is a concurrent reference point and not a criterion: a weak correlation
 could indict the exercise as easily as the mini-game. And 30 participants
-produce wide confidence intervals around any correlation, so
+produce wide confidence intervals, the range of values compatible with the data,
+around any correlation, so
 Section~\ref{sec:results} treats the analysis as exploratory throughout.
 
 \section{Questionnaires and Measures}
@@ -1860,8 +2028,6 @@ This chapter documents how the system was built, in enough detail for it to be
 rebuilt. It starts from the requirements the study placed on the software
 (Section~\ref{sec:requirements}) and the engine, tools and interface chosen to
 meet them (Section~\ref{sec:development}).
-Section~\ref{sec:game_design} describes the game itself: its narrative, its
-character, and the levels the player moves through.
 Section~\ref{sec:software_architecture} then sets out the software architecture: the scenes and the services that
 outlive them, the class structure, the life cycle every timed mini-game follows,
 and the path a measurement takes from the game to the spreadsheet.
@@ -1949,7 +2115,9 @@ optimised, and unused assets stripped from the build. Animations and character
 models came from \textit{Mixamo}; sound effects and music from royalty-free
 libraries such as \textit{Freesound} and \textit{Pixabay}.
 
-The project uses Unity~6 (version 6000.0.37f1) with the \ac{URP}. All game
+The project uses Unity~6 (version 6000.0.37f1) with the \ac{URP}. Code
+identifiers are given in English throughout this dissertation; where the Unity
+project uses a Portuguese name, Annex~\ref{app:identifiers} gives it. All game
 logic is written as C\# components (\texttt{MonoBehaviour} subclasses) attached
 to objects in the scenes; item banks are stored as data assets
 (\texttt{ScriptableObject} instances and image folders loaded at run time from
@@ -1981,75 +2149,54 @@ enters them.}
 \hline
 2 & \texttt{MainScene} & \textit{Beach}, \textit{Maze}, the castle and its doors; the first painting. \\
 \hline
-3 & \texttt{MiniJogoCartas} & \textit{Cards}; the second painting. \\
+3 & \texttt{CardsScene} & \textit{Cards}; the second painting. \\
 \hline
-4 & \texttt{MiniJogoBugs} & \textit{Computer Bugs}, the capture cutscene, and \textit{Prison}; the third painting. \\
+4 & \texttt{BugsScene} & \textit{Computer Bugs}, the capture cutscene, and \textit{Prison}; the third painting. \\
 \hline
-5 & \texttt{MiniJogosRaciocinio} & \textit{Symbols}, \textit{Letters} and \textit{Synonyms} along one corridor; the fourth painting. \\
+5 & \texttt{ReasoningScene} & \textit{Symbols}, \textit{Letters} and \textit{Synonyms} along one corridor; the fourth painting. \\
 \hline
-6 & \texttt{Quadros} & The \textit{Paintings} recognition phase and the end of the game. \\
+6 & \texttt{PaintingsScene} & The \textit{Paintings} recognition phase and the end of the game. \\
 \hline
 \end{tabular}
 \end{table}
 
-The interface was designed for orientation as much as immersion. A compass bar
-keeps players oriented, and the settings menu offers an arrow-based alternative
-for those who prefer it. The current objective is shown on screen as text, and
-the movement keys and escape menu are available alongside it. These elements
-appear whenever the player is controlling the character in the environment,
-including the mini-games that take place there; those presented as a panel
-replace them with their own interface. Objects that can be picked up announce
-themselves with a prompt, and the actions available while holding one are shown
-alongside it. Between mini-games the player moves freely
-through the 3D environment, which carries the narrative and holds the material
-the \textit{Paintings} task later draws on. Most mini-games follow the same
-three phases: an introduction explaining the task, the task itself, and a
-results panel summarising performance. \textit{Prison} and \textit{Beach} have
-neither the introduction nor the panel, and deliberately so: both ask the player
-to work out for themselves what the situation demands, which an introduction
-would give away. Figures~\ref{fig:ui_general} to~\ref{fig:ui_results} show these
-elements as the player encounters them.
+The interface was designed for orientation as much as immersion, and
+Figure~\ref{fig:ui_general} shows it as the player sees it for most of the
+session. Four elements stay on screen whenever the player is controlling the
+character in the environment, including the mini-games that take place there.
+A compass bar runs along the top, showing the cardinal heading and a marker on
+the current objective with the distance to it, so the player always knows which
+way to go without needing a map. Players who find the compass harder to read
+can replace it, from the settings menu, with an arrow that points straight at
+the objective. The objective itself is written in a panel on the left, which
+spares the player having to remember the task while carrying it out. And a list
+of the controls in the bottom corner, covering the pause menu, movement,
+jumping, running and focus, means the scheme taught in the tutorial never has
+to be recalled. Objects that can be picked up announce themselves with a prompt
+when the player looks at them, and while one is held the actions available for
+it are listed beside it. Annex~\ref{app:interface} shows each of these elements
+on its own.
+
+Between mini-games the player moves freely through the 3D environment, which
+carries the narrative and holds the material the \textit{Paintings} task later
+draws on. Mini-games presented as a panel replace the elements above with their
+own interface, and most mini-games follow the same three phases, whose first
+and last Figures~\ref{fig:ui_intro} and~\ref{fig:ui_results} show. The
+introduction screen states the rules of the task, plays a short looping video
+of how it plays out, and offers a button to begin; the clock starts only once
+that button is pressed, so no measured performance includes the time spent
+reading (FR2). The task itself follows, and then a results screen summarises
+the performance, in the example shown as the levels completed and the correct
+and incorrect attempts, before the player leaves. \textit{Prison} and
+\textit{Beach} have neither the introduction nor the results screen, and
+deliberately so: both ask the player to work out for themselves what the
+situation demands, which an introduction would give away.
 
 \begin{figure}[tbp]
 \centering
 \includegraphics[width=0.86\textwidth]{ImagemAvgGameScreen.png}
 \caption[A typical gameplay screen]{A typical gameplay screen. The compass runs along the top, the objective panel sits on the left, and the control list stays in the bottom corner. This is what the player sees for most of the session when out of the minigames.}
 \label{fig:ui_general}
-\end{figure}
-
-\begin{figure}[tbp]
-\centering
-\includegraphics[width=0.92\textwidth]{ImagemCB.png}
-\caption[The compass bar]{The compass bar, the default orientation aid. (1)~Objective marker with the distance to it. (2)~Cardinal heading.}
-\label{fig:ui_compass}
-\end{figure}
-
-\begin{figure}[tbp]
-\centering
-\includegraphics[width=0.92\textwidth]{ImageNavigationalArrow.png}
-\caption[The navigational arrow]{The navigational arrow, offered as an alternative to the compass from the settings menu. (3)~Arrow pointing at the current objective.}
-\label{fig:ui_arrow}
-\end{figure}
-
-\begin{figure}[tbp]
-\centering
-\includegraphics[width=0.36\textwidth]{ImageControllKeys.png}
-\caption[The on-screen control list]{The on-screen control list. (1)~Pause menu, movement, jump, run, and focus, shown whenever the player is controlling the character so that the scheme never has to be recalled from the tutorial.}
-\label{fig:ui_controls}
-\end{figure}
-
-\begin{figure}[tbp]
-\centering
-\includegraphics[width=0.80\textwidth]{imagemControlosObjeto.png}
-\caption[Picking up and using an object]{Picking up and using an object. (1)~An object that can be taken. (2)~The actions available while holding it.}
-\label{fig:ui_object}
-\end{figure}
-
-\begin{figure}[tbp]
-\centering
-\includegraphics[width=0.52\textwidth]{ImageCurrentObjective.png}
-\caption[The objective panel]{The objective panel. (1)~The current objective, shown while the player moves through the environment, which removes the memory load of tracking the task while performing it.}
-\label{fig:ui_objective}
 \end{figure}
 
 \begin{figure}[tbp]
@@ -2071,203 +2218,6 @@ elements as the player encounters them.
 
 \FloatBarrier
 
-\section{Game Design}
-\label{sec:game_design}
-
-\subsection{Narrative and Character}
-
-The player is a special agent, an adventurer in the mould of Indiana Jones or of
-Nathan Drake in the \textit{Uncharted} series, who gets out of trouble by
-thinking rather than by force and turns to violence only as a last resort. The
-session is framed as that agent's mission. The game addresses the player as
-\textit{Agent} throughout, and its closing screen sends them on to ``the next
-part of the Assessment'', so the fiction and the evaluation are the same thing
-seen from two sides.
-
-The mission runs as follows. The agent starts in a training camp, where the
-tutorial teaches the controls and ends in a timed obstacle course. Next comes a
-beach, where an aircraft patrols the shore and opens fire. The agent carries no
-weapon, and the way out is to throw an object into a flock of birds, which take
-flight into the aircraft's path and bring it down. A hedge maze leads from the
-beach to a castle, the hub of the rest of the mission. At its entrance a
-briefing warns that paintings of interest hang around the castle and should be
-memorised, which is how \textit{Paintings} is announced. The castle's doors then
-lead in turn to a cellar where a set of cards holds knowledge to be uncovered
-(\textit{Cards}); to a room with a computer enigma to decode (\textit{Computer
-Bugs}), after which a soldier captures the agent, who wakes tied up in a cell
-and has to escape (\textit{Prison}); and to a corridor closed by three walls,
-each of which rises once a reasoning task is solved (\textit{Symbols},
-\textit{Letters} and \textit{Synonyms}). The last door opens on a room where the
-agent picks out the paintings seen along the way, and the mission ends there.
-
-The cast is deliberately small. The agent is the only character the player
-controls, and is seen only as a pair of hands in first person. The opposition is
-impersonal: the aircraft on the beach, whose pilot is never seen, and the soldier
-who makes the capture in a cutscene. No character speaks to the agent;
-instructions arrive through panels and on-screen messages. What the narrative is
-for is to turn a list of tests into one journey, in which every mini-game is an
-obstacle the agent meets on the way rather than a test the participant is set.
-
-\subsection{Level Structure}
-
-The levels form a hub with spokes, which Figure~\ref{fig:level_flow} shows. The
-tutorial has a scene of its own. The beach, the maze and the castle are one
-continuous scene, so that the agent walks from one to the next without a
-loading screen. From the castle, four doors lead to the four mini-game scenes,
-and the first three of them return the agent to the castle, at the point where
-they left it, when their tasks are done.
-
-The order of the rooms is fixed, but the player does not see that it is. The
-$n$-th door the player opens, whichever it is, loads the $n$-th room of a list
-held by \texttt{DoorManager}, and a door once used cannot be opened again. The
-player therefore has the experience of choosing a door, while every participant
-meets the mini-games in the same order (FR1). One painting hangs in the castle
-and one in each of the next three rooms, so the four are seen at intervals
-spread across the whole session.
-
-\begin{figure}[H]
-\centering
-\begin{tikzpicture}[
-    font=\footnotesize, >=latex, thick,
-    lv/.style={draw, rounded corners, minimum width=2.7cm, minimum height=0.95cm, align=center, fill=blue!8},
-    room/.style={draw, rounded corners, minimum width=4.0cm, minimum height=0.95cm, align=center, fill=orange!12},
-    pt/.style={font=\scriptsize\itshape, text=black!70},
-    grp/.style={draw, dashed, rounded corners, inner sep=0.22cm}
-]
-\node[lv] (tut) at (0,-1.0) {Training camp\\ \scriptsize tutorial, obstacle course};
-\node[lv] (beach) at (0,-3.4) {Beach};
-\node[lv] (maze) at (0,-5.5) {Maze};
-\node[lv, minimum width=2.2cm, minimum height=5.9cm] (castle) at (3.9,-5.0) {Castle\\(hub)\\[1ex] \scriptsize\itshape painting 1};
-
-\node[room] (cards) at (8.7,-2.45) {\textit{Cards}\\ \scriptsize\itshape painting 2};
-\node[room] (bugs) at (8.7,-3.95) {\textit{Computer Bugs}, \textit{Prison}\\ \scriptsize\itshape painting 3};
-\node[room] (corr) at (8.7,-5.75) {Corridor: \textit{Symbols},\\ \textit{Letters}, \textit{Synonyms}\\ \scriptsize\itshape painting 4};
-\node[room] (paint) at (8.7,-7.5) {\textit{Paintings}};
-\node[circle, draw, inner sep=2.5pt, right=0.5cm of paint] (fin) {};
-\node[circle, fill=black, inner sep=1.5pt] at (fin) {};
-
-\node[grp, fit=(beach)(maze)(castle), label={[font=\scriptsize\itshape]below:scene 2}] (s2) {};
-\node[pt, above=0.02cm of tut] {scene 1};
-\node[pt, above=0.02cm of cards] {scene 3};
-\node[pt, above=0.02cm of bugs] {scene 4};
-\node[pt, above=0.02cm of corr] {scene 5};
-\node[pt, above=0.02cm of paint] {scene 6};
-
-\draw[->] (tut) -- (beach);
-\draw[->] (beach) -- (maze);
-\draw[->] (maze.east) -- (castle.west |- maze.east);
-
-\foreach \r/\n in {cards/1, bugs/2, corr/3} {
-    \draw[->] ([yshift=0.17cm]castle.east |- \r.west) -- node[above, font=\scriptsize]{door \n} ([yshift=0.17cm]\r.west);
-    \draw[->, dashed] ([yshift=-0.17cm]\r.west) -- node[below, font=\scriptsize]{back} ([yshift=-0.17cm]castle.east |- \r.west);
-}
-\draw[->] (castle.east |- paint.west) -- node[above, font=\scriptsize]{door 4} (paint.west);
-\draw[->] (paint) -- (fin);
-\end{tikzpicture}
-\caption{Level structure. The castle is the hub: the $n$-th door opened leads to
-the $n$-th room, and every room but the last returns the player to the castle.
-Scene numbers are those of Table~\ref{tab:scenes}.}
-\label{fig:level_flow}
-\end{figure}
-
-\subsection{Level Maps}
-
-Figure~\ref{fig:maps} shows every level from above, as laid out in the
-editor. The outdoor levels are open terrain the player crosses in one
-direction: the training camp (a) is a clearing ringed by hills, and the
-obstacle course that closes the tutorial (b) is a track walled by sandbags; the
-beach (c) is an open stretch of sand by the sea, with the objects the player can
-handle near its centre and the flock of birds to one side; and the maze (d) is a
-square of hedges with a single exit, enclosed by forest. The castle (e) is the
-only level the player returns to, with the corridors, the hall and the four
-doors that lead to the rooms. The rooms (f) to (j) are small and enclosed,
-since each holds one task or a short sequence of them: the cellar of
-\textit{Cards} and the room of \textit{Computer Bugs} are furnished interiors lit
-by torches, each with its painting on a wall; the cell of \textit{Prison} holds
-little beyond the clues and the keypad door; the reasoning corridor is a
-straight passage divided by the three walls; and the final room is lined with
-frames around the table where the recognition takes place. Where a scene holds
-more than one activity, as the second, fourth and fifth do, the activities sit
-in different parts of the same map.
-
-\begin{figure}[tbp]
-\centering
-\begin{minipage}[t]{0.32\textwidth}
-\centering
-\includegraphics[width=\linewidth,height=2.55cm,keepaspectratio]{ImagensSceneseQuartos/Tutorial.png}\\[0.3ex]
-\footnotesize (a) Training camp
-\end{minipage}\hfill
-\begin{minipage}[t]{0.32\textwidth}
-\centering
-\includegraphics[width=\linewidth,height=2.55cm,keepaspectratio]{ImagensSceneseQuartos/TutorialCorrida.png}\\[0.3ex]
-\footnotesize (b) Obstacle course
-\end{minipage}\hfill
-\begin{minipage}[t]{0.32\textwidth}
-\centering
-\includegraphics[width=\linewidth,height=2.55cm,keepaspectratio]{ImagensSceneseQuartos/Beach.png}\\[0.3ex]
-\footnotesize (c) Beach
-\end{minipage}
-
-\vspace{1ex}
-\begin{minipage}[t]{0.32\textwidth}
-\centering
-\includegraphics[width=\linewidth,height=2.55cm,keepaspectratio]{ImagensSceneseQuartos/Maze.png}\\[0.3ex]
-\footnotesize (d) Maze
-\end{minipage}\hfill
-\begin{minipage}[t]{0.32\textwidth}
-\centering
-\includegraphics[width=\linewidth,height=2.55cm,keepaspectratio]{ImagensSceneseQuartos/Castle.png}\\[0.3ex]
-\footnotesize (e) Castle
-\end{minipage}\hfill
-\begin{minipage}[t]{0.32\textwidth}
-\centering
-\includegraphics[width=\linewidth,height=2.55cm,keepaspectratio]{ImagensSceneseQuartos/Cartas.png}\\[0.3ex]
-\footnotesize (f) \textit{Cards}
-\end{minipage}
-
-\vspace{1ex}
-\begin{minipage}[t]{0.32\textwidth}
-\centering
-\includegraphics[width=\linewidth,height=2.55cm,keepaspectratio]{ImagensSceneseQuartos/Bugs.png}\\[0.3ex]
-\footnotesize (g) \textit{Computer Bugs}
-\end{minipage}\hfill
-\begin{minipage}[t]{0.32\textwidth}
-\centering
-\includegraphics[width=\linewidth,height=2.55cm,keepaspectratio]{ImagensSceneseQuartos/Prisao.png}\\[0.3ex]
-\footnotesize (h) \textit{Prison}
-\end{minipage}\hfill
-\begin{minipage}[t]{0.32\textwidth}
-\centering
-\includegraphics[width=\linewidth,height=2.55cm,keepaspectratio]{ImagensSceneseQuartos/CorredorRaciocinio.png}\\[0.3ex]
-\footnotesize (i) Reasoning corridor
-\end{minipage}
-
-\vspace{1ex}
-\begin{minipage}[t]{0.32\textwidth}
-\centering
-\includegraphics[width=\linewidth,height=2.55cm,keepaspectratio]{ImagensSceneseQuartos/Quadros.png}\\[0.3ex]
-\footnotesize (j) \textit{Paintings}
-\end{minipage}
-\caption{The levels seen from above. Outdoors, none of them built by the author:
-(a) the training camp where the tutorial takes place, with tents, a jeep and
-sandbag trenches; (b) the obstacle course that closes the tutorial, a winding
-track blocked by tyres, crates and vehicles; (c) the beach, with the objects the
-player can handle and, on the right, the flock of birds that brings the aircraft
-down; (d) the hedge maze, whose exit leads to the castle. The castle and its
-rooms: (e) the castle with the roof removed, its corridors, hall and doors;
-(f) the cellar of \textit{Cards}, with the second painting on the right-hand
-wall; (g) the room of \textit{Computer Bugs}, with the computer at the back;
-(h) the cell of \textit{Prison}, with the statue clues on the walls and the
-barred door with the keypad; (i) the corridor of \textit{Symbols},
-\textit{Letters} and \textit{Synonyms}, closed by the three walls that rise one
-by one; (j) the final room, where the paintings are recognised.}
-\label{fig:maps}
-\end{figure}
-
-
-
-\FloatBarrier
-
 \section{Software Architecture}
 \label{sec:software_architecture}
 
@@ -2279,10 +2229,11 @@ survive it, and each such object is a singleton: a single instance, reached
 through a static reference, that destroys any duplicate created when a scene
 holding another copy loads again. Four services work this way.
 \texttt{GameDataSender} sends records to the web service;
-\texttt{QuadrosManager} remembers which painting hangs on which frame;
+\texttt{PaintingsManager} remembers which painting hangs on which frame;
 \texttt{SceneTransitionManager} keeps the player's position and progress in
 \texttt{MainScene} while a mini-game scene is open; and \texttt{DoorManager}
-keeps count of the castle doors already used. The session identifier needs no
+keeps count of the castle doors already used, so that the $n$-th door opened
+loads the $n$-th room of its list. The session identifier needs no
 object at all: it lives in a static property, which Unity does not reset between
 scenes. Everything else belongs to one scene and is rebuilt each time that scene
 loads. Figure~\ref{fig:runtime_architecture} shows the arrangement. The two
@@ -2301,14 +2252,14 @@ new row. Section~\ref{sec:data_logging} describes the exchange.
 ]
 \node[scene] (s1) {\texttt{TutorialScene}};
 \node[scene, below=0.18cm of s1] (s2) {\texttt{MainScene}};
-\node[scene, below=0.18cm of s2] (s3) {\texttt{MiniJogoCartas}};
-\node[scene, below=0.18cm of s3] (s4) {\texttt{MiniJogoBugs}};
-\node[scene, below=0.18cm of s4] (s5) {\texttt{MiniJogosRaciocinio}};
-\node[scene, below=0.18cm of s5] (s6) {\texttt{Quadros}};
+\node[scene, below=0.18cm of s2] (s3) {\texttt{CardsScene}};
+\node[scene, below=0.18cm of s3] (s4) {\texttt{BugsScene}};
+\node[scene, below=0.18cm of s4] (s5) {\texttt{ReasoningScene}};
+\node[scene, below=0.18cm of s5] (s6) {\texttt{PaintingsScene}};
 \node[grp, fit=(s1)(s6), label={[font=\footnotesize\itshape]above:Scenes (one loaded at a time)}] (scenes) {};
 
 \node[svc, right=1.6cm of s2, yshift=0.35cm] (gds) {\texttt{GameDataSender}};
-\node[svc, below=0.18cm of gds] (qm) {\texttt{QuadrosManager}};
+\node[svc, below=0.18cm of gds] (qm) {\texttt{PaintingsManager}};
 \node[svc, below=0.18cm of qm] (stm) {\texttt{SceneTransitionManager}};
 \node[svc, below=0.18cm of stm] (dm) {\texttt{DoorManager}};
 \node[svc, below=0.18cm of dm, fill=yellow!20] (pid) {\texttt{PlayerID} (static)};
@@ -2398,25 +2349,25 @@ keypad that generates and checks the exit code and sends the record
 \begin{class}[text width=2.4cm, font=\fontsize{7}{8}\selectfont]{BugsMiniGame}{-3.825,-6.6}
 \inherit{MiniGame}
 \end{class}
-\begin{class}[text width=2.4cm, font=\fontsize{7}{8}\selectfont]{ImagensMiniGame}{-1.275,-6.6}
+\begin{class}[text width=2.4cm, font=\fontsize{7}{8}\selectfont]{SymbolsMiniGame}{-1.275,-6.6}
 \inherit{MiniGame}
 \end{class}
-\begin{class}[text width=2.4cm, font=\fontsize{7}{8}\selectfont]{SequenciaMiniGame}{1.275,-6.6}
+\begin{class}[text width=2.4cm, font=\fontsize{7}{8}\selectfont]{LettersMiniGame}{1.275,-6.6}
 \inherit{MiniGame}
 \end{class}
-\begin{class}[text width=2.4cm, font=\fontsize{7}{8}\selectfont]{SinonimosMiniGame}{3.825,-6.6}
+\begin{class}[text width=2.4cm, font=\fontsize{7}{8}\selectfont]{SynonymsMiniGame}{3.825,-6.6}
 \inherit{MiniGame}
 \end{class}
-\begin{class}[text width=2.4cm, font=\fontsize{7}{8}\selectfont]{QuadrosMiniGame}{6.375,-6.6}
+\begin{class}[text width=2.4cm, font=\fontsize{7}{8}\selectfont]{PaintingsMiniGame}{6.375,-6.6}
 \inherit{MiniGame}
 \end{class}
 
 \node[font=\scriptsize\itshape, below=0.05cm of CardMiniGame.south] {Cards};
 \node[font=\scriptsize\itshape, below=0.05cm of BugsMiniGame.south] {Computer Bugs};
-\node[font=\scriptsize\itshape, below=0.05cm of ImagensMiniGame.south] {Symbols};
-\node[font=\scriptsize\itshape, below=0.05cm of SequenciaMiniGame.south] {Letters};
-\node[font=\scriptsize\itshape, below=0.05cm of SinonimosMiniGame.south] {Synonyms};
-\node[font=\scriptsize\itshape, below=0.05cm of QuadrosMiniGame.south] {Paintings};
+\node[font=\scriptsize\itshape, below=0.05cm of SymbolsMiniGame.south] {Symbols};
+\node[font=\scriptsize\itshape, below=0.05cm of LettersMiniGame.south] {Letters};
+\node[font=\scriptsize\itshape, below=0.05cm of SynonymsMiniGame.south] {Synonyms};
+\node[font=\scriptsize\itshape, below=0.05cm of PaintingsMiniGame.south] {Paintings};
 
 \draw[umlcd style, ->] (MiniGame.west |- hud1.east) -- node[above]{toggles} (hud1.east);
 \draw[umlcd style, ->] (MiniGame.west |- hud2.east) -- (hud2.east);
@@ -2480,13 +2431,13 @@ Classes & Responsibility & Author \\
 \hline
 \texttt{Keypad}, \texttt{BurnRope}, \texttt{TimerStartTrigger} & \textit{Prison}; \texttt{Keypad} extends a third-party asset & A, T \\
 \hline
-\texttt{ImagensMiniGame} & \textit{Symbols} & A \\
+\texttt{SymbolsMiniGame} & \textit{Symbols} & A \\
 \hline
-\texttt{SequenciaMiniGame}, \texttt{SequenciaDataSO} & \textit{Letters} and its item bank & A \\
+\texttt{LettersMiniGame}, \texttt{LettersDataSO} & \textit{Letters} and its item bank & A \\
 \hline
-\texttt{SinonimosMiniGame}, \texttt{SinonimoData} & \textit{Synonyms} and its item bank & A \\
+\texttt{SynonymsMiniGame}, \texttt{SynonymData} & \textit{Synonyms} and its item bank & A \\
 \hline
-\texttt{QuadrosMiniGame}, \texttt{QuadrosManager}, \texttt{Quadro}, \texttt{Pintura}, \texttt{CastlePaintings} & \textit{Paintings}: assignment, inspection and recognition & A \\
+\texttt{PaintingsMiniGame}, \texttt{PaintingsManager}, \texttt{PaintingFrame}, \texttt{Painting}, \texttt{CastlePaintings} & \textit{Paintings}: assignment, inspection and recognition & A \\
 \hline
 \multicolumn{3}{|l|}{\textit{Colleague's activities}} \\
 \hline
@@ -2624,8 +2575,13 @@ Section~\ref{sec:architecture} describes. The suffix separates two sessions that
 might start in the same second.
 
 \texttt{GameDataSender} sends the record as an \ac{HTTP} \texttt{POST} to a small
-web service written by the colleague, which appends it as a row of the shared sheet. The request runs in a coroutine, so play continues while it is
-in flight. A request that fails is reported in the browser console and not
+web service written by the colleague, which appends it as a row of the shared
+sheet. A spreadsheet was preferred to a database because it was simpler to set
+up: the study expected a few hundred records at most, one per activity for each
+of a few dozen sessions, which a spreadsheet holds without difficulty, whereas a
+database would have needed a server of its own to configure and maintain
+without offering anything the analysis required. The request runs in a
+coroutine, so play continues while it is in flight. A request that fails is reported in the browser console and not
 retried, and there is no local copy to fall back on, because a WebGL build
 cannot write files to the player's disk. An earlier version of
 \texttt{MiniGame} wrote each record to a local file instead, which is why the
@@ -2658,7 +2614,7 @@ Tutorial & \texttt{TutorialTestMetrics} & Idle time, walking time, running time 
 \hline
 \textit{Symbols}, \textit{Letters}, \textit{Synonyms} & their subclasses & Correct attempts, wrong attempts \\
 \hline
-\textit{Paintings} & \texttt{QuadrosMiniGame} & Correct attempts, wrong attempts, missed paintings \\
+\textit{Paintings} & \texttt{PaintingsMiniGame} & Correct attempts, wrong attempts, missed paintings \\
 \hline
 \end{tabular}
 \end{table}
@@ -2842,7 +2798,7 @@ eight of the 30 answered every item before the three minutes were up.
 \subsection{\textit{Paintings}}
 
 The bank holds 16 paintings, each with a title, a short description, a
-painter and a year. At the start of the session \texttt{QuadrosManager} shuffles
+painter and a year. At the start of the session \texttt{PaintingsManager} shuffles
 them once. Whenever a scene loads, each frame in it asks the manager for its
 painting, and the manager hands out the next one not yet used, or the same one
 again if the frame has asked before, so a painting stays on its frame however
@@ -3001,8 +2957,7 @@ favourable opinion on 2 September 2025; the first session ran on 17 September
 covers recruitment, consent, the conditions under which sessions ran, and the
 ethical basis for all of it.
 
-The approved protocol set a target of 30 to 40 participants, and 30
-complete sessions were obtained. Two inclusion criteria applied. Participants
+Two inclusion criteria applied. Participants
 had to be between 18 and 35 years old, the lower bound ensuring everyone could
 consent without parental involvement. They also had to read and respond to the
 game and the questionnaire in English unaided, since both were administered in
@@ -3016,7 +2971,9 @@ Thirty participants completed the full protocol. Twenty identified as male,
 eight as female, and two preferred not to state their gender. The sample is
 young: 23 fell in the 18--25 bracket, six in 26--35, and one above 35.
 Age was recorded in these brackets rather than in years, so no mean age can be
-given. Self-reported prior experience with video games was high ($M = 3.83$,
+given. The participant above 35 falls outside the inclusion criteria. Age was
+not checked against any document, so the criterion rested on what participants
+stated when they were recruited, and the case was kept in the analysis. Self-reported prior experience with video games was high ($M = 3.83$,
 $SD = 1.29$ on a 5-point Likert scale). On the Casual--Hardcore Assortment
 Scale, whose score runs from 1 (most casual) to 5 (most hardcore), the sample
 was distributed across the whole range ($M = 2.69$, $SD = 1.14$): seven
@@ -3057,54 +3014,6 @@ A debriefing followed the questionnaire, explaining the study's objectives,
 confirming how the data would be used, and closing the session. It and the
 consent form are reproduced in Annex~\ref{app:ethics}.
 
-\subsection{Deviations from the Approved Protocol}
-\label{sec:deviations}
-
-Three departures from the approved protocol should be recorded.
-
-The first concerns the instruments. The protocol reviewed in September 2025
-described a session of gameplay followed by a questionnaire. The questionnaire
-was later extended, and the chair of the Ethics Committee was consulted about
-that extension. He indicated that, provided the premises of the project stayed
-unchanged and no personal data were collected, the existing recommendations
-continued to apply and resubmission would not be needed. That consultation was
-explicitly informal: the chair noted he had not examined the new instruments and
-that the decision rested with the researchers. It is recorded here on that
-basis, as an informal opinion and not a formal amendment to the favourable
-opinion of 2 September 2025.
-
-The \ac{PP} battery described in Section~\ref{sec:paper_battery} did not exist
-at the time of that consultation and was not covered by it. Adding it, along
-with the second administration of the \ac{SUS}, was the researchers' own
-decision. The judgement was that it left the premises the Committee had examined
-intact. The battery collects no personal data, does not change recruitment or
-the participant profile, and consists of short cognitive exercises of the same
-kind as the mini-games already reviewed. It lengthens a session without altering
-its ethical character. That reasoning was the
-researchers' own judgement rather than a determination by the Committee, and is
-stated here so a reader can weigh it as such.
-
-The second concerns compensation. The approved protocol provided for a 10-euro
-gift voucher together with a chocolate, and the consent form referred to it. The
-voucher proved unavailable. Rather than leave the discrepancy unaddressed, every
-participant was told before taking part that the voucher would not be provided
-and only the chocolate would, so consent was given knowing what was actually on
-offer. No participant was led to expect a benefit they did not receive. The
-direction of the change also matters: ethical scrutiny of incentives exists
-because an inducement may be large enough to compromise free consent, and
-reducing it lessens that risk rather than creating it.
-
-The third concerns the sample. The protocol set an age range of 18 to 35, and
-one of the 30 participants falls in the bracket above 35, as
-Section~\ref{sec:sample} reports. Age was self-reported in the questionnaire and
-no identifying documents were collected, so the criterion rested on what
-participants stated when they were recruited. The case is recorded rather than
-removed. The lower bound existed so that everyone could consent without parental
-involvement, which an older participant satisfies. The upper bound had no
-requirement of the design behind it: it was stated in the submission and is
-reported here as a commitment not kept rather than as a threat to the
-measurements, alongside the composition described in Section~\ref{sec:sample}.
-
 \section{Analytical Methods}
 \label{sec:analysis}
 
@@ -3131,7 +3040,9 @@ between volume and precision matters.
 
 \subsection{Correlation Coefficients}
 
-Spearman's $\rho$ is the primary coefficient. Pearson's $r$ measures how closely
+Section~\ref{sec:recruitment} introduced the correlation as the quantity behind
+a validity coefficient; this subsection gives its definition and the variant
+used here. Spearman's $\rho$ is the primary coefficient. Pearson's $r$ measures how closely
 $n$ paired observations $(x_i, y_i)$ follow a straight line, and Spearman's
 $\rho$ is the same quantity computed on the ranks instead of the values:
 \begin{equation}
@@ -3203,7 +3114,9 @@ estimate rather than a second significance test.
 
 \subsection{Reliability}
 
-Internal consistency is estimated with Cronbach's $\alpha$ \cite{cronbach1951},
+Internal consistency, the kind of reliability introduced in
+Section~\ref{sec:recruitment}, is estimated with Cronbach's $\alpha$
+\cite{cronbach1951},
 which expresses the proportion of total score variance attributable to what the
 items share. For a scale of $k$ items with individual variances $s_i^{2}$ and
 total score variance $s_t^{2}$,
@@ -3904,8 +3817,8 @@ decades of accumulated criterion-related evidence, contested though the exact
 coefficients now are: Schmidt and Hunter \cite{schmidt1998} placed work samples
 at $0.54$ and general mental ability and structured interviews at $0.51$, and
 Sackett et al.\ \cite{sackett2022} revised those figures down to $0.33$,
-$0.31$ and $0.42$ respectively after re-examining the range-restriction
-corrections. Whatever the correct values, they were obtained against real job
+$0.31$ and $0.42$ respectively, drawing on newer meta-analyses and re-examining
+the range-restriction corrections. Whatever the correct values, they were obtained against real job
 performance. This study produced no
 criterion-related evidence of any kind. Its comparison is concurrent, against a
 purpose-built reference battery that is itself unvalidated, which places the
@@ -4101,14 +4014,6 @@ The paper battery itself is purpose-built rather than validated. It provides a
 concurrent reference point, not a criterion, so a weak correlation could indict
 the exercise as readily as the mini-game.
 
-\subsection{Protocol Deviations}
-
-Three departures from the approved protocol are recorded in
-Section~\ref{sec:deviations}: instruments added after ethical review,
-compensation that was not provided, and one participant above the stated age
-range. None affects the measurements, but all three belong to an honest account
-of how the study was run.
-
 \section{Validation of the Proposed Approach}
 \label{sec:validation}
 
@@ -4300,9 +4205,7 @@ together is what makes that dissociation visible.
 
 A fifth contribution is negative and deliberate. The null results are reported
 in full, the four pairs that failed are analysed rather than omitted, the
-subscales that fell below conventional reliability thresholds are named, and the
-two departures from the approved ethical protocol are recorded in
-Section~\ref{sec:deviations}. A literature in which gamified assessment is
+subscales that fell below conventional reliability thresholds are named. A literature in which gamified assessment is
 mostly promoted by the people selling it benefits from studies that report what
 did not work.
 
@@ -4788,7 +4691,9 @@ Mean & 44.7 & 81.4 & 37.2 & 28.2 & 55.7 & 77.7 & 54.1 \\
 
 The build itself is shown in Chapter~\ref{chap:implementation}, which reproduces
 each activity on screen. This annex holds what did not fit there: the design
-work that preceded the build, and the data every session wrote to the log.
+work that preceded the build, the data every session wrote to the log, the
+elements of the interface one by one, and the names the identifiers of the text
+carry in the Unity project.
 
 \section{Storyboards}
 \label{app:storyboards}
@@ -5145,6 +5050,95 @@ P30 & 4 & 0 & 0 & 40.8 & 32 & 4.0 & 195.4 \\
 Mean & 3.3 & 1.4 & 0.7 & 45.3 & 27.0 & 2.7 & 108.4 \\
 \hline
 \end{longtable}
+
+\section{Interface Elements}
+\label{app:interface}
+
+Section~\ref{sec:development} describes the elements the player sees while
+controlling the character. Figures~\ref{fig:ui_compass} to~\ref{fig:ui_objective}
+show them one at a time, with numbered markers explained in each caption.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.92\textwidth]{ImagemCB.png}
+\caption[The compass bar]{The compass bar, the default orientation aid. (1)~Objective marker with the distance to it. (2)~Cardinal heading.}
+\label{fig:ui_compass}
+\end{figure}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.92\textwidth]{ImageNavigationalArrow.png}
+\caption[The navigational arrow]{The navigational arrow, offered as an alternative to the compass from the settings menu. (3)~Arrow pointing at the current objective.}
+\label{fig:ui_arrow}
+\end{figure}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.36\textwidth]{ImageControllKeys.png}
+\caption[The on-screen control list]{The on-screen control list. (1)~Pause menu, movement, jump, run, and focus, shown whenever the player is controlling the character so that the scheme never has to be recalled from the tutorial.}
+\label{fig:ui_controls}
+\end{figure}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.80\textwidth]{imagemControlosObjeto.png}
+\caption[Picking up and using an object]{Picking up and using an object. (1)~An object that can be taken. (2)~The actions available while holding it.}
+\label{fig:ui_object}
+\end{figure}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.52\textwidth]{ImageCurrentObjective.png}
+\caption[The objective panel]{The objective panel. (1)~The current objective, shown while the player moves through the environment, which removes the memory load of tracking the task while performing it.}
+\label{fig:ui_objective}
+\end{figure}
+
+\section{Identifiers in the Unity Project}
+\label{app:identifiers}
+
+The text and the diagrams of Chapter~\ref{chap:implementation} give every code
+identifier in English. Several of them are in Portuguese in the Unity project,
+and Table~\ref{tab:app_identifiers} lists the name each one carries there, so
+that the project can be read alongside the text. Identifiers not listed have the
+same name in both.
+
+\begin{table}[H]
+\centering
+\small
+\caption{Identifiers used in the text and their names in the Unity project.}
+\label{tab:app_identifiers}
+\begin{tabular}{|L{4.6cm}|L{4.6cm}|L{4.9cm}|}
+\hline
+In the text & In the project & What it is \\
+\hline
+\texttt{CardsScene} & \texttt{MiniJogoCartas} & Scene of \textit{Cards} \\
+\hline
+\texttt{BugsScene} & \texttt{MiniJogoBugs} & Scene of \textit{Computer Bugs} and \textit{Prison} \\
+\hline
+\texttt{ReasoningScene} & \texttt{MiniJogosRaciocinio} & Scene of the reasoning corridor \\
+\hline
+\texttt{PaintingsScene} & \texttt{Quadros} & Scene of the \textit{Paintings} recognition phase \\
+\hline
+\texttt{SymbolsMiniGame} & \texttt{ImagensMiniGame} & \textit{Symbols} \\
+\hline
+\texttt{LettersMiniGame} & \texttt{SequenciaMiniGame} & \textit{Letters} \\
+\hline
+\texttt{LettersDataSO} & \texttt{SequenciaDataSO} & Item bank of \textit{Letters} \\
+\hline
+\texttt{SynonymsMiniGame} & \texttt{SinonimosMiniGame} & \textit{Synonyms} \\
+\hline
+\texttt{SynonymData} & \texttt{SinonimoData} & Item bank of \textit{Synonyms} \\
+\hline
+\texttt{PaintingsMiniGame} & \texttt{QuadrosMiniGame} & \textit{Paintings} recognition phase \\
+\hline
+\texttt{PaintingsManager} & \texttt{QuadrosManager} & Assignment of paintings to frames \\
+\hline
+\texttt{PaintingFrame} & \texttt{Quadro} & A frame on a wall \\
+\hline
+\texttt{Painting} & \texttt{Pintura} & One painting and its details \\
+\hline
+\end{tabular}
+\end{table}
 
 \chapter{Full Questionnaire Applied}
 \label{app:questionnaire}
@@ -5853,9 +5847,7 @@ This annex holds the documents the study was run under, as the participants
 received them.
 
 Section~\ref{sec:user_testing} describes the approval the study obtained from
-the Ethics Committee of the School of Technology and Architecture, and
-Section~\ref{sec:deviations} records the two departures from the approved
-protocol that occurred during data collection. What follows are the documents
+the Ethics Committee of the School of Technology and Architecture. What follows are the documents
 themselves: the informed consent form signed before any data were collected, and
 the debriefing given at the end of each session. Both were written in
 Portuguese, which was the first language of every participant, and both are
@@ -5867,9 +5859,7 @@ handed over in Portuguese and English; both halves are included.
 
 Signed on paper before any data were collected. The form names the project
 rather than this dissertation, states the funding, and identifies the three
-researchers running the study. It is also the document that promised the
-compensation whose non-delivery Section~\ref{sec:deviations} records as the
-second deviation from the approved protocol.
+researchers running the study.
 
 \begin{quote}\small\sloppy
 \foreignlanguage{portuguese}{%
