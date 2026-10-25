@@ -515,15 +515,110 @@ The work therefore delivers two things: a working system, and evidence about
 whether that kind of system measures anything a conventional test would.
 
 \section{Methodology}
+\label{sec:methodology}
 
-The work proceeded in four phases. A literature review established the
-theoretical grounding and located the gap. The gamified system was then designed
-and implemented in Unity, and refined through internal and external testing. A
-paper-and-pencil battery was built to mirror the constructs the mini-games
-assess. Finally, 30 participants completed both conditions in a single
-session, in that order, and then answered a questionnaire. Performance metrics
-logged during gameplay and questionnaire responses were analysed with rank
-correlations, corrected for multiple testing.
+The work follows the Design Science Research Methodology of Peffers et al.\
+\cite{peffers2007}. Design science research addresses a problem by building an
+artefact and studying how well it solves that problem, so that the artefact and
+the knowledge gained from evaluating it are both outcomes of the research. The
+methodology turns that approach into a process of six activities: identifying
+the problem and motivating its importance; defining the objectives of a
+solution; designing and developing the artefact; demonstrating its use to solve
+the problem; evaluating how well it does so; and communicating the problem, the
+artefact and the results. The activities have a nominal order, but the process
+is iterative, since what is learnt while evaluating the artefact can send the
+work back to its objectives or to its design \cite{peffers2007}. It suits this
+dissertation because the work does both things the methodology joins: it builds
+a gamified assessment system, and it asks whether that system measures what a
+conventional test measures. Figure~\ref{fig:dsrm} shows how each activity was
+carried out and where it is reported.
+
+\begin{figure}[H]
+\centering
+\begin{tikzpicture}[
+    font=\scriptsize, >=latex, thick,
+    act/.style={draw, rounded corners, fill=blue!8, minimum width=2.3cm,
+                text width=2.1cm, minimum height=1.45cm, align=center},
+    res/.style={draw, fill=white, minimum width=2.3cm, text width=2.1cm,
+                minimum height=1.45cm, align=center, font=\tiny},
+    loc/.style={font=\scriptsize\itshape, text=black!70}
+]
+\foreach \i/\nome/\feito/\onde in {
+    1/{Identify the problem and motivate}/{Literature review: selection testing, gamification, serious games}/{Ch.~1--2},
+    2/{Define the objectives of a solution}/{Six objectives and five research questions}/{Sections~\ref{sec:objectives}, \ref{sec:scope}},
+    3/{Design and development}/{Seven mini-games and a matched paper battery, built in Unity}/{Ch.~3--4},
+    4/{Demonstration}/{30 supervised sessions, paper battery then game}/{Section~\ref{sec:user_testing}},
+    5/{Evaluation}/{Convergence, SUS, GEQ and personality}/{Ch.~5--6},
+    6/{Communication}/{This dissertation}/{Whole document}} {
+    \node[act] (a\i) at ({(\i-1)*2.62},0) {\nome};
+    \node[res, below=0.35cm of a\i] (o\i) {\feito};
+    \node[loc, below=0.08cm of o\i] {\onde};
+    \draw[->, thin, black!60] (a\i) -- (o\i);
+}
+\foreach \i/\j in {1/2, 2/3, 3/4, 4/5, 5/6} {
+    \draw[->] (a\i) -- (a\j);
+}
+\draw[->, dashed] ([xshift=0.45cm]a3.north west) .. controls +(0,0.75) and +(0,0.75) .. ([xshift=-0.45cm]a3.north east);
+\node[font=\tiny, align=center] at ([yshift=0.98cm]a3.north) {storyboards, builds,\\ playtesting};
+\draw[->, dashed] (a5.north) .. controls +(0,2.1) and +(0,2.1) .. (a2.north);
+\node[font=\tiny, above] at ($(a2.north)!0.5!(a5.north)+(0,1.58)$) {iteration left to future work (Section~\ref{sec:future_work})};
+\end{tikzpicture}
+\caption{The six activities of the Design Science Research Methodology
+\cite{peffers2007}, with what each consisted of in this dissertation and where
+it is reported. The dashed arrows are iterations: the one over design and
+development was carried out during the build, while the return from evaluation
+to the objectives is where a further cycle would begin.}
+\label{fig:dsrm}
+\end{figure}
+
+The problem was identified through a review of the literature on recruitment
+and selection testing, gamification, and serious games, reported in
+Chapter~\ref{chap:related} and summarised at the start of this chapter.
+Conventional selection exams predict job performance well, but candidates find
+them stressful and some of them produce adverse impact; the gamified
+alternatives now offered in their place have little peer-reviewed evidence that
+they measure what they claim. Section~\ref{sec:gaps} names the gaps that
+follow.
+
+The objectives of a solution were then set as what a gamified assessment would
+have to do and show to be a credible alternative (Section~\ref{sec:objectives}).
+The research questions of Section~\ref{sec:scope} make them testable: whether
+personality predicts performance in either mode, whether the gamified battery
+ranks people as a conventional one does, overall and task by task, how each
+mode is received, and whether familiarity with video games gives an advantage.
+
+Design and development produced the artefact. Chapter~\ref{chap:architecture}
+sets out its design: the architecture and data flow, the game's narrative and
+levels, and the mini-games, each adapted from an established cognitive task and
+paired with an exercise on a paper battery built to target the same construct,
+which is what allows the two modes to be compared. Chapter~\ref{chap:implementation}
+describes the implementation in Unity. This activity went through more than one
+cycle. The game was storyboarded before any code was written, and the build
+moved away from the storyboards as it progressed; an earlier build of the
+mini-games was then reworked, mainly in its interface, after internal and
+external playtesting, before the version used in the study was fixed.
+Annex~\ref{app:game} records those stages.
+
+The demonstration put the system to use with the people it is meant for. Thirty
+participants each completed the paper battery and then the gamified system in a
+single supervised session, followed by a questionnaire, under the procedure
+described in Section~\ref{sec:user_testing}. The game recorded every
+participant's performance automatically as it was played.
+
+The evaluation used the data from those sessions (Chapter~\ref{chap:evaluation}).
+Performance in each mini-game was correlated with performance on its paper
+counterpart, with rank correlations corrected for multiple testing; the
+usability of both modes was measured with the \ac{SUS}; and player experience,
+personality and player type were measured with the questionnaire and related to
+performance. Chapter~\ref{chap:discussion} interprets the results and, in
+Section~\ref{sec:validation}, judges them against the objectives set in the
+second activity.
+
+The communication activity is this dissertation itself. The evaluation ran
+once: its results do not feed a second build here, but return to the
+objectives and the design as the directions for future work set out in
+Section~\ref{sec:future_work}, which is where a further cycle of the
+methodology would begin.
 
 \section{Research Questions and Scope}
 \label{sec:scope}
