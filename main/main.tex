@@ -168,6 +168,7 @@
 \captionsetup{margin=0pt,width=\textwidth}
 \captionsetup[table]{justification=justified,singlelinecheck=false}
 \captionsetup[figure]{justification=centering}
+\setlength{\LTcapwidth}{\textwidth}
 %
 %%% O espacamento de 1,5 da norma aplica-se ao texto. Quadros, figuras e
 %%% legendas ficam a um espaco, como e pratica corrente.
@@ -426,6 +427,11 @@ concurrent validity and better reception, not task-by-task replacement.
 \end{acronym}
 
 \mainmatter
+% Corpo: a folga de uma pagina que nao enche vai toda para o fim dela, em vez de
+% abrir vaos entre paragrafos e figuras. As figuras e tabelas sao [H], entre
+% paragrafos, para nunca interromperem uma frase.
+\raggedbottom
+\setlength{\intextsep}{10pt plus 2pt minus 2pt}
 
 \setcounter{page}{1} \pagenumbering{arabic}
 
@@ -890,7 +896,7 @@ managerial work and falls to $0.23$ for unskilled work \cite{schmidt1998}.
             bar width=13pt,
             nodes near coords, nodes near coords style={font=\scriptsize},
             width=\textwidth,
-            height=7cm,
+            height=5.8cm,
             ymajorgrids, grid style={gray!25},
         ]
         \addplot+[fill=blue!35, draw=blue!60!black] coordinates {
@@ -919,16 +925,7 @@ producing substantial overcorrection. For the eight methods where Schmidt and
 Hunter and Sackett et al.\ both report a single figure, the drop runs from
 $0.08$ to $0.21$, as Table~\ref{tab:validity_revised} shows.
 
-Two consequences matter here. The first is that the ranking changes: structured
-interviews, not \ac{GMA}, emerge as the strongest single predictor, and the mean
-validity of the top five predictors falls from $0.49$ to $0.37$
-\cite{sackett2022}. The second is that the gap between methods narrows, which
-weakens the argument that cognitive tests earn their adverse impact through a
-validity advantage over the alternatives. Figure~\ref{fig:validity_methods} is
-therefore presented as the historical benchmark rather than as a current
-estimate, and the ranking it shows should be read as contested.
-
-\begin{table}[tbp]
+\begin{table}[H]
 \centering
 \caption{Operational validity before and after the recalibration of
 Sackett et al.\ \cite{sackett2022}, for the methods where both report a single
@@ -962,6 +959,15 @@ Unstructured interviews & 0.38 & 0.19 & $-0.19$ \\
 \end{tabular}
 \end{table}
 
+Two consequences matter here. The first is that the ranking changes: structured
+interviews, not \ac{GMA}, emerge as the strongest single predictor, and the mean
+validity of the top five predictors falls from $0.49$ to $0.37$
+\cite{sackett2022}. The second is that the gap between methods narrows, which
+weakens the argument that cognitive tests earn their adverse impact through a
+validity advantage over the alternatives. Figure~\ref{fig:validity_methods} is
+therefore presented as the historical benchmark rather than as a current
+estimate, and the ranking it shows should be read as contested.
+
 \subsection{Limitations and Challenges}
 \label{sec:limitations}
 
@@ -989,6 +995,26 @@ from a later estimate based on job-specific rather than population samples
 \cite{sackett2022}. Figure~\ref{fig:tradeoff} places the tension across
 methods.
 
+The second is engagement. Standardisation makes the process consistent and also
+makes it impersonal. Test anxiety is negatively related to actual performance on
+selection procedures, and how applicants perceive the process is related to their
+motivation to take the test \cite{hausknecht2004}. That evidence is
+meta-analytic and correlational, so it does not establish which way the
+relationship runs. It is enough, however, to make the point that matters here:
+how a candidate experiences an assessment is not separable from what the
+assessment records.
+
+The third is coverage. These exams measure cognitive ability and technical
+knowledge well and behaviour poorly. Deming \cite{deming2017} finds that jobs
+requiring high social interaction gained nearly 12 percentage points of the
+United States labour force between 1980 and 2012, while maths-intensive but less
+social jobs shrank. A multiple-choice instrument reaches none of that directly.
+
+The fourth is ecological validity. A test built in controlled conditions and
+delivered in a standard format does not resemble the work it predicts. Closing
+that gap is the argument for simulations and work samples, which reproduce
+parts of the job rather than abstracting from it \cite{lievens2012}.
+
 \begin{figure}[H]
     \centering
     \begin{tikzpicture}
@@ -1001,7 +1027,7 @@ methods.
             ytick={0,0.2,0.4,0.6,0.8},
             tick label style={font=\small},
             xlabel style={font=\small}, ylabel style={font=\small},
-            width=\textwidth, height=7.6cm,
+            width=\textwidth, height=6.6cm,
             xmajorgrids, ymajorgrids, grid style={gray!22},
             clip=false
         ]
@@ -1043,26 +1069,6 @@ methods.
     \label{fig:tradeoff}
 \end{figure}
 
-The second is engagement. Standardisation makes the process consistent and also
-makes it impersonal. Test anxiety is negatively related to actual performance on
-selection procedures, and how applicants perceive the process is related to their
-motivation to take the test \cite{hausknecht2004}. That evidence is
-meta-analytic and correlational, so it does not establish which way the
-relationship runs. It is enough, however, to make the point that matters here:
-how a candidate experiences an assessment is not separable from what the
-assessment records.
-
-The third is coverage. These exams measure cognitive ability and technical
-knowledge well and behaviour poorly. Deming \cite{deming2017} finds that jobs
-requiring high social interaction gained nearly 12 percentage points of the
-United States labour force between 1980 and 2012, while maths-intensive but less
-social jobs shrank. A multiple-choice instrument reaches none of that directly.
-
-The fourth is ecological validity. A test built in controlled conditions and
-delivered in a standard format does not resemble the work it predicts. Closing
-that gap is the argument for simulations and work samples, which reproduce
-parts of the job rather than abstracting from it \cite{lievens2012}.
-
 Alongside these sit operational costs: venues, materials, invigilators, and
 manual scoring, all of them slow and error-prone. Moving assessment online
 removes most of them, which is why it has become the default, but it introduces
@@ -1082,6 +1088,16 @@ than conventional equivalents, and lower dropout is
 reported alongside \cite{georgiou2019,owiwi2025}.
 Figure~\ref{fig:trad_vs_gamified} contrasts the two formats on the dimensions
 usually claimed for them.
+
+On measurement, the claims are more modest. A systematic review of game-based
+approaches in personnel selection reports that gamified assessments can capture
+the same constructs as conventional instruments, such as cognitive ability and
+personality, while the evidence that they predict better remains mixed and
+context-dependent \cite{aouam2023}. Landers and Sanchez \cite{landers2022} reach
+a compatible conclusion from the design side: whatever gain such an instrument
+delivers has to be earned through rigorous design and development, not assumed
+from the presence of game elements. The defensible position is that they
+complement established tests rather than replace them.
 
 \begin{figure}[H]
     \centering
@@ -1118,16 +1134,6 @@ usually claimed for them.
     \label{fig:trad_vs_gamified}
 \end{figure}
 
-On measurement, the claims are more modest. A systematic review of game-based
-approaches in personnel selection reports that gamified assessments can capture
-the same constructs as conventional instruments, such as cognitive ability and
-personality, while the evidence that they predict better remains mixed and
-context-dependent \cite{aouam2023}. Landers and Sanchez \cite{landers2022} reach
-a compatible conclusion from the design side: whatever gain such an instrument
-delivers has to be earned through rigorous design and development, not assumed
-from the presence of game elements. The defensible position is that they
-complement established tests rather than replace them.
-
 The strongest argument in their favour is that behaviour can be observed rather
 than self-reported: embedding decisions in a designed situation lets
 competencies such as teamwork, adaptability, and communication be inferred from
@@ -1150,13 +1156,6 @@ organise them into mechanics, dynamics, and the emotions they are meant to
 produce. It took hold first in education and
 then spread into workplace training and recruitment, a progression shown in
 Figure~\ref{fig:gamification_contexts}.
-
-Deterding et al.\ \cite{deterding2011} sort game design elements differently,
-into five levels running from the concrete to the abstract, reproduced in
-Table~\ref{tab:deterding_levels}. The ordering matters for what follows. Points,
-badges, and leaderboards occupy the most concrete of the five levels, and most
-commercial practice goes no further, which is the shallowness
-Section~\ref{sec:gaps} returns to.
 
 \begin{figure}[H]
     \centering
@@ -1183,6 +1182,13 @@ Section~\ref{sec:gaps} returns to.
     \cite{koivisto2019}, which is a distribution rather than a chronology.}
     \label{fig:gamification_contexts}
 \end{figure}
+
+Deterding et al.\ \cite{deterding2011} sort game design elements differently,
+into five levels running from the concrete to the abstract, reproduced in
+Table~\ref{tab:deterding_levels}. The ordering matters for what follows. Points,
+badges, and leaderboards occupy the most concrete of the five levels, and most
+commercial practice goes no further, which is the shallowness
+Section~\ref{sec:gaps} returns to.
 
 \begin{table}[H]
 \centering
@@ -1299,7 +1305,7 @@ opening this dissertation works in.
     \pie[
         text=legend,
         hide number,
-        radius=3,
+        radius=2,
         color={blue!35, red!30, green!30, orange!30, purple!25,
                teal!30, yellow!40, gray!25}
     ]{
@@ -1543,47 +1549,6 @@ participant plays, one arrives as a single submission at the end, and one is
 marked by hand on paper. Figure~\ref{fig:system_flow} shows the components and
 how they connect.
 
-A session opens with the study rules, the objectives, and the informed consent
-form, whose contents and ethical basis are covered in
-Section~\ref{sec:user_testing}. The \ac{PP} battery is administered next, on
-paper and under supervision, before the participant sees the game at all. A
-short break follows, and then a short tutorial, so that participants learn the
-controls before anything is measured and early unfamiliarity stays out of the
-performance data.
-
-Participants then work through a linear sequence of mini-games covering
-cognitive, problem-solving, and memory tasks. \textit{Paintings} is the
-exception: it runs throughout the session and is completed at the end. A
-debriefing screen closes the session; it is not interactive, and its purpose and
-ethical justification are also covered in Section~\ref{sec:user_testing}.
-
-The game is the only record that builds itself. Each mini-game sends
-its metrics, as soon as it finishes, to a small web service that appends them to
-a shared Google Sheet, so the record grows across the session and nothing has to
-be gathered afterwards. Section~\ref{sec:data_logging} describes the path in
-detail. Annex~\ref{app:game} lists what every session wrote.
-
-The questionnaire is one submission, not a stream. It is implemented in
-Google Forms, does not touch the Unity environment, and is answered once, after
-the gameplay. It covers usability, player experience, personality, player type,
-and a set of items written for this study, and
-Annex~\ref{app:questionnaire} reproduces it item by item.
-
-The paper battery is not automatic at any point. Answer sheets are
-collected, marked by hand against the scoring rule set out in
-Section~\ref{sec:paper_battery}, and the resulting scores are then typed into a
-sheet of their own. This is the slowest of the three and the only one where a
-transcription error is possible, which is why the scores were entered once and
-checked against the sheets a second time. Annex~\ref{app:tasks} reproduces
-the battery and the scores it produced.
-
-None of the three is analysed in the state it arrives in. Each is cleaned and
-cross-checked on its own, as Section~\ref{sec:results} describes, and each ends
-as a separate settled file: the three are never merged into one. The analysis
-reads all three and joins them by the date and time the participant records, so
-that none of them has to hold a name, an e-mail address, or any other personal
-identifier.
-
 \begin{figure}[H]
     \centering
     \vspace{2mm}
@@ -1629,6 +1594,47 @@ identifier.
     \label{fig:system_flow}
 \end{figure}
 
+A session opens with the study rules, the objectives, and the informed consent
+form, whose contents and ethical basis are covered in
+Section~\ref{sec:user_testing}. The \ac{PP} battery is administered next, on
+paper and under supervision, before the participant sees the game at all. A
+short break follows, and then a short tutorial, so that participants learn the
+controls before anything is measured and early unfamiliarity stays out of the
+performance data.
+
+Participants then work through a linear sequence of mini-games covering
+cognitive, problem-solving, and memory tasks. \textit{Paintings} is the
+exception: it runs throughout the session and is completed at the end. A
+debriefing screen closes the session; it is not interactive, and its purpose and
+ethical justification are also covered in Section~\ref{sec:user_testing}.
+
+The game is the only record that builds itself. Each mini-game sends
+its metrics, as soon as it finishes, to a small web service that appends them to
+a shared Google Sheet, so the record grows across the session and nothing has to
+be gathered afterwards. Section~\ref{sec:data_logging} describes the path in
+detail. Annex~\ref{app:game} lists what every session wrote.
+
+The questionnaire is one submission, not a stream. It is implemented in
+Google Forms, does not touch the Unity environment, and is answered once, after
+the gameplay. It covers usability, player experience, personality, player type,
+and a set of items written for this study, and
+Annex~\ref{app:questionnaire} reproduces it item by item.
+
+The paper battery is not automatic at any point. Answer sheets are
+collected, marked by hand against the scoring rule set out in
+Section~\ref{sec:paper_battery}, and the resulting scores are then typed into a
+sheet of their own. This is the slowest of the three and the only one where a
+transcription error is possible, which is why the scores were entered once and
+checked against the sheets a second time. Annex~\ref{app:tasks} reproduces
+the battery and the scores it produced.
+
+None of the three is analysed in the state it arrives in. Each is cleaned and
+cross-checked on its own, as Section~\ref{sec:results} describes, and each ends
+as a separate settled file: the three are never merged into one. The analysis
+reads all three and joins them by the date and time the participant records, so
+that none of them has to hold a name, an e-mail address, or any other personal
+identifier.
+
 \section{Game Design}
 \label{sec:game_design}
 
@@ -1667,6 +1673,14 @@ each of which rises once a reasoning task is solved (\textit{Symbols},
 \textit{Letters} and \textit{Synonyms}). The last door opens on a room where the
 agent picks out the paintings seen along the way, and the mission ends there.
 
+The cast is deliberately small. The agent is the only character the player
+controls, and is seen only as a pair of hands in first person. The opposition is
+impersonal: the aircraft on the beach, whose pilot is never seen, and the soldier
+who makes the capture in a cutscene. No character speaks to the agent;
+instructions arrive through panels and on-screen messages. What the narrative is
+for is to turn a list of tests into one journey, in which every mini-game is an
+obstacle the agent meets on the way rather than a test the participant is set.
+
 \begin{figure}[H]
 \centering
 \begin{minipage}[t]{0.32\textwidth}
@@ -1692,14 +1706,6 @@ agent picks out the paintings seen along the way, and the mission ends there.
 \end{minipage}
 \end{figure}
 
-The cast is deliberately small. The agent is the only character the player
-controls, and is seen only as a pair of hands in first person. The opposition is
-impersonal: the aircraft on the beach, whose pilot is never seen, and the soldier
-who makes the capture in a cutscene. No character speaks to the agent;
-instructions arrive through panels and on-screen messages. What the narrative is
-for is to turn a list of tests into one journey, in which every mini-game is an
-obstacle the agent meets on the way rather than a test the participant is set.
-
 \subsection{Level Structure}
 
 The levels form a hub with spokes, which Figure~\ref{fig:level_flow} shows. The
@@ -1708,16 +1714,6 @@ continuous scene, so that the agent walks from one to the next without a
 loading screen. From the castle, four doors lead to the four mini-game scenes,
 and the first three of them return the agent to the castle, at the point where
 they left it, when their tasks are done.
-
-The order of the rooms is fixed, but the player does not see that it is. The
-$n$-th door the player opens, whichever it is, leads to the $n$-th room of a
-fixed list, and a door once used cannot be opened again;
-Section~\ref{sec:software_architecture} describes the component that keeps the
-count. The player therefore has the experience of choosing a door, while every
-participant meets the mini-games in the same order, as the comparison requires
-(requirement FR1 in Section~\ref{sec:requirements}). One painting hangs in the castle
-and one in each of the next three rooms, so the four are seen at intervals
-spread across the whole session.
 
 \begin{figure}[H]
 \centering
@@ -1765,6 +1761,16 @@ Table~\ref{tab:scenes}.}
 \label{fig:level_flow}
 \end{figure}
 
+The order of the rooms is fixed, but the player does not see that it is. The
+$n$-th door the player opens, whichever it is, leads to the $n$-th room of a
+fixed list, and a door once used cannot be opened again;
+Section~\ref{sec:software_architecture} describes the component that keeps the
+count. The player therefore has the experience of choosing a door, while every
+participant meets the mini-games in the same order, as the comparison requires
+(requirement FR1 in Section~\ref{sec:requirements}). One painting hangs in the castle
+and one in each of the next three rooms, so the four are seen at intervals
+spread across the whole session.
+
 \subsection{Level Maps}
 
 Figure~\ref{fig:maps} shows every level from above, as laid out in the
@@ -1773,76 +1779,65 @@ direction: the training camp (a) is a clearing ringed by hills, and the
 obstacle course that closes the tutorial (b) is a track walled by sandbags; the
 beach (c) is an open stretch of sand by the sea, with the objects the player can
 handle near its centre and the flock of birds to one side; and the maze (d) is a
-square of hedges with a single exit, enclosed by forest. The castle (e) is the
-only level the player returns to, with the corridors, the hall and the four
-doors that lead to the rooms. The rooms (f) to (j) are small and enclosed,
-since each holds one task or a short sequence of them: the cellar of
-\textit{Cards} and the room of \textit{Computer Bugs} are furnished interiors lit
-by torches, each with its painting on a wall; the cell of \textit{Prison} holds
-little beyond the clues and the keypad door; the reasoning corridor is a
-straight passage divided by the three walls; and the final room is lined with
-frames around the table where the recognition takes place. Where a scene holds
-more than one activity, as the second, fourth and fifth do, the activities sit
-in different parts of the same map.
+square of hedges with a single exit, enclosed by forest.
 
-\begin{figure}[tbp]
+\begin{figure}[H]
 \centering
-\begin{minipage}[t]{0.32\textwidth}
+\captionsetup{font=small}
+\begin{minipage}[t]{0.215\textwidth}
 \centering
-\includegraphics[width=\linewidth,height=2.55cm,keepaspectratio]{ImagensSceneseQuartos/Tutorial.png}\\[0.3ex]
+\includegraphics[width=\linewidth]{ImagensSceneseQuartos/Tutorial.png}\\[0.05ex]
 \footnotesize (a) Training camp
 \end{minipage}\hfill
-\begin{minipage}[t]{0.32\textwidth}
+\begin{minipage}[t]{0.215\textwidth}
 \centering
-\includegraphics[width=\linewidth,height=2.55cm,keepaspectratio]{ImagensSceneseQuartos/TutorialCorrida.png}\\[0.3ex]
+\includegraphics[width=\linewidth]{ImagensSceneseQuartos/TutorialCorrida.png}\\[0.05ex]
 \footnotesize (b) Obstacle course
 \end{minipage}\hfill
-\begin{minipage}[t]{0.32\textwidth}
+\begin{minipage}[t]{0.215\textwidth}
 \centering
-\includegraphics[width=\linewidth,height=2.55cm,keepaspectratio]{ImagensSceneseQuartos/Beach.png}\\[0.3ex]
+\includegraphics[width=\linewidth]{ImagensSceneseQuartos/Beach.png}\\[0.05ex]
 \footnotesize (c) Beach
+\end{minipage}\hfill
+\begin{minipage}[t]{0.215\textwidth}
+\centering
+\includegraphics[width=\linewidth]{ImagensSceneseQuartos/Maze.png}\\[0.05ex]
+\footnotesize (d) Maze
 \end{minipage}
 
-\vspace{1ex}
-\begin{minipage}[t]{0.32\textwidth}
+\vspace{0.2ex}
+\begin{minipage}[t]{0.215\textwidth}
 \centering
-\includegraphics[width=\linewidth,height=2.55cm,keepaspectratio]{ImagensSceneseQuartos/Maze.png}\\[0.3ex]
-\footnotesize (d) Maze
-\end{minipage}\hfill
-\begin{minipage}[t]{0.32\textwidth}
-\centering
-\includegraphics[width=\linewidth,height=2.55cm,keepaspectratio]{ImagensSceneseQuartos/Castle.png}\\[0.3ex]
+\includegraphics[width=\linewidth]{ImagensSceneseQuartos/Castle.png}\\[0.05ex]
 \footnotesize (e) Castle
 \end{minipage}\hfill
-\begin{minipage}[t]{0.32\textwidth}
+\begin{minipage}[t]{0.215\textwidth}
 \centering
-\includegraphics[width=\linewidth,height=2.55cm,keepaspectratio]{ImagensSceneseQuartos/Cartas.png}\\[0.3ex]
+\includegraphics[width=\linewidth]{ImagensSceneseQuartos/Cartas.png}\\[0.05ex]
 \footnotesize (f) \textit{Cards}
-\end{minipage}
-
-\vspace{1ex}
-\begin{minipage}[t]{0.32\textwidth}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.215\textwidth}
 \centering
-\includegraphics[width=\linewidth,height=2.55cm,keepaspectratio]{ImagensSceneseQuartos/Bugs.png}\\[0.3ex]
+\includegraphics[width=\linewidth]{ImagensSceneseQuartos/Bugs.png}\\[0.05ex]
 \footnotesize (g) \textit{Computer Bugs}
 \end{minipage}\hfill
-\begin{minipage}[t]{0.32\textwidth}
+\begin{minipage}[t]{0.215\textwidth}
 \centering
-\includegraphics[width=\linewidth,height=2.55cm,keepaspectratio]{ImagensSceneseQuartos/Prisao.png}\\[0.3ex]
+\includegraphics[width=\linewidth]{ImagensSceneseQuartos/Prisao.png}\\[0.05ex]
 \footnotesize (h) \textit{Prison}
-\end{minipage}\hfill
-\begin{minipage}[t]{0.32\textwidth}
-\centering
-\includegraphics[width=\linewidth,height=2.55cm,keepaspectratio]{ImagensSceneseQuartos/CorredorRaciocinio.png}\\[0.3ex]
-\footnotesize (i) Reasoning corridor
 \end{minipage}
 
-\vspace{1ex}
-\begin{minipage}[t]{0.32\textwidth}
+\vspace{0.2ex}
+\begin{minipage}[t]{0.215\textwidth}
 \centering
-\includegraphics[width=\linewidth,height=2.55cm,keepaspectratio]{ImagensSceneseQuartos/Quadros.png}\\[0.3ex]
+\includegraphics[width=\linewidth]{ImagensSceneseQuartos/CorredorRaciocinio.png}\\[0.05ex]
+\footnotesize (i) Reasoning corridor
+\end{minipage}\hspace{0.0467\textwidth}
+\begin{minipage}[t]{0.215\textwidth}
+\centering
+\includegraphics[width=\linewidth]{ImagensSceneseQuartos/Quadros.png}\\[0.05ex]
 \footnotesize (j) \textit{Paintings}
-\end{minipage}
+\end{minipage}\hfill\null
 \caption{The levels seen from above. Outdoors, none of them built by the author:
 (a) the training camp where the tutorial takes place, with tents, a jeep and
 sandbag trenches; (b) the obstacle course that closes the tutorial, a winding
@@ -1859,7 +1854,17 @@ by one; (j) the final room, where the paintings are recognised.}
 \label{fig:maps}
 \end{figure}
 
-
+The castle (e) is the
+only level the player returns to, with the corridors, the hall and the four
+doors that lead to the rooms. The rooms (f) to (j) are small and enclosed,
+since each holds one task or a short sequence of them: the cellar of
+\textit{Cards} and the room of \textit{Computer Bugs} are furnished interiors lit
+by torches, each with its painting on a wall; the cell of \textit{Prison} holds
+little beyond the clues and the keypad door; the reasoning corridor is a
+straight passage divided by the three walls; and the final room is lined with
+frames around the table where the recognition takes place. Where a scene holds
+more than one activity, as the second, fourth and fifth do, the activities sit
+in different parts of the same map.
 
 \FloatBarrier
 
@@ -2243,15 +2248,19 @@ Table~\ref{tab:requirements} lists them, each with the reason it exists. The
 functional requirements state what the system does; the non-functional ones
 state the conditions it does it under.
 
-\begin{table}[H]
-\centering
-\small
+{\small
+\begin{longtable}{|L{1.1cm}|L{8.0cm}|L{5.4cm}|}
 \caption{Requirements of the gamified system and the reason for each.}
-\label{tab:requirements}
-\begin{tabular}{|L{1.1cm}|L{8.0cm}|L{5.4cm}|}
+\label{tab:requirements}\\
 \hline
 ID & Requirement & Reason \\
 \hline
+\endfirsthead
+\multicolumn{3}{l}{\textit{Table~\ref{tab:requirements}, continued}}\\
+\hline
+ID & Requirement & Reason \\
+\hline
+\endhead
 \multicolumn{3}{|l|}{\textit{Functional}} \\
 \hline
 FR1 & Every participant plays the same activities in the same order, in one session. & Scores must be comparable across participants. \\
@@ -2286,9 +2295,8 @@ NFR5 & Item banks can be changed without changing code. & Maintenance and replic
 \hline
 NFR6 & The interface is in English; \textit{Synonyms} is in Portuguese. & The sample's first language (Section~\ref{sec:minigames}). \\
 \hline
-\end{tabular}
-\end{table}
-
+\end{longtable}
+}
 
 \FloatBarrier
 
@@ -2391,14 +2399,14 @@ and incorrect attempts, before the player leaves. \textit{Prison} and
 deliberately so: both ask the player to work out for themselves what the
 situation demands, which an introduction would give away.
 
-\begin{figure}[tbp]
+\begin{figure}[H]
 \centering
 \includegraphics[width=0.86\textwidth]{ImagemAvgGameScreen.png}
 \caption[A typical gameplay screen]{A typical gameplay screen. The compass runs along the top, the objective panel sits on the left, and the control list stays in the bottom corner. This is what the player sees for most of the session when outside the mini-games.}
 \label{fig:ui_general}
 \end{figure}
 
-\begin{figure}[tbp]
+\begin{figure}[H]
 \begin{minipage}[t]{0.485\textwidth}
 \centering
 \captionsetup{width=\linewidth}
@@ -2594,16 +2602,20 @@ roughly 11 degrees.
 Table~\ref{tab:classes} lists the main classes of the build by area, with what
 each is responsible for and who wrote it.
 
-\begin{table}[H]
-\centering
-\scriptsize
+{\scriptsize
+\begin{longtable}{|L{7.4cm}|L{6.0cm}|L{1.1cm}|}
 \caption{Main classes of the build, their responsibility, and their author.
 A: the author. C: the colleague. A+C: both. T: third-party asset.}
-\label{tab:classes}
-\begin{tabular}{|L{7.4cm}|L{6.0cm}|L{1.1cm}|}
+\label{tab:classes}\\
 \hline
 Classes & Responsibility & Author \\
 \hline
+\endfirsthead
+\multicolumn{3}{l}{\textit{Table~\ref{tab:classes}, continued}}\\
+\hline
+Classes & Responsibility & Author \\
+\hline
+\endhead
 \multicolumn{3}{|l|}{\textit{Framework}} \\
 \hline
 \texttt{MiniGame} & Abstract base of the six timed mini-games & A+C \\
@@ -2646,8 +2658,8 @@ Classes & Responsibility & Author \\
 \hline
 \texttt{Maze}, \texttt{MazePathFinder}, \texttt{MazeDebugger} & \textit{Maze} & C \\
 \hline
-\end{tabular}
-\end{table}
+\end{longtable}
+}
 
 \subsection{The Mini-Game Life Cycle}
 
@@ -3587,14 +3599,6 @@ attempts carry information. Second, the means for \textit{Symbols},
 set the limit. The exceptions are the participants who did not reach the cap:
 one answered all 20 symbols, and eight answered all 50 words.
 
-Third, difficulty varies as widely as in the paper battery, and in the same
-direction. \textit{Computer Bugs} produced far more correct than incorrect
-attempts ($M = 13.40$ against $M = 1.80$); \textit{Cards} produced the reverse
-($M = 4.80$ against $M = 9.90$). The matched paper exercises order the same way,
-symbols easiest and short-term memory among the hardest. \textit{Prison}, the
-only one of the seven without a time limit, took a mean of 108.4 seconds
-($SD = 45.2$), with 2.73 attempts on average to find the code.
-
 \begin{table}[H]
 \centering
 \caption{Principal mini-game metrics ($N = 30$). Times in seconds. Max.\ is the
@@ -3602,7 +3606,7 @@ highest value possible, the size of the item bank; \textit{Cards} and
 \textit{Computer Bugs} adapt without a bank limit and \textit{Prison} has no
 fixed number of trials, so they have none.}
 \label{tab:game_results}
-\small
+\footnotesize
 \begin{tabular}{|l|c|c|c|c|}
 \hline
 Mini-game & Metric & Max. & Mean & SD \\
@@ -3634,6 +3638,14 @@ Mini-game & Metric & Max. & Mean & SD \\
 \hline
 \end{tabular}
 \end{table}
+
+Third, difficulty varies as widely as in the paper battery, and in the same
+direction. \textit{Computer Bugs} produced far more correct than incorrect
+attempts ($M = 13.40$ against $M = 1.80$); \textit{Cards} produced the reverse
+($M = 4.80$ against $M = 9.90$). The matched paper exercises order the same way,
+symbols easiest and short-term memory among the hardest. \textit{Prison}, the
+only one of the seven without a time limit, took a mean of 108.4 seconds
+($SD = 45.2$), with 2.73 attempts on average to find the code.
 
 \subsection{Internal Consistency of the Scales}
 \label{sec:results_reliability}
@@ -3994,6 +4006,43 @@ paper-and-pencil condition on each of those criteria, using the evidence
 collected in this study rather than the claims made by commercial providers.
 Table~\ref{tab:mode_comparison} summarises the comparison.
 
+\begin{table}[H]
+\centering
+\caption{The two assessment modes compared on the criteria used in
+Chapter~\ref{chap:related}, with the evidence available from this study.}
+\label{tab:mode_comparison}
+\small
+\begin{tabular}{|p{2.7cm}|p{3.7cm}|p{3.7cm}|p{3.5cm}|}
+\hline
+Criterion & Paper battery & Gamified battery &
+Evidence here \\
+\hline
+Construct agreement & Reference point for the comparison & Agrees at battery
+level, not task by task & $r = 0.748$ composite; 2 of 6 pairs \\
+\hline
+Predictive validity & Established for the method class, values contested &
+Not established & None collected \\
+\hline
+Candidate reaction & Lower & Higher & $z = -3.28$, $p = 0.001$, $r = 0.60$ \\
+\hline
+Game familiarity effect & Not applicable & None detected on performance &
+$\rho = 0.114$ performance, $\rho = 0.409$ usability \\
+\hline
+Subgroup differences & Documented in the literature & Unknown & Sample too
+small and homogeneous \\
+\hline
+Access requirement & Room and invigilator & Browser, hardware, connection &
+Not measured \\
+\hline
+Cost profile & Recurring per session & Front-loaded, near-zero marginal &
+Development effort in Ch.~\ref{chap:implementation} \\
+\hline
+Standardisation & Uniform under invigilation & Varies with the machine &
+Treated as a limitation \\
+\hline
+\end{tabular}
+\end{table}
+
 \subsection{Construct Coverage and Validity Evidence}
 
 The two modes agree at the level of the battery and disagree at the level of
@@ -4097,43 +4146,6 @@ Section~\ref{sec:study_limitations} treats that variation as a limitation of the
 present comparison. Meta-analytic work finds paper and computer administrations
 of cognitive measures broadly equivalent where content and conditions match
 \cite{mead1993,wang2008}, which bounds the problem without removing it.
-
-\begin{table}[H]
-\centering
-\caption{The two assessment modes compared on the criteria used in
-Chapter~\ref{chap:related}, with the evidence available from this study.}
-\label{tab:mode_comparison}
-\small
-\begin{tabular}{|p{2.7cm}|p{3.7cm}|p{3.7cm}|p{3.5cm}|}
-\hline
-Criterion & Paper battery & Gamified battery &
-Evidence here \\
-\hline
-Construct agreement & Reference point for the comparison & Agrees at battery
-level, not task by task & $r = 0.748$ composite; 2 of 6 pairs \\
-\hline
-Predictive validity & Established for the method class, values contested &
-Not established & None collected \\
-\hline
-Candidate reaction & Lower & Higher & $z = -3.28$, $p = 0.001$, $r = 0.60$ \\
-\hline
-Game familiarity effect & Not applicable & None detected on performance &
-$\rho = 0.114$ performance, $\rho = 0.409$ usability \\
-\hline
-Subgroup differences & Documented in the literature & Unknown & Sample too
-small and homogeneous \\
-\hline
-Access requirement & Room and invigilator & Browser, hardware, connection &
-Not measured \\
-\hline
-Cost profile & Recurring per session & Front-loaded, near-zero marginal &
-Development effort in Ch.~\ref{chap:implementation} \\
-\hline
-Standardisation & Uniform under invigilation & Varies with the machine &
-Treated as a limitation \\
-\hline
-\end{tabular}
-\end{table}
 
 \section{Limitations of the Study}
 \label{sec:study_limitations}
@@ -4757,8 +4769,6 @@ the sheet.
 \label{fig:app_synonyms_items}
 \end{figure}
 
-\clearpage
-
 \section{The Unscored Situational Exercise}
 \label{app:pair_situational}
 
@@ -4789,8 +4799,6 @@ edifício numa parede lateral e uma escada de emergência sinalizada no corredor
 ao fundo.} \textit{\foreignlanguage{portuguese}{O que farias para agir
 corretamente nesta situação?}}
 \end{quote}
-
-\clearpage
 
 \section{Paper Battery Results}
 \label{app:paper_results}
