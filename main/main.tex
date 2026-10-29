@@ -400,30 +400,30 @@ concurrent validity and better reception, not task-by-task replacement.
 %\printglossary[type=\acronymtype, nonumberlist, nogroupskip]
 \chapter*{List of Acronyms}
 \begin{acronym}
-  \acro{MOOC}{Massive Open Online Course}
-  \acro{GMA}{General Mental Ability}
-  \acro{PP}{Paper-and-Pencil}
-  \acro{SJT}{Situational Judgment Test}
-  \acro{CBT}{Computer-Based Testing}
-  \acro{SUS}{System Usability Scale}
-  \acro{GEQ}{Game Experience Questionnaire}
-  \acro{IPIP}{International Personality Item Pool}
-  \acro{GA}{Gamified Assessment}
-  \acro{SDT}{Self-Determination Theory}
-  \acro{LM-GM}{Learning Mechanics - Game Mechanics}
-  \acro{CHC}{Cattell--Horn--Carroll}
-  \acro{MDA}{Mechanics, Dynamics, Aesthetics}
   \acro{API}{Application Programming Interface}
-  \acro{UI}{User Interface}
-  \acro{JSON}{JavaScript Object Notation}
-  \acro{HTTP}{Hypertext Transfer Protocol}
-  \acro{URP}{Universal Render Pipeline}
-  \acro{Gf}{Fluid Reasoning}
+  \acro{CBT}{Computer-Based Testing}
+  \acro{CHC}{Cattell--Horn--Carroll}
+  \acro{GA}{Gamified Assessment}
   \acro{Gc}{Comprehension-Knowledge}
+  \acro{GEQ}{Game Experience Questionnaire}
+  \acro{Gf}{Fluid Reasoning}
+  \acro{Glr}{Long-Term Storage and Retrieval}
+  \acro{GMA}{General Mental Ability}
+  \acro{Gs}{Cognitive Processing Speed}
   \acro{Gsm}{Short-Term Memory}
   \acro{Gv}{Visual Processing}
-  \acro{Glr}{Long-Term Storage and Retrieval}
-  \acro{Gs}{Cognitive Processing Speed}
+  \acro{HTTP}{Hypertext Transfer Protocol}
+  \acro{IPIP}{International Personality Item Pool}
+  \acro{JSON}{JavaScript Object Notation}
+  \acro{LM-GM}{Learning Mechanics - Game Mechanics}
+  \acro{MDA}{Mechanics, Dynamics, Aesthetics}
+  \acro{MOOC}{Massive Open Online Course}
+  \acro{PP}{Paper-and-Pencil}
+  \acro{SDT}{Self-Determination Theory}
+  \acro{SJT}{Situational Judgment Test}
+  \acro{SUS}{System Usability Scale}
+  \acro{UI}{User Interface}
+  \acro{URP}{Universal Render Pipeline}
 \end{acronym}
 
 \mainmatter
@@ -577,7 +577,7 @@ carried out and where it is reported.
 \draw[->, dashed] (a5.north) .. controls +(0,2.1) and +(0,2.1) .. (a2.north);
 \node[font=\tiny, above] at ($(a2.north)!0.5!(a5.north)+(0,1.58)$) {iteration left to future work (Section~\ref{sec:future_work})};
 \end{tikzpicture}
-\caption{The six activities of the Design Science Research Methodology
+\caption[{The six activities of the Design Science Research Methodology in this dissertation.}]{The six activities of the Design Science Research Methodology
 \cite{peffers2007}, with what each consisted of in this dissertation and where
 it is reported. The dashed arrows are iterations: the one over design and
 development was carried out during the build, while the return from evaluation
@@ -585,56 +585,20 @@ to the objectives is where a further cycle would begin.}
 \label{fig:dsrm}
 \end{figure}
 
-The problem was identified through a review of the literature on recruitment
-and selection testing, gamification, and serious games, reported in
-Chapter~\ref{chap:related} and summarised at the start of this chapter.
-Conventional selection exams predict job performance well, but candidates find
-them stressful and some of them produce adverse impact; the gamified
-alternatives now offered in their place have little peer-reviewed evidence that
-they measure what they claim. Section~\ref{sec:gaps} names the gaps that
-follow.
-
-The objectives of a solution were then set as what a gamified assessment would
-have to do and show to be a credible alternative (Section~\ref{sec:objectives}).
-The research questions of Section~\ref{sec:scope} make them testable: whether
-personality predicts performance in either mode, whether the gamified battery
-ranks people as a conventional one does, overall and task by task, how each
-mode is received, and whether familiarity with video games gives an advantage.
-
-Design and development produced the artefact. Chapter~\ref{chap:architecture}
-sets out its design: the architecture and data flow, the game's narrative and
-levels, and the mini-games, each adapted from an established cognitive task and
-paired with an exercise on a paper battery built to target the same construct,
-which is what allows the two modes to be compared. Chapter~\ref{chap:implementation}
-describes the implementation in Unity. The activity was carried out by the whole
-project team: every part of the system was decided in weekly team meetings
-before it was built, as Section~\ref{sec:design_process} describes. It also
-went through more than one cycle. The developers storyboarded the game before
-any code was written, and the build
-moved away from the storyboards as it progressed; an earlier build of the
-mini-games was then reworked, mainly in its interface, after internal and
-external playtesting, before the version used in the study was fixed.
-Annex~\ref{app:game} records those stages.
-
-The demonstration put the system to use with the people it is meant for. Thirty
-participants each completed the paper battery and then the gamified system in a
-single supervised session, followed by a questionnaire, under the procedure
-described in Section~\ref{sec:user_testing}. The game recorded every
-participant's performance automatically as it was played.
-
-The evaluation used the data from those sessions (Chapter~\ref{chap:evaluation}).
-Performance in each mini-game was correlated with performance on its paper
-counterpart, with rank correlations corrected for multiple testing; the
-usability of both modes was measured with the \ac{SUS}; and player experience,
-personality and player type were measured with the questionnaire and related to
-performance. Chapter~\ref{chap:discussion} interprets the results and, in
-Section~\ref{sec:validation}, judges them against the objectives set in the
-second activity.
-
-The communication activity is this dissertation itself. The evaluation ran
-once: its results do not feed a second build here, but return to the
-objectives and the design as the directions for future work set out in
-Section~\ref{sec:future_work}, which is where a further cycle of the
+Figure~\ref{fig:dsrm} already places each activity in the document, so what
+remains is how the methodology was applied. The problem and the objectives come
+from the literature review: conventional selection exams predict job
+performance well but are poorly received and can produce adverse impact, while
+the gamified alternatives offered in their place have little peer-reviewed
+evidence behind them (Section~\ref{sec:gaps}). Design and development was the
+iterative activity. The project team decided each part of the system in weekly
+meetings before it was built (Section~\ref{sec:design_process}), the developers
+storyboarded the game before any code was written, and an earlier build of the
+mini-games was reworked after internal and external playtesting before the
+version used in the study was fixed. Demonstration and evaluation were carried
+out once, in 30 supervised sessions whose data were then analysed, so the return
+from evaluation to the objectives is left to future work
+(Section~\ref{sec:future_work}), which is where a further cycle of the
 methodology would begin.
 
 \section{Research Questions and Scope}
@@ -760,7 +724,7 @@ these exams typically sit in a hiring pipeline.
         \draw[->] (tests) -- (interview);
         \draw[->] (interview) -- (offer);
     \end{tikzpicture}
-    \caption{Recruitment and selection process.}
+    \caption[{Recruitment and selection process.}]{Recruitment and selection process.}
     \label{fig:selection_process}
 \end{figure}
 
@@ -905,7 +869,7 @@ managerial work and falls to $0.23$ for unskilled work \cite{schmidt1998}.
             (Biodata,0.35) (Conscientiousness,0.31) (References,0.26)};
         \end{axis}
     \end{tikzpicture}
-    \caption{Operational validity of selection methods for predicting overall
+    \caption[{Operational validity of selection methods, after Schmidt and Hunter.}]{Operational validity of selection methods for predicting overall
     job performance, as reported in Table~1 of Schmidt and Hunter
     \cite{schmidt1998}. Values are corrected for measurement error in the
     criterion and for range restriction.}
@@ -927,7 +891,7 @@ $0.08$ to $0.21$, as Table~\ref{tab:validity_revised} shows.
 
 \begin{table}[H]
 \centering
-\caption{Operational validity before and after the recalibration of
+\caption[{Operational validity before and after the recalibration of Sackett et al.}]{Operational validity before and after the recalibration of
 Sackett et al.\ \cite{sackett2022}, for the methods where both report a single
 estimate. Values as given on p.~2061 of that paper. The work sample figure of
 $0.33$ is the same as in the 2016 update \cite{schmidt2016} because both take
@@ -1021,13 +985,13 @@ parts of the job rather than abstracting from it \cite{lievens2012}.
         \begin{axis}[
             xlabel={Operational validity},
             ylabel={Black--White mean difference ($d$)},
-            xmin=0.15, xmax=0.56,
-            ymin=-0.16, ymax=0.92,
-            xtick={0.2,0.25,0.3,0.35,0.4,0.45},
-            ytick={0,0.2,0.4,0.6,0.8},
+            xmin=0, xmax=1,
+            ymin=-0.2, ymax=1,
+            xtick={0,0.2,0.4,0.6,0.8,1},
+            ytick={-0.2,0,0.2,0.4,0.6,0.8,1},
             tick label style={font=\small},
             xlabel style={font=\small}, ylabel style={font=\small},
-            width=\textwidth, height=6.6cm,
+            width=0.96\textwidth, height=6.6cm,
             xmajorgrids, ymajorgrids, grid style={gray!22},
             clip=false
         ]
@@ -1052,10 +1016,10 @@ parts of the job rather than abstracting from it \cite{lievens2012}.
         \node[font=\small] at (axis cs:0.315,0.10) [anchor=west] {Integrity};
         \node[font=\small] at (axis cs:0.195,-0.07) [anchor=west] {Conscientiousness};
 
-        \draw[gray!55, dashed] (axis cs:0.15,0) -- (axis cs:0.56,0);
+        \draw[gray!55, dashed] (axis cs:0,0) -- (axis cs:1,0);
         \end{axis}
     \end{tikzpicture}
-    \caption{The validity--adverse impact trade-off across selection methods.
+    \caption[{The validity--adverse impact trade-off across selection methods.}]{The validity--adverse impact trade-off across selection methods.
     Both axes are taken from Table~3 of Sackett et al.\ \cite{sackett2022}: the
     horizontal axis is their revised operational validity, and the vertical axis
     is the Black--White standardised mean difference, drawn from
@@ -1065,7 +1029,12 @@ parts of the job rather than abstracting from it \cite{lievens2012}.
     samples and are therefore likely to understate what applicant samples would
     show \cite{roth2001}. Validity values differ from
     Figure~\ref{fig:validity_methods}, which reports the historical
-    Schmidt and Hunter estimates rather than the revised ones.}
+    Schmidt and Hunter estimates rather than the revised ones. The horizontal
+    axis spans the range of a validity coefficient for a useful predictor, from
+    $0$ to $1$. A standardised difference has no fixed bound; it is positive
+    when White candidates score higher on average and negative when Black
+    candidates do, so the value of $-0.07$ for conscientiousness means a
+    negligible difference slightly in favour of Black candidates.}
     \label{fig:tradeoff}
 \end{figure}
 
@@ -1122,6 +1091,9 @@ complement established tests rather than replace them.
     \node[gamified, below of=g3] (g4) {High ecological validity (job-like tasks)};
     \node[gamified, below of=g4] (g5) {Digital, scalable, cost-efficient};
 
+    \node[draw=none, fill=none, above=0.25cm of t1, font=\small\bfseries] {Traditional assessment};
+    \node[draw=none, fill=none, above=0.25cm of g1, font=\small\bfseries] {Gamified assessment (as claimed)};
+
     % Connectors
     \draw[->, thick] (t1.east) -- (g1.west);
     \draw[->, thick] (t2.east) -- (g2.west);
@@ -1130,7 +1102,7 @@ complement established tests rather than replace them.
     \draw[->, thick] (t5.east) -- (g5.west);
 
     \end{tikzpicture}
-    \caption{Conceptual comparison of traditional and gamified assessments. The claims on the gamified side are those made in the literature reviewed in this section \cite{armstrong2016,georgiou2020} and in vendor material \cite{owiwi2025,equalture2025}; they are not established findings.}
+    \caption[{Conceptual comparison of traditional assessments (left) and gamified assessments (right).}]{Conceptual comparison of traditional assessments (left) and gamified assessments (right). The claims on the gamified side are those made in the literature reviewed in this section \cite{armstrong2016,georgiou2020} and in vendor material \cite{owiwi2025,equalture2025}; they are not established findings.}
     \label{fig:trad_vs_gamified}
 \end{figure}
 
@@ -1176,7 +1148,7 @@ Figure~\ref{fig:gamification_contexts}.
     \draw[->, thick] (pro.south) -- (rec.north);
 
     \end{tikzpicture}
-    \caption{Gamification applications across contexts, from education through
+    \caption[{Gamification applications across contexts, from education through professional training to recruitment.}]{Gamification applications across contexts, from education through
     professional training to recruitment. The ordering reflects the volume of
     published research in each domain reported by Koivisto and Hamari
     \cite{koivisto2019}, which is a distribution rather than a chronology.}
@@ -1192,7 +1164,7 @@ Section~\ref{sec:gaps} returns to.
 
 \begin{table}[H]
 \centering
-\caption{The five levels of game design elements distinguished by Deterding
+\caption[{The five levels of game design elements of Deterding et al.}]{The five levels of game design elements distinguished by Deterding
 et al.\ \cite{deterding2011}, ordered from concrete to abstract. Values as given
 in Table~1 of that paper.}
 \label{tab:deterding_levels}
@@ -1273,9 +1245,9 @@ psychological outcome at once.
         \draw[->, thick] (g2.east) -- (rel.west);
         \draw[->, dashed, gray!70] (g2.east) -- (aut.west)
               node[midway, below, font=\scriptsize, gray!60!black]
-              {not affected};
+              {no effect found};
     \end{tikzpicture}
-    \caption{What Sailer et al.\ \cite{sailer2017} found in a randomised
+    \caption[{Effects of game design elements on psychological needs, after Sailer et al.}]{What Sailer et al.\ \cite{sailer2017} found in a randomised
     controlled experiment: two groups of game design elements each satisfied
     different psychological needs, while perceived decision freedom, the
     autonomy component, could not be affected as intended. The dashed link is
@@ -1319,7 +1291,7 @@ opening this dissertation works in.
         16.6/Remaining domains (16.6\%)
     }
     \end{tikzpicture}
-    \caption{Application domains of gamification research, from Table~6 of
+    \caption[{Application domains of gamification research, from Table~6 of Koivisto and Hamari ($N=276$ empirical studies).}]{Application domains of gamification research, from Table~6 of
     Koivisto and Hamari \cite{koivisto2019} ($N=276$ empirical studies). The
     remaining domains, each below 3.5\%, include ecological behaviour,
     eCommerce, and marketing and consumer behaviour.}
@@ -1367,7 +1339,7 @@ fidelity, duration, and typical use.
 
 \begin{table}[H]
 \centering
-\caption{Comparison of gamification, serious games, and simulations. The
+\caption[{Comparison of gamification, serious games, and simulations.}]{Comparison of gamification, serious games, and simulations. The
 distinction between gamification and serious games follows \cite{deterding2011},
 which does not treat simulations; the fidelity, duration, and usage rows
 are a synthesis of the sources reviewed in this section rather than of any one
@@ -1587,26 +1559,17 @@ how they connect.
     \draw[->, thick] (game) -- (quest);
     \draw[->, thick] (quest) -- (debrief);
     \end{tikzpicture}
-    \caption{The session and the three records it leaves. Only the game writes
+    \caption[{The session and the three records it leaves.}]{The session and the three records it leaves. Only the game writes
     as it is played; the questionnaire arrives in one submission and the paper
     battery is marked and entered by hand. Each record is cleaned on its own and
     stays a separate file.}
     \label{fig:system_flow}
 \end{figure}
 
-A session opens with the study rules, the objectives, and the informed consent
-form, whose contents and ethical basis are covered in
-Section~\ref{sec:user_testing}. The \ac{PP} battery is administered next, on
-paper and under supervision, before the participant sees the game at all. A
-short break follows, and then a short tutorial, so that participants learn the
-controls before anything is measured and early unfamiliarity stays out of the
-performance data.
-
-Participants then work through a linear sequence of mini-games covering
-cognitive, problem-solving, and memory tasks. \textit{Paintings} is the
-exception: it runs throughout the session and is completed at the end. A
-debriefing screen closes the session; it is not interactive, and its purpose and
-ethical justification are also covered in Section~\ref{sec:user_testing}.
+The order in which the session runs, from the consent form to the debriefing,
+is part of the procedure and is described in Section~\ref{sec:user_testing}.
+What belongs to the architecture is how each of the three records is produced
+and where it is kept.
 
 The game is the only record that builds itself. Each mini-game sends
 its metrics, as soon as it finishes, to a small web service that appends them to
@@ -1709,7 +1672,7 @@ obstacle the agent meets on the way rather than a test the participant is set.
 \subsection{Level Structure}
 
 The levels form a hub with spokes, which Figure~\ref{fig:level_flow} shows. The
-tutorial has a scene of its own. The beach, the maze and the castle are one
+tutorial has a Unity scene of its own. The beach, the maze and the castle are one
 continuous scene, so that the agent walks from one to the next without a
 loading screen. From the castle, four doors lead to the four mini-game scenes,
 and the first three of them return the agent to the castle, at the point where
@@ -1754,7 +1717,7 @@ they left it, when their tasks are done.
 \draw[->] (castle.east |- paint.west) -- node[above, font=\scriptsize]{door 4} (paint.west);
 \draw[->] (paint) -- (fin);
 \end{tikzpicture}
-\caption{Level structure. The castle is the hub: the $n$-th door opened leads to
+\caption[{Level structure.}]{Level structure. The castle is the hub: the $n$-th door opened leads to
 the $n$-th room, and every room but the last returns the player to the castle.
 Scene numbers are those of the build, listed in
 Table~\ref{tab:scenes}.}
@@ -1838,7 +1801,7 @@ square of hedges with a single exit, enclosed by forest.
 \includegraphics[width=\linewidth]{ImagensSceneseQuartos/Quadros.png}\\[0.05ex]
 \footnotesize (j) \textit{Paintings}
 \end{minipage}\hfill\null
-\caption{The levels seen from above. Outdoors, none of them built by the author:
+\caption[{The levels seen from above.}]{The levels seen from above. Outdoors, none of them built by the author:
 (a) the training camp where the tutorial takes place, with tents, a jeep and
 sandbag trenches; (b) the obstacle course that closes the tutorial, a winding
 track blocked by tyres, crates and vehicles; (c) the beach, with the objects the
@@ -1890,11 +1853,14 @@ possible, and Table~\ref{tab:paper_battery} sets it out exercise by exercise.
 
 \begin{table}[H]
 \centering
-\caption{Correspondence between the paper-and-pencil exercises, the constructs
+\caption[{Paper exercises, constructs targeted, CHC abilities and matched mini-games.}]{Correspondence between the paper-and-pencil exercises, the constructs
 targeted, the \ac{CHC} broad ability each falls under \cite{mcgrew2009}, and the
 mini-games they mirror. Max.\ is the highest score possible on each exercise.
 Exercise 5 has a counterpart in the game but was not scored, so it carries no
-maximum and takes no part in the comparison.}
+maximum and takes no part in the comparison. The CHC codes name the broad
+abilities of that framework: Gsm short-term memory, Gs processing speed, Gv
+visual processing, Gf fluid reasoning, Gc comprehension-knowledge, and Glr
+long-term storage and retrieval.}
 \label{tab:paper_battery}
 \small
 \begin{tabular}{|p{0.4cm}|p{3.0cm}|p{3.5cm}|p{1.0cm}|p{0.9cm}|p{3.0cm}|}
@@ -1960,7 +1926,10 @@ exit code by reading numbers distributed around the room and inferring their
 order from statues placed as clues. Together with \textit{Beach} it was paired
 with the situational exercise, which was not scored for the reason given in
 Section~\ref{sec:situational}; neither therefore takes part in the convergence
-analysis. Together the 10 activities cover memory, logical reasoning, visual recognition,
+analysis. Table~\ref{tab:paper_battery} therefore lists eight of the 10
+activities, the ones paired with a paper exercise; the other two, the tutorial
+and \textit{Maze}, have no counterpart in the battery and are not measured
+against it. Together the 10 activities cover memory, logical reasoning, visual recognition,
 problem-solving, and navigation, at a spread of difficulties intended to keep the
 set accessible without making it trivial.
 
@@ -2001,7 +1970,7 @@ task paradigms.
 
 The battery has seven exercises. Six are scored and each maps to one mini-game.
 The seventh presents situational scenarios and was excluded from scoring, for
-reasons given below. Table~\ref{tab:paper_battery} sets out the correspondence.
+reasons given below.
 
 In the short-term memory exercise the examiner reads a word list aloud, once,
 and participants write it back in the exact order presented, following classical
@@ -2205,7 +2174,7 @@ descriptive divisions of the response range.
 \draw[->] (ptype.east) -- (summary.west);
 
 \end{tikzpicture}
-\caption{Overview of questionnaires and their contribution to the evaluation.}
+\caption[{Overview of questionnaires and their contribution to the evaluation.}]{Overview of questionnaires and their contribution to the evaluation.}
 \label{fig:questionnaires_overview}
 \end{figure}
 
@@ -2250,7 +2219,7 @@ state the conditions it does it under.
 
 {\small
 \begin{longtable}{|L{1.1cm}|L{8.0cm}|L{5.4cm}|}
-\caption{Requirements of the gamified system and the reason for each.}
+\caption[{Requirements of the gamified system and the reason for each.}]{Requirements of the gamified system and the reason for each.}
 \label{tab:requirements}\\
 \hline
 ID & Requirement & Reason \\
@@ -2345,7 +2314,7 @@ and \textit{Synonyms} lie along a single corridor.
 \begin{table}[H]
 \centering
 \small
-\caption{The six scenes of the build, in the order in which the player first
+\caption[{The six scenes of the build, in the order in which the player first enters them.}]{The six scenes of the build, in the order in which the player first
 enters them.}
 \label{tab:scenes}
 \begin{tabular}{|L{0.5cm}|L{3.9cm}|L{10.1cm}|}
@@ -2453,7 +2422,7 @@ new row. Section~\ref{sec:data_logging} describes the exchange.
 \begin{tikzpicture}[
     font=\footnotesize,
     scene/.style={draw, rounded corners, minimum width=3.6cm, minimum height=0.62cm, fill=blue!8},
-    svc/.style={draw, minimum width=3.9cm, minimum height=0.62cm, fill=orange!15},
+    svc/.style={draw, minimum width=4.7cm, minimum height=0.62cm, fill=orange!15},
     ext/.style={draw, cylinder, shape border rotate=90, aspect=0.22, minimum width=2.5cm, minimum height=0.9cm, align=center, fill=green!15},
     grp/.style={draw, dashed, rounded corners, inner sep=0.25cm}
 ]
@@ -2479,7 +2448,7 @@ new row. Section~\ref{sec:data_logging} describes the exchange.
 \draw[->, thick] (svcs.east |- gds.east) -- node[above, font=\scriptsize]{\acs{HTTP} \texttt{POST}} node[below, font=\scriptsize]{\acs{JSON}} (api.west);
 \draw[->, thick] (api) -- node[right, font=\scriptsize]{append row} (sheet);
 \end{tikzpicture}
-\caption{Run-time architecture. One scene is loaded at a time; the services on
+\caption[{Run-time architecture.}]{Run-time architecture. One scene is loaded at a time; the services on
 the right survive every scene change, and only \texttt{GameDataSender} talks to
 anything outside the game.}
 \label{fig:runtime_architecture}
@@ -2584,7 +2553,7 @@ keypad that generates and checks the exit code and sends the record
 \draw[umlcd style dashed line, ->] (GameDataSender.south) -- node[right]{creates} (GameData.north);
 \draw[umlcd style dashed line, ->] (MiniGame.east |- PlayerIDGenerator.west) -- node[above, pos=0.4]{reads id} (PlayerIDGenerator.west);
 \end{tikzpicture}
-\caption{Class diagram of the timed mini-games. The six subclasses implement the
+\caption[{Class diagram of the timed mini-games.}]{Class diagram of the timed mini-games. The six subclasses implement the
 four abstract hooks of \texttt{MiniGame} (in italics); the base class drives the
 navigation aids, and each subclass sends its own record through
 \texttt{GameDataSender}. All classes shown are Unity components.}
@@ -2604,7 +2573,7 @@ each is responsible for and who wrote it.
 
 {\scriptsize
 \begin{longtable}{|L{7.4cm}|L{6.0cm}|L{1.1cm}|}
-\caption{Main classes of the build, their responsibility, and their author.
+\caption[{Main classes of the build, their responsibility, and their author.}]{Main classes of the build, their responsibility, and their author.
 A: the author. C: the colleague. A+C: both. T: third-party asset.}
 \label{tab:classes}\\
 \hline
@@ -2702,7 +2671,7 @@ presses \texttt{E} keeps the mini-game from being played a second time.
 \draw[->] (wait.north) .. controls +(0.35,0.9) and +(-0.35,0.9) .. node[lbl, above]{{[30\,s idle]} / grow effects} (wait.north east);
 \draw[->] (run.north) .. controls +(0.35,0.9) and +(-0.35,0.9) .. node[lbl, above]{answer given / show feedback} (run.north east);
 \end{tikzpicture}
-\caption{State diagram of a timed mini-game, as implemented by \texttt{MiniGame}.
+\caption[{State diagram of a timed mini-game, as implemented by \texttt{MiniGame}.}]{State diagram of a timed mini-game, as implemented by \texttt{MiniGame}.
 Every transition is labelled in the UML form \textit{event [condition] /
 action}: what triggers it, the condition that must hold, and what the
 mini-game does as it changes state.}
@@ -2756,7 +2725,7 @@ results panel is shown in the meantime, and closing it unlocks the player.
 \end{callself}
 \end{call}
 \end{sequencediagram}
-\caption{Sequence diagram of one timed mini-game, from the first key press to
+\caption[{Sequence diagram of one timed mini-game, from the first key press to the record reaching the spreadsheet.}]{Sequence diagram of one timed mini-game, from the first key press to
 the record reaching the spreadsheet. The request is asynchronous: the game does
 not wait for the reply before showing the results.}
 \label{fig:minigame_sequence}
@@ -2804,7 +2773,7 @@ Section~\ref{sec:results} describes. Table~\ref{tab:records} lists the fields ea
 \begin{table}[H]
 \centering
 \footnotesize
-\caption{Records sent by each activity. Every record also carries the session
+\caption[{Records sent by each activity.}]{Records sent by each activity. Every record also carries the session
 identifier and the time spent.}
 \label{tab:records}
 \begin{tabular}{|L{2.3cm}|L{3.7cm}|L{8.6cm}|}
@@ -2880,7 +2849,7 @@ participant could reach differs from one mini-game to the next.
 \begin{table}[H]
 \centering
 \footnotesize
-\caption{Parameters of the six timed mini-games.}
+\caption[{Parameters of the six timed mini-games.}]{Parameters of the six timed mini-games.}
 \label{tab:minigame_parameters}
 \begin{tabular}{|L{1.7cm}|L{2.6cm}|L{4.6cm}|L{3.2cm}|L{2.0cm}|}
 \hline
@@ -2937,15 +2906,21 @@ that would be chosen. A trial is generated in four steps:
     \item draw each of the $L$ target glyphs at random from the eight;
     \item draw a position $j$ uniformly from $\{0, \dots, B-L\}$ and place the
           target on buttons $j$ to $j+L-1$;
-    \item fill every other button with a random glyph, redrawing it, up to
-          20 times, whenever it would complete a second copy of the target
-          ending on that button;
+    \item fill every other button, in order, with a random glyph, checking
+          whether it completes a second copy of the target ending on that
+          button and, if it does, redrawing it, up to 20 times;
     \item make the button just after the target differ from the target's first
           glyph.
 \end{enumerate}
 
-\noindent The redrawing makes a second copy of the target unlikely rather than
-impossible. Only a click on button $j$ counts
+\noindent The check exists because only one place counts: a second copy of the
+target would turn a correct reading of the grid into a recorded error. It does
+not rely on probability alone, but it has two gaps. A glyph is redrawn at most
+20 times, although 20 consecutive draws that all complete a copy are vanishingly
+unlikely; and only copies that end on the button just filled are checked, so a
+copy that overlaps the placed target, or one the fourth step completes, goes
+undetected. A second copy is therefore unlikely rather than impossible. Only a
+click on button $j$ counts
 as correct. A skip button moves on to a new trial and counts as both a wrong
 attempt and a skipped one. After $c$ correct trials the next trial has
 
@@ -3220,7 +3195,12 @@ point without consequence.
 Sessions ran in a quiet room with only the participant and one examiner present,
 and the same room and supervision covered both conditions. The \ac{PP} battery
 came first, taken on paper at a desk; participants wrote the date, the start time,
-and their answers, and nothing else. The game then ran in a browser on a laptop
+and their answers, and nothing else. A short break followed, and then the
+tutorial, so that participants learnt the controls before anything was measured
+and early unfamiliarity stayed out of the performance data. The mini-games came
+next, in a fixed sequence; the \textit{Paintings} mini-game was the exception,
+since it ran throughout the session and was completed at the end. The game ran
+in a browser on a laptop
 through \textit{itch.io}, matching the intended distribution medium, and the same
 machine was used throughout so that device performance could not vary between
 participants. In both conditions the examiner answered questions about
@@ -3364,7 +3344,9 @@ those published elsewhere \cite{tavakol2011}.
 
 It also has known weaknesses, which set how it is used here. Coefficient
 $\alpha$ assumes the items of a
-scale are essentially tau-equivalent, and underestimates reliability where that
+scale are essentially tau-equivalent, that is, that every item reflects the
+underlying trait with the same strength and differs from the others only by a
+constant and by its own error, and underestimates reliability where that
 fails. McDonald's $\omega$ and other model-based coefficients are preferable
 where the data support estimating them \cite{mcneish2018,dunn2014}, but they
 require a factor model, and 30 cases cannot support one: the \ac{GEQ} alone
@@ -3472,7 +3454,7 @@ effect in the study.
 \legend{Paper battery, Gamified system}
 \end{axis}
 \end{tikzpicture}
-\caption{Distribution of SUS scores for the two assessment modes ($N = 30$).}
+\caption[{Distribution of SUS scores for the two assessment modes ($N = 30$).}]{Distribution of SUS scores for the two assessment modes ($N = 30$).}
 \label{fig:sus_distribution}
 \end{figure}
 
@@ -3488,7 +3470,7 @@ frustration.
 \begin{table}[H]
 \centering
 \small
-\caption{Game Experience Questionnaire, Core Module ($N = 30$, scale 0--4).}
+\caption[{Game Experience Questionnaire, Core Module ($N = 30$, scale 0--4).}]{Game Experience Questionnaire, Core Module ($N = 30$, scale 0--4).}
 \label{tab:geq_results}
 \begin{tabular}{|l|c|c|c|}
 \hline
@@ -3531,7 +3513,7 @@ Negative affect & 0.56 & 0.59 & 0.00--2.25 \\
     (2.48,Flow) (2.53,Competence) (2.56,Immersion) (3.15,Positive affect)};
 \end{axis}
 \end{tikzpicture}
-\caption{Mean scores on the seven components of the GEQ Core Module
+\caption[{Mean scores on the seven components of the GEQ Core Module ($N = 30$).}]{Mean scores on the seven components of the GEQ Core Module
 ($N = 30$). High values on Tension/Annoyance and Negative affect denote a worse
 experience, not a better one.}
 \label{fig:geq_profile}
@@ -3559,7 +3541,7 @@ percentages, averages 54.1\% ($SD = 6.7$) across a range of 37.6\% to
 \begin{table}[H]
 \centering
 \small
-\caption{Paper-and-pencil battery results ($N = 30$). Max.\ is the highest score
+\caption[{Paper-and-pencil battery results ($N = 30$).}]{Paper-and-pencil battery results ($N = 30$). Max.\ is the highest score
 possible on the exercise, Range the lowest and highest scores obtained, and
 \% of max.\ the mean as a percentage of the maximum.}
 \label{tab:paper_results}
@@ -3601,7 +3583,7 @@ one answered all 20 symbols, and eight answered all 50 words.
 
 \begin{table}[H]
 \centering
-\caption{Principal mini-game metrics ($N = 30$). Times in seconds. Max.\ is the
+\caption[{Principal mini-game metrics ($N = 30$).}]{Principal mini-game metrics ($N = 30$). Times in seconds. Max.\ is the
 highest value possible, the size of the item bank; \textit{Cards} and
 \textit{Computer Bugs} adapt without a bank limit and \textit{Prison} has no
 fixed number of trials, so they have none.}
@@ -3666,7 +3648,7 @@ reading the personality results in Section~\ref{sec:personality_results}.
 
 \begin{table}[H]
 \centering
-\caption{Internal consistency of the scales ($N = 30$). Confidence intervals
+\caption[{Internal consistency of the scales ($N = 30$).}]{Internal consistency of the scales ($N = 30$). Confidence intervals
 follow Feldt's method.}
 \label{tab:reliability}
 \small
@@ -3720,7 +3702,7 @@ Table~\ref{tab:correlations} reports the six pairs.
 
 \begin{table}[H]
 \centering
-\caption{Correlations between each paper exercise and the mini-game matched to
+\caption[{Correlations between each paper exercise and the mini-game matched to it ($N = 30$).}]{Correlations between each paper exercise and the mini-game matched to
 it ($N = 30$). Adjusted $p$ values use the Holm--Bonferroni correction across the
 six tests.}
 \label{tab:correlations}
@@ -3807,7 +3789,7 @@ four of the six individual pairs do not.
 \addplot[domain=37:64, thick, dashed, red!70!black] {1.529*x - 12.790};
 \end{axis}
 \end{tikzpicture}
-\caption{Composite paper score against total correct attempts across the six
+\caption[{Composite paper score against total correct attempts in the six matched mini-games.}]{Composite paper score against total correct attempts across the six
 matched mini-games ($N = 30$, $r = 0.748$). The dashed line is the least-squares
 fit.}
 \label{fig:composite_scatter}
@@ -3837,10 +3819,11 @@ how large an association this sample could have detected.
 
 \begin{table}[H]
 \centering
-\caption{Spearman correlations between the five personality factors and selected
+\caption[{Spearman correlations between the five personality factors and selected outcomes ($N = 30$).}]{Spearman correlations between the five personality factors and selected
 outcomes ($N = 30$). Coefficients marked $^{\dagger}$ are significant before
 correction only; none survives Holm--Bonferroni correction across the full family
-of 70 tests.}
+of 70 tests, whose first threshold is $0.05/70 \approx 0.0007$, reached at
+$N = 30$ only by $|\rho| \geq 0.59$.}
 \label{tab:personality_corr}
 \small
 \begin{tabular}{|l|c|c|c|c|c|c|}
@@ -4008,7 +3991,7 @@ Table~\ref{tab:mode_comparison} summarises the comparison.
 
 \begin{table}[H]
 \centering
-\caption{The two assessment modes compared on the criteria used in
+\caption[{The two assessment modes compared on the criteria of Chapter~\ref{chap:related}.}]{The two assessment modes compared on the criteria used in
 Chapter~\ref{chap:related}, with the evidence available from this study.}
 \label{tab:mode_comparison}
 \small
@@ -4272,7 +4255,7 @@ previous sections discuss.
 
 \begin{table}[H]
 \centering
-\caption{Objectives from Section~\ref{sec:objectives} against what the study
+\caption[{Objectives from Section~\ref{sec:objectives} against what the study delivered.}]{Objectives from Section~\ref{sec:objectives} against what the study
 delivered.}
 \label{tab:objectives_verdict}
 \small
@@ -4328,10 +4311,8 @@ sessions produced 30 complete gameplay records with no manual scoring step.
 
 \subsection{What the Evidence Does Not Support}
 
-Five claims are outside what this study can sustain, and the distinction matters
-more than the positive findings. Nothing has been settled about personality and
-performance in either direction, because the associations that literature
-reports fall below what 30 cases can detect. No individual mini-game has
+Four claims are outside what this study can sustain, and the distinction matters
+more than the positive findings. No individual mini-game has
 been shown to substitute for the paper exercise it was matched to; four of the
 six pairs failed to separate from zero, and the two memory pairs failed
 completely.
@@ -4341,6 +4322,12 @@ differences, which is the question on which conventional cognitive testing is
 most often challenged. And the preference result concerns a written test, not
 the interviews and work samples that the reactions literature ranks above it
 \cite{hausknecht2004}.
+
+The personality question belongs to neither list. The associations the
+literature reports between personality and performance fall below what 30
+cases can detect, so this study could not test them in either direction; it
+reports what was observed, and Section~\ref{sec:future_work} sets out the
+sample a fair test would need.
 
 \chapter{Conclusions and Future Work}
 \label{chap:conclusions}
@@ -4548,7 +4535,7 @@ filled delay but the rest of the assessment.
 
 \begin{table}[H]
 \centering
-\caption{The six scored pairs and the unscored exercise, with the section of
+\caption[{The six scored pairs and the unscored exercise, with the section of this annex that reproduces each one.}]{The six scored pairs and the unscored exercise, with the section of
 this annex that reproduces each one.}
 \label{tab:app_pairs}
 \begin{tabular}{|p{4.3cm}|p{3.4cm}|p{3.2cm}|c|}
@@ -4587,7 +4574,7 @@ rest of the battery.
 
 \begin{table}[H]
 \centering
-\caption{The 10 levels of the short-term memory exercise, as administered.}
+\caption[{The 10 levels of the short-term memory exercise, as administered.}]{The 10 levels of the short-term memory exercise, as administered.}
 \label{tab:app_stm}
 \begin{tabular}{|c|c|p{10.4cm}|}
 \hline
@@ -4630,7 +4617,7 @@ that survived correction.
 
 \begin{table}[H]
 \centering
-\caption{The 30 letter sequences, as administered.}
+\caption[{The 30 letter sequences, as administered.}]{The 30 letter sequences, as administered.}
 \label{tab:app_letters}
 \begin{tabular}{|c|l|c|l|}
 \hline
@@ -4673,7 +4660,7 @@ converge either.
 
 \begin{table}[H]
 \centering
-\caption{The 10 words presented at the start of the battery, before any other
+\caption[{The 10 words presented at the start of the battery, before any other exercise was attempted.}]{The 10 words presented at the start of the battery, before any other
 exercise was attempted.}
 \label{tab:app_ltm_words}
 \begin{tabular}{|c|c|c|c|c|}
@@ -4718,7 +4705,7 @@ Figure~\ref{fig:app_symbols_items} reproduces the sheet.
 \begin{figure}[H]
 \centering
 \includegraphics[width=16cm,height=0.65\textheight,keepaspectratio,page=4]{bateria/bateria_papel.pdf}
-\caption{Symbol battery: the four levels. The target sequence for each level is
+\caption[{Symbol battery: the four levels.}]{Symbol battery: the four levels. The target sequence for each level is
 shown to the right of the field it must be found in.}
 \label{fig:app_symbols_items}
 \end{figure}
@@ -4741,7 +4728,7 @@ sheet.
 \begin{figure}[H]
 \centering
 \includegraphics[width=16cm,height=0.65\textheight,keepaspectratio,page=6]{bateria/bateria_papel.pdf}
-\caption{Mirrored symbols: the 19 items, each with a reference symbol on
+\caption[{Mirrored symbols: the 19 items, each with a reference symbol on the left and five candidates labelled A to E.}]{Mirrored symbols: the 19 items, each with a reference symbol on
 the left and five candidates labelled A to E.}
 \label{fig:app_mirrored_items}
 \end{figure}
@@ -4765,7 +4752,7 @@ the sheet.
 \begin{figure}[H]
 \centering
 \includegraphics[width=16cm,height=0.65\textheight,keepaspectratio,page=12]{bateria/bateria_papel.pdf}
-\caption{Synonyms: the 51 items with their four options each.}
+\caption[{Synonyms: the 51 items with their four options each.}]{Synonyms: the 51 items with their four options each.}
 \label{fig:app_synonyms_items}
 \end{figure}
 
@@ -4815,7 +4802,7 @@ presented, which is why scores there are low relative to the number of items
 attempted. The situational exercise has no column because it was not scored.
 
 \begin{longtable}{|l|r|rrrr|r|rrrr|}
-\caption{Raw scores on the paper battery. The symbol battery is shown by level
+\caption[{Raw scores on the paper battery.}]{Raw scores on the paper battery. The symbol battery is shown by level
 and as a total; the four levels are worth 7, 2, 7 and 5 points.}
 \label{tab:app_paper_raw} \\
 \hline
@@ -4869,7 +4856,7 @@ six weigh the same: the synonyms exercise has 51 items and the two memory
 exercises have 10 each, so a raw total would be dominated by vocabulary.
 
 \begin{longtable}{|l|rrrrrr|r|}
-\caption{The same scores as a percentage of each exercise's maximum, with the
+\caption[{Paper battery scores as a percentage of each exercise's maximum.}]{The same scores as a percentage of each exercise's maximum, with the
 composite used in the convergence analysis of Section~\ref{sec:convergence}.}
 \label{tab:app_paper_pct} \\
 \hline
@@ -4946,7 +4933,7 @@ Section~\ref{app:lineage} sets it out.
 \begin{figure}[H]
 \centering
 \includegraphics[width=16cm,height=0.86\textheight,keepaspectratio,page=1]{jogo/storyboard_a.pdf}
-\caption{First storyboard, opening sheet: the login sequence, and the three
+\caption[{First storyboard, opening sheet.}]{First storyboard, opening sheet: the login sequence, and the three
 exercises framed as the castle atrium.}
 \label{fig:app_sb_a1}
 \end{figure}
@@ -4954,7 +4941,7 @@ exercises framed as the castle atrium.}
 \begin{figure}[H]
 \centering
 \includegraphics[width=16cm,height=0.86\textheight,keepaspectratio,page=2]{jogo/storyboard_a.pdf}
-\caption{First storyboard, middle sheet: the maze, the code-breaking exercise,
+\caption[{First storyboard, middle sheet.}]{First storyboard, middle sheet: the maze, the code-breaking exercise,
 the working memory exercise with Chinese characters, and the verbal reasoning
 exercise built on double and triple negatives.}
 \label{fig:app_sb_a2}
@@ -4966,7 +4953,7 @@ exercise built on double and triple negatives.}
 
 \vspace{7mm}
 \includegraphics[width=15.5cm,keepaspectratio,page=1]{jogo/storyboard_b.pdf}
-\caption{Above, the closing sheet of the first storyboard: the long-term memory
+\caption[{Closing sheet of the first storyboard, and the second storyboard.}]{Above, the closing sheet of the first storyboard: the long-term memory
 puzzle in which symbols encountered earlier have to be recognised. Below, the
 second storyboard, which collects three classic insight problems drawn from the
 problem-solving literature. The third of them is given as a single frame because
@@ -5066,7 +5053,7 @@ mini-games in the final system have no storyboard at all.
 
 \begin{table}[H]
 \centering
-\caption{What happened to each storyboarded exercise.}
+\caption[{What happened to each storyboarded exercise.}]{What happened to each storyboarded exercise.}
 \label{tab:app_lineage}
 \begin{tabular}{|p{5.0cm}|p{3.0cm}|p{6.4cm}|}
 \hline
@@ -5133,7 +5120,7 @@ implemented by the author, they take no part in any analysis, and they are
 omitted here for that reason.
 
 \begin{longtable}{|l|rrrr|rrrrr|}
-\caption{\textit{Cards} and \textit{Computer Bugs}, the two mini-games that
+\caption[{\textit{Cards} and \textit{Computer Bugs}, the two mini-games that advance through levels.}]{\textit{Cards} and \textit{Computer Bugs}, the two mini-games that
 advance through levels. Both run to the three-minute cap.}
 \label{tab:app_game_levels} \\
 \hline
@@ -5182,7 +5169,7 @@ Mean & 3.8 & 4.8 & 4.8 & 9.9 & 11.4 & 12.4 & 13.4 & 1.8 & 0.1 \\
 \end{longtable}
 
 \begin{longtable}{|l|rr|rr|rrr|}
-\caption{\textit{Symbols}, \textit{Letters} and \textit{Synonyms}, the three
+\caption[{\textit{Symbols}, \textit{Letters} and \textit{Synonyms}, the three mini-games scored on correct and incorrect answers alone.}]{\textit{Symbols}, \textit{Letters} and \textit{Synonyms}, the three
 mini-games scored on correct and incorrect answers alone. \textit{Synonyms} is
 the only one of the three that participants sometimes finished before the cap,
 so its time is given.}
@@ -5233,7 +5220,7 @@ Mean & 7.7 & 3.8 & 9.6 & 2.1 & 31.2 & 10.8 & 172.3 \\
 \end{longtable}
 
 \begin{longtable}{|l|rrrr|rrr|}
-\caption{\textit{Paintings} and \textit{Prison}, the two mini-games that do not
+\caption[{\textit{Paintings} and \textit{Prison}, the two mini-games that do not fit the pattern of the others.}]{\textit{Paintings} and \textit{Prison}, the two mini-games that do not
 fit the pattern of the others. \textit{Paintings} is concluded at the end of the
 session and \textit{Prison} has no time limit at all, so both are reported with
 their times. All times are in seconds.}
@@ -5337,7 +5324,7 @@ same name in both.
 \begin{table}[H]
 \centering
 \small
-\caption{Identifiers used in the text and their names in the Unity project.}
+\caption[{Identifiers used in the text and their names in the Unity project.}]{Identifiers used in the text and their names in the Unity project.}
 \label{tab:app_identifiers}
 \begin{tabular}{|L{4.6cm}|L{4.6cm}|L{4.9cm}|}
 \hline
@@ -5397,7 +5384,7 @@ Table~\ref{tab:app_structure}. Every question was marked as required.
 
 \begin{table}[H]
 \centering
-\caption{Structure of the questionnaire, in the order presented to
+\caption[{Structure of the questionnaire, in the order presented to participants.}]{Structure of the questionnaire, in the order presented to
 participants. Response scales are reproduced with the numeric values and labels
 exactly as shown in the form.}
 \label{tab:app_structure}
@@ -5428,7 +5415,7 @@ heading that named the system being rated.
 
 \begin{table}[H]
 \centering
-\caption{Opening questions. The date and time fields were the only ones whose
+\caption[{Opening questions.}]{Opening questions. The date and time fields were the only ones whose
 labels were not in English.}
 \label{tab:app_basic}
 \begin{tabular}{|c|p{4.6cm}|p{8.4cm}|}
@@ -5455,7 +5442,7 @@ follows the published scoring scheme and is given in the third column of
 Table~\ref{tab:app_geq}.
 
 \begin{longtable}{|c|p{9.4cm}|p{4.1cm}|}
-\caption{The 33 items of the GEQ Core Module, in the order presented,
+\caption[{The 33 items of the GEQ Core Module, in the order presented, with the component each one belongs to.}]{The 33 items of the GEQ Core Module, in the order presented,
 with the component each one belongs to.}
 \label{tab:app_geq} \\
 \hline
@@ -5511,7 +5498,7 @@ on.
 
 \begin{table}[H]
 \centering
-\caption{The 10 items of the System Usability Scale, applied once to the paper
+\caption[{The 10 items of the System Usability Scale, applied once to the paper battery and once to the game.}]{The 10 items of the System Usability Scale, applied once to the paper
 battery and once to the game.}
 \label{tab:app_sus}
 \begin{tabular}{|c|p{10.3cm}|p{2.6cm}|}
@@ -5549,7 +5536,7 @@ structure described by Topolewska et al.\ \cite{topolewska2014}. Eight items are
 reverse-keyed. They were split across two matrix questions of 10 items each.
 
 \begin{longtable}{|c|p{7.1cm}|p{3.5cm}|p{2.3cm}|}
-\caption{The 20 personality items, with the dimension each belongs to and
+\caption[{The 20 personality items, with the dimension each belongs to and whether it is reverse-keyed.}]{The 20 personality items, with the dimension each belongs to and
 whether it is reverse-keyed.}
 \label{tab:app_ipip} \\
 \hline
@@ -5591,7 +5578,7 @@ mean indicates a profile closer to the hardcore end.
 
 \begin{table}[H]
 \centering
-\caption{The five items of the player type assessment. A higher score indicates
+\caption[{The five items of the player type assessment.}]{The five items of the player type assessment. A higher score indicates
 a profile closer to the hardcore end of the scale.}
 \label{tab:app_player}
 \begin{tabular}{|c|p{13.0cm}|}
@@ -5622,7 +5609,7 @@ by a screenshot of the activity it referred to, so that participants were
 answering about an activity they could identify rather than about a name.
 
 \begin{longtable}{|c|p{9.6cm}|p{3.9cm}|}
-\caption{The 16 items of the closing part, with the index each one
+\caption[{The 16 items of the closing part, with the index each one contributes to.}]{The 16 items of the closing part, with the index each one
 contributes to.}
 \label{tab:app_overall} \\
 \hline
@@ -5698,7 +5685,7 @@ here beyond this numbering. The same numbering is used wherever individual
 records are shown.
 
 \begin{longtable}{|l|rrr|}
-\caption{System Usability Scale scores, on the 0--100 range, for the paper
+\caption[{System Usability Scale scores, on the 0--100 range, for the paper battery and the game.}]{System Usability Scale scores, on the 0--100 range, for the paper
 battery and the game. The difference is the game score minus the paper score, so
 a positive value means the game was rated the more usable of the two.}
 \label{tab:app_sus_scores} \\
@@ -5746,7 +5733,7 @@ Mean & 75.08 & 81.67 & 6.58 \\
 \end{longtable}
 
 \begin{longtable}{|l|rrrrrrr|}
-\caption{Game Experience Questionnaire component scores, each the mean of its
+\caption[{Game Experience Questionnaire component scores, each the mean of its items on the 0--4 range.}]{Game Experience Questionnaire component scores, each the mean of its
 items on the 0--4 range. On tension and negative affect a high value is an
 unfavourable result.}
 \label{tab:app_geq_scores} \\
@@ -5794,7 +5781,7 @@ Mean & 2.53 & 2.56 & 2.48 & 0.60 & 2.32 & 0.56 & 3.15 \\
 \end{longtable}
 
 \begin{longtable}{|l|rrrrr|r|rrr|}
-\caption{Personality, player type, and closing-part scores, all on the 1--5
+\caption[{Personality, player type, and closing-part scores, all on the 1--5 range.}]{Personality, player type, and closing-part scores, all on the 1--5
 range. The personality columns are neuroticism, extraversion, agreeableness,
 conscientiousness, and openness; the closing-part columns are preference for the
 gamified format, comprehension of the activities, and self-rated prior
@@ -5856,7 +5843,7 @@ high value is an unfavourable result, so there the label describes intensity
 rather than quality.
 
 \begin{longtable}{|l|l|l|l|l|l|}
-\caption{System Usability Scale categories for both administrations, and which
+\caption[{System Usability Scale categories for both administrations, and which of the two formats each participant rated higher.}]{System Usability Scale categories for both administrations, and which
 of the two formats each participant rated higher.}
 \label{tab:app_int_sus} \\
 \hline
@@ -5902,7 +5889,7 @@ P30 & OK & Marginal & Good & Acceptable & Game \\
 
 {\small
 \begin{longtable}{|l|l|l|l|l|l|l|l|}
-\caption{Game Experience Questionnaire components as interpretive bands.}
+\caption[{Game Experience Questionnaire components as interpretive bands.}]{Game Experience Questionnaire components as interpretive bands.}
 \label{tab:app_int_geq} \\
 \hline
 Part. & Comp. & Imm. & Flow & Tens. & Chal. & Neg. & Pos. \\
@@ -5947,7 +5934,7 @@ P30 & High & High & Moderate & Very low & Moderate & Low & Very high \\
 }
 
 \begin{longtable}{|l|l|l|l|l|l|}
-\caption{Personality dimensions as interpretive bands. A band describes position
+\caption[{Personality dimensions as interpretive bands.}]{Personality dimensions as interpretive bands. A band describes position
 on the 1 to 5 scale and not standing relative to any population.}
 \label{tab:app_int_ipip} \\
 \hline
@@ -5992,7 +5979,7 @@ P30 & Moderate & Moderate & High & Moderate & Moderate \\
 \end{longtable}
 
 \begin{longtable}{|l|l|l|l|l|}
-\caption{Player type and the three indicators of the closing part.}
+\caption[{Player type and the three indicators of the closing part.}]{Player type and the three indicators of the closing part.}
 \label{tab:app_int_fim} \\
 \hline
 Part. & Player type & Preference & Comprehension & Prior exp. \\
@@ -6036,7 +6023,7 @@ P30 & Frequent & Moderate & Very high & Moderate \\
 \end{longtable}
 
 \begin{longtable}{|p{5.4cm}|p{8.8cm}|}
-\caption{How the 30 participants distribute across the categories of each
+\caption[{How the 30 participants distribute across the categories of each scale.}]{How the 30 participants distribute across the categories of each
 scale. Categories with no cases are omitted.}
 \label{tab:app_int_dist} \\
 \hline
