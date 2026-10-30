@@ -1477,39 +1477,41 @@ Chapter~\ref{chap:implementation}.
 \section{Design Process}
 \label{sec:design_process}
 
-The system was designed by a team, and every part of it was thought through
-before it was built. The team had six members: the two developers of the game,
-the author and a colleague on the same project; the two supervisors of this
-dissertation; a professor of human resources, who led the project; and a
-researcher.
+The system was designed by a team, and every part of it was decided before it
+was built. The team had six members: the two developers of the game, the author
+and a colleague on the same project; the two supervisors of this dissertation;
+a professor of human resources, who led the project; and a researcher. It met
+weekly. The developers showed what they had built since the previous meeting
+and the questions it had left open, the team set the next objectives, and the
+meeting closed by agreeing what the developers would bring to the next one. The
+project lead set which assessments the game should include, the supervisors and
+the researcher proposed how each could be implemented in a game, and the
+developers built it, so that the result came back to be judged. The meetings
+were also where knowledge was shared: members brought examples of games, paper
+reasoning tests and methods of validation, among other material.
 
-The design was worked out in weekly meetings of the whole team, which ran the
-same way each time. The developers first presented what they had built since
-the previous meeting, showing the progress of the game and raising the
-questions it had left open. The team then discussed the next objectives and the
-direction of the project. The meeting closed by agreeing on the progress the
-developers were expected to bring to the next one. The development itself took
-place between meetings.
-
-Each member brought a different kind of knowledge. The project lead, the member
-with most experience of human resources and of this kind of test, set which
-assessments the game should include, and therefore which mini-games it would
-have. The supervisors and the researcher proposed how each assessment could be
-implemented in a game, and the developers built it, so that the result came
-back to the next meeting to be judged. The meetings were also where knowledge
-was shared, both so that every member understood the project and its direction
-in the same way and to gather ideas for implementing the assessments: members
-brought examples of games, paper reasoning tests and methods of validation,
-among other material.
-
-Besides implementing the game, the developers gave the team a common picture of
-it before it existed. They drew storyboards and wrote out the story of the
-narrative, so that every member could see what the others took the project to
-be; Annex~\ref{app:storyboards} reproduces the storyboards. What the rest of
-this chapter and the next describe came out of that process: the narrative and
-levels of Section~\ref{sec:game_design}, the choice of mini-games and of the
-constructs they target in Section~\ref{sec:minigames}, and the requirements of
-Section~\ref{sec:requirements}.
+The team worked from design material that gave the team a common picture of
+the game before it existed. All of it is reproduced or described in
+Annex~\ref{app:game}:
+\begin{itemize}
+    \item a concept document (Section~\ref{app:concept}), which sets the fiction
+          of an intelligence agency whose agents carry out missions, describes a
+          first set of games together with the ability each was to test, and
+          adds ideas for engagement and for a final results screen;
+    \item the storyboards drawn by the developers (Section~\ref{app:storyboards}),
+          which turn those games into screens, and a storyboard of the tutorial,
+          which sets out step by step how the player learns the controls;
+    \item a level map (Section~\ref{app:map}), which lays out the route through
+          the castle and the order of the challenges;
+    \item earlier builds of five of the mini-games (Section~\ref{app:earlier}),
+          which the team judged before the version used in the study was fixed.
+\end{itemize}
+Set against the build, this material shows where the design changed:
+Section~\ref{app:lineage} follows each exercise from the concept to the
+mini-game it became, or to the point at which it was dropped. The narrative and
+levels of Section~\ref{sec:game_design}, the mini-games of
+Section~\ref{sec:minigames}, and the requirements of
+Section~\ref{sec:requirements} are the outcome of that process.
 
 \section{Architecture and Data Flow}
 \label{sec:architecture}
@@ -4908,7 +4910,7 @@ Mean & 44.7 & 81.4 & 37.2 & 28.2 & 55.7 & 77.7 & 54.1 \\
 
 The build itself is shown on screen in Chapters~\ref{chap:architecture}
 and~\ref{chap:implementation}. This annex holds what did not fit there: the design
-work that preceded the build, the data every session wrote to the log, the
+material the project team worked from (Section~\ref{sec:design_process}), the data every session wrote to the log, the
 elements of the interface one by one, and the names the identifiers of the text
 carry in the Unity project.
 
@@ -4961,6 +4963,85 @@ the statement is the whole of the design: the rest is the solution, and the
 solution is the participant's to find.}
 \label{fig:app_sb_b}
 \end{figure}
+
+The tutorial had a storyboard of its own, shown in
+Figure~\ref{fig:app_sb_tutorial}. It is closer to the build than the others: it
+already uses the agent who speaks to the player and the training ground of the
+finished tutorial, and it sets out, in nine steps, the order in which the
+controls are taught, from looking around and moving to picking up, dropping and
+throwing objects, objects with several interactions, the watch, the compass, and
+finally the door that ends the tutorial.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\textwidth,keepaspectratio,page=1]{jogo/storyboard_tutorial.pdf}
+\caption[{Storyboard of the tutorial.}]{Storyboard of the tutorial, in nine
+steps: looking around, walking and sprinting, jumping, picking up objects,
+dropping and throwing them, objects with several interactions, the watch, the
+compass, and opening a door.}
+\label{fig:app_sb_tutorial}
+\end{figure}
+
+\section{The Concept Document}
+\label{app:concept}
+
+The storyboards illustrate a concept document, written in Portuguese and shared
+within the project team under the title \textit{Central European Intelligence}.
+It is not reproduced here in full; this section describes what it contains.
+
+It opens with the fiction. The \textit{Central European Intelligence} is an
+agency based in Lisbon, with executives working inside the building, a clearly
+defined hierarchy, and agents carrying out international missions. The player is
+one of those agents, and every game is framed as a mission.
+
+The core of the document is a list of games, each with the ability it was meant
+to test, summarised in Table~\ref{tab:app_concept}. Each entry describes the
+situation the agent is placed in, what the solution is, and in some cases how
+the result would be scored: in the maze, for instance, by the time taken to
+leave it, with a penalty for climbing a ladder to see the whole route.
+
+\begin{table}[H]
+\centering
+\caption[{The games proposed in the concept document.}]{The games proposed in
+the concept document and the ability each was meant to test.}
+\label{tab:app_concept}
+\small
+\begin{tabular}{|p{3.4cm}|p{3.3cm}|p{7.4cm}|}
+\hline
+Game & Ability & What the agent has to do \\
+\hline
+1. Castle atrium & Divergent thinking & Divert an aircraft by making a flock of birds take off; join nine dots with four lines; free their hands from tape bonds; join two hanging cords (Maier); form four triangles with six bars (Duncker); fix a candle to the wall to light a room \\
+\hline
+2. Entrance to the maze & Spatial memory and visuo-spatial reasoning & Study a 2D map, then leave a 3D maze as fast as possible \\
+\hline
+3. The code & Processing speed & Find the listed bugs in code scrolling across the screen \\
+\hline
+4. Working memory & Working memory & Reproduce, in order, a growing sequence of Chinese characters \\
+\hline
+5. Verbal reasoning & Verbal reasoning & Choose the true meaning of sentences with double and triple negatives \\
+\hline
+Final test & Long-term memory & Recognise the symbols and paintings met in earlier missions \\
+\hline
+\end{tabular}
+\end{table}
+
+The second half of the document is about engagement. It lists suggestions,
+obtained from a generative artificial intelligence tool (ChatGPT), for making
+each game more engaging:
+varied settings, a visible timer, hints at a cost in score, rankings, combos and
+bonuses, and a story that links the games. It closes with the design of a final
+results screen showing accuracy, speed, a total score, rankings against other
+players and achievements, with the option of sharing it on social networks or
+receiving it by e-mail.
+
+Little of the second half reached the build, and the reason is the purpose of
+the system. A timer and a results screen at the end of each mini-game were kept.
+Rankings, achievements and sharing were not: every participant had to take the
+assessment under the same conditions, and the study collected no personal data,
+so neither comparison with other players nor an e-mail address had a place in
+it. Section~\ref{app:lineage} follows the games of the first half into the
+build.
+
 
 \section{The Level Map}
 \label{app:map}
