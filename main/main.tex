@@ -879,7 +879,7 @@ validity of the top five predictors falls from $0.49$ to $0.37$
 \cite{sackett2022}. The second is that the gap between methods narrows, which
 weakens the argument that cognitive tests earn their adverse impact through a
 validity advantage over the alternatives. The 1998 column is therefore
-presented as the historical benchmark rather than as a current
+presented as the historical benchmark and not as a current
 estimate, and the ranking it shows should be read as contested.
 
 \subsection{Limitations and Challenges}
@@ -905,31 +905,25 @@ complexity, and applicant samples show consistently larger differences than
 incumbent samples, so an estimate drawn from current employees understates what
 a selection system would produce. The value plotted for cognitive ability in
 Figure~\ref{fig:tradeoff} is lower, at $0.79$, because Sackett et al.\ draw it
-from a later estimate based on job-specific rather than population samples
-\cite{sackett2022}. Figure~\ref{fig:tradeoff} places the tension across
-methods.
+from a later estimate based on job-specific samples, not population ones
+\cite{sackett2022}.
 
-The second is engagement. Standardisation makes the process consistent and also
-makes it impersonal. Test anxiety is negatively related to actual performance on
-selection procedures, and how applicants perceive the process is related to their
-motivation to take the test \cite{hausknecht2004}. That evidence is
-meta-analytic and correlational, so it does not establish which way the
-relationship runs. It is enough, however, to make the point that matters here:
-how a candidate experiences an assessment is not separable from what the
-assessment records.
+Figure~\ref{fig:tradeoff} places this tension across methods. Both of its axes
+come from Table~3 of Sackett et al.\ \cite{sackett2022}. The horizontal axis is
+their revised operational validity, the second column of
+Table~\ref{tab:validity_revised} and not the historical Schmidt and Hunter
+estimates, and spans the range of a validity coefficient for a useful
+predictor, from $0$ to $1$. The vertical axis is the Black--White standardised
+mean difference, drawn from Dahlke and Sackett (2017) except for cognitive
+ability and job knowledge, which come from Roth et al. A standardised difference
+has no fixed bound: it is positive when White candidates score higher on
+average and negative when Black candidates do, so the value of $-0.07$ for
+conscientiousness means a negligible difference slightly in favour of Black
+candidates. The $d$ values for job knowledge, assessment centres, biodata, and
+conscientiousness come from non-applicant or mixed samples and are therefore
+likely to understate what applicant samples would show \cite{roth2001}.
 
-The third is coverage. These exams measure cognitive ability and technical
-knowledge well and behaviour poorly. Deming \cite{deming2017} finds that jobs
-requiring high social interaction gained nearly 12 percentage points of the
-United States labour force between 1980 and 2012, while maths-intensive but less
-social jobs shrank. A multiple-choice instrument reaches none of that directly.
-
-The fourth is ecological validity. A test built in controlled conditions and
-delivered in a standard format does not resemble the work it predicts. Closing
-that gap is the argument for simulations and work samples, which reproduce
-parts of the job rather than abstracting from it \cite{lievens2012}.
-
-\begin{figure}[tbp]
+\begin{figure}[H]
     \centering
     \begin{tikzpicture}
         \begin{axis}[
@@ -969,24 +963,31 @@ parts of the job rather than abstracting from it \cite{lievens2012}.
         \draw[gray!55, dashed] (axis cs:0,0) -- (axis cs:1,0);
         \end{axis}
     \end{tikzpicture}
-    \caption[{The validity--adverse impact trade-off across selection methods.}]{The validity--adverse impact trade-off across selection methods.
-    Both axes are taken from Table~3 of Sackett et al.\ \cite{sackett2022}: the
-    horizontal axis is their revised operational validity, and the vertical axis
-    is the Black--White standardised mean difference, drawn from
-    Dahlke and Sackett (2017) except for cognitive ability and job knowledge,
-    which come from Roth et al. The $d$ values for job knowledge, assessment
-    centres, biodata, and conscientiousness are from non-applicant or mixed
-    samples and are therefore likely to understate what applicant samples would
-    show \cite{roth2001}. Validity values are the revised ones, the second
-    column of Table~\ref{tab:validity_revised}, not the historical Schmidt and
-    Hunter estimates. The horizontal
-    axis spans the range of a validity coefficient for a useful predictor, from
-    $0$ to $1$. A standardised difference has no fixed bound; it is positive
-    when White candidates score higher on average and negative when Black
-    candidates do, so the value of $-0.07$ for conscientiousness means a
-    negligible difference slightly in favour of Black candidates.}
+    \caption[{The validity--adverse impact trade-off across selection methods.}]{The validity--adverse impact trade-off across selection methods:
+    revised operational validity against the Black--White standardised mean
+    difference, after Table~3 of Sackett et al.\ \cite{sackett2022}.}
     \label{fig:tradeoff}
 \end{figure}
+
+The second is engagement. Standardisation makes the process consistent and also
+makes it impersonal. Test anxiety is negatively related to actual performance on
+selection procedures, and how applicants perceive the process is related to their
+motivation to take the test \cite{hausknecht2004}. That evidence is
+meta-analytic and correlational, so it does not establish which way the
+relationship runs. It is enough, however, to make the point that matters here:
+how a candidate experiences an assessment is not separable from what the
+assessment records.
+
+The third is coverage. These exams measure cognitive ability and technical
+knowledge well and behaviour poorly. Deming \cite{deming2017} finds that jobs
+requiring high social interaction gained nearly 12 percentage points of the
+United States labour force between 1980 and 2012, while maths-intensive but less
+social jobs shrank. A multiple-choice instrument reaches none of that directly.
+
+The fourth is ecological validity. A test built in controlled conditions and
+delivered in a standard format does not resemble the work it predicts. Closing
+that gap is the argument for simulations and work samples, which reproduce
+parts of the job rather than abstracting from it \cite{lievens2012}.
 
 Alongside these sit operational costs: venues, materials, invigilators, and
 manual scoring, all of them slow and error-prone. Moving assessment online
@@ -1016,7 +1017,19 @@ context-dependent \cite{aouam2023}. Landers and Sanchez \cite{landers2022} reach
 a compatible conclusion from the design side: whatever gain such an instrument
 delivers has to be earned through rigorous design and development, not assumed
 from the presence of game elements. The defensible position is that they
-complement established tests rather than replace them.
+complement established tests and do not replace them.
+
+
+The strongest argument in their favour is that behaviour can be observed rather
+than self-reported: embedding decisions in a designed situation lets
+competencies such as teamwork, adaptability, and communication be inferred from
+what a candidate does \cite{aouam2023}. Landers and Sanchez \cite{landers2022}
+qualify this in a way worth keeping. A game-based assessment resembles an
+assessment centre, in that behaviour is elicited and then coded, but unlike a
+simulation its face validity rests on candidates perceiving the task as job
+relevant rather than on the gameplay resembling the work itself. Whether the
+observation is reliable enough to act on is the question this dissertation puts
+to the test.
 
 \begin{figure}[H]
     \centering
@@ -1056,17 +1069,6 @@ complement established tests rather than replace them.
     \label{fig:trad_vs_gamified}
 \end{figure}
 
-The strongest argument in their favour is that behaviour can be observed rather
-than self-reported: embedding decisions in a designed situation lets
-competencies such as teamwork, adaptability, and communication be inferred from
-what a candidate does \cite{aouam2023}. Landers and Sanchez \cite{landers2022}
-qualify this in a way worth keeping. A game-based assessment resembles an
-assessment centre, in that behaviour is elicited and then coded, but unlike a
-simulation its face validity rests on candidates perceiving the task as job
-relevant rather than on the gameplay resembling the work itself. Whether the
-observation is reliable enough to act on is the question this dissertation puts
-to the test.
-
 \section{Gamification in Educational and Professional Contexts}
 \label{sec:gamification}
 
@@ -1080,7 +1082,7 @@ motivation and skills; less so in professional training, where it serves
 upskilling and engagement; and least in recruitment and selection, where it
 serves assessment and the candidate experience. That ordering reflects the
 volume of published research in each domain \cite{koivisto2019}, which is a
-distribution rather than a chronology, and the end of this section gives the
+distribution and not a chronology, and the end of this section gives the
 figures.
 
 Deterding et al.\ \cite{deterding2011} sort game design elements differently,
@@ -1147,6 +1149,12 @@ component, could not be affected at all. That negative result matters for what
 this dissertation builds, because it means adding elements does not buy every
 psychological outcome at once.
 
+
+The evidence is not uniformly positive. Badly designed gamification produces
+shallow engagement, and rewarding an activity extrinsically can crowd out
+whatever intrinsic interest existed \cite{hanus2015}. The effect depends on the
+design, not on the label.
+
 \begin{figure}[H]
     \centering
     \begin{tikzpicture}[
@@ -1182,11 +1190,6 @@ psychological outcome at once.
     the effect the study looked for and did not find.}
     \label{fig:gamification_sdt}
 \end{figure}
-
-The evidence is not uniformly positive. Badly designed gamification produces
-shallow engagement, and rewarding an activity extrinsically can crowd out
-whatever intrinsic interest existed \cite{hanus2015}. The effect depends on the
-design, not on the label.
 
 Coverage across domains is uneven, and the imbalance is sharper than the
 general impression of the field suggests. Koivisto and Hamari
@@ -1259,7 +1262,7 @@ software engineering together, which limits scale. Games that fail to balance
 engaging play against their instructional goal do not achieve either
 \cite{arnab2015}. Hardware requirements also raise accessibility problems.
 
-The two approaches are complementary rather than opposed. Gamification is light
+The two approaches complement each other. Gamification is light
 and scales; serious games go deeper at higher cost. Hybrids are common, such as
 training simulations with gamified progress dashboards.
 Table~\ref{tab:comparison} compares the three approaches across purpose,
@@ -1326,7 +1329,7 @@ classrooms and corporate training \cite{plump2017}. Classcraft turns classroom
 management into a role-playing game and has been evaluated in higher education,
 where it improved motivation and academic performance \cite{parody2022}.
 
-The academic frameworks address design rather than delivery. The \ac{LM-GM} framework of Arnab et al.\ \cite{arnab2015} maps
+The academic frameworks address how to design, not how to deliver. The \ac{LM-GM} framework of Arnab et al.\ \cite{arnab2015} maps
 pedagogical strategies onto game mechanics systematically. Gee \cite{gee2003} set out how properties intrinsic to games, among them
 problem-solving, identity, and situated learning, can inform instructional
 design.
@@ -1346,7 +1349,7 @@ but to measure, and where scores carry consequences for the person being scored.
 A commercial market for gamified selection has nonetheless grown, with vendors
 such as Owiwi, Equalture, and The Talent Games offering assessment products
 built on game mechanics \cite{owiwi2025,equalture2025,talentgames2025}. What
-these products publish is marketing material rather than validity evidence, and
+these products publish is marketing material, not validity evidence, and
 reviews of digital selection note how little peer-reviewed work exists relative
 to the commercial activity \cite{woods2020}. Landers and Sanchez
 \cite{landers2022} make the adjacent point that the improvements claimed for
@@ -1363,7 +1366,7 @@ exams do well and where they fail: fairness, engagement, behavioural coverage,
 and ecological validity. Section~\ref{sec:gamification} traced gamification
 across education and work, and Section~\ref{sec:seriousgames} separated it from
 serious games and simulations. Section~\ref{sec:platforms} surveyed existing
-tools and found them aimed at learning rather than measurement.
+tools and found them aimed at learning, not at measurement.
 
 Five gaps follow, and they define what this dissertation attempts:
 
@@ -1447,7 +1450,7 @@ Section~\ref{sec:requirements} are the outcome of that process.
 
 The system ties an interactive game to the data collection the analysis depends
 on. A session leaves three records behind, and they differ in how they are
-produced rather than only in what they contain: one is written while the
+produced and not only in what they contain: one is written while the
 participant plays, one arrives as a single submission at the end, and one is
 marked by hand on paper. Figure~\ref{fig:system_flow} shows the components and
 how they connect.
@@ -1523,10 +1526,11 @@ checked against the sheets a second time. Annex~\ref{app:tasks} reproduces
 the battery and the scores it produced.
 
 None of the three is analysed in the state it arrives in. Each is cleaned and
-cross-checked on its own, as Section~\ref{sec:results} describes, and each ends
-as a separate settled file: the three are never merged into one. The analysis
-reads all three and joins them by the date and time the participant records, so
-that none of them has to hold a name, an e-mail address, or any other personal
+cross-checked on its own, as Section~\ref{sec:analysis} describes, and each ends
+as a separate settled file: the three are never merged into one. The analysis reads all three and joins them by the date and time of the
+session, which the game takes from the instant the session began and the
+participant writes on the questionnaire and on the answer sheets, so that none
+of them has to hold a name, an e-mail address, or any other personal
 identifier.
 
 \section{Game Design}
@@ -1668,12 +1672,14 @@ spread across the whole session.
 \subsection{Level Maps}
 
 Figure~\ref{fig:maps} shows every level from above, as laid out in the
-editor. The outdoor levels are open terrain the player crosses in one
-direction: the training camp (a) is a clearing ringed by hills, and the
-obstacle course that closes the tutorial (b) is a track walled by sandbags; the
-beach (c) is an open stretch of sand by the sea, with the objects the player can
-handle near its centre and the flock of birds to one side; and the maze (d) is a
-square of hedges with a single exit, enclosed by forest.
+editor. The outdoor levels, none of them built by the author, are open terrain
+the player crosses in one direction: the training camp (a) is a clearing ringed
+by hills, with tents, a jeep and sandbag trenches; the obstacle course that
+closes the tutorial (b) is a winding track walled by sandbags and blocked by
+tyres, crates and vehicles; the beach (c) is an open stretch of sand by the sea,
+with the objects the player can handle near its centre and, to one side, the
+flock of birds that brings the aircraft down; and the maze (d) is a square of
+hedges enclosed by forest, whose single exit leads to the castle.
 
 \begin{figure}[H]
 \centering
@@ -1732,31 +1738,22 @@ square of hedges with a single exit, enclosed by forest.
 \includegraphics[width=\linewidth]{ImagensSceneseQuartos/Quadros.png}\\[0.05ex]
 \footnotesize (j) \textit{Paintings}
 \end{minipage}\hfill\null
-\caption[{The levels seen from above.}]{The levels seen from above. Outdoors, none of them built by the author:
-(a) the training camp where the tutorial takes place, with tents, a jeep and
-sandbag trenches; (b) the obstacle course that closes the tutorial, a winding
-track blocked by tyres, crates and vehicles; (c) the beach, with the objects the
-player can handle and, on the right, the flock of birds that brings the aircraft
-down; (d) the hedge maze, whose exit leads to the castle. The castle and its
-rooms: (e) the castle with the roof removed, its corridors, hall and doors;
-(f) the cellar of \textit{Cards}, with the second painting on the right-hand
-wall; (g) the room of \textit{Computer Bugs}, with the computer at the back;
-(h) the cell of \textit{Prison}, with the statue clues on the walls and the
-barred door with the keypad; (i) the corridor of \textit{Symbols},
-\textit{Letters} and \textit{Synonyms}, closed by the three walls that rise one
-by one; (j) the final room, where the paintings are recognised.}
+\caption[{The levels seen from above.}]{The levels seen from above:
+(a)~to~(d) outdoors, (e)~the castle, and (f)~to~(j) its rooms.}
 \label{fig:maps}
 \end{figure}
 
-The castle (e) is the
-only level the player returns to, with the corridors, the hall and the four
-doors that lead to the rooms. The rooms (f) to (j) are small and enclosed,
-since each holds one task or a short sequence of them: the cellar of
-\textit{Cards} and the room of \textit{Computer Bugs} are furnished interiors lit
-by torches, each with its painting on a wall; the cell of \textit{Prison} holds
-little beyond the clues and the keypad door; the reasoning corridor is a
-straight passage divided by the three walls; and the final room is lined with
-frames around the table where the recognition takes place. Where a scene holds
+The castle (e), shown with the roof removed, is the only level the player
+returns to, with the corridors, the hall and the four doors that lead to the
+rooms. The rooms (f) to (j) are small and enclosed, since each holds one task or
+a short sequence of them: the cellar of \textit{Cards} and the room of
+\textit{Computer Bugs} are furnished interiors lit by torches, each with its
+painting on a wall, the cellar's on the right-hand wall and the computer at the
+back of the room; the cell of \textit{Prison} holds little beyond the statue
+clues on its walls and the barred door with the keypad; the reasoning corridor
+is a straight passage divided by the three walls that rise one by one; and the
+final room is lined with frames around the table where the recognition takes
+place. Where a scene holds
 more than one activity, as the second, fourth and fifth do, the activities sit
 in different parts of the same map.
 
@@ -1816,9 +1813,7 @@ Max. & Mini-game \\
 \end{tabular}
 \end{table}
 
-What follows describes each mini-game on its own terms. The constructs are named
-here in ordinary language; Section~\ref{sec:paper_battery} places each one under
-the broad ability of the Cattell--Horn--Carroll framework it belongs to.
+What follows describes each mini-game on its own terms.
 
 \textit{Cards} targets short-term memory and order retention. A sequence of cards
 is shown briefly and must be reproduced in the order presented, each correct
@@ -1827,7 +1822,7 @@ attempt lengthening the sequence so that the task scales with the player.
 \textit{Computer Bugs} targets visual discrimination and pattern recognition
 under time pressure. Players locate a sequence of target symbols in a grid of
 distractors that are rotated or mirrored versions of the target, which makes the
-task one of rapid visual search rather than reasoning.
+task one of rapid visual search, not of reasoning.
 
 \textit{Symbols} targets spatial reasoning, and mental rotation in particular. A
 reference symbol appears alongside options, some of them rotations of it and
@@ -1840,9 +1835,8 @@ appears and the player selects the continuation, a long-standing way of
 operationalising induction.
 
 \textit{Synonyms} targets verbal and semantic ability. A target word appears with
-four options, one of which is its synonym. It is written in Portuguese, and the
-sample turned out to be entirely native Portuguese speakers, which is what keeps
-the comparison fair: word knowledge only compares fairly within a first language.
+four options, one of which is its synonym. It is written in Portuguese, which
+Section~\ref{sec:user_testing} shows was fair for this sample.
 
 \textit{Paintings} targets delayed recognition memory. Paintings are hung
 throughout the environment and a panel at the first of them tells the player to
@@ -1879,10 +1873,8 @@ Two constraints shaped it. The comparison only means something if both modes aim
 at the same targets, so each exercise was written to address the construct
 exercised by one specific mini-game, following the broad ability distinctions of
 the Cattell--Horn--Carroll framework \cite{mcgrew2009}. The six scored exercises
-fall under six different broad abilities in that taxonomy: fluid reasoning
-(Gf), comprehension-knowledge (Gc), short-term memory (Gsm), visual processing
-(Gv), long-term storage and retrieval (Glr), and cognitive processing speed
-(Gs). Using it this way has precedent, since McGrew \cite{mcgrew2009} points to
+fall under six different broad abilities in that taxonomy, which
+Table~\ref{tab:paper_battery} names. Using it this way has precedent, since McGrew \cite{mcgrew2009} points to
 McPherson and Burns as a systematic effort to build game-like tests of
 processing speed and working memory from \ac{CHC} definitions
 \cite{mcpherson2008}, and Quiroga et al.\ \cite{quiroga2015} selected the games
@@ -1899,9 +1891,9 @@ task paradigms.
 
 \subsection{Structure of the Battery}
 
-The battery has seven exercises. Six are scored and each maps to one mini-game.
-The seventh presents situational scenarios and was excluded from scoring, for
-reasons given below.
+The battery has seven exercises. Six are scored and each maps to one mini-game,
+so the comparison rests on six matched pairs. The seventh presents situational
+scenarios and was excluded from scoring, for reasons given below.
 
 In the short-term memory exercise the examiner reads a word list aloud, once,
 and participants write it back in the exact order presented, following classical
@@ -1915,10 +1907,7 @@ reasoning \cite{simon1963}. The synonyms exercise targets verbal ability, and
 the long-term memory exercise asks participants to recognise material seen
 earlier in the session.
 
-One mini-game has no counterpart at all: \textit{Maze} is a navigational task,
-not implemented by the author, and nothing on paper addresses it. \textit{Beach}
-and \textit{Prison} do have one, the situational exercise, but it was not
-scored. The comparison therefore rests on the six matched pairs.
+
 
 \subsection{Scoring and Normalisation}
 
@@ -1956,21 +1945,15 @@ The conditions under which the battery was taken are part of the procedure and
 are described in Section~\ref{sec:user_testing}. What belongs here is why it was
 taken on paper at all.
 
-Using paper rather than a screen was deliberate: the comparison of interest is
+Using paper instead of a screen was deliberate: the comparison of interest is
 between a conventional assessment and a gamified one, and the conventional
 format candidates still meet is the printed test. It does introduce a second
 difference between conditions alongside gamification, namely the medium.
 Meta-analytic work finds paper and computer administrations of cognitive
 measures broadly equivalent where content and conditions are comparable
-\cite{mead1993,wang2008}, which supports treating the medium as secondary. The
-support is not uniform, and the qualification matters for this battery. Mead and
-Drasgow \cite{mead1993} report a corrected cross-mode correlation of $0.91$
-across 159 correlations, each between the scores the same people obtained on
-the paper and on the computer version of a test, but speededness moderates it: $0.97$ for timed power
-tests against $0.72$ for speeded ones. Six of the seven mini-games impose a time
-limit, so the assumption that the medium is secondary is weaker here than the
-headline figure suggests. Section~\ref{sec:study_limitations} returns to the
-point.
+\cite{mead1993,wang2008}, which supports treating the medium as secondary,
+though less firmly for speeded tasks such as most of the mini-games;
+Section~\ref{sec:study_limitations} gives the figures.
 
 \subsection{Interpreting the Comparison}
 
@@ -1999,20 +1982,14 @@ established measures of the same construct and diverge from measures of related
 but distinct ones. The design used here carries out the first half of that
 test.
 
-Two limits apply from the outset. The battery is purpose-built, not validated,
-so it is a concurrent reference point and not a criterion: a weak correlation
-could indict the exercise as easily as the mini-game. And 30 participants
-produce wide confidence intervals, the range of values compatible with the data,
-around any correlation, so
-Section~\ref{sec:results} treats the analysis as exploratory throughout.
+
 
 \section{Questionnaires and Measures}
 \label{sec:questionnaires}
 
 Gameplay data records what participants did. The questionnaire records how they
 experienced it, and who they are. Four instruments cover usability, player
-experience, personality, and gaming habits.
-Figure~\ref{fig:questionnaires_overview} shows how they combine, and
+experience, personality, and gaming habits, and
 Annex~\ref{app:questionnaire} reproduces every item as administered.
 
 \subsection{System Usability Scale}
@@ -2086,28 +2063,6 @@ more hardcore profile. As with the personality inventory, no published
 cut-points exist, and the categories in Section~\ref{sec:results} are
 descriptive divisions of the response range.
 
-\begin{figure}[H]
-\centering
-\begin{tikzpicture}[node distance=1.2cm and 2.5cm, every node/.style={rectangle, draw, rounded corners=5pt, align=center, minimum width=3.8cm, minimum height=1.2cm}]
-
-% Nodes
-\node (sus) {SUS \\ \footnotesize Usability perception \\ Ease of use, intuitiveness};
-\node (geq) [below=of sus] {GEQ \\ \footnotesize Player experience \\ Immersion, flow, affect};
-\node (ipip) [below=of geq] {IPIP-BFM-20 \\ \footnotesize Personality traits \\ Big Five dimensions};
-\node (ptype) [below=of ipip] {Player Type Scale \\ \footnotesize Gaming orientation \\ Casual vs. hardcore};
-
-\node (summary) [right=of geq, yshift=-0.8cm, text width=4.5cm, fill=gray!10] {Combined coverage \\ \footnotesize Usability + Experience + Personality + Gaming orientation};
-
-% Arrows
-\draw[->] (sus.east) -- (summary.west);
-\draw[->] (geq.east) -- (summary.west);
-\draw[->] (ipip.east) -- (summary.west);
-\draw[->] (ptype.east) -- (summary.west);
-
-\end{tikzpicture}
-\caption[{Overview of questionnaires and their contribution to the evaluation.}]{Overview of questionnaires and their contribution to the evaluation.}
-\label{fig:questionnaires_overview}
-\end{figure}
 
 \chapter{System Implementation}
 \label{chap:implementation}
@@ -2236,11 +2191,8 @@ movement, from a first-person controller package, and the keypad used in
 described in Section~\ref{sec:minigames_built}.
 
 The build contains six scenes, listed in Table~\ref{tab:scenes} in the order
-in which the player first enters them.
-Most mini-games occupy their own scene, although some share one where narrative
-continuity mattered more than separation: \textit{Prison} follows
-\textit{Computer Bugs} in the same scene, and \textit{Symbols}, \textit{Letters}
-and \textit{Synonyms} lie along a single corridor.
+in which the player first enters them; where narrative continuity mattered more
+than separation, several activities share one.
 
 \begin{table}[H]
 \centering
@@ -2267,9 +2219,9 @@ enters them.}
 \end{tabular}
 \end{table}
 
-The interface was designed for orientation as much as immersion, and
-Figure~\ref{fig:ui_general} shows it as the player sees it for most of the
-session. Four elements stay on screen whenever the player is controlling the
+The interface was designed for orientation as much as immersion;
+Figure~\ref{fig:ui_general}, in Annex~\ref{app:interface}, shows it as the player
+sees it for most of the session. Four elements stay on screen whenever the player is controlling the
 character in the environment, including the mini-games that take place there.
 A compass bar runs along the top, showing the cardinal heading and a marker on
 the current objective with the distance to it, so the player always knows which
@@ -2281,14 +2233,15 @@ of the controls in the bottom corner, covering the pause menu, movement,
 jumping, running and focus, means the scheme taught in the tutorial never has
 to be recalled. Objects that can be picked up announce themselves with a prompt
 when the player looks at them, and while one is held the actions available for
-it are listed beside it. Annex~\ref{app:interface} shows each of these elements
-on its own.
+it are listed beside it. The same annex shows each of these elements on its
+own.
 
 Between mini-games the player moves freely through the 3D environment, which
 carries the narrative and holds the material the \textit{Paintings} task later
 draws on. Mini-games presented as a panel replace the elements above with their
 own interface, and most mini-games follow the same three phases, whose first
-and last Figures~\ref{fig:ui_intro} and~\ref{fig:ui_results} show. The
+and last are shown in Figures~\ref{fig:ui_intro} and~\ref{fig:ui_results} of the
+same annex. The
 introduction screen states the rules of the task, plays a short looping video
 of how it plays out, and offers a button to begin; the clock starts only once
 that button is pressed, so no measured performance includes the time spent
@@ -2299,29 +2252,7 @@ and incorrect attempts, before the player leaves. \textit{Prison} and
 deliberately so: both ask the player to work out for themselves what the
 situation demands, which an introduction would give away.
 
-\begin{figure}[H]
-\centering
-\includegraphics[width=0.86\textwidth]{ImagemAvgGameScreen.png}
-\caption[A typical gameplay screen]{A typical gameplay screen. The compass runs along the top, the objective panel sits on the left, and the control list stays in the bottom corner. This is what the player sees for most of the session when outside the mini-games.}
-\label{fig:ui_general}
-\end{figure}
 
-\begin{figure}[H]
-\begin{minipage}[t]{0.485\textwidth}
-\centering
-\captionsetup{width=\linewidth}
-\includegraphics[width=\linewidth,height=4.6cm,keepaspectratio]{ImagemMiniGameTutorial.png}
-\caption[A mini-game introduction screen]{A mini-game introduction screen, the first of the three phases every mini-game follows. (1)~The rules of the task. (2)~A short looping video showing how the task plays out. (3)~Button to begin. The timer starts only afterwards, so no measured performance reflects reading the instructions.}
-\label{fig:ui_intro}
-\end{minipage}\hfill
-\begin{minipage}[t]{0.485\textwidth}
-\centering
-\captionsetup{width=\linewidth}
-\includegraphics[width=\linewidth,height=4.6cm,keepaspectratio]{ImageAfterMissionResults.png}
-\caption[A mini-game results screen]{A mini-game results screen, the third phase. (1)~Levels completed. (2)~Correct and incorrect attempts. (3)~Button to leave.}
-\label{fig:ui_results}
-\end{minipage}
-\end{figure}
 
 \FloatBarrier
 
@@ -2567,15 +2498,7 @@ Every timed mini-game goes through the same five states, which
 Figure~\ref{fig:minigame_states} shows. While the player is out of range the
 mini-game waits. Thirty seconds after the scene opens a quiet background sound
 starts, and if the player has still not engaged, the particle effects around
-the mini-game grow, to draw the player towards it. Within range, an on-screen prompt invites the player to press
-\texttt{E}. Doing so locks the player in place, frees the cursor, hides the
-navigation aids, and opens the instruction panel. The clock does not run while
-the panel is open (FR2), and starts only when the player presses the start
-button on it. The task then runs until the clock reaches the limit of 180\,s or
-the mini-game runs out of items, whichever comes first (FR3). At that point the
-mini-game sends its record and shows the results panel; closing the panel frees
-the player and restores the navigation aids. A flag set when the player first
-presses \texttt{E} keeps the mini-game from being played a second time.
+the mini-game grow, to draw the player towards it.
 
 \begin{figure}[H]
 \centering
@@ -2588,7 +2511,7 @@ presses \texttt{E} keeps the mini-game from being played a second time.
 \node[st, right=0.55cm of ini] (wait) {Waiting for\\the player};
 \node[st, right=1.9cm of wait] (intro) {Showing\\instructions};
 \node[st, right=1.9cm of intro] (run) {Playing};
-\node[st, below=1.7cm of run] (res) {Showing\\results};
+\node[st, below=1.25cm of run] (res) {Showing\\results};
 \node[st, left=2.5cm of res] (done) {Finished};
 \node[circle, draw, inner sep=2.5pt, left=0.55cm of done] (fin) {};
 \node[circle, fill=black, inner sep=1.5pt] at (fin) {};
@@ -2603,11 +2526,22 @@ presses \texttt{E} keeps the mini-game from being played a second time.
 \draw[->] (run.north) .. controls +(0.35,0.9) and +(-0.35,0.9) .. node[lbl, above]{answer given / show feedback} (run.north east);
 \end{tikzpicture}
 \caption[{State diagram of a timed mini-game, as implemented by \texttt{MiniGame}.}]{State diagram of a timed mini-game, as implemented by \texttt{MiniGame}.
-Every transition is labelled in the UML form \textit{event [condition] /
-action}: what triggers it, the condition that must hold, and what the
-mini-game does as it changes state.}
+Transitions are labelled \textit{event [condition] / action}, in UML form: the
+trigger, the condition that must hold, and what the mini-game does.}
 \label{fig:minigame_states}
 \end{figure}
+
+
+Within range, an on-screen prompt invites the player to press
+\texttt{E}. Doing so locks the player in place, frees the cursor, hides the
+navigation aids, and opens the instruction panel. The clock does not run while
+the panel is open (FR2), and starts only when the player presses the start
+button on it. The task then runs until the clock reaches the limit of 180\,s or
+the mini-game runs out of items, whichever comes first (FR3). At that point the
+mini-game sends its record and shows the results panel; closing the panel frees
+the player and restores the navigation aids. A flag set when the player first
+presses \texttt{E} keeps the mini-game from being played a second time.
+
 
 Figure~\ref{fig:minigame_sequence} shows the same life cycle from another angle,
 as the messages exchanged between the player, the mini-game, the class that
@@ -2625,7 +2559,7 @@ results panel is shown in the meantime, and closing it unlocks the player.
 \centering
 \scriptsize
 \begin{sequencediagram}
-\def\unitfactor{0.44}
+\def\unitfactor{0.30}
 \newthread[white]{p}{Player}
 \newinst[0.9]{mg}{:MiniGame subclass}
 \newinst[1.1]{gds}{:GameDataSender}
@@ -2743,23 +2677,16 @@ Section~\ref{sec:minigames} and is not repeated here.
 
 Six of the seven run to a three-minute cap; \textit{Prison} is the only one
 without a limit, and \textit{Paintings}, which is interleaved through the
-session, applies the cap to its closing recognition phase alone. Every mini-game
-records correct and incorrect attempts, and \textit{Symbols}, \textit{Letters}
-and \textit{Synonyms} record nothing else beyond the total they got through.
-\textit{Cards} and \textit{Computer Bugs} add the levels completed and the final
-level reached, and \textit{Computer Bugs} also counts the attempts skipped.
-\textit{Paintings} adds the paintings missed. \textit{Prison} is the exception
-throughout: having no levels and no fixed number of attempts, it records the
-time taken to free the shackles, the attempts needed before the exit code was
-right, and the total time to escape.
+session, applies the cap to its closing recognition phase alone. What each one
+records is listed in Table~\ref{tab:records}.
 
 Counts are stored as integers and times as seconds, so the exported data are
 usable without any further conversion, which is what allowed the 30 sessions
 to reach the analysis with no manual scoring step at all. Annex~\ref{app:game} lists what every session
 recorded.
 
-The construct each mini-game targets is in Table~\ref{tab:paper_battery}, and
-the fields each one records in Table~\ref{tab:records}. Each subsection closes
+The construct each mini-game targets is in Table~\ref{tab:paper_battery}. Each
+subsection closes
 with its mini-game as the player sees it, with the elements of the interface
 marked; the tutorial, \textit{Beach} and \textit{Maze} are shown in
 Section~\ref{sec:game_design}. The orientation aid, control list, and objective
@@ -2814,7 +2741,7 @@ panel gives the verdict for half a second before the next trial.
 
 \begin{figure}[H]
 \centering
-\includegraphics[width=0.72\textwidth]{image7.png}
+\includegraphics[width=0.62\textwidth]{image7.png}
 \caption[The \textit{Cards} mini-game]{The \textit{Cards} mini-game. (1)~Card shown for memorisation. (2)~Playing area where the sequence is rebuilt. (3)~Cards available to the player. (4)~Button to submit. (5)~Time remaining.}
 \label{fig:mg_cards}
 \end{figure}
@@ -2825,7 +2752,17 @@ The glyph is a square with a stem, in eight orientations: four along the axes
 and four on the diagonals. A trial shows a target sequence of $L$ glyphs and a
 row of $B$ buttons, wrapped on screen as a grid (Figure~\ref{fig:mg_bugs}),
 and asks for the first button of the one place where the target appears. Hovering highlights the $L$ buttons
-that would be chosen. A trial is generated in four steps:
+that would be chosen.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.62\textwidth]{ImageBugs.png}
+\caption[The \textit{Computer Bugs} mini-game]{The \textit{Computer Bugs} mini-game. (1)~Target sequence to find. (2)~The grid holding every element the player can inspect. (3)~The correct sequence, the one the player should select. (4)~The sequence currently under the mouse. (5)~Time remaining. (6)~Button to skip, recorded as a skipped attempt.}
+\label{fig:mg_bugs}
+\end{figure}
+
+
+A trial is generated in four steps:
 
 \begin{enumerate}
     \item draw each of the $L$ target glyphs at random from the eight;
@@ -2873,12 +2810,6 @@ B(c) =
 from 10 buttons to a ceiling of 90. An incorrect trial keeps $c$ and draws
 a new row.
 
-\begin{figure}[H]
-\centering
-\includegraphics[width=0.72\textwidth]{ImageBugs.png}
-\caption[The \textit{Computer Bugs} mini-game]{The \textit{Computer Bugs} mini-game. (1)~Target sequence to find. (2)~The grid holding every element the player can inspect. (3)~The correct sequence, the one the player should select. (4)~The sequence currently under the mouse. (5)~Time remaining. (6)~Button to skip, recorded as a skipped attempt.}
-\label{fig:mg_bugs}
-\end{figure}
 
 \subsection{\textit{Prison}}
 
@@ -2898,13 +2829,11 @@ four
 digits read in the order in which the statues stand. The keypad accepts four
 digits and a confirmation; a wrong code shows \textit{Denied} and clears the
 display, and the right one shows \textit{Granted}, sends the record and, after
-a second and a half, returns the player to the castle. The record holds the
-code itself, the number of attempts including the correct one, the time to free
-the shackles, and the total time from the start of the clock.
+a second and a half, returns the player to the castle.
 
 \begin{figure}[H]
 \centering
-\includegraphics[width=0.72\textwidth]{imagem5.png}
+\includegraphics[width=0.62\textwidth]{imagem5.png}
 \caption[The \textit{Prison} mini-game]{The \textit{Prison} mini-game. (1a), (1b) and (3) are among the clues the player must read to escape: the restraint itself, the table beside it, and the statues that give the order of the code. (2)~An object the player can interact with. (4)~Keypad where the code is entered.}
 \label{fig:mg_prison}
 \end{figure}
@@ -2922,7 +2851,7 @@ one time in 64, the correct answer is to confirm with nothing selected.
 
 \begin{figure}[H]
 \centering
-\includegraphics[width=0.72\textwidth]{image2.png}
+\includegraphics[width=0.62\textwidth]{image2.png}
 \caption[The \textit{Symbols} mini-game]{The \textit{Symbols} mini-game. (1)~Reference symbol. (2)~Six response options, some rotated and some mirrored. (3)~Time remaining. (4)~Button to confirm.}
 \label{fig:mg_symbols}
 \end{figure}
@@ -2940,7 +2869,7 @@ player sees the completed sequence.
 
 \begin{figure}[H]
 \centering
-\includegraphics[width=0.72\textwidth]{image3.png}
+\includegraphics[width=0.62\textwidth]{image3.png}
 \caption[The \textit{Letters} mini-game]{The \textit{Letters} mini-game. (1)~The sequence to be continued. (2)~Time remaining. (3)~Letters available to choose from.}
 \label{fig:mg_letters}
 \end{figure}
@@ -2955,7 +2884,7 @@ eight of the 30 answered every item before the three minutes were up.
 
 \begin{figure}[H]
 \centering
-\includegraphics[width=0.72\textwidth]{image4.png}
+\includegraphics[width=0.62\textwidth]{image4.png}
 \caption[The \textit{Synonyms} mini-game]{The \textit{Synonyms} mini-game. (1)~Target word. (2)~Four response options. (3)~Time remaining.}
 \label{fig:mg_synonyms}
 \end{figure}
@@ -2985,7 +2914,7 @@ selected painting that was not hung or a hung painting that was missed.
 \centering
 \captionsetup{width=\linewidth}
 \includegraphics[width=\linewidth,height=4.6cm,keepaspectratio]{ImageQuadrosExemplo.png}
-\caption[A painting encountered while exploring]{A painting encountered while exploring, which is how the material for the \textit{Paintings} task is acquired. (1)~A painting hung along the route. When the first one is reached, a panel tells the player to pay attention to the paintings and to look for them throughout the castle, so the task is announced in advance rather than sprung at the end.}
+\caption[A painting encountered while exploring]{A painting encountered while exploring, which is how the material for the \textit{Paintings} task is acquired. (1)~A painting hung along the route.}
 \label{fig:mg_paint_enc}
 \end{minipage}\hfill
 \begin{minipage}[t]{0.485\textwidth}
@@ -3017,16 +2946,9 @@ measurements from each individual; splitting participants into two groups would
 have left nobody with a score in both.
 
 Both conditions ran in a single session, the paper battery first and the game
-after a short break. The order was fixed rather than counterbalanced: all 30
-participants took the paper battery first. A fixed order has one advantage for
-the question asked here: every participant met the same sequence, so whatever
-practice or fatigue it introduced acted on all of them alike, and the analysis
-depends on how participants rank against one another rather than on the level
-of their scores. What it cannot do is separate any practice, fatigue, or
-carry-over effect from the assessment mode, and meta-analytic evidence on
-retesting shows such effects are not negligible even across short intervals
-\cite{hausknecht2007}. Section~\ref{sec:study_limitations} discusses the
-consequences in more detail.
+after a short break. The order was fixed rather than counterbalanced, so that
+every participant met the same sequence; Section~\ref{sec:study_limitations}
+weighs what that gains and what it costs.
 
 \section{Participants, Procedure and Ethical Considerations}
 \label{sec:user_testing}
@@ -3057,7 +2979,7 @@ required regarding academic background or prior experience with games.
 Thirty participants completed the full protocol. Twenty identified as male,
 eight as female, and two preferred not to state their gender. The sample is
 young: 23 fell in the 18--25 bracket, six in 26--35, and one above 35.
-Age was recorded in these brackets rather than in years, so no mean age can be
+Age was recorded in these brackets, not in years, so no mean age can be
 given. The participant above 35 falls outside the inclusion criteria. Age was
 not checked against any document, so the criterion rested on what participants
 stated when they were recruited, and the case was kept in the analysis. Self-reported prior experience with video games was high ($M = 3.83$,
@@ -3076,11 +2998,7 @@ explained beforehand, and only those who then expressed interest and consented
 were included. Each participant attended a single session.
 
 No personally identifiable information was collected at any point, and the three
-records were joined without any. The game generated an identifier from the
-instant each session began; the questionnaire asked for the date and time of the
-test, and the answer sheets carried the same two. Matching on those was enough to
-bring the three together afterwards, and none of them holds a name, an e-mail
-address, or anything else that could be traced to an individual.
+records were joined without any, as Section~\ref{sec:architecture} describes.
 
 Before starting, each participant read and signed an informed consent form
 setting out the purpose of the study, what data would be collected, and how it
@@ -3114,15 +3032,18 @@ variables, and a large number of possible comparisons. Those three facts drove
 every choice described below. This section states what was chosen and what was
 rejected, before any result is reported, so that the reader can judge the
 choices independently of what they produced. With 30 participants the analysis
-is exploratory: a result that survives correction marks an association worth
-following up in a larger sample, and Section~\ref{sec:study_limitations}
+is exploratory: confidence intervals, the range of values compatible with the
+data, are wide around any correlation, and a result that survives correction
+marks an association worth following up in a larger sample, and Section~\ref{sec:study_limitations}
 discusses what the sample size allows.
 
 \subsection{Data Preparation}
 
-The gameplay logs, the paper battery, and the questionnaire are joined by the
-date and time of the session, as Section~\ref{sec:user_testing} describes. Records that could not be matched across sources,
-or that were incomplete, were discarded before analysis. Thirty complete cases
+The gameplay logs, the paper battery, and the questionnaire were each cleaned
+and cross-checked, and then joined by the date and time of the session, as
+Section~\ref{sec:architecture} describes. Records that could not be matched
+across sources, or that were incomplete or irrelevant, were discarded before
+analysis. Thirty complete cases
 remained.
 
 Choosing which gameplay variable represents performance required a decision.
@@ -3249,7 +3170,7 @@ has 33 items. Coefficient $\alpha$ is also sensitive to scale length,
 so a long scale can reach a respectable value on weak inter-item correlations
 \cite{cortina1993}.
 
-The familiar $0.70$ threshold is a convention rather than a rule. Lance et al.\
+The familiar $0.70$ threshold is a convention, not a rule. Lance et al.\
 \cite{lance2006} traced it to a passage proposing it for early-stage research
 and not as a general criterion, and Taber \cite{taber2018} documents how
 inconsistently it is applied. Values are therefore read as descriptive
@@ -3296,10 +3217,8 @@ logs, the paper battery, and the questionnaire. It establishes the observations;
 Chapter~\ref{chap:discussion} interprets them. Means are written $M$ and
 standard deviations $SD$ throughout.
 
-The three datasets were cleaned and cross-checked before analysis, and records
-that were incomplete or irrelevant were discarded, leaving 30 complete
-cases. Every questionnaire score reported below is listed participant by
-participant in Annex~\ref{app:scores}.
+Every questionnaire score reported below is listed participant by participant
+in Annex~\ref{app:scores}.
 
 \subsection{Usability: The Two SUS Administrations}
 
@@ -3324,14 +3243,13 @@ that the advantage is not attributable to chance ($z = -3.28$, $p = 0.001$),
 with an effect size of $r = 0.60$. The Hodges--Lehmann estimator places the
 median difference at $6.25$ points in favour of the gamified system. The sign
 test agrees ($p = 0.004$), and so does the paired $t$-test on all 30
-differences ($t = 3.59$ with 29 degrees of freedom, $p = 0.001$). This is the largest and most clearly established
-effect in the study.
+differences ($t = 3.59$ with 29 degrees of freedom, $p = 0.001$).
 
 \begin{figure}[H]
 \centering
 \begin{tikzpicture}
 \begin{axis}[
-    width=0.84\textwidth, height=5.0cm,
+    width=0.84\textwidth, height=4.4cm,
     ybar, bar width=10pt,
     symbolic x coords={{[50,60)},{[60,70)},{[70,80)},{[80,90)},{[90,100]}},
     xtick=data,
@@ -3355,16 +3273,16 @@ effect in the study.
 
 \subsection{Player Experience}
 
-Table~\ref{tab:geq_results} reports the seven \ac{GEQ} components, and
-Figure~\ref{fig:geq_profile} shows the same profile graphically. Positive affect
-is the highest component; Tension/Annoyance and Negative affect are the lowest,
-both below 0.6 on the 0--4 scale. Competence, Immersion, Flow, and Challenge
+Table~\ref{tab:geq_results} reports the seven \ac{GEQ} components. Positive
+affect is the highest component; Tension/Annoyance and Negative affect, on which
+a high value denotes a worse experience, are the lowest, both below 0.6 on the
+0--4 scale. Competence, Immersion, Flow, and Challenge
 cluster between 2.3 and 2.6. The pattern is one of engagement without
 frustration.
 
 \begin{table}[H]
 \centering
-\small
+\footnotesize
 \caption[{Game Experience Questionnaire, Core Module ($N = 30$, scale 0--4).}]{Game Experience Questionnaire, Core Module ($N = 30$, scale 0--4).}
 \label{tab:geq_results}
 \begin{tabular}{|l|c|c|c|}
@@ -3388,31 +3306,6 @@ Negative affect & 0.56 & 0.59 & 0.00--2.25 \\
 \end{tabular}
 \end{table}
 
-\begin{figure}[H]
-\centering
-\begin{tikzpicture}
-\begin{axis}[
-    width=0.84\textwidth, height=5.2cm,
-    xbar, bar width=11pt,
-    symbolic y coords={Negative affect,Tension/Annoyance,Challenge,Flow,
-                       Competence,Immersion,Positive affect},
-    ytick=data, xmin=0, xmax=4,
-    xlabel={Mean score (0--4)},
-    nodes near coords, nodes near coords style={font=\scriptsize},
-    xmajorgrids, grid style={gray!25},
-    tick label style={font=\small}, label style={font=\small},
-    enlarge y limits=0.10,
-]
-\addplot+[fill=blue!35, draw=blue!60!black] coordinates {
-    (0.56,Negative affect) (0.60,Tension/Annoyance) (2.32,Challenge)
-    (2.48,Flow) (2.53,Competence) (2.56,Immersion) (3.15,Positive affect)};
-\end{axis}
-\end{tikzpicture}
-\caption[{Mean scores on the seven components of the GEQ Core Module ($N = 30$).}]{Mean scores on the seven components of the GEQ Core Module
-($N = 30$). High values on Tension/Annoyance and Negative affect denote a worse
-experience, not a better one.}
-\label{fig:geq_profile}
-\end{figure}
 
 \subsection{Personality}
 
@@ -3426,40 +3319,14 @@ dispersion.
 
 \subsection{Paper-and-Pencil Battery}
 
-Table~\ref{tab:paper_results} reports the six scored exercises, which differ
-sharply in difficulty. The symbols exercise was easiest, averaging 81.4\% of the
+The six scored exercises differ sharply in difficulty, and
+Table~\ref{tab:paper_results}, in Annex~\ref{app:paper_results}, gives their
+means, dispersion and ranges. The symbols exercise was easiest, averaging 81.4\% of the
 maximum. The letter sequences were hardest at 28.2\%, with no participant
 passing 13 of the 30 items. The composite, the mean of the six
 percentages, averages 54.1\% ($SD = 6.7$) across a range of 37.6\% to
 63.6\%.
 
-\begin{table}[H]
-\centering
-\small
-\caption[{Paper-and-pencil battery results ($N = 30$).}]{Paper-and-pencil battery results ($N = 30$). Max.\ is the highest score
-possible on the exercise, Range the lowest and highest scores obtained, and
-\% of max.\ the mean as a percentage of the maximum.}
-\label{tab:paper_results}
-\begin{tabular}{|l|c|c|c|c|c|}
-\hline
-Exercise & Max. & Mean & SD & Range & \% of max. \\
-\hline
-Symbols (total) & 21 & 17.10 & 2.93 & 9--21 & 81.4 \\
-\hline
-Long-term memory & 10 & 7.77 & 1.99 & 5--10 & 77.7 \\
-\hline
-Synonyms & 51 & 28.40 & 5.46 & 8--34 & 55.7 \\
-\hline
-Short-term memory & 10 & 4.47 & 1.07 & 2--7 & 44.7 \\
-\hline
-Mirrored symbols & 19 & 7.07 & 3.07 & 0--15 & 37.2 \\
-\hline
-Letter sequences & 30 & 8.47 & 2.66 & 3--13 & 28.2 \\
-\hline
-\multicolumn{5}{|l|}{Composite (mean of the six percentages)} & 54.1 \\
-\hline
-\end{tabular}
-\end{table}
 
 \subsection{Mini-Game Performance}
 
@@ -3472,9 +3339,7 @@ Bugs} and \textit{Letters}, all but one did so in \textit{Symbols}, and in
 is constant or censored at the limit, so only the counts of correct and wrong
 attempts carry information. Second, the means for \textit{Symbols},
 \textit{Letters} and \textit{Synonyms} sit well below the size of their banks,
-20, 30 and 50 items, so for most participants the three minutes, not the bank,
-set the limit. The exceptions are the participants who did not reach the cap:
-one answered all 20 symbols, and eight answered all 50 words.
+so for most participants the three minutes, not the bank, set the limit.
 
 \begin{table}[H]
 \centering
@@ -3520,9 +3385,7 @@ Third, difficulty varies as widely as in the paper battery, and in the same
 direction. \textit{Computer Bugs} produced far more correct than incorrect
 attempts ($M = 13.40$ against $M = 1.80$); \textit{Cards} produced the reverse
 ($M = 4.80$ against $M = 9.90$). The matched paper exercises order the same way,
-symbols easiest and short-term memory among the hardest. \textit{Prison}, the
-only one of the seven without a time limit, took a mean of 108.4 seconds
-($SD = 45.2$), with 2.73 attempts on average to find the code.
+symbols easiest and short-term memory among the hardest.
 
 \subsection{Internal Consistency of the Scales}
 \label{sec:results_reliability}
@@ -3530,16 +3393,11 @@ only one of the seven without a time limit, took a mean of 108.4 seconds
 
 Table~\ref{tab:reliability} reports Cronbach's $\alpha$ for every scale used,
 computed as described in Section~\ref{sec:analysis}, ordered within each
-instrument from the most to the least consistent. Both \ac{SUS} administrations, the Casual--Hardcore scale, and five of the seven
-\ac{GEQ} components reach or exceed the conventional $0.70$ threshold. Six
-scales fall below it: the \ac{GEQ} Challenge ($0.589$) and Negative affect
-($0.582$) components, three of the five personality factors, which sit between
-$0.584$ and $0.632$, and the mini-game comprehension index at $0.441$. All
-intervals are wide. In practice, the usability, player type and most player
-experience scores hold together well enough to be read as single scores. The
-personality factors are the weakest group: with four items each, three of the
-five measure their trait less consistently in this sample, which matters when
-reading the personality results in Section~\ref{sec:personality_results}.
+instrument from the most to the least consistent. Both \ac{SUS} administrations, the Casual--Hardcore scale, two of the five
+personality factors and five of the seven \ac{GEQ} components reach or exceed
+the conventional $0.70$ threshold; the other six scales fall below it, and all
+intervals are wide. Section~\ref{sec:study_limitations} discusses what that
+means for the results that rest on them.
 
 \begin{table}[H]
 \centering
@@ -3633,9 +3491,7 @@ At the aggregate level the picture is more favourable.
 Figure~\ref{fig:composite_scatter} plots the composite paper score against the
 total number of correct attempts across the six matched mini-games. The two
 aggregates correlate at $r = 0.748$ (95\% CI $[0.53, 0.87]$) and $\rho = 0.592$
-(95\% CI $[0.29, 0.78]$), both significant at $p < 0.001$. The battery as a whole
-and the mini-games as a whole therefore rank participants similarly, even though
-four of the six individual pairs do not.
+(95\% CI $[0.29, 0.78]$), both significant at $p < 0.001$.
 
 \begin{figure}[H]
 \centering
@@ -3706,10 +3562,8 @@ Table~\ref{tab:personality_corr} reports the most relevant of them.
 
 \textit{No correlation between a personality factor and any outcome survived
 that correction.} Two reached significance at the uncorrected level, and are
-reported below as observations worth following up rather than as findings. For
-calibration: 70 tests at a nominal five per cent level would be expected to
-yield around three such hits by chance, and two were obtained, which is fewer
-than chance alone would produce. Section~\ref{sec:study_limitations} sets out
+reported below as observations worth following up, not as findings. Two is fewer than the three or four that 70 tests would produce by chance
+alone. Section~\ref{sec:study_limitations} sets out
 how large an association this sample could have detected.
 
 \begin{table}[H]
@@ -3745,7 +3599,7 @@ accuracy in the mini-games, defined as correct attempts over total attempts
 $p = 0.196$). Two checks were run on it. It is not an artefact of more
 conscientious participants attempting more: the correlation with total attempts
 is small and non-significant ($\rho = 0.235$, $p = 0.211$), so the effect sits
-on accuracy rather than volume. Nor is it driven by a single task, being present
+on accuracy, not volume. Nor is it driven by a single task, being present
 in five of the six mini-games and strongest in \textit{Paintings}
 ($\rho = 0.438$) and \textit{Letters} ($\rho = 0.425$) when computed on errors.
 The second uncorrected association involves the same factor and the Flow
@@ -3801,6 +3655,11 @@ The third is measurement error. The memory mini-games have the shortest
 effective scoring ranges of the seven, and unreliable measures cannot correlate
 strongly with anything.
 
+The fixed order of the conditions may add to any of the three. Every participant
+met the game after the paper battery, so practice or fatigue that affected some
+participants more than others would weaken the agreement of individual pairs,
+and the design cannot separate that from a difference between the modes.
+
 The split is not unprecedented, and the precedent points the same way. McPherson
 and Burns \cite{mcpherson2008} built one game-like test of processing speed and
 one of working memory. The working-memory task held its psychometric properties
@@ -3812,10 +3671,11 @@ result, and there is a second reason to expect it. Mead and Drasgow
 administrations falls from $0.97$ for timed power tests to $0.72$ for speeded
 ones, and \textit{Computer Bugs} is the most purely speeded task in the battery.
 The memory failures do not follow from either argument, which leaves the
-explanation with how these particular memory tasks were built rather than with
+explanation with how these particular memory tasks were built, and not with
 memory tasks being unsuited to the format.
 
 \subsection{The Aggregate Result}
+\label{sec:aggregate}
 
 At the aggregate level the two modes agree: $r = 0.748$ between the composite
 paper score and total correct attempts across the six matched mini-games. That
@@ -3835,6 +3695,7 @@ surviving pairs here, at $0.603$ and $0.527$, sit at the top of that reported
 range, and the composite at $0.748$ sits above it.
 
 \subsection{Usability and the Preference for the Gamified Format}
+\label{sec:usability_pref}
 
 The clearest result in the study is that participants rated the gamified system
 more usable than the paper battery ($z = -3.28$, $p = 0.001$, $r = 0.60$).
@@ -3862,6 +3723,7 @@ requirement, but the data here cannot test that, and with 70 tests and
 30 participants the association may simply be noise.
 
 \subsection{Player Profile}
+\label{sec:player_profile}
 
 Neither player type ($\rho = -0.044$) nor prior gaming experience
 ($\rho = 0.114$) predicted mini-game performance. This addresses a standing
@@ -3872,6 +3734,9 @@ familiarity. No such advantage was detectable here.
 Prior gaming experience did predict the usability rating ($\rho = 0.409$), which
 separates the two concerns usefully. Experienced players found the interface
 easier to get on with, and that comfort did not translate into higher scores.
+The sample was distributed across the whole range of the player scale rather
+than concentrated at either end, which gives the null result some weight,
+though 30 cases cannot rule out a small effect.
 
 \section{Comparison with Traditional Methods}
 \label{sec:comparison_traditional}
@@ -3881,7 +3746,7 @@ normally judged: what they measure, how well they predict job performance, how
 candidates react to them, what subgroup differences they produce, and what they
 cost to administer. This section places the gamified battery against the
 paper-and-pencil condition on each of those criteria, using the evidence
-collected in this study rather than the claims made by commercial providers.
+collected in this study instead of the claims made by commercial providers.
 Table~\ref{tab:mode_comparison} summarises the comparison.
 
 \begin{table}[H]
@@ -3923,26 +3788,16 @@ Treated as a limitation \\
 
 \subsection{Construct Coverage and Validity Evidence}
 
-The two modes agree at the level of the battery and disagree at the level of
-the individual task. A composite score across the six matched mini-games
-correlates with the composite paper score at $r = 0.748$, but only two of the
-six pairs survive correction, and both are reasoning tasks. The gamified
-battery therefore recovers a substantial part of what the paper battery
-measures when both are read as whole instruments, which is consistent with
+As Section~\ref{sec:aggregate} set out, the two modes agree at the level of the
+battery and not at the level of the individual task, which is consistent with
 earlier work showing that game-like tasks capture variance shared with
 conventional cognitive measures \cite{quiroga2015,mcpherson2008,quiroga2019}.
-It does not follow that any single mini-game can stand in for the exercise it
-was matched to.
 
 The difference in the evidence base is larger than the difference in the
 results. The conventional methods reviewed in Chapter~\ref{chap:related} carry
 decades of accumulated criterion-related evidence, contested though the exact
-coefficients now are: Schmidt and Hunter \cite{schmidt1998} placed work samples
-at $0.54$ and general mental ability and structured interviews at $0.51$, and
-Sackett et al.\ \cite{sackett2022} revised those figures down to $0.33$,
-$0.31$ and $0.42$ respectively, drawing on newer meta-analyses and re-examining
-the range-restriction corrections. Whatever the correct values, they were obtained against real job
-performance. This study produced no
+coefficients now are (Table~\ref{tab:validity_revised}), and whatever the correct
+values, they were obtained against real job performance. This study produced no
 criterion-related evidence of any kind. Its comparison is concurrent, against a
 purpose-built reference battery that is itself unvalidated, which places the
 gamified instrument at an earlier point in the validation sequence than the
@@ -3951,12 +3806,9 @@ scale.
 
 \subsection{Candidate Reactions}
 
-This is where the gamified format has the clearest advantage, and it is worth
-being precise about what the advantage is over. Participants rated the game
-more usable than the paper battery ($M = 81.67$ against $M = 75.08$;
-$z = -3.28$, $p = 0.001$, $r = 0.60$), and 24 of the 30 game
-scores fall in the acceptable region against 18 of the paper scores
-\cite{bangor2008}. The effect is the largest in the study.
+This is where the gamified format has the clearest advantage, the usability
+result of Section~\ref{sec:usability_pref}, and the comparison has to be precise about
+what the advantage is over.
 
 The comparison, however, is with a written cognitive test, which is not the
 best-received of the traditional methods. Hausknecht et al.\
@@ -3967,7 +3819,7 @@ that do not overlap. The gamified battery is therefore outperforming the least
 popular member of the traditional set.
 
 Those ratings carry a limitation their authors state plainly: the participants
-were describing selection tools rather than completing them
+were describing selection tools without having completed them
 \cite{hausknecht2004}. The present comparison is the opposite case, since every
 participant completed both instruments before rating either, which makes it
 narrower in scope and firmer in basis. The result establishes that a game-based
@@ -3985,15 +3837,9 @@ convenience, and no analysis of differential performance was possible or
 attempted. Whether gamified assessment reduces or reproduces those differences
 remains open, and nothing here should be read as evidence either way.
 
-One fairness concern specific to game-based assessment can be addressed.
-The objection is that such instruments reward familiarity with games rather
-than ability. Neither player type ($\rho = -0.044$) nor self-reported prior
-gaming experience ($\rho = 0.114$) predicted mini-game performance, while prior
-experience did predict the usability rating ($\rho = 0.409$). Experienced
-players found the system easier to get on with; that comfort did not become a
-score advantage. The sample was distributed across the whole range of the
-player scale rather than concentrated at either end, which gives the null
-result some weight, though 30 cases cannot rule out a small effect.
+One fairness concern specific to game-based assessment can be addressed: that
+such instruments reward familiarity with games instead of ability.
+Section~\ref{sec:player_profile} found no such advantage in this sample.
 
 Access runs the other way. The paper battery requires a room, a pencil, and an
 invigilator. The gamified battery requires a browser, a machine able to run a
@@ -4021,9 +3867,7 @@ Standardisation favours the traditional method. A paper battery administered
 under invigilation presents the same stimulus to everyone. A browser build does
 not: frame rate, screen size, and input device vary with the machine, and
 Section~\ref{sec:study_limitations} treats that variation as a limitation of the
-present comparison. Meta-analytic work finds paper and computer administrations
-of cognitive measures broadly equivalent where content and conditions match
-\cite{mead1993,wang2008}, which bounds the problem without removing it.
+present comparison.
 
 \section{Limitations of the Study}
 \label{sec:study_limitations}
@@ -4039,8 +3883,7 @@ correlations settle earlier, but even a coefficient near $0.6$ needs roughly a
 hundred cases before it stays inside a $\pm 0.1$ corridor with 80 per cent
 confidence, and the strongest pair reported here was obtained from 30. Every
 confidence interval reported is correspondingly wide, which is why a result
-that survives correction here is a lead to follow up rather than an established
-finding.
+that survives correction here is a lead to follow up, not an established finding.
 
 The null results are the most affected: the interval around $\rho = -0.044$ for
 player type runs from $-0.40$ to $0.32$, wide enough to accommodate a moderate
@@ -4084,9 +3927,11 @@ medium varies alongside gamification. Meta-analytic work finds paper and
 computer administrations of cognitive measures broadly equivalent where content
 and conditions are comparable \cite{mead1993,wang2008}, which makes the medium a
 secondary factor rather than an eliminated one. The equivalence is weakest where
-this study needs it most. The cross-mode correlation Mead and Drasgow report
-falls from $0.97$ for timed power tests to $0.72$ for speeded ones
-\cite{mead1993}, and most of the tasks compared here run against a clock.
+this study needs it most. Mead and Drasgow \cite{mead1993} report a corrected
+cross-mode correlation of $0.91$ across 159 correlations, each between the
+scores the same people obtained on the paper and on the computer version of a
+test, but it falls from $0.97$ for timed power tests to $0.72$ for speeded ones,
+and six of the seven mini-games run against a clock.
 
 \subsection{Measurement Quality}
 
@@ -4118,7 +3963,7 @@ the reliability of the mini-games as measures remains unknown, and the
 correlations reported in Section~\ref{sec:convergence} are attenuated by an
 unmeasured amount.
 
-The paper battery itself is purpose-built rather than validated. It provides a
+The paper battery itself was built for this study and never validated. It provides a
 concurrent reference point, not a criterion, so a weak correlation could indict
 the exercise as readily as the mini-game.
 
@@ -4201,7 +4046,7 @@ Two further observations support the gamified battery without carrying the weigh
 findings. The scales borrowed from published instruments behaved as expected,
 with the SUS and most GEQ subscales reaching acceptable internal consistency,
 which indicates that participants were responding to the questionnaires
-coherently rather than at random. And the automatic logging worked: 30
+coherently and not at random. And the automatic logging worked: 30
 sessions produced 30 complete gameplay records with no manual scoring step.
 
 \subsection{What the Evidence Does Not Support}
@@ -4227,155 +4072,111 @@ sample a fair test would need.
 \chapter{Conclusions and Future Work}
 \label{chap:conclusions}
 
-This dissertation set out to ask whether personality predicts performance on a
-cognitive assessment, and whether a gamified assessment measures anything a
-conventional test would. It built a system to find out, built a paper battery to
-compare it against, and put 30 people through both. This chapter states what
-came out of that, what the work contributes, and what should be done next.
 
 \section{Main Findings}
 
 \textit{RQ1. Personality did not predict performance in either mode.} No
 personality factor correlated with any performance outcome, in the game or on
-paper, once the 70 tests were corrected, and fewer associations reached the
-uncorrected threshold than chance alone would produce. It is a null that 30
-participants could not have settled either way: the range this sample could
-detect begins above the effects the selection literature reports.
+paper, once the 70 tests were corrected, a null this sample could not have
+settled either way (Section~\ref{sec:study_limitations}).
 
-\textit{RQ2. The two modes agree at the level of the battery.} The composite score
-across the six matched mini-games correlates with the composite paper score at
-$r = 0.748$. Someone who does well on the paper battery tends to do well on the
-game, and the ordering the two produce is substantially the same. This is the
-strongest positive result the study produced.
+\textit{RQ2. The two modes agree at the level of the battery.} The composite
+score across the six matched mini-games correlates with the composite paper
+score at $r = 0.748$, the strongest positive result of the study.
 
 \textit{RQ3. They do not agree task by task.} Only two of the six matched pairs
-survive correction for multiple testing, and the split between those that
-converge and those that do not is not random. Both surviving pairs are
-reasoning tasks; the two closest to zero are memory tasks. A reasoning problem
-appears to be much the same problem on paper and on screen, while a memory task
-is not, because the encoding conditions differ once the participant is also
-learning to control a game. The fixed order offers a second possible
-contributor: every participant met the game after the paper battery, so practice
-or fatigue that affected some participants more than others would weaken the
-agreement of individual pairs, and the design cannot separate that from a
-difference between the modes. Either way, the aggregate result rests on
-averaging rather than on task-level equivalence.
+survive correction for multiple testing. Both are reasoning tasks, while the two
+closest to zero are memory tasks, whose encoding conditions differ once the
+participant is also learning to control a game (Section~\ref{sec:why_pairs}).
 
-\textit{RQ4. Participants preferred the gamified format, clearly.} The game scored
-$81.67$ on the \ac{SUS} against $75.08$ for the paper battery, a difference
-confirmed by a Wilcoxon signed-rank test ($z = -3.28$, $p = 0.001$) with an
-effect size of $r = 0.60$. Twenty-two of the 30 rated the game higher. This
-is the largest and most securely established effect in the study, and it is a
-result about experience, not about measurement.
+\textit{RQ4. Participants preferred the gamified format, clearly.} The game
+scored $81.67$ on the \ac{SUS} against $75.08$ for the paper battery
+($z = -3.28$, $p = 0.001$, $r = 0.60$). It is
+the largest and most securely established effect in the study, and a result
+about experience, not about measurement.
 
 \textit{RQ5. Playing games did not help anyone score better.} Neither player
 type ($\rho = -0.044$) nor prior gaming experience ($\rho = 0.114$) predicted
-mini-game performance. Prior experience did predict the usability rating
-($\rho = 0.409$), which separates the two things cleanly: experienced players
-found the interface easier, and that comfort did not become an advantage in the
-score. This addresses the most common objection to game-based assessment
-directly.
-
-Taken together, the study supports a narrow claim and refuses a broad one. A
-gamified battery of this kind can rank people much as a conventional battery
-does while being better received than one. No individual mini-game has been
-shown to replace the exercise it was matched to, and nothing here bears on
-whether either instrument predicts performance in a job.
+mini-game performance, although experience did predict the usability rating
+($\rho = 0.409$): experienced players found the interface easier without scoring
+higher, which answers the most common objection to game-based assessment.
 
 \section{Contributions of the Dissertation}
 
-Section~\ref{sec:gaps} identified five gaps. The work contributes against four
-of them, and it is worth being specific about which.
+Section~\ref{sec:gaps} identified five gaps, and the work contributes against
+four of them.
 
-The first contribution is an artefact. The system is a working WebGL build
-containing 10 activities, all made for this study and seven of them implemented
-by the author, with automatic logging of every performance variable, as counts
-and times in seconds, ready for analysis.
-Alongside it sits a paper-and-pencil battery of six scored exercises built to
-target the same constructs, described in enough detail in
-Section~\ref{sec:paper_battery} to be reconstructed. Both are reusable, and the
-matched-pairs design is the part worth reusing.
+The first contribution is an artefact: a working WebGL build of 10 activities,
+all made for this study and seven of them implemented by the author, that logs
+every performance variable ready for analysis, alongside a paper battery of six
+scored exercises described in enough detail in Section~\ref{sec:paper_battery}
+to be reconstructed. The matched-pairs design is the part worth reusing.
 
 The second is methodological, and it addresses the gap in unestablished
 measurement. Claims that gamified assessments measure cognitive constructs are
-common; comparisons against a conventional instrument administered to the same
-people are not. Every participant here completed both conditions, so the
-comparison is within individuals rather than between groups, which removes the
-sample-composition problem that weakens between-group comparisons at this sample
-size.
+common; comparisons against a conventional instrument taken by the same people
+are not. Here the comparison is within individuals, which removes the
+sample-composition problem that weakens between-group comparisons at this
+sample size.
 
-The third is empirical, and it is the finding most likely to be useful to
-someone building such a system. The reasoning tasks ported to a game format and
-the memory tasks did not. That is a design result, not merely a statistical one:
-it suggests that constructs depending on controlled exposure conditions are
-poorly served by embedding them in an environment the participant is
-simultaneously learning to operate. It also points at a fixable cause, since the
-memory mini-games had the narrowest scoring ranges of the seven.
+The third is empirical, and the most useful to anyone building such a system:
+the reasoning tasks ported to a game format and the memory tasks did not, for
+reasons Section~\ref{sec:why_pairs} traces to how the memory tasks were built,
+among them the narrowest scoring ranges of the seven, which a redesign can
+address.
 
-The fourth is the separation of experience from measurement, which addresses the
-split-evaluation gap. This study measured both on the same participants and
-found them dissociated: the format that was preferred was not the format that
-measured differently, and the participants who found the system easiest to use
-were not the ones who scored highest on it. Reporting engagement and performance
-together is what makes that dissociation visible.
+The fourth addresses the split-evaluation gap: measured on the same
+participants, experience and performance proved dissociated, since those who
+found the system easiest to use were not the ones who scored highest on it.
 
 A fifth contribution is negative and deliberate. The null results are reported
 in full, the four pairs that failed are analysed rather than omitted, and the
-subscales that fell below conventional reliability thresholds are named. A literature in which gamified assessment is
-mostly promoted by the people selling it benefits from studies that report what
-did not work.
+subscales below conventional reliability thresholds are named. A literature in
+which gamified assessment is mostly promoted by the people selling it benefits
+from studies that report what did not work.
 
 \section{Directions for Future Work}
 \label{sec:future_work}
 
-The limitations in Section~\ref{sec:study_limitations} translate fairly directly
-into a programme of work, and the items below are ordered by how much they would
-change what can be concluded.
+The limitations in Section~\ref{sec:study_limitations} translate into a
+programme of work, ordered below by how much each item would change what can be
+concluded.
 
-\textit{Collect a criterion.} The decisive study is one that follows candidates
-into employment and correlates mini-game scores against supervisory ratings or
-objective performance data. Until that exists, gamified assessment has
-concurrent evidence and no predictive evidence, which is the whole distance
-between an interesting instrument and a usable one.
+\textit{Collect a criterion.} The decisive study follows candidates into
+employment and correlates mini-game scores against supervisory ratings or
+objective performance data. Until it exists, gamified assessment has concurrent
+evidence and no predictive evidence, which is the whole distance between an
+interesting instrument and a usable one.
 
-\textit{Counterbalance the order.} Every participant here completed the paper
-battery first, so practice and fatigue effects are confounded with the mode.
-Randomising the order across participants removes that confound at no cost
-beyond scheduling, and it should be treated as a minimum requirement for any
+\textit{Counterbalance the order.} Randomising the order of the conditions
+across participants removes the confound of practice and fatigue with the mode
+at no cost beyond scheduling, and should be a minimum requirement for any
 replication.
 
-\textit{Enlarge and diversify the sample.} Thirty young volunteers recruited by
-convenience cannot support the multivariate models set aside in
-Section~\ref{sec:analysis}, and they cannot address subgroup differences, which
-is the question on which cognitive testing is most often challenged
-\cite{sackett2001,roth2001}. A sample large enough for regression or factor
-analysis, and broad enough in age, education, and background, would let both
-questions be asked. It would also give RQ1 a fair test: detecting an association
-of $\rho = 0.25$, the size the personality literature reports, at conventional
-power needs around $125$ cases, and holding that against a corrected family of
-tests needs more still.
+\textit{Enlarge and diversify the sample.} A sample large enough for the
+multivariate models set aside in Section~\ref{sec:analysis}, and broad enough in
+age, education and background, would also address subgroup differences, the
+question on which cognitive testing is most often challenged
+\cite{sackett2001,roth2001}. It would give RQ1 a fair test as well: detecting an
+association of $\rho = 0.25$, the size the personality literature reports, at
+conventional power needs around $125$ cases, and more still against a corrected
+family of tests.
 
-\textit{Redesign the memory tasks.} The diagnosis in
-Section~\ref{sec:why_pairs} suggests a specific remedy: widen the
-scoring range, control the exposure phase, and separate learning the controls
-from performing the task. Whether the memory results reflect a genuine
-difference in what is measured or simply an unreliable measure is testable, and
-it is testable with a redesign rather than with a larger sample.
+\textit{Redesign the memory tasks.} The diagnosis in Section~\ref{sec:why_pairs}
+suggests widening the scoring range, controlling the exposure phase, and
+separating learning the controls from performing the task. Whether the memory
+results reflect a genuine difference in what is measured or simply an unreliable
+measure is testable with a redesign rather than with a larger sample.
 
-\textit{Separate the medium from the gamification.} The comparison here contrasts
-paper with a game, so two things vary at once. A third condition, an ungamified
-computer version of the same exercises, would isolate what gamification adds
-over screen delivery. Existing evidence suggests the medium is a secondary
-factor, though less so for speeded tasks \cite{mead1993,wang2008}, and this
-study cannot demonstrate it for its
-own instrument.
+\textit{Separate the medium from the gamification.} A third condition, an
+ungamified computer version of the same exercises, would isolate what
+gamification adds over screen delivery, which this study could only bound
+\cite{mead1993,wang2008}.
 
-\textit{Extend beyond cognitive constructs.} The situational exercise was
-administered but left unscored, for the reasons given in
-Section~\ref{sec:paper_battery}. Scoring it against a rubric, and building an
-in-game equivalent, would move the comparison into judgement and interpersonal
-behaviour. The labour market return to social skills has risen sharply
-\cite{deming2017}, and that is the domain written tests reach least well.
+\textit{Extend beyond cognitive constructs.} Scoring the situational exercise
+against a rubric, and building an in-game equivalent, would move the comparison
+into judgement and interpersonal behaviour, the domain written tests reach least
+well and one whose labour market return has risen sharply \cite{deming2017}.
 
 \medskip
 
@@ -4384,8 +4185,7 @@ people much as a conventional one does, and be better received while doing it.
 That is a smaller claim than the one made by most of the commercial platforms
 reviewed in Section~\ref{sec:platforms}, and it is supported by evidence they do
 not publish. Whether such an instrument should be used to make hiring decisions
-is a question that requires the criterion study described above, and it should
-not be answered before that study is run.
+is a question for the criterion study described above, and not before it is run.
 
 \printbibliography[title={References}]
 
@@ -4420,8 +4220,8 @@ rules of each exercise are given in English instead of reproducing the
 instruction sheets, which says the same thing in less space. Three exercises are
 visual and are shown as scans of the sheets; the rest are set as text.
 
-One feature of the ordering is worth noting before the pairs, because it mirrors
-the game. The long-term memory exercise is not a single task: its word list is
+One feature of the ordering matters before the pairs, because it mirrors the
+game. The long-term memory exercise is not a single task: its word list is
 presented before anything else is attempted, and recall is asked for at the very
 end, so it brackets the whole battery. \textit{Paintings} does the same in the
 game, where the paintings are encountered during ordinary play and identified at
@@ -4685,9 +4485,9 @@ corretamente nesta situação?}}
 \section{Paper Battery Results}
 \label{app:paper_results}
 
-The scores every participant obtained on each exercise, so that the descriptive
-statistics in Section~\ref{sec:results} can be checked against the values they
-were computed from. Participants carry the same numbering as in
+Table~\ref{tab:paper_results} summarises the six scored exercises, and the
+tables after it give the score every participant obtained on each, so that the
+summary can be checked against the values it was computed from. Participants carry the same numbering as in
 Annex~\ref{app:questionnaire}: P01 to P30, in the order their sessions took
 place.
 
@@ -4695,6 +4495,34 @@ An item counts as correct only when it is entirely correct. On the short-term
 memory exercise that means every word right \emph{and} in the exact order
 presented, which is why scores there are low relative to the number of items
 attempted. The situational exercise has no column because it was not scored.
+
+\begin{table}[H]
+\centering
+\small
+\caption[{Paper-and-pencil battery results ($N = 30$).}]{Paper-and-pencil battery results ($N = 30$). Max.\ is the highest score
+possible on the exercise, Range the lowest and highest scores obtained, and
+\% of max.\ the mean as a percentage of the maximum.}
+\label{tab:paper_results}
+\begin{tabular}{|l|c|c|c|c|c|}
+\hline
+Exercise & Max. & Mean & SD & Range & \% of max. \\
+\hline
+Symbols (total) & 21 & 17.10 & 2.93 & 9--21 & 81.4 \\
+\hline
+Long-term memory & 10 & 7.77 & 1.99 & 5--10 & 77.7 \\
+\hline
+Synonyms & 51 & 28.40 & 5.46 & 8--34 & 55.7 \\
+\hline
+Short-term memory & 10 & 4.47 & 1.07 & 2--7 & 44.7 \\
+\hline
+Mirrored symbols & 19 & 7.07 & 3.07 & 0--15 & 37.2 \\
+\hline
+Letter sequences & 30 & 8.47 & 2.66 & 3--13 & 28.2 \\
+\hline
+\multicolumn{5}{|l|}{Composite (mean of the six percentages)} & 54.1 \\
+\hline
+\end{tabular}
+\end{table}
 
 \begin{longtable}{|l|r|rrrr|r|rrrr|}
 \caption[{Raw scores on the paper battery.}]{Raw scores on the paper battery. The symbol battery is shown by level
@@ -5248,9 +5076,36 @@ Mean & 3.3 & 1.4 & 0.7 & 45.3 & 27.0 & 2.7 & 108.4 \\
 \section{Interface Elements}
 \label{app:interface}
 
-Section~\ref{sec:development} describes the elements the player sees while
-controlling the character. Figures~\ref{fig:ui_compass} to~\ref{fig:ui_objective}
-show them one at a time, with numbered markers explained in each caption.
+Section~\ref{sec:development} describes the interface.
+Figure~\ref{fig:ui_general} shows a typical screen as the player sees it for most
+of the session, and Figures~\ref{fig:ui_intro} and~\ref{fig:ui_results} the
+introduction and results screens of a mini-game. Figures~\ref{fig:ui_compass}
+to~\ref{fig:ui_objective} then show the elements seen while controlling the
+character one at a time, with numbered markers explained in each caption.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.86\textwidth]{ImagemAvgGameScreen.png}
+\caption[A typical gameplay screen]{A typical gameplay screen. The compass runs along the top, the objective panel sits on the left, and the control list stays in the bottom corner. This is what the player sees for most of the session when outside the mini-games.}
+\label{fig:ui_general}
+\end{figure}
+
+\begin{figure}[H]
+\begin{minipage}[t]{0.485\textwidth}
+\centering
+\captionsetup{width=\linewidth}
+\includegraphics[width=\linewidth,height=4.6cm,keepaspectratio]{ImagemMiniGameTutorial.png}
+\caption[A mini-game introduction screen]{A mini-game introduction screen, the first of the three phases every mini-game follows. (1)~The rules of the task. (2)~A short looping video showing how the task plays out. (3)~Button to begin. The timer starts only afterwards, so no measured performance reflects reading the instructions.}
+\label{fig:ui_intro}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.485\textwidth}
+\centering
+\captionsetup{width=\linewidth}
+\includegraphics[width=\linewidth,height=4.6cm,keepaspectratio]{ImageAfterMissionResults.png}
+\caption[A mini-game results screen]{A mini-game results screen, the third phase. (1)~Levels completed. (2)~Correct and incorrect attempts. (3)~Button to leave.}
+\label{fig:ui_results}
+\end{minipage}
+\end{figure}
 
 \begin{figure}[H]
 \centering
