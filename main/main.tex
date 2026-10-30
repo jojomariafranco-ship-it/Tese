@@ -3225,8 +3225,8 @@ discusses what the sample size allows.
 
 \subsection{Data Preparation}
 
-The gameplay logs, the paper battery, and the questionnaire are joined by
-session identifier. Records that could not be matched across sources,
+The gameplay logs, the paper battery, and the questionnaire are joined by the
+date and time of the session, as Section~\ref{sec:user_testing} describes. Records that could not be matched across sources,
 or that were incomplete, were discarded before analysis. Thirty complete cases
 remained.
 
@@ -4394,8 +4394,8 @@ of them, and it is worth being specific about which.
 
 The first contribution is an artefact. The system is a working WebGL build
 containing 10 activities, all made for this study and seven of them implemented
-by the author, with automatic logging of every performance variable as integers
-ready for analysis.
+by the author, with automatic logging of every performance variable, as counts
+and times in seconds, ready for analysis.
 Alongside it sits a paper-and-pencil battery of six scored exercises built to
 target the same constructs, described in enough detail in
 Section~\ref{sec:paper_battery} to be reconstructed. Both are reusable, and the
@@ -4461,7 +4461,7 @@ power needs around $125$ cases, and holding that against a corrected family of
 tests needs more still.
 
 \textit{Redesign the memory tasks.} The diagnosis in
-Section~\ref{sec:comparison_traditional} suggests a specific remedy: widen the
+Section~\ref{sec:why_pairs} suggests a specific remedy: widen the
 scoring range, control the exposure phase, and separate learning the controls
 from performing the task. Whether the memory results reflect a genuine
 difference in what is measured or simply an unreliable measure is testable, and
