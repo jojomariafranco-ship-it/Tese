@@ -704,29 +704,9 @@ and still does. Its advantages are practical: administration is standardised,
 delivery scales cheaply, and scoring is straightforward. It also carries the
 longest psychometric record of any selection format, which means organisations
 can defend their decisions on documented evidence of reliability and validity
-\cite{schmidt1998,schmidt2016}. Figure~\ref{fig:selection_process} shows where
-these exams typically sit in a hiring pipeline.
-
-\begin{figure}[H]
-    \centering
-    \begin{tikzpicture}[>=stealth, node distance=3.2cm]
-        \tikzstyle{box}=[rectangle, rounded corners, draw=black, fill=gray!10, text centered, minimum height=1cm, minimum width=3cm]
-
-        \node[box] (app) {Applications};
-        \node[box, right of=app] (screen) {Screening};
-        \node[rectangle, rounded corners, draw=black, ultra thick, fill=blue!30,
-              text centered, minimum height=1cm, minimum width=3cm, right of=screen] (tests) {Selection Exams};
-        \node[box, right of=tests] (interview) {Interviews};
-        \node[box, right of=interview] (offer) {Job Offer};
-
-        \draw[->] (app) -- (screen);
-        \draw[->] (screen) -- (tests);
-        \draw[->] (tests) -- (interview);
-        \draw[->] (interview) -- (offer);
-    \end{tikzpicture}
-    \caption[{Recruitment and selection process.}]{Recruitment and selection process.}
-    \label{fig:selection_process}
-\end{figure}
+\cite{schmidt1998,schmidt2016}. In a typical hiring pipeline these exams sit in
+the middle, after applications have been received and screened and before the
+interviews that lead to a job offer.
 
 These instruments were built around classical test theory, which treats an
 observed score as a true score plus measurement error. Their reliability, the
@@ -835,53 +815,23 @@ standardisation, scale, and predictive power; what they do not resolve is
 fairness, candidate experience, and security, and those are the pressures behind
 the alternatives reviewed later in this chapter.
 
-Figure~\ref{fig:validity_methods} reproduces the estimates from Table~1 of
-Schmidt and Hunter \cite{schmidt1998}, the reference point the field used for
-two decades. The values are validity coefficients on the scale defined above.
+The first column of Table~\ref{tab:validity_revised} reproduces the estimates
+from Table~1 of Schmidt and Hunter \cite{schmidt1998}, the reference point the
+field used for two decades. The values are validity coefficients on the scale
+defined above, corrected for measurement error in the criterion and for range
+restriction.
 Work samples lead at $0.54$, with \ac{GMA} and structured interviews level at
 $0.51$. The $0.51$ figure for \ac{GMA} is the average for
 medium-complexity jobs, which cover more than 60 per cent of positions in the
 sample; within that same 1998 analysis it rises to $0.58$ for professional and
 managerial work and falls to $0.23$ for unskilled work \cite{schmidt1998}.
-
-\begin{figure}[H]
-    \centering
-    \begin{tikzpicture}
-        \begin{axis}[
-            ybar,
-            symbolic x coords={Work samples, GMA, Structured interview,
-                               Job knowledge, Integrity, Assessment centres,
-                               Biodata, Conscientiousness, References},
-            xtick=data,
-            x tick label style={rotate=35, anchor=east, font=\small},
-            ylabel={Operational validity},
-            ylabel style={font=\small},
-            ymin=0, ymax=1,
-            bar width=13pt,
-            nodes near coords, nodes near coords style={font=\scriptsize},
-            width=\textwidth,
-            height=5.8cm,
-            ymajorgrids, grid style={gray!25},
-        ]
-        \addplot+[fill=blue!35, draw=blue!60!black] coordinates {
-            (Work samples,0.54) (GMA,0.51) (Structured interview,0.51)
-            (Job knowledge,0.48) (Integrity,0.41) (Assessment centres,0.37)
-            (Biodata,0.35) (Conscientiousness,0.31) (References,0.26)};
-        \end{axis}
-    \end{tikzpicture}
-    \caption[{Operational validity of selection methods, after Schmidt and Hunter.}]{Operational validity of selection methods for predicting overall
-    job performance, as reported in Table~1 of Schmidt and Hunter
-    \cite{schmidt1998}. Values are corrected for measurement error in the
-    criterion and for range restriction.}
-    \label{fig:validity_methods}
-\end{figure}
+Biodata ($0.35$) and reference checks ($0.26$) complete the 1998 ranking.
 
 These numbers have since been revised in both directions, and the sequence
 matters. An unpublished update circulated in 2016 recalculated the estimates
 with a correction for indirect range restriction, which raised most of them:
 \ac{GMA} to $0.65$ and structured interviews to $0.58$. It lowered others,
-and one of those is the method Figure~\ref{fig:validity_methods} places at
-the top, since work sample tests fall from $0.54$ to $0.33$ \cite{schmidt2016}. Sackett et al.\
+and one of those is the method the 1998 estimates place at the top, since work sample tests fall from $0.54$ to $0.33$ \cite{schmidt2016}. Sackett et al.\
 \cite{sackett2022} then re-examined the range-restriction corrections
 underlying the whole family of estimates and concluded that the artifact
 distributions used to build them had been applied to studies they did not fit,
@@ -928,8 +878,8 @@ interviews, not \ac{GMA}, emerge as the strongest single predictor, and the mean
 validity of the top five predictors falls from $0.49$ to $0.37$
 \cite{sackett2022}. The second is that the gap between methods narrows, which
 weakens the argument that cognitive tests earn their adverse impact through a
-validity advantage over the alternatives. Figure~\ref{fig:validity_methods} is
-therefore presented as the historical benchmark rather than as a current
+validity advantage over the alternatives. The 1998 column is therefore
+presented as the historical benchmark rather than as a current
 estimate, and the ranking it shows should be read as contested.
 
 \subsection{Limitations and Challenges}
@@ -979,7 +929,7 @@ delivered in a standard format does not resemble the work it predicts. Closing
 that gap is the argument for simulations and work samples, which reproduce
 parts of the job rather than abstracting from it \cite{lievens2012}.
 
-\begin{figure}[H]
+\begin{figure}[tbp]
     \centering
     \begin{tikzpicture}
         \begin{axis}[
@@ -1027,9 +977,9 @@ parts of the job rather than abstracting from it \cite{lievens2012}.
     which come from Roth et al. The $d$ values for job knowledge, assessment
     centres, biodata, and conscientiousness are from non-applicant or mixed
     samples and are therefore likely to understate what applicant samples would
-    show \cite{roth2001}. Validity values differ from
-    Figure~\ref{fig:validity_methods}, which reports the historical
-    Schmidt and Hunter estimates rather than the revised ones. The horizontal
+    show \cite{roth2001}. Validity values are the revised ones, the second
+    column of Table~\ref{tab:validity_revised}, not the historical Schmidt and
+    Hunter estimates. The horizontal
     axis spans the range of a validity coefficient for a useful predictor, from
     $0$ to $1$. A standardised difference has no fixed bound; it is positive
     when White candidates score higher on average and negative when Black
@@ -1125,35 +1075,13 @@ Gamification means using game design elements outside games
 badges, and narrative. The purpose is to raise engagement, motivation, and
 learning \cite{hamari2014,dominguez2013}. Robson et al.\ \cite{robson2015}
 organise them into mechanics, dynamics, and the emotions they are meant to
-produce. It took hold first in education and
-then spread into workplace training and recruitment, a progression shown in
-Figure~\ref{fig:gamification_contexts}.
-
-\begin{figure}[H]
-    \centering
-    \begin{tikzpicture}[
-        node distance=2.5cm,
-        every node/.style={rectangle, rounded corners=5pt, draw, minimum width=3.5cm, minimum height=1cm, align=center, font=\small},
-        edu/.style={fill=blue!20},
-        pro/.style={fill=green!20},
-        rec/.style={fill=orange!20}
-    ]
-
-    \node[edu] (edu) {Gamification in Education \\ (learning, motivation, skills)};
-    \node[pro, right of=edu, xshift=5cm] (pro) {Gamification in Professional Training \\ (upskilling, engagement)};
-    \node[rec, below of=pro] (rec) {Gamified Recruitment and Selection \\ (assessment, soft skills, candidate experience)};
-
-    % arrows
-    \draw[->, thick] (edu.east) -- (pro.west);
-    \draw[->, thick] (pro.south) -- (rec.north);
-
-    \end{tikzpicture}
-    \caption[{Gamification applications across contexts, from education through professional training to recruitment.}]{Gamification applications across contexts, from education through
-    professional training to recruitment. The ordering reflects the volume of
-    published research in each domain reported by Koivisto and Hamari
-    \cite{koivisto2019}, which is a distribution rather than a chronology.}
-    \label{fig:gamification_contexts}
-\end{figure}
+produce. It is most established in education, where it serves learning,
+motivation and skills; less so in professional training, where it serves
+upskilling and engagement; and least in recruitment and selection, where it
+serves assessment and the candidate experience. That ordering reflects the
+volume of published research in each domain \cite{koivisto2019}, which is a
+distribution rather than a chronology, and the end of this section gives the
+figures.
 
 Deterding et al.\ \cite{deterding2011} sort game design elements differently,
 into five levels running from the concrete to the abstract, reproduced in
