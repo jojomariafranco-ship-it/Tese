@@ -400,7 +400,7 @@ concurrent validity and better reception, not task-by-task replacement.
 %\printglossary[type=\acronymtype, nonumberlist, nogroupskip]
 \chapter*{List of Acronyms}
 \begin{acronym}
-  \acro{API}{Application Programming Interface}
+  
   \acro{CBT}{Computer-Based Testing}
   \acro{CHC}{Cattell--Horn--Carroll}
   \acro{GA}{Gamified Assessment}
@@ -422,7 +422,7 @@ concurrent validity and better reception, not task-by-task replacement.
   \acro{SDT}{Self-Determination Theory}
   \acro{SJT}{Situational Judgment Test}
   \acro{SUS}{System Usability Scale}
-  \acro{UI}{User Interface}
+  
   \acro{URP}{Universal Render Pipeline}
 \end{acronym}
 
@@ -1813,8 +1813,6 @@ Max. & Mini-game \\
 \end{tabular}
 \end{table}
 
-What follows describes each mini-game on its own terms.
-
 \textit{Cards} targets short-term memory and order retention. A sequence of cards
 is shown briefly and must be reproduced in the order presented, each correct
 attempt lengthening the sequence so that the task scales with the player.
@@ -2188,9 +2186,7 @@ to objects in the scenes; item banks are stored as data assets
 and cutscenes use Timeline. Two parts come from third-party assets: player
 movement, from a first-person controller package, and the keypad used in
 \textit{Prison}, an asset the author extended with the puzzle logic
-described in Section~\ref{sec:minigames_built}.
-
-The build contains six scenes, listed in Table~\ref{tab:scenes} in the order
+described in Section~\ref{sec:minigames_built}. The build contains six scenes, listed in Table~\ref{tab:scenes} in the order
 in which the player first enters them; where narrative continuity mattered more
 than separation, several activities share one.
 
@@ -2947,8 +2943,8 @@ have left nobody with a score in both.
 
 Both conditions ran in a single session, the paper battery first and the game
 after a short break. The order was fixed rather than counterbalanced, so that
-every participant met the same sequence; Section~\ref{sec:study_limitations}
-weighs what that gains and what it costs.
+any practice or fatigue acted on every participant alike and did not, by itself,
+change their ranking (Section~\ref{sec:study_limitations}).
 
 \section{Participants, Procedure and Ethical Considerations}
 \label{sec:user_testing}
@@ -2998,9 +2994,7 @@ explained beforehand, and only those who then expressed interest and consented
 were included. Each participant attended a single session.
 
 No personally identifiable information was collected at any point, and the three
-records were joined without any, as Section~\ref{sec:architecture} describes.
-
-Before starting, each participant read and signed an informed consent form
+records were joined without any, as Section~\ref{sec:architecture} describes. Before starting, each participant read and signed an informed consent form
 setting out the purpose of the study, what data would be collected, and how it
 would be used. The form also confirmed their right to withdraw at any
 point without consequence.
@@ -3215,9 +3209,7 @@ next step.
 This section reports what the three datasets show: the in-game performance
 logs, the paper battery, and the questionnaire. It establishes the observations;
 Chapter~\ref{chap:discussion} interprets them. Means are written $M$ and
-standard deviations $SD$ throughout.
-
-Every questionnaire score reported below is listed participant by participant
+standard deviations $SD$ throughout. Every questionnaire score reported below is listed participant by participant
 in Annex~\ref{app:scores}.
 
 \subsection{Usability: The Two SUS Administrations}
@@ -3396,8 +3388,8 @@ computed as described in Section~\ref{sec:analysis}, ordered within each
 instrument from the most to the least consistent. Both \ac{SUS} administrations, the Casual--Hardcore scale, two of the five
 personality factors and five of the seven \ac{GEQ} components reach or exceed
 the conventional $0.70$ threshold; the other six scales fall below it, and all
-intervals are wide. Section~\ref{sec:study_limitations} discusses what that
-means for the results that rest on them.
+intervals are wide. The usability, player type and most experience scores can
+thus be read as single scores, the personality factors least securely.
 
 \begin{table}[H]
 \centering
@@ -3792,7 +3784,6 @@ As Section~\ref{sec:aggregate} set out, the two modes agree at the level of the
 battery and not at the level of the individual task, which is consistent with
 earlier work showing that game-like tasks capture variance shared with
 conventional cognitive measures \cite{quiroga2015,mcpherson2008,quiroga2019}.
-
 The difference in the evidence base is larger than the difference in the
 results. The conventional methods reviewed in Chapter~\ref{chap:related} carry
 decades of accumulated criterion-related evidence, contested though the exact
@@ -3808,9 +3799,7 @@ scale.
 
 This is where the gamified format has the clearest advantage, the usability
 result of Section~\ref{sec:usability_pref}, and the comparison has to be precise about
-what the advantage is over.
-
-The comparison, however, is with a written cognitive test, which is not the
+what the advantage is over. The comparison, however, is with a written cognitive test, which is not the
 best-received of the traditional methods. Hausknecht et al.\
 \cite{hausknecht2004} aggregated favourability ratings across studies onto a
 common five-point scale and placed interviews at $3.84$ and work samples at
@@ -4103,7 +4092,8 @@ score at $r = 0.748$, the strongest positive result of the study.
 
 \textit{RQ3. They do not agree task by task.} Both pairs that survive
 correction are reasoning tasks, while the two closest to zero are memory tasks, whose encoding conditions differ once the
-participant is also learning to control a game (Section~\ref{sec:why_pairs}).
+participant is also learning to control a game, and the fixed order may add to
+it (Section~\ref{sec:why_pairs}).
 
 \textit{RQ4. Participants preferred the gamified format, clearly.} The game
 scored $81.67$ on the \ac{SUS} against $75.08$ for the paper battery, the
@@ -4118,27 +4108,20 @@ the most common objection to game-based assessment.
 \section{Contributions of the Dissertation}
 
 Section~\ref{sec:gaps} identified five gaps, and the work contributes against
-four of them.
-
-The first contribution is an artefact: a WebGL build of a tutorial and nine
+four of them. The first contribution is an artefact: a WebGL build of a tutorial and nine
 mini-games, seven of them by the author, that logs every performance variable ready for analysis, and a
 paper battery described in enough detail in Section~\ref{sec:paper_battery} to
-be reconstructed; the matched-pairs design is the part worth reusing.
-
-The second is methodological, and it addresses the gap in unestablished
+be reconstructed; the matched-pairs design is the part worth reusing. The
+second is methodological, and it addresses the gap in unestablished
 measurement: the comparison is within individuals, which removes the
 sample-composition problem that weakens between-group comparisons at this
 sample size.
 
 The third is empirical, and the most useful to anyone building such a system:
 the reasoning tasks ported to a game format and the memory tasks did not, for
-reasons a redesign can address.
-
-The fourth addresses the split-evaluation gap: measured on the same
+reasons a redesign can address. The fourth addresses the split-evaluation gap: measured on the same
 participants, experience and performance proved dissociated, since those who
-found the system easiest to use were not the ones who scored highest on it.
-
-A fifth contribution is negative and deliberate: the null results are reported
+found the system easiest to use were not the ones who scored highest on it. A fifth contribution is negative and deliberate: the null results are reported
 in full, the four failed pairs are analysed rather than omitted, and the
 subscales below conventional reliability thresholds are named, as a literature
 promoted mostly by those who sell the product needs.
@@ -4146,8 +4129,8 @@ promoted mostly by those who sell the product needs.
 \section{Directions for Future Work}
 \label{sec:future_work}
 
-These items follow from Section~\ref{sec:study_limitations}, ordered by how much
-each would change the conclusions.
+These items follow from Section~\ref{sec:study_limitations}. They are ordered
+by how much each would change the conclusions.
 
 \textit{Collect a criterion.} The decisive study follows candidates into
 employment and correlates mini-game scores against supervisory ratings or
