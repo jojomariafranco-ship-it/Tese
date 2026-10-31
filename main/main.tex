@@ -4072,86 +4072,91 @@ sample a fair test would need.
 \chapter{Conclusions and Future Work}
 \label{chap:conclusions}
 
+Written cognitive tests are among the best predictors of job performance, but
+candidates receive them poorly and they can produce adverse impact. Gamified
+assessments are offered in their place, yet whether they measure what
+conventional tests measure has rarely been tested: gamification research is
+concentrated in education, and what providers publish is mostly marketing
+material (Chapter~\ref{chap:related}).
+
+This dissertation built such an assessment, a game in Unity whose seven
+mini-games were each matched to an exercise of a paper-and-pencil battery, and
+put 30 participants through both in one session, with questionnaires on
+usability, experience, personality and gaming habits. The two batteries ranked
+participants alike as wholes but agreed on only two of the six matched tasks,
+the game was rated more usable, and neither personality nor gaming experience
+predicted performance. These results support a narrower claim than most of the
+commercial platforms of Section~\ref{sec:platforms} make, and rest on evidence
+they do not publish.
 
 \section{Main Findings}
 
 \textit{RQ1. Personality did not predict performance in either mode.} No
-personality factor correlated with any performance outcome, in the game or on
-paper, once the 70 tests were corrected, a null this sample could not have
-settled either way (Section~\ref{sec:study_limitations}).
+factor correlated with any performance outcome once the 70 tests were
+corrected, a null this sample could not have settled either way
+(Section~\ref{sec:study_limitations}).
 
 \textit{RQ2. The two modes agree at the level of the battery.} The composite
 score across the six matched mini-games correlates with the composite paper
 score at $r = 0.748$, the strongest positive result of the study.
 
-\textit{RQ3. They do not agree task by task.} Only two of the six matched pairs
-survive correction for multiple testing. Both are reasoning tasks, while the two
-closest to zero are memory tasks, whose encoding conditions differ once the
+\textit{RQ3. They do not agree task by task.} Both pairs that survive
+correction are reasoning tasks, while the two closest to zero are memory tasks, whose encoding conditions differ once the
 participant is also learning to control a game (Section~\ref{sec:why_pairs}).
 
 \textit{RQ4. Participants preferred the gamified format, clearly.} The game
-scored $81.67$ on the \ac{SUS} against $75.08$ for the paper battery
-($z = -3.28$, $p = 0.001$, $r = 0.60$). It is
-the largest and most securely established effect in the study, and a result
-about experience, not about measurement.
+scored $81.67$ on the \ac{SUS} against $75.08$ for the paper battery, the
+largest and most securely established effect in the study, and a result about
+experience, not about measurement.
 
-\textit{RQ5. Playing games did not help anyone score better.} Neither player
-type ($\rho = -0.044$) nor prior gaming experience ($\rho = 0.114$) predicted
-mini-game performance, although experience did predict the usability rating
-($\rho = 0.409$): experienced players found the interface easier without scoring
-higher, which answers the most common objection to game-based assessment.
+\textit{RQ5. Playing games did not help anyone score better.} Gaming experience
+($\rho = 0.114$) and player type ($\rho = -0.044$) left performance untouched,
+while experience predicted the usability rating ($\rho = 0.409$), which answers
+the most common objection to game-based assessment.
 
 \section{Contributions of the Dissertation}
 
 Section~\ref{sec:gaps} identified five gaps, and the work contributes against
 four of them.
 
-The first contribution is an artefact: a working WebGL build of 10 activities,
-all made for this study and seven of them implemented by the author, that logs
-every performance variable ready for analysis, alongside a paper battery of six
-scored exercises described in enough detail in Section~\ref{sec:paper_battery}
-to be reconstructed. The matched-pairs design is the part worth reusing.
+The first contribution is an artefact: a WebGL build of 10 activities, seven by
+the author, that logs every performance variable ready for analysis, and a
+paper battery described in enough detail in Section~\ref{sec:paper_battery} to
+be reconstructed; the matched-pairs design is the part worth reusing.
 
 The second is methodological, and it addresses the gap in unestablished
-measurement. Claims that gamified assessments measure cognitive constructs are
-common; comparisons against a conventional instrument taken by the same people
-are not. Here the comparison is within individuals, which removes the
+measurement: the comparison is within individuals, which removes the
 sample-composition problem that weakens between-group comparisons at this
 sample size.
 
 The third is empirical, and the most useful to anyone building such a system:
 the reasoning tasks ported to a game format and the memory tasks did not, for
-reasons Section~\ref{sec:why_pairs} traces to how the memory tasks were built,
-among them the narrowest scoring ranges of the seven, which a redesign can
-address.
+reasons a redesign can address.
 
 The fourth addresses the split-evaluation gap: measured on the same
 participants, experience and performance proved dissociated, since those who
 found the system easiest to use were not the ones who scored highest on it.
 
-A fifth contribution is negative and deliberate. The null results are reported
-in full, the four pairs that failed are analysed rather than omitted, and the
-subscales below conventional reliability thresholds are named. A literature in
-which gamified assessment is mostly promoted by the people selling it benefits
-from studies that report what did not work.
+A fifth contribution is negative and deliberate: the null results are reported
+in full, the four failed pairs are analysed rather than omitted, and the
+subscales below conventional reliability thresholds are named, as a literature
+promoted mostly by those who sell the product needs.
 
 \section{Directions for Future Work}
 \label{sec:future_work}
 
-The limitations in Section~\ref{sec:study_limitations} translate into a
-programme of work, ordered below by how much each item would change what can be
-concluded.
+These items follow from Section~\ref{sec:study_limitations}, ordered by how much
+each would change the conclusions.
 
 \textit{Collect a criterion.} The decisive study follows candidates into
 employment and correlates mini-game scores against supervisory ratings or
 objective performance data. Until it exists, gamified assessment has concurrent
 evidence and no predictive evidence, which is the whole distance between an
-interesting instrument and a usable one.
+interesting instrument and one that can inform hiring decisions.
 
 \textit{Counterbalance the order.} Randomising the order of the conditions
-across participants removes the confound of practice and fatigue with the mode
-at no cost beyond scheduling, and should be a minimum requirement for any
-replication.
+removes the confound of practice and fatigue with the mode at no cost beyond
+scheduling, and should be the minimum for any replication.
 
 \textit{Enlarge and diversify the sample.} A sample large enough for the
 multivariate models set aside in Section~\ref{sec:analysis}, and broad enough in
@@ -4178,14 +4183,7 @@ against a rubric, and building an in-game equivalent, would move the comparison
 into judgement and interpersonal behaviour, the domain written tests reach least
 well and one whose labour market return has risen sharply \cite{deming2017}.
 
-\medskip
 
-The narrow conclusion of this dissertation is that a gamified battery can order
-people much as a conventional one does, and be better received while doing it.
-That is a smaller claim than the one made by most of the commercial platforms
-reviewed in Section~\ref{sec:platforms}, and it is supported by evidence they do
-not publish. Whether such an instrument should be used to make hiring decisions
-is a question for the criterion study described above, and not before it is run.
 
 \printbibliography[title={References}]
 
