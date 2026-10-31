@@ -339,8 +339,8 @@ vende. Pergunta-se se os fatores de personalidade predizem o desempenho
 numa avaliação cognitiva, e se o fazem igualmente numa gamificada e numa
 convencional; responder exige as duas condições, e daí a segunda pergunta:
 medirão o mesmo? Desenvolveu-se em Unity uma aplicação WebGL com dez
-atividades, sete delas minijogos implementados pelo autor e adaptados de
-tarefas cognitivas estabelecidas, e uma bateria em papel com seis exercícios
+atividades, um tutorial que ensina os comandos e nove minijogos, sete dos quais
+implementados pelo autor e adaptados de tarefas cognitivas estabelecidas, e uma bateria em papel com seis exercícios
 sobre os mesmos construtos. Numa sessão, 30 participantes realizaram ambas e
 responderam a um questionário sobre usabilidade, experiência de jogo,
 personalidade e hábitos de jogo.
@@ -371,9 +371,9 @@ thin and comes from the firms selling the instruments. This dissertation asks
 whether personality factors predict performance on a cognitive assessment, and
 whether they do so alike in a gamified and a conventional one; answering that
 needs both conditions, and with them a second question: whether the two modes
-measure the same thing. A WebGL application with ten activities was built in
-Unity, seven of them mini-games implemented by the author and adapted from
-established cognitive tasks, alongside a paper battery of six exercises on the
+measure the same thing. A WebGL application was built in Unity with ten
+activities, a tutorial that teaches the controls and nine mini-games, seven of
+them implemented by the author and adapted from established cognitive tasks, alongside a paper battery of six exercises on the
 same constructs. In one session, 30 participants completed both and answered a
 questionnaire on usability, player experience, personality and gaming habits.
 
@@ -554,13 +554,13 @@ carried out and where it is reported.
     act/.style={draw, rounded corners, fill=blue!8, minimum width=2.3cm,
                 text width=2.1cm, minimum height=1.45cm, align=center},
     res/.style={draw, fill=white, minimum width=2.3cm, text width=2.1cm,
-                minimum height=1.45cm, align=center, font=\tiny},
+                minimum height=1.75cm, align=center, font=\tiny},
     loc/.style={font=\scriptsize\itshape, text=black!70}
 ]
 \foreach \i/\nome/\feito/\onde in {
     1/{Identify the problem and motivate}/{Literature review: selection testing, gamification, serious games}/{Ch.~1--2},
     2/{Define the objectives of a solution}/{Six objectives and five research questions}/{Sections~\ref{sec:objectives}, \ref{sec:scope}},
-    3/{Design and development}/{Seven mini-games and a matched paper battery, built in Unity}/{Ch.~3--4},
+    3/{Design and development}/{Tutorial and nine mini-games in Unity; matched paper battery}/{Ch.~3--4},
     4/{Demonstration}/{30 supervised sessions, paper battery then game}/{Section~\ref{sec:user_testing}},
     5/{Evaluation}/{Convergence, SUS, GEQ and personality}/{Ch.~5--6},
     6/{Communication}/{This dissertation}/{Whole document}} {
@@ -1767,8 +1767,8 @@ author implemented seven. Those seven carry the cognitive comparison the rest of
 this dissertation rests on. The tutorial teaches the control scheme and mechanics
 without any performance pressure, and \textit{Beach}, which asks the player to
 read a situation and act on it, and \textit{Maze}, a navigational task, frame
-the session around the measured activities. Neither was implemented by the
-author.
+the session around the measured activities. None of the three was implemented
+by the author.
 
 Which assessments the game should hold was set by the project lead, a professor
 of human resources, and how each could be carried into a game was worked out
@@ -2078,11 +2078,11 @@ Section~\ref{sec:minigames_built} specifies each mini-game's content, rules and
 parameters.
 
 The system was built by the two developers of the team described in
-Section~\ref{sec:design_process}, the author and a colleague. The
-seven mini-games were implemented by the author, the
-tutorial, \textit{Beach} and \textit{Maze} by the colleague, and the framework
-they share, including the base class every timed mini-game derives from, by
-both.
+Section~\ref{sec:design_process}, the author and a colleague. Of the
+nine mini-games, seven were implemented by the author and \textit{Beach} and
+\textit{Maze} by the colleague, who also built the tutorial; the framework they
+share, including the base class every timed mini-game derives from, was built
+by both.
 
 \section{Requirements}
 \label{sec:requirements}
@@ -3205,7 +3205,7 @@ stability.
 
 For the same reason, no attempt is made to model the mini-games as indicators of
 a latent ability factor, which would be the natural way to test whether the
-seven tasks measure a common construct. That analysis requires a sample several
+seven mini-games analysed measure a common construct. That analysis requires a sample several
 times larger and is identified in Chapter~\ref{chap:conclusions} as the obvious
 next step.
 
@@ -3652,7 +3652,7 @@ which attenuates any correlation between them. \textit{Cards} shows the
 opposite compression, with more incorrect attempts than correct.
 
 The third is measurement error. The memory mini-games have the shortest
-effective scoring ranges of the seven, and unreliable measures cannot correlate
+effective scoring ranges of the seven analysed, and unreliable measures cannot correlate
 strongly with anything.
 
 The fixed order of the conditions may add to any of the three. Every participant
@@ -3931,7 +3931,7 @@ this study needs it most. Mead and Drasgow \cite{mead1993} report a corrected
 cross-mode correlation of $0.91$ across 159 correlations, each between the
 scores the same people obtained on the paper and on the computer version of a
 test, but it falls from $0.97$ for timed power tests to $0.72$ for speeded ones,
-and six of the seven mini-games run against a clock.
+and six of the seven mini-games analysed run against a clock.
 
 \subsection{Measurement Quality}
 
@@ -4003,8 +4003,8 @@ delivered.}
 \hline
 Objective & Delivered & Status \\
 \hline
-Build a gamified assessment system in Unity & 10 activities, seven of them
-implemented by the author, delivered as a WebGL build tested in three browsers
+Build a gamified assessment system in Unity & A tutorial and nine
+mini-games, seven of them implemented by the author, delivered as a WebGL build tested in three browsers
 (Ch.~\ref{chap:implementation}) & Met \\
 \hline
 Construct a matched paper-and-pencil battery & Six scored exercises matched to
@@ -4079,8 +4079,9 @@ conventional tests measure has rarely been tested: gamification research is
 concentrated in education, and what providers publish is mostly marketing
 material (Chapter~\ref{chap:related}).
 
-This dissertation built such an assessment, a game in Unity whose seven
-mini-games were each matched to an exercise of a paper-and-pencil battery, and
+This dissertation built such an assessment, a game in Unity with a tutorial
+that teaches the controls and nine mini-games, eight of them matched to an
+exercise of a paper-and-pencil battery, and
 put 30 participants through both in one session, with questionnaires on
 usability, experience, personality and gaming habits. The two batteries ranked
 participants alike as wholes but agreed on only two of the six matched tasks,
@@ -4119,8 +4120,8 @@ the most common objection to game-based assessment.
 Section~\ref{sec:gaps} identified five gaps, and the work contributes against
 four of them.
 
-The first contribution is an artefact: a WebGL build of 10 activities, seven by
-the author, that logs every performance variable ready for analysis, and a
+The first contribution is an artefact: a WebGL build of a tutorial and nine
+mini-games, seven of them by the author, that logs every performance variable ready for analysis, and a
 paper battery described in enough detail in Section~\ref{sec:paper_battery} to
 be reconstructed; the matched-pairs design is the part worth reusing.
 
@@ -4910,7 +4911,8 @@ extreme case of that same problem, met before any data existed.
 
 All variables are logged as integers or as seconds with two decimal places, and
 every one of the 30 sessions produced a complete record with no manual
-scoring step. Six of the seven mini-games run to a three-minute cap, which is why
+scoring step. Six of the seven mini-games implemented by the author run to a
+three-minute cap, which is why
 their total time sits at 180 seconds almost without exception; time is therefore
 reported only where it varies, which is in \textit{Synonyms}, \textit{Paintings}
 and \textit{Prison}. Participants carry the same numbering as in
