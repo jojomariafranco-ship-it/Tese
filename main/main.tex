@@ -4185,15 +4185,21 @@ well and one whose labour market return has risen sharply \cite{deming2017}.
 
 % O formulario assinado vai para Tese/anexos/formulario_IA.pdf. A primeira
 % pagina fica por baixo do titulo do anexo; as restantes, se as houver, entram
-% cada uma na sua pagina, com o numero de pagina da dissertacao.
+% cada uma na sua pagina, dentro da mancha de texto e com o numero de pagina da
+% dissertacao.
 \IfFileExists{../anexos/formulario_IA.pdf}{%
   \pdfximage{../anexos/formulario_IA.pdf}%
   \edef\formpaginas{\the\pdflastximagepages}%
   \begin{center}
-  \includegraphics[page=1,width=\textwidth,height=0.74\textheight,keepaspectratio]{../anexos/formulario_IA.pdf}
+  \fbox{\includegraphics[page=1,width=\dimexpr\textwidth-2\fboxsep-2\fboxrule\relax,height=0.80\textheight,keepaspectratio]{../anexos/formulario_IA.pdf}}
   \end{center}
   \ifnum\formpaginas>1
-    \includepdf[pages=2-\formpaginas,scale=0.85,pagecommand={\thispagestyle{fancy}}]{../anexos/formulario_IA.pdf}%
+    \foreach \k in {2,...,\formpaginas}{%
+      \clearpage
+      \begin{center}
+      \fbox{\includegraphics[page=\k,width=\dimexpr\textwidth-2\fboxsep-2\fboxrule\relax,height=0.95\textheight,keepaspectratio]{../anexos/formulario_IA.pdf}}
+      \end{center}
+    }%
   \fi
 }{%
   \begin{center}
