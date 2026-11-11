@@ -7,6 +7,7 @@
 \usepackage[onehalfspacing]{setspace}
 \usepackage{chngcntr}
 \usepackage{graphicx}
+\usepackage{pdfpages}
 \graphicspath{{../}{../imagens/}{./}}
 \usepackage[a4paper, margin=2.5cm]{geometry}
 \usepackage[portuguese,english]{babel}
@@ -217,12 +218,12 @@
 ~\\
 ~\\
 ~\\
-\textbf{Serious Games and Gamification of Selection and Recruitment Exams for Assessment of Human Resources}\\
+Serious Games and Gamification of Selection and Recruitment Exams for Assessment of Human Resources\\
 ~\\
 ~\\
 ~\\
 ~\\
-\textit{João Maria Jerónimo Martins Franco}\\
+João Maria Jerónimo Martins Franco\\
 ~\\
 ~\\
 ~\\
@@ -231,14 +232,14 @@ Master in Computer Engineering\\
 ~\\
 ~\\
 Supervisor:\\
-Doctor \textit{Pedro Figueiredo Santana}, \textit{Associate} Professor,\\
+PhD Pedro Figueiredo Santana, Associate Professor,\\
 Iscte - Instituto Universitário de Lisboa\\
 ~\\
 ~\\
 ~\\
-Co-Supervisor:\\
-Doctor \textit{Pedro Lopes da Silva Mariano}, \textit{Assistant} Researcher,\\
-\textit{Iscte - Instituto Universitário de Lisboa}\\
+Supervisor:\\
+PhD Pedro Lopes da Silva Mariano, Assistant Researcher,\\
+Iscte - Instituto Universitário de Lisboa\\
 ~\\
 ~\\
 ~\\
@@ -249,16 +250,17 @@ October, 2026
 \cleardoublepage
 \begin{flushleft}
   \includegraphics[width=6.03cm]{imagens/ista.png}\\[7mm]
+Department of Information Science and Technology\\[2mm]
 \hrulefill
 ~\\
 ~\\
 ~\\
-\textbf{Serious Games and Gamification of Selection and Recruitment Exams for Assessment of Human Resources}\\
+Serious Games and Gamification of Selection and Recruitment Exams for Assessment of Human Resources\\
 ~\\
 ~\\
 ~\\
 ~\\
-\textit{João Maria Jerónimo Martins Franco}\\
+João Maria Jerónimo Martins Franco\\
 ~\\
 ~\\
 ~\\
@@ -267,14 +269,14 @@ Master in Computer Engineering\\
 ~\\
 ~\\
 Supervisor:\\
-Doctor \textit{Pedro Figueiredo Santana}, \textit{Associate} Professor,\\
+PhD Pedro Figueiredo Santana, Associate Professor,\\
 Iscte - Instituto Universitário de Lisboa\\
 ~\\
 ~\\
 ~\\
-Co-Supervisor:\\
-Doctor \textit{Pedro Lopes da Silva Mariano}, \textit{Assistant} Researcher,\\
-\textit{Iscte - Instituto Universitário de Lisboa}\\
+Supervisor:\\
+PhD Pedro Lopes da Silva Mariano, Assistant Researcher,\\
+Iscte - Instituto Universitário de Lisboa\\
 ~\\
 ~\\
 ~\\
@@ -285,7 +287,7 @@ October, 2026
 \rmfamily
 \normalsize
 \frontmatter
-\addtocontents{toc}{\setcounter{tocdepth}{2}}
+\addtocontents{toc}{\protect\setcounter{tocdepth}{2}}
 \thispagestyle{empty}
 
 \begin{dedication}%
@@ -295,7 +297,7 @@ October, 2026
 \end{flushright}%
 \end{dedication}
 
-\setcounter{page}{1}
+\cleardoublepage
 \pagenumbering{roman} %
 \chapter*{Acknowledgment}
 
@@ -334,28 +336,25 @@ research project supported the work on the system itself.
 \begin{otherlanguage}{portuguese}
 
 A avaliação gamificada promete tornar os testes de seleção menos monótonos, mas
-a evidência de que mede o mesmo que os convencionais é escassa e vem de quem os
-vende. Pergunta-se se os fatores de personalidade predizem o desempenho
-numa avaliação cognitiva, e se o fazem igualmente numa gamificada e numa
-convencional; responder exige as duas condições, e daí a segunda pergunta:
-medirão o mesmo? Desenvolveu-se em Unity uma aplicação WebGL com dez
-atividades, um tutorial que ensina os comandos e nove minijogos, sete dos quais
-implementados pelo autor e adaptados de tarefas cognitivas estabelecidas, e uma bateria em papel com seis exercícios
-sobre os mesmos construtos. Numa sessão, 30 participantes realizaram ambas e
-responderam a um questionário sobre usabilidade, experiência de jogo,
-personalidade e hábitos de jogo.
+a evidência de que mede o mesmo que os convencionais é escassa e vem sobretudo
+de quem a vende. Esta dissertação pergunta se a personalidade prediz o
+desempenho numa avaliação cognitiva, de igual modo numa gamificada e numa
+convencional, e se os dois modos medem o mesmo. Desenvolveu-se em Unity uma
+aplicação WebGL com um tutorial que ensina os comandos e nove minijogos, sete
+dos quais implementados pelo autor e adaptados de tarefas cognitivas
+estabelecidas, e uma bateria em papel com seis exercícios sobre os mesmos
+construtos. Numa sessão, 30 participantes realizaram ambas e responderam a um
+questionário sobre usabilidade, experiência de jogo, personalidade e hábitos de
+jogo.
 
 Nenhum fator de personalidade previu o desempenho, em qualquer modo, após
-corrigir 70 testes. Com 30 participantes, só eram detetáveis correlações maiores
-do que as reportadas na literatura, pelo que este nulo não
-confirma nem exclui um efeito. Os modos concordam ao nível da bateria, com as
-compostas correlacionadas em $r = 0{,}748$, mas menos tarefa a tarefa: só
-dois dos seis pares resistem à correção, ambos de raciocínio. O gamificado foi
-tido como mais usável ($z = -3{,}28$; $p = 0{,}001$; $r = 0{,}60$), e nem o tipo
-de jogador nem a experiência prévia previram o desempenho. A questão da
-personalidade fica por responder e exige amostra muito maior; os resultados
-sustentam validade concorrente ao nível da bateria e melhor aceitação, não
-substituição tarefa a tarefa.
+corrigir 70 testes, um nulo que esta amostra não podia resolver. Os modos
+concordam ao nível da bateria, com as compostas correlacionadas em
+$r = 0{,}748$, mas menos tarefa a tarefa: só dois dos seis pares resistem à
+correção, ambos de raciocínio. O sistema gamificado foi avaliado como mais
+usável ($p = 0{,}001$), e nem o tipo de jogador nem a experiência com jogos
+previram o desempenho. Os resultados sustentam validade concorrente ao nível da
+bateria e melhor aceitação, não substituição tarefa a tarefa.
 
 \vspace{3ex}
 \textsc{Palavras-chave:} \textit{avaliação gamificada};
@@ -367,25 +366,21 @@ substituição tarefa a tarefa.
 
 Gamified assessment is promoted in recruitment to make selection testing less
 tedious, but the evidence that it measures what conventional tests measure is
-thin and comes from the firms selling the instruments. This dissertation asks
-whether personality factors predict performance on a cognitive assessment, and
-whether they do so alike in a gamified and a conventional one; answering that
-needs both conditions, and with them a second question: whether the two modes
-measure the same thing. A WebGL application was built in Unity with ten
-activities, a tutorial that teaches the controls and nine mini-games, seven of
-them implemented by the author and adapted from established cognitive tasks, alongside a paper battery of six exercises on the
+thin and comes mostly from the firms selling it. This dissertation asks whether
+personality predicts performance on a cognitive assessment, alike in a gamified
+and a conventional one, and whether the two modes measure the same thing. A
+WebGL application was built in Unity with a tutorial that teaches the controls
+and nine mini-games, seven of them implemented by the author and adapted from
+established cognitive tasks, alongside a paper battery of six exercises on the
 same constructs. In one session, 30 participants completed both and answered a
 questionnaire on usability, player experience, personality and gaming habits.
 
 No personality factor predicted performance in either mode after correcting 70
-tests. With 30 participants, only correlations larger than those reported in the
-literature were detectable, so this null neither
-confirms nor rules out an effect. The modes agree at the level of the battery,
-composite scores correlating at $r = 0.748$, but less task by task: only two of
-six matched pairs survive correction, both reasoning tasks. The gamified system
-was rated more usable ($z = -3.28$, $p = 0.001$, $r = 0.60$), and neither player
-type nor gaming experience predicted performance. The personality question
-remains open and needs a far larger sample; the results support battery-level
+tests, a null this sample could not settle. The modes agree at the level of the
+battery, with composite scores correlating at $r = 0.748$, but less task by
+task: only two of six matched pairs survive correction, both reasoning tasks.
+The gamified system was rated more usable ($p = 0.001$), and neither player type
+nor gaming experience predicted performance. The results support battery-level
 concurrent validity and better reception, not task-by-task replacement.
 
 \vspace{3ex}
@@ -4184,6 +4179,62 @@ well and one whose labour market return has risen sharply \cite{deming2017}.
 \setlength{\floatsep}{8pt plus 2pt minus 2pt}
 \setlength{\abovecaptionskip}{4pt}
 \setlength{\belowcaptionskip}{0pt}
+
+\chapter{Uso de Ferramentas de Inteligência Artificial (IA)}
+\label{app:ai_form}
+
+% O formulario assinado vai para Tese/anexos/formulario_IA.pdf. A primeira
+% pagina fica por baixo do titulo do anexo; as restantes, se as houver, entram
+% cada uma na sua pagina, com o numero de pagina da dissertacao.
+\IfFileExists{../anexos/formulario_IA.pdf}{%
+  \pdfximage{../anexos/formulario_IA.pdf}%
+  \edef\formpaginas{\the\pdflastximagepages}%
+  \begin{center}
+  \includegraphics[page=1,width=\textwidth,height=0.74\textheight,keepaspectratio]{../anexos/formulario_IA.pdf}
+  \end{center}
+  \ifnum\formpaginas>1
+    \includepdf[pages=2-\formpaginas,scale=0.85,pagecommand={\thispagestyle{fancy}}]{../anexos/formulario_IA.pdf}%
+  \fi
+}{%
+  \begin{center}
+  \fbox{\parbox{0.9\textwidth}{\centering\vspace{3cm}\textit{The signed form goes here.}\vspace{3cm}}}
+  \end{center}
+}
+
+\chapter{Uso de Inteligência Artificial}
+\label{app:ai_statement}
+
+Generative artificial intelligence was used in the preparation of this
+dissertation. This annex states the tool, the models, and the purposes for which
+they were used, as the Iscte guidelines require.
+
+\textit{Tool and models.} Claude Code, an assistant for writing and programming
+developed by Anthropic, was used with the Claude Opus~5 model between August and
+September 2026, and with the Claude Opus~5.5 model between October and November
+2026.
+
+\textit{Purposes.} The tool was used to:
+\begin{itemize}
+    \item draft and revise the English text of the dissertation from the
+          author's notes, decisions, data and drafts, including passages the
+          author dictated in Portuguese;
+    \item restructure chapters and sections in response to the supervisors'
+          comments;
+    \item check the citations against the works cited, by comparing the text
+          with their PDFs and with their bibliographic metadata;
+    \item recompute the reported statistics from the author's data files, to
+          verify them, and run the normality tests reported in
+          Chapter~\ref{chap:evaluation};
+    \item read the source code of the Unity project, so that
+          Chapter~\ref{chap:implementation} describes the system as built;
+    \item write the \LaTeX{} code of the figures, tables and page layout, and
+          check the document against the Iscte graphic norms.
+\end{itemize}
+
+The tool took no part in the sessions with participants and generated no data
+or results: every value reported comes from the data collected in the study.
+The author reviewed every passage written or revised with the tool and takes
+full responsibility for the content of this dissertation.
 
 \chapter{The Paper-and-Pencil Battery}
 \label{app:tasks}
