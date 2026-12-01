@@ -1,0 +1,105 @@
+Falas da apresentação de defesa
+Total: 1888 palavras, cerca de 13:30 a 140 palavras por minuto.
+As mesmas falas estão nas notas do orador de cada slide.
+
+SLIDE 1  (capa)  [~30 s, chega aos 0:30]
+Bom dia. Chamo-me João Franco e vou apresentar a minha dissertação de mestrado em Engenharia Informática, orientada pelo Professor Pedro Santana e pelo Doutor Pedro Mariano.
+Em poucas palavras: desenvolvemos um jogo com um tutorial e nove minijogos que avaliam capacidades cognitivas, emparelhámo-lo com uma bateria de exercícios em papel, e pus 30 pessoas a fazer as duas, para perceber se os dois formatos medem o mesmo e como são recebidos.
+
+SLIDE 2  Os exames de seleção funcionam, com custos  [~35 s, chega aos 1:05]
+Começo pelo problema. Os testes de capacidade cognitiva estão entre os métodos que melhor predizem o desempenho no trabalho. A validade é a correlação entre a nota no teste e o desempenho mais tarde: a revisão de Sackett, em 2022, baixou-a de 0,51 para 0,31, mas continua útil.
+O problema são os custos. Os candidatos não gostam destes testes: numa escala de um a cinco, dão-lhes 3,14, contra 3,84 às entrevistas. E produzem diferenças médias grandes entre grupos, o que pode gerar impacto adverso na contratação.
+
+SLIDE 3  A gamificação promete mais do que prova  [~40 s, chega aos 1:45]
+A gamificação aparece como resposta: avaliações mais envolventes, menos ansiosas, que observam comportamento em vez de pedir autorrelato. O problema é a evidência.
+Koivisto e Hamari classificaram 276 estudos empíricos de gamificação: quase metade é em educação e só um, 0,4%, é sobre trabalho. As empresas que vendem estas avaliações publicam sobretudo material comercial.
+Landers e Sanchez dizem o que falta: uma avaliação baseada em jogo tem de convergir com as medidas já estabelecidas do mesmo construto. Para o verificar, é preciso pôr as mesmas pessoas a fazer os dois formatos. Foi isso que fiz.
+
+SLIDE 4  Cinco perguntas de investigação  [~40 s, chega aos 2:25]
+Daqui saem cinco perguntas. A primeira foi a de partida: a personalidade prediz o desempenho da mesma forma num teste gamificado e num convencional? Para responder, preciso das duas condições, e isso levanta a pergunta central: medem o mesmo?
+A RQ2 pergunta se, no conjunto, a bateria gamificada ordena as pessoas como a de papel. A RQ3 desce ao nível de cada minijogo.
+A RQ4 pergunta se o formato gamificado é mais bem recebido. E a RQ5 testa a objeção mais comum: se quem joga videojogos fica com vantagem.
+
+SLIDE 5  Metodologia: Design Science Research  [~35 s, chega aos 3:00]
+Segui a Design Science Research Methodology, de Peffers e colegas, porque o trabalho tem duas partes: construir um artefacto e avaliar se resolve o problema.
+O problema e os objetivos vêm da revisão de literatura. O desenho e desenvolvimento, a laranja, foi a fase iterativa: storyboards, várias versões do jogo e testes de jogabilidade antes da versão final. A demonstração e a avaliação foram as 30 sessões. O regresso aos objetivos, que seria um segundo ciclo, fica para trabalho futuro.
+
+SLIDE 6  Desenhado em equipa, antes de construído  [~35 s, chega aos 3:35]
+O sistema foi desenhado em equipa, no projeto BRU-ISCTE: dois programadores, eu e um colega; os meus dois orientadores; um professor de Recursos Humanos, que coordenava o projeto; e um investigador.
+Reuníamos todas as semanas: progresso, próximos objetivos, entrega seguinte. O coordenador escolhia as avaliações, os orientadores e o investigador propunham como pô-las num jogo, e nós construíamos. Antes do código houve storyboards, como este.
+Dos nove minijogos, sete foram implementados por mim; o tutorial, a praia e o labirinto, pelo meu colega.
+
+SLIDE 7  Um agente, uma missão, dez atividades  [~35 s, chega aos 4:10]
+O jogo conta uma história: o jogador é um agente numa missão. Começa num tutorial, onde aprende os comandos sem pressão. Na praia, derruba um avião sem armas, fazendo levantar um bando de aves. Atravessa um labirinto e chega ao castelo, o centro do jogo, com quatro portas para as salas dos minijogos.
+Um detalhe de desenho: a n-ésima porta que o jogador abre carrega sempre a n-ésima sala. O jogador sente que escolhe, mas todos fazem a mesma ordem, o que é necessário para comparar pontuações.
+
+SLIDE 8  Seis minijogos emparelhados com o papel  [~45 s, chega aos 4:55]
+Estes são os seis minijogos que entram na comparação, cada um ligado a uma capacidade da teoria CHC.
+No Cards, memoriza-se e reconstrói-se uma sequência de caracteres chineses, que cresce a cada acerto. No Computer Bugs, procura-se uma sequência de símbolos numa grelha. No Symbols, escolhem-se as cópias espelhadas de um símbolo rodado. No Letters, completa-se uma sequência de letras. No Synonyms, escolhe-se o sinónimo. E no Paintings, reconhecem-se no fim os quadros vistos ao longo do jogo.
+Estes seis têm um limite de três minutos. O sétimo, a Prisão, é de resolução de problemas e não tem limite de tempo.
+
+SLIDE 9  Cada exercício aponta para um minijogo  [~45 s, chega aos 5:40]
+Para comparar, foi construída para este estudo uma bateria em papel com sete exercícios. Seis são pontuados, e cada um aponta para o mesmo construto de um minijogo, como mostra a tabela.
+A correção é tudo ou nada: um item só conta se estiver totalmente certo. Como os exercícios têm tamanhos muito diferentes, de 10 a 51 itens, cada um é convertido em percentagem do seu máximo, e o compósito é a média dessas seis percentagens, para que cada construto pese o mesmo.
+O sétimo exercício, situacional, foi aplicado mas não pontuado, por falta de uma grelha de correção validada.
+
+SLIDE 10  Três registos, nenhum dado pessoal  [~35 s, chega aos 6:15]
+Cada sessão deixa três registos. O jogo envia um registo em JSON no fim de cada atividade para um serviço web, que o acrescenta como linha numa folha do Google Sheets. O questionário vai para o Google Forms, numa só submissão. E a bateria em papel é corrigida à mão.
+Usámos uma folha e não uma base de dados porque eram algumas centenas de registos. Os três registos juntam-se pela data e hora da sessão, por isso nenhum guarda nome, e-mail ou outro dado pessoal.
+
+SLIDE 11  Engenharia do jogo  [~40 s, chega aos 6:55]
+Do lado da engenharia, o jogo foi feito em Unity 6 e exportado para WebGL, para correr no browser através do itch.io, sem instalar nada. A build ficou abaixo dos 300 MB e foi testada em três browsers.
+Os requisitos foram definidos nas reuniões: nove funcionais e seis não funcionais; por exemplo, o relógio só arranca depois das instruções.
+Os seis minijogos com tempo herdam de uma classe abstrata, MiniGame, com o padrão Template Method: a classe base fixa a ordem dos passos e cada minijogo implementa quatro métodos.
+
+SLIDE 12  Cada participante fez as duas condições  [~40 s, chega aos 7:35]
+O estudo é intra-sujeitos: cada participante fez as duas condições, por isso comparo a mesma pessoa nos dois formatos.
+Participaram 30 pessoas, com parecer favorável da Comissão de Ética do ISTA. A amostra é jovem por decisão da equipa: jovens adultos são o público mais provável deste tipo de avaliação.
+A sessão começava pelo consentimento e pela bateria em papel; seguia-se uma pausa, o tutorial e os minijogos, sempre pela mesma ordem. No fim, um questionário com o SUS para cada formato, o GEQ, um inventário de personalidade e uma escala de tipo de jogador.
+
+SLIDE 13  Como os dados foram analisados  [~35 s, chega aos 8:10]
+Na análise usei a correlação de Spearman como principal, porque as variáveis são contagens limitadas, com efeitos de teto e chão, e o teste de Shapiro–Wilk rejeitou a normalidade em sete das doze pontuações.
+Como fiz muitos testes, apliquei a correção de Holm–Bonferroni em duas famílias: os seis pares papel–jogo e as 70 correlações de personalidade, cinco fatores cruzados com 14 resultados.
+A consistência das escalas foi medida com o alfa de Cronbach, e as notas de usabilidade comparadas com o teste de Wilcoxon.
+
+SLIDE 14  No conjunto, os dois formatos concordam  [~35 s, chega aos 8:45]
+Primeiro resultado, a RQ2. Somei os acertos dos seis minijogos e comparei com o compósito do papel. A correlação é de 0,748, com intervalo de confiança entre 0,53 e 0,87, e p inferior a 0,001.
+No gráfico, cada ponto é um participante: quem vai melhor no papel tende a ir melhor no jogo. No conjunto, a bateria gamificada ordena as pessoas de forma muito parecida com a convencional. É o resultado positivo mais forte do estudo.
+
+SLIDE 15  Tarefa a tarefa, só o raciocínio converge  [~35 s, chega aos 9:20]
+Mas, ao nível de cada par, a imagem muda. Só dois dos seis pares sobrevivem à correção: os símbolos espelhados com o Symbols, a 0,603, e as sequências de letras com o Letters, a 0,527. São os dois de raciocínio.
+Os sinónimos vão no mesmo sentido mas não chegam à significância. Os outros três são indistinguíveis de zero, e os dois mais próximos de zero são os de memória.
+Ou seja: o conjunto concorda, as tarefas individuais nem sempre.
+
+SLIDE 16  Porque é que a memória não converge  [~45 s, chega aos 10:05]
+Esta divisão é demasiado limpa para ser ignorada, e há quatro explicações que os dados não conseguem separar.
+A primeira é a equivalência da tarefa: uma rotação mental é o mesmo problema no papel e no ecrã; na memória não, porque no jogo a pessoa memoriza enquanto ainda aprende os controlos. A segunda são os efeitos de teto e chão. A terceira, o erro de medição: os minijogos de memória têm as escalas mais curtas. A quarta é a ordem fixa.
+E há precedentes: McPherson e Burns viram o seu teste de velocidade falhar, e Quiroga mostra o mesmo padrão, concordância alta no agregado e moderada tarefa a tarefa.
+
+SLIDE 17  O formato gamificado foi preferido  [~35 s, chega aos 10:40]
+A RQ4 deu uma diferença clara a favor do jogo. A usabilidade foi medida com o SUS, que vai de 0 a 100. O jogo teve 81,7 de média e o papel 75,1. Vinte e dois dos trinta deram nota mais alta ao jogo. O teste de Wilcoxon dá p igual a 0,001, com um efeito de 0,60, que é grande.
+Mas há duas ressalvas. Preferência não é validade. E a comparação é com um teste escrito, o método tradicional menos apreciado, e não com uma entrevista.
+
+SLIDE 18  Personalidade e experiência: sem efeito  [~40 s, chega aos 11:20]
+A RQ1, sobre personalidade, deu um nulo: das 70 correlações, nenhuma sobreviveu à correção. Isto não prova que não haja efeito.
+Com 30 pessoas, uma correlação tem de chegar a 0,36 para ser significativa, e a 0,59 com correção. A literatura aponta para efeitos entre 0,19 e 0,31, as barras a laranja: o efeito procurado estava abaixo do que esta amostra conseguia detetar.
+Na RQ5, a experiência com videojogos não previu o desempenho, mas previu a usabilidade, com 0,409. Quem joga achou o jogo mais fácil de usar, mas não teve melhores resultados.
+
+SLIDE 19  O que a evidência sustenta, e o que não  [~35 s, chega aos 11:55]
+Juntando tudo, a evidência sustenta três afirmações: a bateria, no seu conjunto, ordena as pessoas como a de papel; o formato gamificado é mais usável; e o desempenho não depende de jogar videojogos.
+E não sustenta quatro: nenhum minijogo, sozinho, substitui o exercício em papel; não há validade preditiva, porque não recolhi desempenho real no trabalho; não posso dizer nada sobre diferenças entre grupos; e a preferência é face a um teste escrito, não face a entrevistas.
+A pergunta da personalidade fica em aberto.
+
+SLIDE 20  Limitações a ter em conta  [~35 s, chega aos 12:30]
+Há quatro limitações. A amostra é pequena e jovem, por isso os intervalos são largos.
+A ordem foi fixa, com o papel sempre primeiro: mantém as sessões iguais para todos, mas confunde prática e cansaço com o formato.
+O meio também varia, papel contra ecrã, e a literatura mostra que a equivalência cai nos testes de velocidade.
+E na medição, seis das dezasseis escalas ficam abaixo de 0,70 e a bateria em papel não está validada. Cada uma destas tem resposta no trabalho futuro.
+
+SLIDE 21  Contribuições e trabalho futuro  [~40 s, chega aos 13:10]
+As contribuições são cinco: o jogo e a bateria emparelhada, reutilizáveis; uma comparação intra-sujeitos, rara nesta literatura; o resultado de que o raciocínio passa bem para o jogo e a memória não; a separação entre experiência e medição; e o relato completo dos resultados negativos.
+No trabalho futuro, por ordem de impacto: seguir candidatos até ao emprego, para ter um critério; contrabalançar a ordem; cerca de 125 pessoas, o necessário para testar a personalidade; redesenhar as tarefas de memória; uma versão em computador sem gamificação; e pontuar o exercício situacional.
+
+SLIDE 22  (capa)  [~20 s, chega aos 13:30]
+Para terminar, numa frase: uma bateria gamificada pode ordenar as pessoas quase como uma convencional e ser mais bem recebida, mas ainda não a substitui tarefa a tarefa nem deve decidir contratações.
+Obrigado pela atenção. Fico disponível para as vossas perguntas.
